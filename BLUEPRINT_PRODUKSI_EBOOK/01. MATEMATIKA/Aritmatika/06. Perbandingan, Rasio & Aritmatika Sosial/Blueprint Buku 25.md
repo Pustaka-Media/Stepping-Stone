@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Uang saku mingguan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menentukan jumlah uang saku; Membagi alokasi penggunaan; Menghitung sisa; Mencatat pemakaian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uang saku mingguan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menentukan jumlah uang saku; Membagi alokasi penggunaan; Menghitung sisa; Mencatat pemakaian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uang saku mingguan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menentukan jumlah uang saku</h3></summary>
@@ -15,43 +15,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan jumlah uang saku secara tepat dalam rangkaian uang saku mingguan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menentukan jumlah uang saku dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menentukan jumlah uang saku tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan jumlah uang saku dalam uang saku mingguan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama uang saku mingguan dibedah dari sisi menentukan jumlah uang saku</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 9 hari" sampai memperoleh kunci Rp72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menentukan jumlah uang saku, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menentukan jumlah uang saku) diurai lebih dulu, sebab kekeliruan pada uang saku mingguan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Uang saku selama beberapa hari adalah uang saku harian dikali banyak hari; sisa uang saku adalah jumlah awal dikurangi pemakaian. Pada subbab ini tekanan diberikan pada menentukan jumlah uang saku: Ilustrasinya, Rp5.000 sehari selama 5 hari berjumlah Rp25.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menentukan jumlah uang saku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menentukan jumlah uang saku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menentukan jumlah uang saku dapat dibaca dari contoh: pertama 8 × Rp8.000 = Rp64.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uang saku mingguan yang memuat menentukan jumlah uang saku: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menentukan jumlah uang saku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menentukan jumlah uang saku diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menentukan jumlah uang saku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Uang saku Rp5.000 per hari selama 5 hari berjumlah 5 × Rp5.000 = Rp25.000. Latihan: Uang saku Rp4.000 per hari selama 6 hari. Kunci: Rp24.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uang saku mingguan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Membagi alokasi penggunaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menentukan jumlah uang saku. Materi "Membagi alokasi penggunaan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menentukan jumlah uang saku meletakkan bekal bagi seluruh rangkaian uang saku mingguan. Ke depan, hasilnya diteruskan ke "Membagi alokasi penggunaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Membagi alokasi penggunaan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menentukan jumlah uang saku ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menentukan jumlah uang saku karena menjumlahkan uang saku harian satu kali saja untuk keperluan seminggu. Pada pengerjaan 5.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -61,43 +45,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi alokasi penggunaan secara tepat dalam rangkaian uang saku mingguan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membagi alokasi penggunaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu membagi alokasi penggunaan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi alokasi penggunaan dalam uang saku mingguan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok uang saku mingguan ditinjau khusus lewat membagi alokasi penggunaan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 8 hari" sampai memperoleh kunci Rp88</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membagi alokasi penggunaan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — membagi alokasi penggunaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uang saku mingguan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Uang saku selama beberapa hari adalah uang saku harian dikali banyak hari; sisa uang saku adalah jumlah awal dikurangi pemakaian. Pada subbab ini tekanan diberikan pada membagi alokasi penggunaan: Ilustrasinya, Rp5.000 sehari selama 5 hari berjumlah Rp25.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membagi alokasi penggunaan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membagi alokasi penggunaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur membagi alokasi penggunaan mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × Rp11.000 = Rp77.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uang saku mingguan diambil kasus yang memuat membagi alokasi penggunaan, lalu membagi alokasi penggunaan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membagi alokasi penggunaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membagi alokasi penggunaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp11.000 = Rp77.000. Latihan: uang saku Rp11.000 selama 8 hari. Kunci: Rp88.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uang saku mingguan. Ruang subbab sebelumnya ("Menentukan jumlah uang saku") dan subbab berikutnya ("Menghitung sisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membagi alokasi penggunaan; kelanjutannya pada "Menghitung sisa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan jumlah uang saku" sebagai bekal masuk; tanpa bekal itu, membagi alokasi penggunaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung sisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan uang saku mingguan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menentukan jumlah uang saku" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung sisa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membagi alokasi penggunaan, kekeliruan khas pembaca adalah tertukar antara membagi alokasi penggunaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab membagi alokasi penggunaan adalah menjumlahkan uang saku harian satu kali saja untuk keperluan seminggu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 11.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -107,43 +75,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sisa secara tepat dalam rangkaian uang saku mingguan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung sisa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menghitung sisa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung sisa dalam uang saku mingguan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok uang saku mingguan ditinjau khusus lewat menghitung sisa</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 7 hari" sampai memperoleh kunci Rp42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung sisa, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menghitung sisa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uang saku mingguan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Alokasi uang saku membagi jumlah mingguan ke pos jajan, transport, dan tabungan. Tekanan subbab ini ada pada menghitung sisa: Ilustrasinya, Rp5.000 sehari selama 5 hari berjumlah Rp25.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung sisa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung sisa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menghitung sisa mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × Rp6.000 = Rp36.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uang saku mingguan yang memuat menghitung sisa: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada menghitung sisa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung sisa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung sisa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp6.000 = Rp36.000. Latihan: uang saku Rp6.000 selama 7 hari. Kunci: Rp42.000. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uang saku mingguan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membagi alokasi penggunaan") dan subbab berikutnya ("Mencatat pemakaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung sisa; kelanjutannya pada "Mencatat pemakaian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi alokasi penggunaan" sebagai bekal masuk; tanpa bekal itu, menghitung sisa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat pemakaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Membagi alokasi penggunaan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mencatat pemakaian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung sisa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menghitung sisa karena menjumlahkan uang saku harian satu kali saja untuk keperluan seminggu. Pada pengerjaan 6.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -153,43 +105,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat pemakaian secara tepat dalam rangkaian uang saku mingguan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat pemakaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa mencatat pemakaian dengan tepat, sebagai bagian dari penguasaan uang saku mingguan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat pemakaian dalam uang saku mingguan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama uang saku mingguan dibedah dari sisi mencatat pemakaian</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 10 hari" sampai memperoleh kunci Rp80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat pemakaian dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — mencatat pemakaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uang saku mingguan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Uang saku selama beberapa hari adalah uang saku harian dikali banyak hari; sisa uang saku adalah jumlah awal dikurangi pemakaian. Dalam subbab ini pengertian tersebut difokuskan pada mencatat pemakaian: Ilustrasinya, Rp5.000 sehari selama 5 hari berjumlah Rp25.000. Catatan pembeda subbab ini: Rp5.000 sehari selama 5 hari berjumlah Rp25.000; gambaran itu menegaskan sisi mencatat pemakaian yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat pemakaian bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat pemakaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan mencatat pemakaian berjalan runtut: diawali 9 × Rp8.000 = Rp72.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uang saku mingguan diambil kasus yang memuat mencatat pemakaian, lalu mencatat pemakaian dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat pemakaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat pemakaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp8.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp8.000 = Rp72.000. Latihan: uang saku Rp8.000 selama 10 hari. Kunci: Rp80.000. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari lapangan kampung yang melibatkan Putri: uang saku Rp11.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp11.000 = Rp55.000. Keadaan tambahan ini memperlihatkan bahwa mencatat pemakaian bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam uang saku mingguan. Ruang subbab sebelumnya ("Menghitung sisa") dan subbab berikutnya ("Memeriksa catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mencatat pemakaian; kelanjutannya pada "Memeriksa catatan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sisa" sebagai bekal masuk; tanpa bekal itu, mencatat pemakaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa catatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan uang saku mingguan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menghitung sisa" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa catatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat pemakaian, kekeliruan khas pembaca adalah tertukar antara mencatat pemakaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada mencatat pemakaian ialah menjumlahkan uang saku harian satu kali saja untuk keperluan seminggu. Obatnya, pengerjaan 8.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -199,40 +135,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa catatan secara tepat dalam rangkaian uang saku mingguan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa catatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa catatan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa catatan dalam uang saku mingguan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama uang saku mingguan dibedah dari sisi memeriksa catatan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp10.000 selama 6 hari" sampai memperoleh kunci Rp60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa catatan, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — memeriksa catatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uang saku mingguan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Alokasi uang saku membagi jumlah mingguan ke pos jajan, transport, dan tabungan. Tekanan subbab ini ada pada memeriksa catatan: Ilustrasinya, Rp5.000 sehari selama 5 hari berjumlah Rp25.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa catatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa catatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa catatan berjalan runtut: diawali 5 × Rp10.000 = Rp50.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uang saku mingguan yang memuat memeriksa catatan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada memeriksa catatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa catatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa catatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp10.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp10.000 = Rp50.000. Latihan: uang saku Rp10.000 selama 6 hari. Kunci: Rp60.000. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam uang saku mingguan. Ruang subbab sebelumnya ("Mencatat pemakaian") dan subbab berikutnya ("penerapan Menentukan jumlah uang saku pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa catatan; kelanjutannya pada "penerapan Menentukan jumlah uang saku pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat pemakaian" sebagai bekal masuk; tanpa bekal itu, memeriksa catatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menentukan jumlah uang saku pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Mencatat pemakaian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Menentukan jumlah uang saku pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -242,43 +163,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menentukan jumlah uang saku pada soal sehari-hari secara tepat dalam rangkaian uang saku mingguan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Menentukan jumlah uang saku pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Menentukan jumlah uang saku pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan uang saku mingguan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menentukan jumlah uang saku pada soal sehari-hari dalam uang saku mingguan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti uang saku mingguan yang menjadi perhatian di sini ialah penerapan Menentukan jumlah uang saku pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 7 hari" sampai memperoleh kunci Rp35</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menentukan jumlah uang saku pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menentukan jumlah uang saku pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uang saku mingguan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Uang saku selama beberapa hari adalah uang saku harian dikali banyak hari; sisa uang saku adalah jumlah awal dikurangi pemakaian. Tekanan subbab ini ada pada penerapan Menentukan jumlah uang saku pada soal sehari-hari: Ilustrasinya, Rp5.000 sehari selama 5 hari berjumlah Rp25.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menentukan jumlah uang saku pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menentukan jumlah uang saku pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Menentukan jumlah uang saku pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × Rp5.000 = Rp30.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menentukan jumlah uang saku pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada penerapan Menentukan jumlah uang saku pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menentukan jumlah uang saku pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menentukan jumlah uang saku pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp5.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp5.000 = Rp30.000. Latihan: uang saku Rp5.000 selama 7 hari. Kunci: Rp35.000. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uang saku mingguan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menentukan jumlah uang saku pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Belanja di pasar".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa catatan" sebagai bekal masuk; tanpa bekal itu, penerapan Menentukan jumlah uang saku pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uang saku mingguan untuk dipakai pada bab berikutnya, "Belanja di pasar". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menentukan jumlah uang saku pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Memeriksa catatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Belanja di pasar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menentukan jumlah uang saku pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uang saku mingguan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Menentukan jumlah uang saku pada soal sehari-hari ialah menjumlahkan uang saku harian satu kali saja untuk keperluan seminggu. Obatnya, pengerjaan 5.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -287,7 +192,7 @@
 <details>
 <summary><h2>Bab 2: Belanja di pasar</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menyusun daftar belanja; Membaca harga warung; Menawar harga; Menghitung total. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan belanja di pasar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menyusun daftar belanja; Membaca harga warung; Menawar harga; Menghitung total. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan belanja di pasar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun daftar belanja</h3></summary>
@@ -295,43 +200,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun daftar belanja secara tepat dalam rangkaian belanja di pasar. Pada akhir subbab, pembaca sanggup membedakan menyusun daftar belanja dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam belanja di pasar.</p>
-
+  <p>Pembaca diharapkan bisa menyusun daftar belanja dengan tepat, sebagai bagian dari penguasaan belanja di pasar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun daftar belanja dalam belanja di pasar</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok belanja di pasar ditinjau khusus lewat menyusun daftar belanja</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 6 hari" sampai memperoleh kunci Rp48</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun daftar belanja dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menyusun daftar belanja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam belanja di pasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menyusun daftar belanja, pengertian pokok belanja di pasar perlu ditegaskan lebih dulu. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Ilustrasinya, 7 berbanding 7 menyederhanakan menjadi 1:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun daftar belanja bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun daftar belanja dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menyusun daftar belanja berjalan runtut: diawali 5 × Rp8.000 = Rp40.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi belanja di pasar diambil kasus yang memuat menyusun daftar belanja, lalu menyusun daftar belanja dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun daftar belanja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun daftar belanja harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp8.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp8.000 = Rp40.000. Latihan: uang saku Rp8.000 selama 6 hari. Kunci: Rp48.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam belanja di pasar. Ruang subbab berikutnya ("Membaca harga warung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun daftar belanja; kelanjutannya pada "Membaca harga warung" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun daftar belanja meletakkan bekal bagi seluruh rangkaian belanja di pasar. Ke depan, hasilnya diteruskan ke "Membaca harga warung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan belanja di pasar dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca harga warung". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun daftar belanja, kekeliruan khas pembaca adalah tertukar antara menyusun daftar belanja dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyusun daftar belanja ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Karena itu hasil pengerjaan 8.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -341,40 +230,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca harga warung secara tepat dalam rangkaian belanja di pasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca harga warung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa membaca harga warung dengan tepat, sebagai bagian dari penguasaan belanja di pasar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca harga warung dalam belanja di pasar</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok belanja di pasar ditinjau khusus lewat membaca harga warung</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 8 hari" sampai memperoleh kunci Rp72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca harga warung, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — membaca harga warung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam belanja di pasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Dalam subbab ini pengertian tersebut difokuskan pada membaca harga warung: Ilustrasinya, 7 berbanding 5 menyederhanakan menjadi 7:5. Sisi khas membaca harga warung tampak ketika 3 berbanding 7 menyederhanakan menjadi 3:7. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca harga warung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca harga warung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan membaca harga warung berjalan runtut: diawali 7 × Rp9.000 = Rp63.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang belanja di pasar yang memuat membaca harga warung: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada membaca harga warung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca harga warung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca harga warung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp9.000 = Rp63.000. Latihan: uang saku Rp9.000 selama 8 hari. Kunci: Rp72.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini belanja di pasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun daftar belanja") dan subbab berikutnya ("Menawar harga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca harga warung; kelanjutannya pada "Menawar harga" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun daftar belanja" sebagai bekal masuk; tanpa bekal itu, membaca harga warung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menawar harga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menyusun daftar belanja", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menawar harga". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -384,40 +258,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menawar harga secara tepat dalam rangkaian belanja di pasar. Pada akhir subbab, pembaca sanggup membedakan menawar harga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam belanja di pasar.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menawar harga sebagai bekal menguasai belanja di pasar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menawar harga dalam belanja di pasar</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti belanja di pasar yang menjadi perhatian di sini ialah menawar harga</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp10.000 selama 6 hari" sampai memperoleh kunci Rp60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menawar harga sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menawar harga) diurai lebih dulu, sebab kekeliruan pada belanja di pasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menawar harga, pengertian pokok belanja di pasar perlu ditegaskan lebih dulu. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Ilustrasinya, 4 berbanding 7 menyederhanakan menjadi 4:7. Pembeda nyatanya terletak pada keadaan berikut: 6 berbanding 9 menyederhanakan menjadi 2:3. Keadaan itu dipakai untuk menunjukkan maksud menawar harga secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menawar harga diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menawar harga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menawar harga, langkah yang dilatih ialah: 5 × Rp10.000 = Rp50.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menawar harga dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada menawar harga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menawar harga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menawar harga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp10.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp10.000 = Rp50.000. Latihan: uang saku Rp10.000 selama 6 hari. Kunci: Rp60.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam belanja di pasar. Ruang subbab sebelumnya ("Membaca harga warung") dan subbab berikutnya ("Menghitung total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menawar harga; pokok "Menghitung total" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca harga warung" sebagai bekal masuk; tanpa bekal itu, menawar harga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung total", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menawar harga sebagai bahan mentahnya.</p>
+  <p>Sesudah "Membaca harga warung", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menghitung total". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -427,43 +286,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total secara tepat dalam rangkaian belanja di pasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung total dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menghitung total dengan tepat, sebagai bagian dari penguasaan belanja di pasar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total dalam belanja di pasar</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok belanja di pasar ditinjau khusus lewat menghitung total</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 10 hari" sampai memperoleh kunci Rp90</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung total sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menghitung total — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam belanja di pasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Dalam subbab ini pengertian tersebut difokuskan pada menghitung total: Ilustrasinya, 7 berbanding 7 menyederhanakan menjadi 1:1. Satu gambaran yang hanya dibahas di sini: 2 berbanding 9 menyederhanakan menjadi 2:9. Dari gambaran itu pembaca melihat wujud nyata menghitung total dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung total diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung total pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menghitung total, langkah yang dilatih ialah: 9 × Rp9.000 = Rp81.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung total dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menghitung total, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung total yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung total dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp9.000 = Rp81.000. Latihan: uang saku Rp9.000 selama 10 hari. Kunci: Rp90.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Sinta di lapangan kampung: uang saku Rp8.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp8.000 = Rp48.000. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung total tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam belanja di pasar. Ruang subbab sebelumnya ("Menawar harga") dan subbab berikutnya ("Memeriksa uang cukup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menghitung total; pokok "Memeriksa uang cukup" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menawar harga" sebagai bekal masuk; tanpa bekal itu, menghitung total kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa uang cukup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung total sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menawar harga", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa uang cukup". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung total rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam belanja di pasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menghitung total karena menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Pada pengerjaan 9.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -473,40 +316,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa uang cukup secara tepat dalam rangkaian belanja di pasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa uang cukup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa uang cukup tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa uang cukup dalam belanja di pasar</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti belanja di pasar yang menjadi perhatian di sini ialah memeriksa uang cukup</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 9 hari" sampai memperoleh kunci Rp81</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa uang cukup, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (memeriksa uang cukup) diurai lebih dulu, sebab kekeliruan pada belanja di pasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Tekanan subbab ini ada pada memeriksa uang cukup: Ilustrasinya, 8 berbanding 7 menyederhanakan menjadi 8:7. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2 berbanding 9 menyederhanakan menjadi 2:9, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 4 berbanding 9 menyederhanakan menjadi 4:9. Dari gambaran itu pembaca melihat wujud nyata memeriksa uang cukup dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa uang cukup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa uang cukup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memeriksa uang cukup mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × Rp9.000 = Rp72.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang belanja di pasar yang memuat memeriksa uang cukup: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada memeriksa uang cukup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa uang cukup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa uang cukup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp9.000 = Rp72.000. Latihan: uang saku Rp9.000 selama 9 hari. Kunci: Rp81.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Maya di halaman sekolah menghadapi keadaan ini: uang saku Rp9.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp9.000 = Rp45.000. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa uang cukup terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Andi di taman dekat rumah: uang saku Rp11.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp11.000 = Rp88.000. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa uang cukup tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam belanja di pasar. Ruang subbab sebelumnya ("Menghitung total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa uang cukup; sambungan materinya diteruskan pada bab berikutnya, "Memeriksa struk belanja".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total" sebagai bekal masuk; tanpa bekal itu, memeriksa uang cukup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal belanja di pasar untuk dipakai pada bab berikutnya, "Memeriksa struk belanja". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menghitung total" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Memeriksa struk belanja". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -515,7 +343,7 @@
 <details>
 <summary><h2>Bab 3: Memeriksa struk belanja</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca rincian struk; Menjumlah ulang; Menemukan selisih; Memutuskan tindakan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa struk belanja sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca rincian struk; Menjumlah ulang; Menemukan selisih; Memutuskan tindakan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa struk belanja sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca rincian struk</h3></summary>
@@ -523,40 +351,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca rincian struk secara tepat dalam rangkaian memeriksa struk belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca rincian struk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu membaca rincian struk sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca rincian struk dalam memeriksa struk belanja</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok memeriksa struk belanja ditinjau khusus lewat membaca rincian struk</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 10 hari" sampai memperoleh kunci Rp110</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca rincian struk sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (membaca rincian struk) diurai lebih dulu, sebab kekeliruan pada memeriksa struk belanja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Struk belanja dijumlahkan ulang rincian demi rincian; ketidaksesuaian dengan total tercetak adalah selisih struk. Pada subbab ini tekanan diberikan pada membaca rincian struk: Ilustrasinya, 7 berbanding 4 menyederhanakan menjadi 7:4. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2 berbanding 3 menyederhanakan menjadi 2:3, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca rincian struk diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca rincian struk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membaca rincian struk dapat dibaca dari contoh: pertama 9 × Rp11.000 = Rp99.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca rincian struk dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada membaca rincian struk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca rincian struk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca rincian struk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp11.000 = Rp99.000. Latihan: uang saku Rp11.000 selama 10 hari. Kunci: Rp110.000. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di pasar pagi, Lala menjumpai persoalan berikut: uang saku Rp5.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp5.000 = Rp35.000. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa struk belanja. Ruang subbab berikutnya ("Menjumlah ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca rincian struk; pokok "Menjumlah ulang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca rincian struk meletakkan bekal bagi seluruh rangkaian memeriksa struk belanja. Ke depan, hasilnya diteruskan ke "Menjumlah ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca rincian struk sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjumlah ulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -566,43 +379,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah ulang secara tepat dalam rangkaian memeriksa struk belanja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjumlah ulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menjumlah ulang dengan tepat, sebagai bagian dari penguasaan memeriksa struk belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah ulang dalam memeriksa struk belanja</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama memeriksa struk belanja dibedah dari sisi menjumlah ulang</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 7 hari" sampai memperoleh kunci Rp63</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjumlah ulang sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menjumlah ulang) diurai lebih dulu, sebab kekeliruan pada memeriksa struk belanja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menjumlah ulang, pengertian pokok memeriksa struk belanja perlu ditegaskan lebih dulu. Struk belanja dijumlahkan ulang rincian demi rincian; ketidaksesuaian dengan total tercetak adalah selisih struk. Ilustrasinya, 8 berbanding 9 menyederhanakan menjadi 8:9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjumlah ulang diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjumlah ulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menjumlah ulang berjalan runtut: diawali 6 × Rp9.000 = Rp54.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjumlah ulang dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menjumlah ulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjumlah ulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjumlah ulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp9.000 = Rp54.000. Latihan: uang saku Rp9.000 selama 7 hari. Kunci: Rp63.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa struk belanja. Ruang subbab sebelumnya ("Membaca rincian struk") dan subbab berikutnya ("Menemukan selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah ulang; kelanjutannya pada "Menemukan selisih" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca rincian struk" sebagai bekal masuk; tanpa bekal itu, menjumlah ulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menemukan selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjumlah ulang sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Membaca rincian struk", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menemukan selisih". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menjumlah ulang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memeriksa struk belanja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menjumlah ulang ialah percaya total tercetak tanpa menjumlahkan ulang rinciannya. Karena itu hasil pengerjaan 9.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -612,40 +409,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menemukan selisih secara tepat dalam rangkaian memeriksa struk belanja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menemukan selisih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menemukan selisih secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menemukan selisih dalam memeriksa struk belanja</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama memeriksa struk belanja dibedah dari sisi menemukan selisih</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp7.000 selama 8 hari" sampai memperoleh kunci Rp56</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menemukan selisih, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menemukan selisih) diurai lebih dulu, sebab kekeliruan pada memeriksa struk belanja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Struk belanja dijumlahkan ulang rincian demi rincian; ketidaksesuaian dengan total tercetak adalah selisih struk. Tekanan subbab ini ada pada menemukan selisih: Ilustrasinya, 3 berbanding 5 menyederhanakan menjadi 3:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menemukan selisih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menemukan selisih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menemukan selisih, langkah yang dilatih ialah: 7 × Rp7.000 = Rp49.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa struk belanja yang memuat menemukan selisih: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menemukan selisih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menemukan selisih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menemukan selisih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp7.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp7.000 = Rp49.000. Latihan: uang saku Rp7.000 selama 8 hari. Kunci: Rp56.000. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa struk belanja. Ruang subbab sebelumnya ("Menjumlah ulang") dan subbab berikutnya ("Memutuskan tindakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menemukan selisih; pokok "Memutuskan tindakan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah ulang" sebagai bekal masuk; tanpa bekal itu, menemukan selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memutuskan tindakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menjumlah ulang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memutuskan tindakan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -655,40 +437,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutuskan tindakan secara tepat dalam rangkaian memeriksa struk belanja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memutuskan tindakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memutuskan tindakan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memutuskan tindakan dalam memeriksa struk belanja</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok memeriksa struk belanja ditinjau khusus lewat memutuskan tindakan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 9 hari" sampai memperoleh kunci Rp81</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memutuskan tindakan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memutuskan tindakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa struk belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Struk belanja dijumlahkan ulang rincian demi rincian; ketidaksesuaian dengan total tercetak adalah selisih struk. Dalam subbab ini pengertian tersebut difokuskan pada memutuskan tindakan: Ilustrasinya, 2 berbanding 6 menyederhanakan menjadi 1:3. Catatan pembeda subbab ini: 6 berbanding 7 menyederhanakan menjadi 6:7; gambaran itu menegaskan sisi memutuskan tindakan yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: 4 berbanding 5 menyederhanakan menjadi 4:5. Dari gambaran itu pembaca melihat wujud nyata memutuskan tindakan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memutuskan tindakan bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memutuskan tindakan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memutuskan tindakan mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × Rp9.000 = Rp72.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa struk belanja diambil kasus yang memuat memutuskan tindakan, lalu memutuskan tindakan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memutuskan tindakan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memutuskan tindakan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp9.000 = Rp72.000. Latihan: uang saku Rp9.000 selama 9 hari. Kunci: Rp81.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 6 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: uang saku Rp8.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp8.000 = Rp48.000. Keadaan keseharian semacam itu sengaja dipilih agar memutuskan tindakan terasa dekat dengan pengalaman pembaca. Di halaman sekolah, Fajar menjumpai persoalan berikut: uang saku Rp9.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp9.000 = Rp54.000. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa struk belanja. Ruang subbab sebelumnya ("Menemukan selisih") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memutuskan tindakan. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menemukan selisih" sebagai bekal masuk; tanpa bekal itu, memutuskan tindakan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memeriksa struk belanja dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menemukan selisih" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -698,40 +465,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian memeriksa struk belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan memeriksa struk belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam memeriksa struk belanja</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok memeriksa struk belanja ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 10 hari" sampai memperoleh kunci Rp110</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa struk belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menulis kesimpulan, pengertian pokok memeriksa struk belanja perlu ditegaskan lebih dulu. Struk belanja dijumlahkan ulang rincian demi rincian; ketidaksesuaian dengan total tercetak adalah selisih struk. Ilustrasinya, 4 berbanding 4 menyederhanakan menjadi 1:1. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 4 berbanding 6 menyederhanakan menjadi 2:3; keadaan tersebut menjadi ciri menulis kesimpulan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: 9 × Rp11.000 = Rp99.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa struk belanja yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp11.000 = Rp99.000. Latihan: uang saku Rp11.000 selama 10 hari. Kunci: Rp110.000. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Bima di dapur rumah menghadapi keadaan ini: uang saku Rp9.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp9.000 = Rp81.000. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa struk belanja. Ruang subbab sebelumnya ("Memutuskan tindakan") dan subbab berikutnya ("penerapan Membaca rincian struk pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Membaca rincian struk pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutuskan tindakan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca rincian struk pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memutuskan tindakan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca rincian struk pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -741,43 +493,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca rincian struk pada soal sehari-hari secara tepat dalam rangkaian memeriksa struk belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Membaca rincian struk pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Membaca rincian struk pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca rincian struk pada soal sehari-hari dalam memeriksa struk belanja</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti memeriksa struk belanja yang menjadi perhatian di sini ialah penerapan Membaca rincian struk pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 8 hari" sampai memperoleh kunci Rp40</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membaca rincian struk pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Membaca rincian struk pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa struk belanja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selisih struk yang positif berarti kasir menagih lebih dari rincian. Pada subbab ini tekanan diberikan pada penerapan Membaca rincian struk pada soal sehari-hari: Ilustrasinya, 5 berbanding 5 menyederhanakan menjadi 1:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membaca rincian struk pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membaca rincian struk pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Membaca rincian struk pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × Rp5.000 = Rp35.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa struk belanja yang memuat penerapan Membaca rincian struk pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada penerapan Membaca rincian struk pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membaca rincian struk pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membaca rincian struk pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp5.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp5.000 = Rp35.000. Latihan: uang saku Rp5.000 selama 8 hari. Kunci: Rp40.000. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa struk belanja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Membaca rincian struk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Membaca rincian struk pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Membaca rincian struk" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca rincian struk pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Membaca rincian struk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Membaca rincian struk". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca rincian struk pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca rincian struk pada soal sehari-hari ialah percaya total tercetak tanpa menjumlahkan ulang rinciannya. Obatnya, pengerjaan 5.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -787,40 +523,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Membaca rincian struk secara tepat dalam rangkaian memeriksa struk belanja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Membaca rincian struk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Membaca rincian struk tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Membaca rincian struk dalam memeriksa struk belanja</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok memeriksa struk belanja ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Membaca rincian struk</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 8 hari" sampai memperoleh kunci Rp88</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Membaca rincian struk dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Membaca rincian struk) diurai lebih dulu, sebab kekeliruan pada memeriksa struk belanja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selisih struk yang positif berarti kasir menagih lebih dari rincian. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Membaca rincian struk: Ilustrasinya, 6 berbanding 9 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Membaca rincian struk bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Membaca rincian struk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Membaca rincian struk berjalan runtut: diawali 7 × Rp11.000 = Rp77.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa struk belanja diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Membaca rincian struk, lalu pemeriksaan hasil pekerjaan tentang Membaca rincian struk dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Membaca rincian struk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Membaca rincian struk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp11.000 = Rp77.000. Latihan: uang saku Rp11.000 selama 8 hari. Kunci: Rp88.000. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa struk belanja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Membaca rincian struk pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Membaca rincian struk; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan dua warung".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Membaca rincian struk pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Membaca rincian struk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memeriksa struk belanja untuk dipakai pada bab berikutnya, "Membandingkan dua warung". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memeriksa struk belanja dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Membaca rincian struk pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan dua warung". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -829,7 +550,7 @@
 <details>
 <summary><h2>Bab 4: Membandingkan dua warung</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui harga per satuan; Menghitung total masing-masing; Memilih yang lebih hemat; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua warung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui harga per satuan; Menghitung total masing-masing; Memilih yang lebih hemat; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua warung sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Harga per satuan</h3></summary>
@@ -837,40 +558,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan harga per satuan secara tepat dalam rangkaian membandingkan dua warung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok harga per satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil harga per satuan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok harga per satuan dalam membandingkan dua warung</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama membandingkan dua warung dibedah dari sisi harga per satuan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 7 hari" sampai memperoleh kunci Rp35</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah harga per satuan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (harga per satuan) diurai lebih dulu, sebab kekeliruan pada membandingkan dua warung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Pada subbab ini tekanan diberikan pada harga per satuan: Ilustrasinya, 6 berbanding 8 menyederhanakan menjadi 3:4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks harga per satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada harga per satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada harga per satuan dapat dibaca dari contoh: pertama 6 × Rp5.000 = Rp30.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua warung yang memuat harga per satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada harga per satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada harga per satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada harga per satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp5.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp5.000 = Rp30.000. Latihan: uang saku Rp5.000 selama 7 hari. Kunci: Rp35.000. Latihan memakai bilangan lain, antara lain 3 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua warung. Ruang subbab berikutnya ("Menghitung total masing-masing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya harga per satuan. Materi "Menghitung total masing-masing" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, harga per satuan meletakkan bekal bagi seluruh rangkaian membandingkan dua warung. Ke depan, hasilnya diteruskan ke "Menghitung total masing-masing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung total masing-masing". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -880,43 +586,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total masing-masing secara tepat dalam rangkaian membandingkan dua warung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung total masing-masing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung total masing-masing tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total masing-masing dalam membandingkan dua warung</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama membandingkan dua warung dibedah dari sisi menghitung total masing-masing</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 10 hari" sampai memperoleh kunci Rp80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung total masing-masing dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menghitung total masing-masing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dua warung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menghitung total masing-masing, pengertian pokok membandingkan dua warung perlu ditegaskan lebih dulu. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Ilustrasinya, 5 berbanding 3 menyederhanakan menjadi 5:3. Catatan pembeda subbab ini: 6 berbanding 6 menyederhanakan menjadi 1:1; gambaran itu menegaskan sisi menghitung total masing-masing yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung total masing-masing bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung total masing-masing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menghitung total masing-masing mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × Rp8.000 = Rp72.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dua warung diambil kasus yang memuat menghitung total masing-masing, lalu menghitung total masing-masing dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung total masing-masing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung total masing-masing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp8.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp8.000 = Rp72.000. Latihan: uang saku Rp8.000 selama 10 hari. Kunci: Rp80.000. Angka 6 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Joko di perpustakaan kecil: uang saku Rp11.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp11.000 = Rp99.000. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung total masing-masing tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua warung. Ruang subbab sebelumnya ("Harga per satuan") dan subbab berikutnya ("Memilih yang lebih hemat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung total masing-masing. Materi "Memilih yang lebih hemat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Harga per satuan" sebagai bekal masuk; tanpa bekal itu, menghitung total masing-masing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih yang lebih hemat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan dua warung dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Harga per satuan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memilih yang lebih hemat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung total masing-masing, kekeliruan khas pembaca adalah tertukar antara menghitung total masing-masing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menghitung total masing-masing ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Obatnya, pengerjaan 8.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -926,40 +616,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih yang lebih hemat secara tepat dalam rangkaian membandingkan dua warung. Pada akhir subbab, pembaca sanggup membedakan memilih yang lebih hemat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan dua warung.</p>
-
+  <p>Di akhir subbab, pembaca mampu memilih yang lebih hemat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih yang lebih hemat dalam membandingkan dua warung</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok membandingkan dua warung ditinjau khusus lewat memilih yang lebih hemat</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp10.000 selama 6 hari" sampai memperoleh kunci Rp60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih yang lebih hemat, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — memilih yang lebih hemat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua warung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Dalam subbab ini pengertian tersebut difokuskan pada memilih yang lebih hemat: Ilustrasinya, 8 berbanding 9 menyederhanakan menjadi 8:9. Sisi khas memilih yang lebih hemat tampak ketika 2 berbanding 3 menyederhanakan menjadi 2:3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih yang lebih hemat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih yang lebih hemat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memilih yang lebih hemat mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × Rp10.000 = Rp50.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua warung yang memuat memilih yang lebih hemat: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada memilih yang lebih hemat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih yang lebih hemat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih yang lebih hemat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp10.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp10.000 = Rp50.000. Latihan: uang saku Rp10.000 selama 6 hari. Kunci: Rp60.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua warung. Ruang subbab sebelumnya ("Menghitung total masing-masing") dan subbab berikutnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memilih yang lebih hemat; pokok "Memeriksa hitungan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total masing-masing" sebagai bekal masuk; tanpa bekal itu, memilih yang lebih hemat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Menghitung total masing-masing" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hitungan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -969,43 +644,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hitungan secara tepat dalam rangkaian membandingkan dua warung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa hitungan dengan tepat, sebagai bagian dari penguasaan membandingkan dua warung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hitungan dalam membandingkan dua warung</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti membandingkan dua warung yang menjadi perhatian di sini ialah memeriksa hitungan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp7.000 selama 6 hari" sampai memperoleh kunci Rp42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hitungan, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hitungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua warung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Memeriksa hitungan perbandingan dua warung berarti menghitung ulang harga satuan kedua warung dari label masing-masing dan memastikan pembagian tidak terbalik. Pemeriksaan menangkap warung yang kelihatan murah dari harga labelnya tetapi mahal per gramnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hitungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hitungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutkan warung dari harga satuan terkecil sesudah hitungan ulang, cocokkan dengan kesimpulan awal, dan nyatakan warung pilihan beserta hemat per 100 gramnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua warung yang memuat memeriksa hitungan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memeriksa hitungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hitungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hitungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa warung A 500 gram Rp4.500 (Rp900 per 100 gram) melawan warung B 400 gram Rp4.000 (Rp1.000 per 100 gram). Pemeriksaan mengukuhkan warung A lebih murah. Latihan: warung C 250 gram Rp2.500 per 100 gram berapa? Kunci: Rp1.000, sama dengan B.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dua warung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih yang lebih hemat") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hitungan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih yang lebih hemat" sebagai bekal masuk; tanpa bekal itu, memeriksa hitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Memilih yang lebih hemat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hitungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa hitungan ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Obatnya, pengerjaan 7.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -1015,40 +674,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian membandingkan dua warung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam membandingkan dua warung</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama membandingkan dua warung dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 10 hari" sampai memperoleh kunci Rp80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua warung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menulis kesimpulan perbandingan dua warung menyatakan warung pilihan, harga satuan yang dibandingkan, dan hemat yang diperoleh dalam satu kalimat akhir. Kesimpulan harus menyebut satuan isi agar pembaca tidak membandingkan harga label mentah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil harga per 100 gram terkecil dari pengerjaan, sebutkan nama warung dan isi kemasannya, dan tutup dengan besar hemat per satuan yang dipilih.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua warung yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kesimpulan: Warung A lebih hemat karena gula 1 kg-nya Rp14.000 melawan Rp15.500 di warung B, hemat Rp1.500 per kg. Latihan: susun kesimpulan untuk per kg Rp12.000 melawan Rp11.500. Kunci: warung kedua lebih hemat Rp500 per kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua warung. Ruang subbab sebelumnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Iuran dan kas kelas".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hitungan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dua warung untuk dipakai pada bab berikutnya, "Iuran dan kas kelas". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa hitungan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Iuran dan kas kelas". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -1057,7 +701,7 @@
 <details>
 <summary><h2>Bab 5: Iuran dan kas kelas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menentukan besar iuran; Menghitung total kas; Menghitung pemasukan; Menghitung sisa kas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan iuran dan kas kelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menentukan besar iuran; Menghitung total kas; Menghitung pemasukan; Menghitung sisa kas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan iuran dan kas kelas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menentukan besar iuran</h3></summary>
@@ -1065,43 +709,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan besar iuran secara tepat dalam rangkaian iuran dan kas kelas. Pada akhir subbab, pembaca sanggup membedakan menentukan besar iuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam iuran dan kas kelas.</p>
-
+  <p>Pembaca diharapkan bisa menentukan besar iuran dengan tepat, sebagai bagian dari penguasaan iuran dan kas kelas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan besar iuran dalam iuran dan kas kelas</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok iuran dan kas kelas ditinjau khusus lewat menentukan besar iuran</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp7.000 selama 10 hari" sampai memperoleh kunci Rp70</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menentukan besar iuran dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menentukan besar iuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam iuran dan kas kelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menentukan besar iuran, pengertian pokok iuran dan kas kelas perlu ditegaskan lebih dulu. Saldo kas adalah iuran masuk dikurangi pengeluaran kelas yang disepakati. Ilustrasinya, 5 berbanding 9 menyederhanakan menjadi 5:9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menentukan besar iuran bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menentukan besar iuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menentukan besar iuran dapat dibaca dari contoh: pertama 9 × Rp7.000 = Rp63.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi iuran dan kas kelas diambil kasus yang memuat menentukan besar iuran, lalu menentukan besar iuran dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menentukan besar iuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menentukan besar iuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp7.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp7.000 = Rp63.000. Latihan: uang saku Rp7.000 selama 10 hari. Kunci: Rp70.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam iuran dan kas kelas. Ruang subbab berikutnya ("Menghitung total kas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menentukan besar iuran; pokok "Menghitung total kas" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menentukan besar iuran meletakkan bekal bagi seluruh rangkaian iuran dan kas kelas. Ke depan, hasilnya diteruskan ke "Menghitung total kas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan iuran dan kas kelas dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Menghitung total kas". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menentukan besar iuran, kekeliruan khas pembaca adalah tertukar antara menentukan besar iuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menentukan besar iuran ialah menghitung kas kelas dari iuran satu anak saja. Karena itu hasil pengerjaan 7.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1111,43 +739,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total kas secara tepat dalam rangkaian iuran dan kas kelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung total kas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung total kas tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total kas dalam iuran dan kas kelas</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok iuran dan kas kelas ditinjau khusus lewat menghitung total kas</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp10.000 selama 6 hari" sampai memperoleh kunci Rp60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung total kas dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menghitung total kas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di iuran dan kas kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Iuran kas kelas adalah iuran per anak dikali banyak anak; kas dipakai bersama dan dicatat keluar masuknya. Tekanan subbab ini ada pada menghitung total kas: Ilustrasinya, 2 berbanding 3 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung total kas bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung total kas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung total kas dapat dibaca dari contoh: pertama 5 × Rp10.000 = Rp50.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi iuran dan kas kelas diambil kasus yang memuat menghitung total kas, lalu menghitung total kas dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung total kas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung total kas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp10.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp10.000 = Rp50.000. Latihan: uang saku Rp10.000 selama 6 hari. Kunci: Rp60.000. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam iuran dan kas kelas. Ruang subbab sebelumnya ("Menentukan besar iuran") dan subbab berikutnya ("Menghitung pemasukan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menghitung total kas; pokok "Menghitung pemasukan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan besar iuran" sebagai bekal masuk; tanpa bekal itu, menghitung total kas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung pemasukan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan iuran dan kas kelas dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menentukan besar iuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menghitung pemasukan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung total kas, kekeliruan khas pembaca adalah tertukar antara menghitung total kas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menghitung total kas ialah menghitung kas kelas dari iuran satu anak saja. Obatnya, pengerjaan 10.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -1157,43 +769,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung pemasukan secara tepat dalam rangkaian iuran dan kas kelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung pemasukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menghitung pemasukan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung pemasukan dalam iuran dan kas kelas</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti iuran dan kas kelas yang menjadi perhatian di sini ialah menghitung pemasukan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 6 hari" sampai memperoleh kunci Rp66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung pemasukan, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — menghitung pemasukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di iuran dan kas kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menghitung pemasukan, pengertian pokok iuran dan kas kelas perlu ditegaskan lebih dulu. Saldo kas adalah iuran masuk dikurangi pengeluaran kelas yang disepakati. Ilustrasinya, 5 berbanding 3 menyederhanakan menjadi 5:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung pemasukan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung pemasukan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menghitung pemasukan berjalan runtut: diawali 5 × Rp11.000 = Rp55.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang iuran dan kas kelas yang memuat menghitung pemasukan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menghitung pemasukan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung pemasukan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung pemasukan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp11.000 = Rp55.000. Latihan: uang saku Rp11.000 selama 6 hari. Kunci: Rp66.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam iuran dan kas kelas. Ruang subbab sebelumnya ("Menghitung total kas") dan subbab berikutnya ("Menghitung sisa kas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung pemasukan; kelanjutannya pada "Menghitung sisa kas" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total kas" sebagai bekal masuk; tanpa bekal itu, menghitung pemasukan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung sisa kas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menghitung total kas", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menghitung sisa kas". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung pemasukan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menghitung pemasukan ialah menghitung kas kelas dari iuran satu anak saja. Karena itu hasil pengerjaan 11.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1203,43 +799,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sisa kas secara tepat dalam rangkaian iuran dan kas kelas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung sisa kas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menghitung sisa kas sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung sisa kas dalam iuran dan kas kelas</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama iuran dan kas kelas dibedah dari sisi menghitung sisa kas</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 8 hari" sampai memperoleh kunci Rp64</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung sisa kas, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — menghitung sisa kas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di iuran dan kas kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Saldo kas adalah iuran masuk dikurangi pengeluaran kelas yang disepakati. Tekanan subbab ini ada pada menghitung sisa kas: Ilustrasinya, 7 berbanding 7 menyederhanakan menjadi 1:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung sisa kas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung sisa kas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menghitung sisa kas mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × Rp8.000 = Rp56.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang iuran dan kas kelas yang memuat menghitung sisa kas: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menghitung sisa kas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung sisa kas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung sisa kas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp8.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp8.000 = Rp56.000. Latihan: uang saku Rp8.000 selama 8 hari. Kunci: Rp64.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini iuran dan kas kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung pemasukan") dan subbab berikutnya ("Memeriksa pembukuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung sisa kas. Materi "Memeriksa pembukuan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung pemasukan" sebagai bekal masuk; tanpa bekal itu, menghitung sisa kas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pembukuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menghitung pemasukan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa pembukuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung sisa kas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menghitung sisa kas ialah menghitung kas kelas dari iuran satu anak saja. Karena itu hasil pengerjaan 8.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1249,40 +829,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pembukuan secara tepat dalam rangkaian iuran dan kas kelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa pembukuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa pembukuan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pembukuan dalam iuran dan kas kelas</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama iuran dan kas kelas dibedah dari sisi memeriksa pembukuan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 10 hari" sampai memperoleh kunci Rp60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pembukuan dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa pembukuan) diurai lebih dulu, sebab kekeliruan pada iuran dan kas kelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Saldo kas adalah iuran masuk dikurangi pengeluaran kelas yang disepakati. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa pembukuan: Ilustrasinya, 4 berbanding 3 menyederhanakan menjadi 4:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pembukuan bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pembukuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa pembukuan mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × Rp6.000 = Rp54.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi iuran dan kas kelas diambil kasus yang memuat memeriksa pembukuan, lalu memeriksa pembukuan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pembukuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pembukuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp6.000 = Rp54.000. Latihan: uang saku Rp6.000 selama 10 hari. Kunci: Rp60.000. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam iuran dan kas kelas. Ruang subbab sebelumnya ("Menghitung sisa kas") dan subbab berikutnya ("penerapan Menentukan besar iuran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa pembukuan. Materi "penerapan Menentukan besar iuran pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sisa kas" sebagai bekal masuk; tanpa bekal itu, memeriksa pembukuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menentukan besar iuran pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan iuran dan kas kelas dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Menghitung sisa kas" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Menentukan besar iuran pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -1292,43 +857,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menentukan besar iuran pada soal sehari-hari secara tepat dalam rangkaian iuran dan kas kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Menentukan besar iuran pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Menentukan besar iuran pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menentukan besar iuran pada soal sehari-hari dalam iuran dan kas kelas</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti iuran dan kas kelas yang menjadi perhatian di sini ialah penerapan Menentukan besar iuran pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 8 hari" sampai memperoleh kunci Rp72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menentukan besar iuran pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menentukan besar iuran pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di iuran dan kas kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Iuran kas kelas adalah iuran per anak dikali banyak anak; kas dipakai bersama dan dicatat keluar masuknya. Tekanan subbab ini ada pada penerapan Menentukan besar iuran pada soal sehari-hari: Ilustrasinya, 8 berbanding 4 menyederhanakan menjadi 2:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menentukan besar iuran pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menentukan besar iuran pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Menentukan besar iuran pada soal sehari-hari berjalan runtut: diawali 7 × Rp9.000 = Rp63.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi iuran dan kas kelas diambil kasus yang memuat penerapan Menentukan besar iuran pada soal sehari-hari, lalu penerapan Menentukan besar iuran pada soal sehari-hari dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menentukan besar iuran pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menentukan besar iuran pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp9.000 = Rp63.000. Latihan: uang saku Rp9.000 selama 8 hari. Kunci: Rp72.000. Latihan memakai bilangan lain, antara lain 7 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam iuran dan kas kelas. Ruang subbab sebelumnya ("Memeriksa pembukuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menentukan besar iuran pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Tarif transportasi".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pembukuan" sebagai bekal masuk; tanpa bekal itu, penerapan Menentukan besar iuran pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal iuran dan kas kelas untuk dipakai pada bab berikutnya, "Tarif transportasi". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan iuran dan kas kelas dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Memeriksa pembukuan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Tarif transportasi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menentukan besar iuran pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menentukan besar iuran pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Menentukan besar iuran pada soal sehari-hari ialah menghitung kas kelas dari iuran satu anak saja. Karena itu hasil pengerjaan 9.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1337,7 +886,7 @@
 <details>
 <summary><h2>Bab 6: Tarif transportasi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui tarif per perjalanan; Menghitung biaya sebulan; Membandingkan langganan; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tarif transportasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui tarif per perjalanan; Menghitung biaya sebulan; Membandingkan langganan; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tarif transportasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tarif per perjalanan</h3></summary>
@@ -1345,40 +894,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tarif per perjalanan secara tepat dalam rangkaian tarif transportasi. Pada akhir subbab, pembaca sanggup membedakan tarif per perjalanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tarif transportasi.</p>
-
+  <p>Di akhir subbab, pembaca mampu tarif per perjalanan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tarif per perjalanan dalam tarif transportasi</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama tarif transportasi dibedah dari sisi tarif per perjalanan</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp420</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tarif per perjalanan sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (tarif per perjalanan) diurai lebih dulu, sebab kekeliruan pada tarif transportasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tarif transportasi dihitung dari tarif dasar ditambah tarif per jarak yang ditempuh, atau tarif tetap kali banyak perjalanan. Tekanan subbab ini ada pada tarif per perjalanan: Ilustrasinya, 3 berbanding 3 menyederhanakan menjadi 1:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tarif per perjalanan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tarif per perjalanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada tarif per perjalanan dapat dibaca dari contoh: pertama 6 × Rp60.000 = Rp360.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tarif per perjalanan dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada tarif per perjalanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tarif per perjalanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tarif per perjalanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp60.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp60.000 = Rp360.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp420.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tarif transportasi. Ruang subbab berikutnya ("Menghitung biaya sebulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas tarif per perjalanan; kelanjutannya pada "Menghitung biaya sebulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tarif per perjalanan meletakkan bekal bagi seluruh rangkaian tarif transportasi. Ke depan, hasilnya diteruskan ke "Menghitung biaya sebulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tarif per perjalanan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung biaya sebulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -1388,43 +922,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung biaya sebulan secara tepat dalam rangkaian tarif transportasi. Pada akhir subbab, pembaca sanggup membedakan menghitung biaya sebulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tarif transportasi.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menghitung biaya sebulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung biaya sebulan dalam tarif transportasi</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti tarif transportasi yang menjadi perhatian di sini ialah menghitung biaya sebulan</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp455</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung biaya sebulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menghitung biaya sebulan) diurai lebih dulu, sebab kekeliruan pada tarif transportasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kartu langganan transportasi membandingkan biaya per perjalanan terhadap tarif sekali jalan. Pada subbab ini tekanan diberikan pada menghitung biaya sebulan: Ilustrasinya, 2 berbanding 6 menyederhanakan menjadi 1:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung biaya sebulan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung biaya sebulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menghitung biaya sebulan, langkah yang dilatih ialah: 6 × Rp65.000 = Rp390.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tarif transportasi diambil kasus yang memuat menghitung biaya sebulan, lalu menghitung biaya sebulan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung biaya sebulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung biaya sebulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp65.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp65.000 = Rp390.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp455.000. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tarif transportasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tarif per perjalanan") dan subbab berikutnya ("Membandingkan langganan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung biaya sebulan. Materi "Membandingkan langganan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tarif per perjalanan" sebagai bekal masuk; tanpa bekal itu, menghitung biaya sebulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan langganan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan tarif transportasi dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Tarif per perjalanan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan langganan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung biaya sebulan, kekeliruan khas pembaca adalah tertukar antara menghitung biaya sebulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menghitung biaya sebulan ialah mengalikan tarif sekali jalan dengan jarak padahal tarifnya sudah tetap per perjalanan. Karena itu hasil pengerjaan 65.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1434,43 +952,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan langganan secara tepat dalam rangkaian tarif transportasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan langganan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu membandingkan langganan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan langganan dalam tarif transportasi</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok tarif transportasi ditinjau khusus lewat membandingkan langganan</li>
+    <li>Keterampilan menyelesaikan soal "8 kali pembayaran yang sama" sampai memperoleh kunci Rp400</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan langganan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — membandingkan langganan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tarif transportasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami membandingkan langganan, pengertian pokok tarif transportasi perlu ditegaskan lebih dulu. Kartu langganan transportasi membandingkan biaya per perjalanan terhadap tarif sekali jalan. Ilustrasinya, 3 berbanding 7 menyederhanakan menjadi 3:7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan langganan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan langganan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membandingkan langganan dapat dibaca dari contoh: pertama 7 × Rp50.000 = Rp350.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tarif transportasi yang memuat membandingkan langganan: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada membandingkan langganan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan langganan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan langganan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp50.000 dibayar selama 7 kali; berapa totalnya? Pengerjaan: 7 × Rp50.000 = Rp350.000. Latihan: 8 kali pembayaran yang sama. Kunci: Rp400.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tarif transportasi. Ruang subbab sebelumnya ("Menghitung biaya sebulan") dan subbab berikutnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membandingkan langganan; kelanjutannya pada "Memeriksa hitungan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung biaya sebulan" sebagai bekal masuk; tanpa bekal itu, membandingkan langganan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menghitung biaya sebulan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan langganan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada membandingkan langganan ialah mengalikan tarif sekali jalan dengan jarak padahal tarifnya sudah tetap per perjalanan. Obatnya, pengerjaan 50.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -1480,43 +982,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hitungan secara tepat dalam rangkaian tarif transportasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hitungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hitungan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hitungan dalam tarif transportasi</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama tarif transportasi dibedah dari sisi memeriksa hitungan</li>
+    <li>Keterampilan menyelesaikan soal "8 kali pembayaran yang sama" sampai memperoleh kunci Rp320</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hitungan sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hitungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tarif transportasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tarif transportasi dihitung dari tarif dasar ditambah tarif per jarak yang ditempuh, atau tarif tetap kali banyak perjalanan. Pada subbab ini tekanan diberikan pada memeriksa hitungan: Ilustrasinya, 8 berbanding 7 menyederhanakan menjadi 8:7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hitungan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hitungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hitungan dapat dibaca dari contoh: pertama 7 × Rp40.000 = Rp280.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hitungan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada memeriksa hitungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hitungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hitungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp40.000 dibayar selama 7 kali; berapa totalnya? Pengerjaan: 7 × Rp40.000 = Rp280.000. Latihan: 8 kali pembayaran yang sama. Kunci: Rp320.000. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tarif transportasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan langganan") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hitungan. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan langganan" sebagai bekal masuk; tanpa bekal itu, memeriksa hitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hitungan sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Membandingkan langganan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hitungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tarif transportasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memeriksa hitungan ialah mengalikan tarif sekali jalan dengan jarak padahal tarifnya sudah tetap per perjalanan. Karena itu hasil pengerjaan 40.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1526,40 +1012,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian tarif transportasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam tarif transportasi</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti tarif transportasi yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "8 kali pembayaran yang sama" sampai memperoleh kunci Rp360</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tarif transportasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kartu langganan transportasi membandingkan biaya per perjalanan terhadap tarif sekali jalan. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, 2 berbanding 9 menyederhanakan menjadi 2:9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali 7 × Rp45.000 = Rp315.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tarif transportasi yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 7 kali; berapa totalnya? Pengerjaan: 7 × Rp45.000 = Rp315.000. Latihan: 8 kali pembayaran yang sama. Kunci: Rp360.000. Latihan memakai bilangan lain, antara lain 4 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tarif transportasi. Ruang subbab sebelumnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Pulsa dan paket data".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hitungan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tarif transportasi untuk dipakai pada bab berikutnya, "Pulsa dan paket data". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa hitungan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pulsa dan paket data". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -1568,7 +1039,7 @@
 <details>
 <summary><h2>Bab 7: Pulsa dan paket data</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca kuota paket; Menghitung tarif per gigabita; Memilih paket; Menghitung sisa kuota. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pulsa dan paket data sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca kuota paket; Menghitung tarif per gigabita; Memilih paket; Menghitung sisa kuota. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pulsa dan paket data sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca kuota paket</h3></summary>
@@ -1576,43 +1047,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca kuota paket secara tepat dalam rangkaian pulsa dan paket data. Pada akhir subbab, pembaca sanggup membedakan membaca kuota paket dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pulsa dan paket data.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membaca kuota paket secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca kuota paket dalam pulsa dan paket data</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti pulsa dan paket data yang menjadi perhatian di sini ialah membaca kuota paket</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp650</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca kuota paket sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (membaca kuota paket) diurai lebih dulu, sebab kekeliruan pada pulsa dan paket data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membaca kuota paket, pengertian pokok pulsa dan paket data perlu ditegaskan lebih dulu. Biaya pulsa dan paket data dibandingkan dalam rupiah per satuan data atau per hari pemakaian agar pilihan termurahnya terlihat. Ilustrasinya, 5 berbanding 4 menyederhanakan menjadi 5:4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca kuota paket diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca kuota paket pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membaca kuota paket, langkah yang dilatih ialah: 9 × Rp65.000 = Rp585.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca kuota paket dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada membaca kuota paket, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca kuota paket yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca kuota paket dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp65.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp65.000 = Rp585.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp650.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pulsa dan paket data dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung tarif per gigabita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca kuota paket; kelanjutannya pada "Menghitung tarif per gigabita" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca kuota paket meletakkan bekal bagi seluruh rangkaian pulsa dan paket data. Ke depan, hasilnya diteruskan ke "Menghitung tarif per gigabita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca kuota paket sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menghitung tarif per gigabita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca kuota paket rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pulsa dan paket data. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membaca kuota paket ialah membandingkan harga paket tanpa memperhatikan banyak data dan masa berlakunya. Karena itu hasil pengerjaan 65.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1622,43 +1077,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung tarif per gigabita secara tepat dalam rangkaian pulsa dan paket data. Pada akhir subbab, pembaca sanggup membedakan menghitung tarif per gigabita dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pulsa dan paket data.</p>
-
+  <p>Pembaca diharapkan bisa menghitung tarif per gigabita dengan tepat, sebagai bagian dari penguasaan pulsa dan paket data.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung tarif per gigabita dalam pulsa dan paket data</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pulsa dan paket data ditinjau khusus lewat menghitung tarif per gigabita</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp630</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung tarif per gigabita dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menghitung tarif per gigabita — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pulsa dan paket data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Paket data termurah dihitung dalam rupiah per gigabyte sebulan. Dalam subbab ini pengertian tersebut difokuskan pada menghitung tarif per gigabita: Ilustrasinya, 4 berbanding 8 menyederhanakan menjadi 1:2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung tarif per gigabita bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung tarif per gigabita dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menghitung tarif per gigabita mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × Rp70.000 = Rp560.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pulsa dan paket data diambil kasus yang memuat menghitung tarif per gigabita, lalu menghitung tarif per gigabita dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung tarif per gigabita dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung tarif per gigabita harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp70.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp70.000 = Rp560.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp630.000. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pulsa dan paket data. Ruang subbab sebelumnya ("Membaca kuota paket") dan subbab berikutnya ("Memilih paket") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung tarif per gigabita; kelanjutannya pada "Memilih paket" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca kuota paket" sebagai bekal masuk; tanpa bekal itu, menghitung tarif per gigabita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih paket", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pulsa dan paket data dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Membaca kuota paket", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih paket". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung tarif per gigabita, kekeliruan khas pembaca adalah tertukar antara menghitung tarif per gigabita dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menghitung tarif per gigabita ialah membandingkan harga paket tanpa memperhatikan banyak data dan masa berlakunya. Karena itu hasil pengerjaan 70.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1668,43 +1107,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih paket secara tepat dalam rangkaian pulsa dan paket data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih paket — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memilih paket tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih paket dalam pulsa dan paket data</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pulsa dan paket data ditinjau khusus lewat memilih paket</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp420</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih paket dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — memilih paket — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pulsa dan paket data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Biaya pulsa dan paket data dibandingkan dalam rupiah per satuan data atau per hari pemakaian agar pilihan termurahnya terlihat. Pada subbab ini tekanan diberikan pada memilih paket: Ilustrasinya, 4 berbanding 9 menyederhanakan menjadi 4:9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih paket bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih paket dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memilih paket mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × Rp60.000 = Rp360.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pulsa dan paket data diambil kasus yang memuat memilih paket, lalu memilih paket dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih paket dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih paket harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp60.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp60.000 = Rp360.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp420.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pulsa dan paket data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung tarif per gigabita") dan subbab berikutnya ("Menghitung sisa kuota") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memilih paket; kelanjutannya pada "Menghitung sisa kuota" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung tarif per gigabita" sebagai bekal masuk; tanpa bekal itu, memilih paket kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung sisa kuota", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pulsa dan paket data dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menghitung tarif per gigabita", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menghitung sisa kuota". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memilih paket, kekeliruan khas pembaca adalah tertukar antara memilih paket dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab memilih paket adalah membandingkan harga paket tanpa memperhatikan banyak data dan masa berlakunya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 60.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -1714,43 +1137,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sisa kuota secara tepat dalam rangkaian pulsa dan paket data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung sisa kuota tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung sisa kuota sebagai bekal menguasai pulsa dan paket data.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung sisa kuota dalam pulsa dan paket data</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pulsa dan paket data dibedah dari sisi menghitung sisa kuota</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp490</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sisa kuota sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menghitung sisa kuota) diurai lebih dulu, sebab kekeliruan pada pulsa dan paket data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Biaya pulsa dan paket data dibandingkan dalam rupiah per satuan data atau per hari pemakaian agar pilihan termurahnya terlihat. Pada subbab ini tekanan diberikan pada menghitung sisa kuota: Ilustrasinya, 8 berbanding 5 menyederhanakan menjadi 8:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung sisa kuota diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung sisa kuota pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung sisa kuota dapat dibaca dari contoh: pertama 6 × Rp70.000 = Rp420.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung sisa kuota dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menghitung sisa kuota, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung sisa kuota yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung sisa kuota dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp70.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp70.000 = Rp420.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp490.000. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pulsa dan paket data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih paket") dan subbab berikutnya ("Memeriksa pilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung sisa kuota. Materi "Memeriksa pilihan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih paket" sebagai bekal masuk; tanpa bekal itu, menghitung sisa kuota kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sisa kuota sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memilih paket", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa pilihan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung sisa kuota rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pulsa dan paket data. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menghitung sisa kuota karena membandingkan harga paket tanpa memperhatikan banyak data dan masa berlakunya. Pada pengerjaan 70.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -1760,40 +1167,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pilihan secara tepat dalam rangkaian pulsa dan paket data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa pilihan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa pilihan dengan tepat, sebagai bagian dari penguasaan pulsa dan paket data.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pilihan dalam pulsa dan paket data</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pulsa dan paket data yang menjadi perhatian di sini ialah memeriksa pilihan</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp315</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pilihan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — memeriksa pilihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pulsa dan paket data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Biaya pulsa dan paket data dibandingkan dalam rupiah per satuan data atau per hari pemakaian agar pilihan termurahnya terlihat. Pada subbab ini tekanan diberikan pada memeriksa pilihan: Ilustrasinya, 7 berbanding 7 menyederhanakan menjadi 1:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pilihan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pilihan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa pilihan berjalan runtut: diawali 6 × Rp45.000 = Rp270.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pulsa dan paket data diambil kasus yang memuat memeriksa pilihan, lalu memeriksa pilihan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pilihan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pilihan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp45.000 = Rp270.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp315.000. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pulsa dan paket data. Ruang subbab sebelumnya ("Menghitung sisa kuota") dan subbab berikutnya ("penerapan Membaca kuota paket pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa pilihan; pokok "penerapan Membaca kuota paket pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sisa kuota" sebagai bekal masuk; tanpa bekal itu, memeriksa pilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca kuota paket pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pulsa dan paket data dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menghitung sisa kuota" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca kuota paket pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -1803,43 +1195,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca kuota paket pada soal sehari-hari secara tepat dalam rangkaian pulsa dan paket data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Membaca kuota paket pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Membaca kuota paket pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pulsa dan paket data.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca kuota paket pada soal sehari-hari dalam pulsa dan paket data</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti pulsa dan paket data yang menjadi perhatian di sini ialah penerapan Membaca kuota paket pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "8 kali pembayaran yang sama" sampai memperoleh kunci Rp360</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membaca kuota paket pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — penerapan Membaca kuota paket pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pulsa dan paket data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Paket data termurah dihitung dalam rupiah per gigabyte sebulan. Pada subbab ini tekanan diberikan pada penerapan Membaca kuota paket pada soal sehari-hari: Ilustrasinya, 4 berbanding 8 menyederhanakan menjadi 1:2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membaca kuota paket pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membaca kuota paket pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Membaca kuota paket pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × Rp45.000 = Rp315.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pulsa dan paket data yang memuat penerapan Membaca kuota paket pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada penerapan Membaca kuota paket pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membaca kuota paket pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membaca kuota paket pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 7 kali; berapa totalnya? Pengerjaan: 7 × Rp45.000 = Rp315.000. Latihan: 8 kali pembayaran yang sama. Kunci: Rp360.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pulsa dan paket data. Ruang subbab sebelumnya ("Memeriksa pilihan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Membaca kuota paket") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Membaca kuota paket pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Membaca kuota paket" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pilihan" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca kuota paket pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Membaca kuota paket", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Memeriksa pilihan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Membaca kuota paket". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca kuota paket pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca kuota paket pada soal sehari-hari ialah membandingkan harga paket tanpa memperhatikan banyak data dan masa berlakunya. Obatnya, pengerjaan 45.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -1849,43 +1225,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Membaca kuota paket secara tepat dalam rangkaian pulsa dan paket data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Membaca kuota paket dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Membaca kuota paket dengan tepat, sebagai bagian dari penguasaan pulsa dan paket data.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Membaca kuota paket dalam pulsa dan paket data</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok pulsa dan paket data ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Membaca kuota paket</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp700</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Membaca kuota paket, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Membaca kuota paket) diurai lebih dulu, sebab kekeliruan pada pulsa dan paket data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Paket data termurah dihitung dalam rupiah per gigabyte sebulan. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Membaca kuota paket: Ilustrasinya, 6 berbanding 9 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Membaca kuota paket.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Membaca kuota paket, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Membaca kuota paket, langkah yang dilatih ialah: 9 × Rp70.000 = Rp630.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pulsa dan paket data yang memuat pemeriksaan hasil pekerjaan tentang Membaca kuota paket: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada pemeriksaan hasil pekerjaan tentang Membaca kuota paket baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Membaca kuota paket diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Membaca kuota paket, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp70.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp70.000 = Rp630.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp700.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pulsa dan paket data. Ruang subbab sebelumnya ("penerapan Membaca kuota paket pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Membaca kuota paket; sambungan materinya diteruskan pada bab berikutnya, "Sewa dan kontrakan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Membaca kuota paket pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Membaca kuota paket kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pulsa dan paket data untuk dipakai pada bab berikutnya, "Sewa dan kontrakan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "penerapan Membaca kuota paket pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sewa dan kontrakan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Membaca kuota paket ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Membaca kuota paket ialah membandingkan harga paket tanpa memperhatikan banyak data dan masa berlakunya. Karena itu hasil pengerjaan 70.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -1894,7 +1254,7 @@
 <details>
 <summary><h2>Bab 8: Sewa dan kontrakan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui sewa bulanan; Menghitung sewa setahun; Membandingkan dua tawaran; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sewa dan kontrakan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui sewa bulanan; Menghitung sewa setahun; Membandingkan dua tawaran; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sewa dan kontrakan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Sewa bulanan</h3></summary>
@@ -1902,40 +1262,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sewa bulanan secara tepat dalam rangkaian sewa dan kontrakan. Pada akhir subbab, pembaca sanggup membedakan sewa bulanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sewa dan kontrakan.</p>
-
+  <p>Pembaca diharapkan bisa sewa bulanan dengan tepat, sebagai bagian dari penguasaan sewa dan kontrakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sewa bulanan dalam sewa dan kontrakan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok sewa dan kontrakan ditinjau khusus lewat sewa bulanan</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp400</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sewa bulanan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (sewa bulanan) diurai lebih dulu, sebab kekeliruan pada sewa dan kontrakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam rangkaian sewa dan kontrakan, subbab sewa bulanan bertumpu pada pengertian berikut. Sisa sewa adalah total sewa dikurangi uang muka yang sudah dibayar. Wujudnya terlihat ketika 7 berbanding 3 menyederhanakan menjadi 7:3; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sewa bulanan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sewa bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan sewa bulanan berjalan runtut: diawali 9 × Rp40.000 = Rp360.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sewa bulanan dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada sewa bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sewa bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sewa bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Dedi berada di kelas seusai pelajaran dan menjumpai persoalan biaya tetap Rp40.000 dibayar selama 9 kali; berapa totalnya? Ia menanganinya selangkah demi selangkah: 9 × Rp40.000 = Rp360.000. Sesudah berhasil, ia berlatih sendiri dengan soal 10 kali pembayaran yang sama. Jawaban yang benar: Rp400.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sewa dan kontrakan. Ruang subbab berikutnya ("Menghitung sewa setahun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas sewa bulanan; kelanjutannya pada "Menghitung sewa setahun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sewa bulanan meletakkan bekal bagi seluruh rangkaian sewa dan kontrakan. Ke depan, hasilnya diteruskan ke "Menghitung sewa setahun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sewa bulanan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Menghitung sewa setahun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -1945,43 +1290,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sewa setahun secara tepat dalam rangkaian sewa dan kontrakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung sewa setahun tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menghitung sewa setahun secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung sewa setahun dalam sewa dan kontrakan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti sewa dan kontrakan yang menjadi perhatian di sini ialah menghitung sewa setahun</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp495</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung sewa setahun dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menghitung sewa setahun) diurai lebih dulu, sebab kekeliruan pada sewa dan kontrakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Biaya sewa selama beberapa bulan adalah sewa sebulan dikali banyak bulan; uang muka dibayarkan di depan dan mengurangi sisa tagihan. Tekanan subbab ini ada pada menghitung sewa setahun: Ilustrasinya, 2 berbanding 7 menyederhanakan menjadi 2:7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung sewa setahun bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung sewa setahun dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menghitung sewa setahun berjalan runtut: diawali 8 × Rp55.000 = Rp440.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sewa dan kontrakan diambil kasus yang memuat menghitung sewa setahun, lalu menghitung sewa setahun dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung sewa setahun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung sewa setahun harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp55.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp55.000 = Rp440.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp495.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sewa dan kontrakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sewa bulanan") dan subbab berikutnya ("Membandingkan dua tawaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menghitung sewa setahun; pokok "Membandingkan dua tawaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sewa bulanan" sebagai bekal masuk; tanpa bekal itu, menghitung sewa setahun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua tawaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan sewa dan kontrakan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Sewa bulanan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dua tawaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung sewa setahun, kekeliruan khas pembaca adalah tertukar antara menghitung sewa setahun dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menghitung sewa setahun ialah lupa mengurangkan uang muka saat menyatakan sisa sewa. Obatnya, pengerjaan 55.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -1991,43 +1320,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua tawaran secara tepat dalam rangkaian sewa dan kontrakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan dua tawaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua tawaran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua tawaran dalam sewa dan kontrakan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti sewa dan kontrakan yang menjadi perhatian di sini ialah membandingkan dua tawaran</li>
+    <li>Keterampilan menyelesaikan soal "8 kali pembayaran yang sama" sampai memperoleh kunci Rp520</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan dua tawaran, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — membandingkan dua tawaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sewa dan kontrakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sisa sewa adalah total sewa dikurangi uang muka yang sudah dibayar. Pada subbab ini tekanan diberikan pada membandingkan dua tawaran: Ilustrasinya, 5 berbanding 3 menyederhanakan menjadi 5:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan dua tawaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan dua tawaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur membandingkan dua tawaran mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × Rp65.000 = Rp455.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sewa dan kontrakan yang memuat membandingkan dua tawaran: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada membandingkan dua tawaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan dua tawaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan dua tawaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp65.000 dibayar selama 7 kali; berapa totalnya? Pengerjaan: 7 × Rp65.000 = Rp455.000. Latihan: 8 kali pembayaran yang sama. Kunci: Rp520.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sewa dan kontrakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung sewa setahun") dan subbab berikutnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membandingkan dua tawaran. Materi "Memeriksa hitungan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sewa setahun" sebagai bekal masuk; tanpa bekal itu, membandingkan dua tawaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menghitung sewa setahun", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dua tawaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab membandingkan dua tawaran adalah lupa mengurangkan uang muka saat menyatakan sisa sewa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 65.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -2037,43 +1350,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hitungan secara tepat dalam rangkaian sewa dan kontrakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hitungan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hitungan dalam sewa dan kontrakan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti sewa dan kontrakan yang menjadi perhatian di sini ialah memeriksa hitungan</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp630</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hitungan dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa hitungan) diurai lebih dulu, sebab kekeliruan pada sewa dan kontrakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sisa sewa adalah total sewa dikurangi uang muka yang sudah dibayar. Tekanan subbab ini ada pada memeriksa hitungan: Ilustrasinya, 3 berbanding 6 menyederhanakan menjadi 1:2. Sisi khas memeriksa hitungan tampak ketika 2 berbanding 6 menyederhanakan menjadi 1:3. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hitungan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hitungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hitungan berjalan runtut: diawali 8 × Rp70.000 = Rp560.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sewa dan kontrakan diambil kasus yang memuat memeriksa hitungan, lalu memeriksa hitungan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hitungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hitungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp70.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp70.000 = Rp560.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp630.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sewa dan kontrakan. Ruang subbab sebelumnya ("Membandingkan dua tawaran") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hitungan. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua tawaran" sebagai bekal masuk; tanpa bekal itu, memeriksa hitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan sewa dan kontrakan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Membandingkan dua tawaran", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hitungan, kekeliruan khas pembaca adalah tertukar antara memeriksa hitungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa hitungan karena lupa mengurangkan uang muka saat menyatakan sisa sewa. Pada pengerjaan 70.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -2083,40 +1380,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian sewa dan kontrakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai sewa dan kontrakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam sewa dan kontrakan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti sewa dan kontrakan yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp405</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menulis kesimpulan) diurai lebih dulu, sebab kekeliruan pada sewa dan kontrakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menulis kesimpulan, pengertian pokok sewa dan kontrakan perlu ditegaskan lebih dulu. Biaya sewa selama beberapa bulan adalah sewa sebulan dikali banyak bulan; uang muka dibayarkan di depan dan mengurangi sisa tagihan. Ilustrasinya, 8 berbanding 8 menyederhanakan menjadi 1:1. Catatan pembeda subbab ini: 6 berbanding 3 menyederhanakan menjadi 2:1; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 8 berbanding 6 menyederhanakan menjadi 4:3. Keadaan itu dipakai untuk menunjukkan maksud menulis kesimpulan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama 8 × Rp45.000 = Rp360.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp45.000 = Rp360.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp405.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Bima di pasar pagi: biaya tetap Rp60.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp60.000 = Rp540.000. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sewa dan kontrakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hitungan") dan subbab berikutnya ("penerapan Sewa bulanan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Sewa bulanan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hitungan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Sewa bulanan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa hitungan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Sewa bulanan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2126,43 +1408,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Sewa bulanan pada soal sehari-hari secara tepat dalam rangkaian sewa dan kontrakan. Pada akhir subbab, pembaca sanggup membedakan penerapan Sewa bulanan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sewa dan kontrakan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Sewa bulanan pada soal sehari-hari sebagai bekal menguasai sewa dan kontrakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Sewa bulanan pada soal sehari-hari dalam sewa dan kontrakan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama sewa dan kontrakan dibedah dari sisi penerapan Sewa bulanan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "6 kali pembayaran yang sama" sampai memperoleh kunci Rp300</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Sewa bulanan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Sewa bulanan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sewa dan kontrakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sisa sewa adalah total sewa dikurangi uang muka yang sudah dibayar. Tekanan subbab ini ada pada penerapan Sewa bulanan pada soal sehari-hari: Ilustrasinya, 2 berbanding 9 menyederhanakan menjadi 2:9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Sewa bulanan pada soal sehari-hari bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Sewa bulanan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur penerapan Sewa bulanan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × Rp50.000 = Rp250.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sewa dan kontrakan diambil kasus yang memuat penerapan Sewa bulanan pada soal sehari-hari, lalu penerapan Sewa bulanan pada soal sehari-hari dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Sewa bulanan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Sewa bulanan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp50.000 dibayar selama 5 kali; berapa totalnya? Pengerjaan: 5 × Rp50.000 = Rp250.000. Latihan: 6 kali pembayaran yang sama. Kunci: Rp300.000. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sewa dan kontrakan. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Sewa bulanan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Cicilan dan utang koperasi".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Sewa bulanan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sewa dan kontrakan untuk dipakai pada bab berikutnya, "Cicilan dan utang koperasi". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan sewa dan kontrakan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Cicilan dan utang koperasi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Sewa bulanan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Sewa bulanan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Sewa bulanan pada soal sehari-hari karena lupa mengurangkan uang muka saat menyatakan sisa sewa. Pada pengerjaan 50.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -2171,7 +1437,7 @@
 <details>
 <summary><h2>Bab 9: Cicilan dan utang koperasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui besar cicilan tiap bulan; Menghitung total angsuran; Menghitung sisa utang; Memeriksa jadwal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cicilan dan utang koperasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui besar cicilan tiap bulan; Menghitung total angsuran; Menghitung sisa utang; Memeriksa jadwal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cicilan dan utang koperasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Besar cicilan tiap bulan</h3></summary>
@@ -2179,40 +1445,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besar cicilan tiap bulan secara tepat dalam rangkaian cicilan dan utang koperasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok besar cicilan tiap bulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa besar cicilan tiap bulan dengan tepat, sebagai bagian dari penguasaan cicilan dan utang koperasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besar cicilan tiap bulan dalam cicilan dan utang koperasi</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti cicilan dan utang koperasi yang menjadi perhatian di sini ialah besar cicilan tiap bulan</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp400</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti besar cicilan tiap bulan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (besar cicilan tiap bulan) diurai lebih dulu, sebab kekeliruan pada cicilan dan utang koperasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami besar cicilan tiap bulan, pengertian pokok cicilan dan utang koperasi perlu ditegaskan lebih dulu. Cicilan bulanan tanpa bunga adalah total utang dibagi banyak bulan angsuran; dengan bunga, total kembali lebih besar dari pokok utangnya. Ilustrasinya, 2 berbanding 7 menyederhanakan menjadi 2:7. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 5 berbanding 6 menyederhanakan menjadi 5:6, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur besar cicilan tiap bulan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi besar cicilan tiap bulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk besar cicilan tiap bulan, langkah yang dilatih ialah: 9 × Rp40.000 = Rp360.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus besar cicilan tiap bulan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada besar cicilan tiap bulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data besar cicilan tiap bulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang besar cicilan tiap bulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp40.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp40.000 = Rp360.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp400.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cicilan dan utang koperasi. Ruang subbab berikutnya ("Menghitung total angsuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas besar cicilan tiap bulan; kelanjutannya pada "Menghitung total angsuran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besar cicilan tiap bulan meletakkan bekal bagi seluruh rangkaian cicilan dan utang koperasi. Ke depan, hasilnya diteruskan ke "Menghitung total angsuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil besar cicilan tiap bulan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung total angsuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2222,43 +1473,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total angsuran secara tepat dalam rangkaian cicilan dan utang koperasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung total angsuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung total angsuran sebagai bekal menguasai cicilan dan utang koperasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total angsuran dalam cicilan dan utang koperasi</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti cicilan dan utang koperasi yang menjadi perhatian di sini ialah menghitung total angsuran</li>
+    <li>Keterampilan menyelesaikan soal "6 kali pembayaran yang sama" sampai memperoleh kunci Rp270</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung total angsuran, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menghitung total angsuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cicilan dan utang koperasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sisa utang sesudah beberapa angsuran adalah pokok dikurangi cicilan yang sudah dibayar. Pada subbab ini tekanan diberikan pada menghitung total angsuran: Ilustrasinya, 5 berbanding 3 menyederhanakan menjadi 5:3. Satu gambaran yang hanya dibahas di sini: 7 berbanding 7 menyederhanakan menjadi 1:1. Dari gambaran itu pembaca melihat wujud nyata menghitung total angsuran dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung total angsuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung total angsuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menghitung total angsuran berjalan runtut: diawali 5 × Rp45.000 = Rp225.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cicilan dan utang koperasi yang memuat menghitung total angsuran: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menghitung total angsuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung total angsuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung total angsuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 5 kali; berapa totalnya? Pengerjaan: 5 × Rp45.000 = Rp225.000. Latihan: 6 kali pembayaran yang sama. Kunci: Rp270.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal. Di lapangan kampung, Eko menjumpai persoalan berikut: biaya tetap Rp70.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp70.000 = Rp630.000. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cicilan dan utang koperasi. Ruang subbab sebelumnya ("Besar cicilan tiap bulan") dan subbab berikutnya ("Menghitung sisa utang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung total angsuran. Materi "Menghitung sisa utang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besar cicilan tiap bulan" sebagai bekal masuk; tanpa bekal itu, menghitung total angsuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung sisa utang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Besar cicilan tiap bulan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menghitung sisa utang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung total angsuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menghitung total angsuran ialah membagi pokok utang dengan bunga, bukan dengan banyak bulan angsuran. Obatnya, pengerjaan 45.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -2268,43 +1503,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sisa utang secara tepat dalam rangkaian cicilan dan utang koperasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung sisa utang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menghitung sisa utang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung sisa utang dalam cicilan dan utang koperasi</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok cicilan dan utang koperasi ditinjau khusus lewat menghitung sisa utang</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp495</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung sisa utang, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menghitung sisa utang) diurai lebih dulu, sebab kekeliruan pada cicilan dan utang koperasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cicilan bulanan tanpa bunga adalah total utang dibagi banyak bulan angsuran; dengan bunga, total kembali lebih besar dari pokok utangnya. Pada subbab ini tekanan diberikan pada menghitung sisa utang: Ilustrasinya, 6 berbanding 8 menyederhanakan menjadi 3:4. Catatan pembeda subbab ini: 5 berbanding 6 menyederhanakan menjadi 5:6; gambaran itu menegaskan sisi menghitung sisa utang yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung sisa utang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung sisa utang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung sisa utang dapat dibaca dari contoh: pertama 8 × Rp55.000 = Rp440.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cicilan dan utang koperasi yang memuat menghitung sisa utang: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menghitung sisa utang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung sisa utang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung sisa utang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp55.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp55.000 = Rp440.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp495.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam cicilan dan utang koperasi. Ruang subbab sebelumnya ("Menghitung total angsuran") dan subbab berikutnya ("Memeriksa jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung sisa utang; kelanjutannya pada "Memeriksa jadwal" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total angsuran" sebagai bekal masuk; tanpa bekal itu, menghitung sisa utang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menghitung total angsuran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jadwal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung sisa utang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menghitung sisa utang karena membagi pokok utang dengan bunga, bukan dengan banyak bulan angsuran. Pada pengerjaan 55.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -2314,40 +1533,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jadwal secara tepat dalam rangkaian cicilan dan utang koperasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jadwal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jadwal tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jadwal dalam cicilan dan utang koperasi</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok cicilan dan utang koperasi ditinjau khusus lewat memeriksa jadwal</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp490</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jadwal, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memeriksa jadwal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cicilan dan utang koperasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sisa utang sesudah beberapa angsuran adalah pokok dikurangi cicilan yang sudah dibayar. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa jadwal: Ilustrasinya, 7 berbanding 9 menyederhanakan menjadi 7:9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jadwal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jadwal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa jadwal berjalan runtut: diawali 6 × Rp70.000 = Rp420.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cicilan dan utang koperasi yang memuat memeriksa jadwal: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa jadwal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jadwal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jadwal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp70.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp70.000 = Rp420.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp490.000. Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cicilan dan utang koperasi. Ruang subbab sebelumnya ("Menghitung sisa utang") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa jadwal; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sisa utang" sebagai bekal masuk; tanpa bekal itu, memeriksa jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menghitung sisa utang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2357,40 +1561,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian cicilan dan utang koperasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai cicilan dan utang koperasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam cicilan dan utang koperasi</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti cicilan dan utang koperasi yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp350</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cicilan dan utang koperasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Cicilan bulanan tanpa bunga adalah total utang dibagi banyak bulan angsuran; dengan bunga, total kembali lebih besar dari pokok utangnya. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, 7 berbanding 5 menyederhanakan menjadi 7:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali 6 × Rp50.000 = Rp300.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cicilan dan utang koperasi diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp50.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp50.000 = Rp300.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp350.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cicilan dan utang koperasi. Ruang subbab sebelumnya ("Memeriksa jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Arisan dan tabungan bersama".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jadwal" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal cicilan dan utang koperasi untuk dipakai pada bab berikutnya, "Arisan dan tabungan bersama". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan cicilan dan utang koperasi dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa jadwal" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Arisan dan tabungan bersama". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2399,7 +1588,7 @@
 <details>
 <summary><h2>Bab 10: Arisan dan tabungan bersama</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui besar setoran; Banyak putaran; Total uang terkumpul; Memeriksa giliran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arisan dan tabungan bersama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui besar setoran; Banyak putaran; Total uang terkumpul; Memeriksa giliran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arisan dan tabungan bersama sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Besar setoran</h3></summary>
@@ -2407,40 +1596,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besar setoran secara tepat dalam rangkaian arisan dan tabungan bersama. Pada akhir subbab, pembaca sanggup membedakan besar setoran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arisan dan tabungan bersama.</p>
-
+  <p>Di akhir subbab, pembaca mampu besar setoran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besar setoran dalam arisan dan tabungan bersama</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok arisan dan tabungan bersama ditinjau khusus lewat besar setoran</li>
+    <li>Keterampilan menyelesaikan soal "8 kali pembayaran yang sama" sampai memperoleh kunci Rp480</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti besar setoran sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — besar setoran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arisan dan tabungan bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap peserta arisan menerima jumlah putaran yang sama ketika gilirannya tiba. Dalam subbab ini pengertian tersebut difokuskan pada besar setoran: Ilustrasinya, 6 berbanding 9 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur besar setoran diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi besar setoran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur besar setoran mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × Rp60.000 = Rp420.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus besar setoran dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada besar setoran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data besar setoran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang besar setoran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp60.000 dibayar selama 7 kali; berapa totalnya? Pengerjaan: 7 × Rp60.000 = Rp420.000. Latihan: 8 kali pembayaran yang sama. Kunci: Rp480.000. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arisan dan tabungan bersama. Ruang subbab berikutnya ("Banyak putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya besar setoran. Materi "Banyak putaran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besar setoran meletakkan bekal bagi seluruh rangkaian arisan dan tabungan bersama. Ke depan, hasilnya diteruskan ke "Banyak putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil besar setoran sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Banyak putaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2450,43 +1624,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan banyak putaran secara tepat dalam rangkaian arisan dan tabungan bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil banyak putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup banyak putaran sebagai bekal menguasai arisan dan tabungan bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok banyak putaran dalam arisan dan tabungan bersama</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok arisan dan tabungan bersama ditinjau khusus lewat banyak putaran</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp455</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: banyak putaran dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (banyak putaran) diurai lebih dulu, sebab kekeliruan pada arisan dan tabungan bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami banyak putaran, pengertian pokok arisan dan tabungan bersama perlu ditegaskan lebih dulu. Setiap peserta arisan menerima jumlah putaran yang sama ketika gilirannya tiba. Ilustrasinya, 2 berbanding 5 menyederhanakan menjadi 2:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada banyak putaran bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal banyak putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada banyak putaran dapat dibaca dari contoh: pertama 6 × Rp65.000 = Rp390.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arisan dan tabungan bersama diambil kasus yang memuat banyak putaran, lalu banyak putaran dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data banyak putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga banyak putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp65.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp65.000 = Rp390.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp455.000. Latihan memakai bilangan lain, antara lain 8 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arisan dan tabungan bersama. Ruang subbab sebelumnya ("Besar setoran") dan subbab berikutnya ("Total uang terkumpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada banyak putaran; pokok "Total uang terkumpul" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besar setoran" sebagai bekal masuk; tanpa bekal itu, banyak putaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Total uang terkumpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arisan dan tabungan bersama dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Besar setoran" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Total uang terkumpul". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada banyak putaran, kekeliruan khas pembaca adalah tertukar antara banyak putaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada banyak putaran ialah menganggap yang mendapat arisan pertama tidak perlu membayar lagi di putaran berikut. Obatnya, pengerjaan 65.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -2496,43 +1654,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan total uang terkumpul secara tepat dalam rangkaian arisan dan tabungan bersama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok total uang terkumpul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat total uang terkumpul secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok total uang terkumpul dalam arisan dan tabungan bersama</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok arisan dan tabungan bersama ditinjau khusus lewat total uang terkumpul</li>
+    <li>Keterampilan menyelesaikan soal "6 kali pembayaran yang sama" sampai memperoleh kunci Rp270</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah total uang terkumpul, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — total uang terkumpul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arisan dan tabungan bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Iuran arisan tiap peserta adalah jumlah putaran arisan dibagi banyak peserta, dibayar bergiliran sampai semua mendapat giliran. Tekanan subbab ini ada pada total uang terkumpul: Ilustrasinya, 4 berbanding 5 menyederhanakan menjadi 4:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks total uang terkumpul.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada total uang terkumpul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur total uang terkumpul mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × Rp45.000 = Rp225.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arisan dan tabungan bersama yang memuat total uang terkumpul: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada total uang terkumpul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada total uang terkumpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada total uang terkumpul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 5 kali; berapa totalnya? Pengerjaan: 5 × Rp45.000 = Rp225.000. Latihan: 6 kali pembayaran yang sama. Kunci: Rp270.000. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arisan dan tabungan bersama. Ruang subbab sebelumnya ("Banyak putaran") dan subbab berikutnya ("Memeriksa giliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada total uang terkumpul; pokok "Memeriksa giliran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Banyak putaran" sebagai bekal masuk; tanpa bekal itu, total uang terkumpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa giliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Banyak putaran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa giliran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada total uang terkumpul ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab total uang terkumpul adalah menganggap yang mendapat arisan pertama tidak perlu membayar lagi di putaran berikut. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 45.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -2542,43 +1684,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa giliran secara tepat dalam rangkaian arisan dan tabungan bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa giliran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa giliran sebagai bekal menguasai arisan dan tabungan bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa giliran dalam arisan dan tabungan bersama</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok arisan dan tabungan bersama ditinjau khusus lewat memeriksa giliran</li>
+    <li>Keterampilan menyelesaikan soal "6 kali pembayaran yang sama" sampai memperoleh kunci Rp270</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa giliran sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — memeriksa giliran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arisan dan tabungan bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Iuran arisan tiap peserta adalah jumlah putaran arisan dibagi banyak peserta, dibayar bergiliran sampai semua mendapat giliran. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa giliran: Ilustrasinya, 3 berbanding 8 menyederhanakan menjadi 3:8. Sisi khas memeriksa giliran tampak ketika 2 berbanding 8 menyederhanakan menjadi 1:4. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa giliran diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa giliran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa giliran dapat dibaca dari contoh: pertama 5 × Rp45.000 = Rp225.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa giliran dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada memeriksa giliran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa giliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa giliran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 5 kali; berapa totalnya? Pengerjaan: 5 × Rp45.000 = Rp225.000. Latihan: 6 kali pembayaran yang sama. Kunci: Rp270.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal. Di dapur rumah, Dedi menjumpai persoalan berikut: biaya tetap Rp45.000 dibayar selama 5 kali; berapa totalnya? Pengerjaan: 5 × Rp45.000 = Rp225.000. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arisan dan tabungan bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Total uang terkumpul") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa giliran. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Total uang terkumpul" sebagai bekal masuk; tanpa bekal itu, memeriksa giliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa giliran sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Total uang terkumpul", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa giliran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arisan dan tabungan bersama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa giliran karena menganggap yang mendapat arisan pertama tidak perlu membayar lagi di putaran berikut. Pada pengerjaan 45.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -2588,40 +1714,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian arisan dan tabungan bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan arisan dan tabungan bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam arisan dan tabungan bersama</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok arisan dan tabungan bersama ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp450</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arisan dan tabungan bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Iuran arisan tiap peserta adalah jumlah putaran arisan dibagi banyak peserta, dibayar bergiliran sampai semua mendapat giliran. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, 5 berbanding 5 menyederhanakan menjadi 1:1. Catatan pembeda subbab ini: 5 berbanding 7 menyederhanakan menjadi 5:7; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: 8 berbanding 6 menyederhanakan menjadi 4:3. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama 8 × Rp50.000 = Rp400.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arisan dan tabungan bersama yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp50.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp50.000 = Rp400.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp450.000. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Maya di taman dekat rumah menghadapi keadaan ini: biaya tetap Rp60.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp60.000 = Rp360.000. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arisan dan tabungan bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa giliran") dan subbab berikutnya ("penerapan Besar setoran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Besar setoran pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa giliran" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Besar setoran pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa giliran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Besar setoran pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2631,43 +1742,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Besar setoran pada soal sehari-hari secara tepat dalam rangkaian arisan dan tabungan bersama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Besar setoran pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Besar setoran pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan arisan dan tabungan bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Besar setoran pada soal sehari-hari dalam arisan dan tabungan bersama</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama arisan dan tabungan bersama dibedah dari sisi penerapan Besar setoran pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp385</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Besar setoran pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — penerapan Besar setoran pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arisan dan tabungan bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Besar setoran arisan dalam keseharian ditentukan dari besar putaran yang disepakati dibagi banyak peserta; tiap peserta menyetor jumlah yang sama tiap putaran sampai semua kebagian menerima. Setoran yang sama adalah keadilan dasar arisan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Besar setoran pada soal sehari-hari bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Besar setoran pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ambil jumlah putaran dari kesepakatan kelompok, bagi dengan banyak peserta, dan catat sebagai setoran wajib tiap putaran beserta nama penerima giliran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arisan dan tabungan bersama diambil kasus yang memuat penerapan Besar setoran pada soal sehari-hari, lalu penerapan Besar setoran pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Besar setoran pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Besar setoran pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: arisan 10 peserta dengan putaran Rp1.000.000 menuntut setoran Rp100.000 tiap peserta per putaran. Latihan: 8 peserta dengan putaran Rp800.000. Kunci: setoran Rp100.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arisan dan tabungan bersama. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Besar setoran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Besar setoran pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Besar setoran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Besar setoran pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Besar setoran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arisan dan tabungan bersama dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Besar setoran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Besar setoran pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Besar setoran pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab penerapan Besar setoran pada soal sehari-hari adalah menganggap yang mendapat arisan pertama tidak perlu membayar lagi di putaran berikut. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 55.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -2677,43 +1772,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Besar setoran secara tepat dalam rangkaian arisan dan tabungan bersama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Besar setoran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Besar setoran sebagai bekal menguasai arisan dan tabungan bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Besar setoran dalam arisan dan tabungan bersama</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok arisan dan tabungan bersama ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Besar setoran</li>
+    <li>Keterampilan menyelesaikan soal "6 kali pembayaran yang sama" sampai memperoleh kunci Rp270</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Besar setoran sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Besar setoran) diurai lebih dulu, sebab kekeliruan pada arisan dan tabungan bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap peserta arisan menerima jumlah putaran yang sama ketika gilirannya tiba. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Besar setoran: Ilustrasinya, 2 berbanding 7 menyederhanakan menjadi 2:7. Sisi khas pemeriksaan hasil pekerjaan tentang Besar setoran tampak ketika 4 berbanding 9 menyederhanakan menjadi 4:9. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Besar setoran diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Besar setoran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Besar setoran berjalan runtut: diawali 5 × Rp45.000 = Rp225.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Besar setoran dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada pemeriksaan hasil pekerjaan tentang Besar setoran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Besar setoran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Besar setoran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 5 kali; berapa totalnya? Pengerjaan: 5 × Rp45.000 = Rp225.000. Latihan: 6 kali pembayaran yang sama. Kunci: Rp270.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 8 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Tuti di lapangan kampung: biaya tetap Rp60.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp60.000 = Rp540.000. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang pemeriksaan hasil pekerjaan tentang Besar setoran tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arisan dan tabungan bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Besar setoran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Besar setoran; sambungan materinya diteruskan pada bab berikutnya, "Ongkos kirim paket".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Besar setoran pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Besar setoran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arisan dan tabungan bersama untuk dipakai pada bab berikutnya, "Ongkos kirim paket". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Besar setoran sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "penerapan Besar setoran pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Ongkos kirim paket". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Besar setoran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arisan dan tabungan bersama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Besar setoran ialah menganggap yang mendapat arisan pertama tidak perlu membayar lagi di putaran berikut. Obatnya, pengerjaan 45.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -2722,7 +1801,7 @@
 <details>
 <summary><h2>Bab 11: Ongkos kirim paket</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menimbang berat; Membaca tarif kirim; Menghitung asuransi; Menghitung total. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ongkos kirim paket sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menimbang berat; Membaca tarif kirim; Menghitung asuransi; Menghitung total. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ongkos kirim paket sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menimbang berat</h3></summary>
@@ -2730,40 +1809,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menimbang berat secara tepat dalam rangkaian ongkos kirim paket. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menimbang berat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menimbang berat dengan tepat, sebagai bagian dari penguasaan ongkos kirim paket.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menimbang berat dalam ongkos kirim paket</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama ongkos kirim paket dibedah dari sisi menimbang berat</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp495</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menimbang berat, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — menimbang berat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ongkos kirim paket. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ongkos kirim dihitung per kilogram berat paket dikali tarifnya; berat pecahan biasanya dibulatkan ke kilogram berikutnya oleh jasa kirim. Dalam subbab ini pengertian tersebut difokuskan pada menimbang berat: Ilustrasinya, 3 berbanding 7 menyederhanakan menjadi 3:7. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 8 berbanding 6 menyederhanakan menjadi 4:3; keadaan tersebut menjadi ciri menimbang berat pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menimbang berat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menimbang berat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menimbang berat dapat dibaca dari contoh: pertama 8 × Rp55.000 = Rp440.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ongkos kirim paket yang memuat menimbang berat: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menimbang berat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menimbang berat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menimbang berat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp55.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp55.000 = Rp440.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp495.000. Latihan memakai bilangan lain, antara lain 6 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ongkos kirim paket. Ruang subbab berikutnya ("Membaca tarif kirim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menimbang berat. Materi "Membaca tarif kirim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menimbang berat meletakkan bekal bagi seluruh rangkaian ongkos kirim paket. Ke depan, hasilnya diteruskan ke "Membaca tarif kirim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca tarif kirim". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2773,40 +1837,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca tarif kirim secara tepat dalam rangkaian ongkos kirim paket. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca tarif kirim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu membaca tarif kirim sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca tarif kirim dalam ongkos kirim paket</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti ongkos kirim paket yang menjadi perhatian di sini ialah membaca tarif kirim</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp400</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca tarif kirim sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (membaca tarif kirim) diurai lebih dulu, sebab kekeliruan pada ongkos kirim paket umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membaca tarif kirim, pengertian pokok ongkos kirim paket perlu ditegaskan lebih dulu. Ongkos kirim dihitung per kilogram berat paket dikali tarifnya; berat pecahan biasanya dibulatkan ke kilogram berikutnya oleh jasa kirim. Ilustrasinya, 7 berbanding 8 menyederhanakan menjadi 7:8. Sisi khas membaca tarif kirim tampak ketika 4 berbanding 8 menyederhanakan menjadi 1:2. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca tarif kirim diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca tarif kirim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membaca tarif kirim dapat dibaca dari contoh: pertama 9 × Rp40.000 = Rp360.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca tarif kirim dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada membaca tarif kirim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca tarif kirim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca tarif kirim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp40.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp40.000 = Rp360.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp400.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ongkos kirim paket. Ruang subbab sebelumnya ("Menimbang berat") dan subbab berikutnya ("Menghitung asuransi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membaca tarif kirim. Materi "Menghitung asuransi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menimbang berat" sebagai bekal masuk; tanpa bekal itu, membaca tarif kirim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung asuransi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca tarif kirim sebagai bahan mentahnya.</p>
+  <p>Sesudah "Menimbang berat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menghitung asuransi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2816,43 +1865,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung asuransi secara tepat dalam rangkaian ongkos kirim paket. Pada akhir subbab, pembaca sanggup membedakan menghitung asuransi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ongkos kirim paket.</p>
-
+  <p>Pembaca diharapkan bisa menghitung asuransi dengan tepat, sebagai bagian dari penguasaan ongkos kirim paket.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung asuransi dalam ongkos kirim paket</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama ongkos kirim paket dibedah dari sisi menghitung asuransi</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp400</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung asuransi, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menghitung asuransi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ongkos kirim paket. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tarif per kilogram dikali berat kiriman memberi ongkos dasar sebelum layanan tambahan. Tekanan menghitung asuransi menjadi jelas lewat keadaan ini: 4 berbanding 3 menyederhanakan menjadi 4:3. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab ongkos kirim paket.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung asuransi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung asuransi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menghitung asuransi berjalan runtut: diawali 9 × Rp40.000 = Rp360.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ongkos kirim paket yang memuat menghitung asuransi: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menghitung asuransi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung asuransi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung asuransi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di kelas seusai pelajaran, Maya diminta menyelesaikan persoalan biaya tetap Rp40.000 dibayar selama 9 kali; berapa totalnya? Cara ia menyelesaikannya tertulis runtut: 9 × Rp40.000 = Rp360.000. Sebagai latihan mandiri ia kemudian mengerjakan 10 kali pembayaran yang sama. Kunci: Rp400.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ongkos kirim paket. Ruang subbab sebelumnya ("Membaca tarif kirim") dan subbab berikutnya ("Menghitung total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung asuransi. Materi "Menghitung total" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca tarif kirim" sebagai bekal masuk; tanpa bekal itu, menghitung asuransi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung total", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membaca tarif kirim" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menghitung total". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung asuransi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menghitung asuransi adalah menghitung ongkos dari jarak saja padahal tarifnya berdasarkan berat paket. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 40.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -2862,43 +1895,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total secara tepat dalam rangkaian ongkos kirim paket. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung total tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung total tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total dalam ongkos kirim paket</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti ongkos kirim paket yang menjadi perhatian di sini ialah menghitung total</li>
+    <li>Keterampilan menyelesaikan soal "8 kali pembayaran yang sama" sampai memperoleh kunci Rp440</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung total dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — menghitung total — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ongkos kirim paket, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tarif per kilogram dikali berat kiriman memberi ongkos dasar sebelum layanan tambahan. Tekanan subbab ini ada pada menghitung total: Ilustrasinya, 2 berbanding 3 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung total bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung total dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menghitung total berjalan runtut: diawali 7 × Rp55.000 = Rp385.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ongkos kirim paket diambil kasus yang memuat menghitung total, lalu menghitung total dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung total dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung total harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp55.000 dibayar selama 7 kali; berapa totalnya? Pengerjaan: 7 × Rp55.000 = Rp385.000. Latihan: 8 kali pembayaran yang sama. Kunci: Rp440.000. Angka 6 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ongkos kirim paket dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung asuransi") dan subbab berikutnya ("Memeriksa resi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung total. Materi "Memeriksa resi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung asuransi" sebagai bekal masuk; tanpa bekal itu, menghitung total kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa resi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ongkos kirim paket dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menghitung asuransi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa resi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung total, kekeliruan khas pembaca adalah tertukar antara menghitung total dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab menghitung total adalah menghitung ongkos dari jarak saja padahal tarifnya berdasarkan berat paket. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 55.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -2908,40 +1925,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa resi secara tepat dalam rangkaian ongkos kirim paket. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa resi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa resi sebagai bekal menguasai ongkos kirim paket.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa resi dalam ongkos kirim paket</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama ongkos kirim paket dibedah dari sisi memeriksa resi</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp500</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa resi dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa resi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ongkos kirim paket. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ongkos kirim dihitung per kilogram berat paket dikali tarifnya; berat pecahan biasanya dibulatkan ke kilogram berikutnya oleh jasa kirim. Pada subbab ini tekanan diberikan pada memeriksa resi: Ilustrasinya, 2 berbanding 8 menyederhanakan menjadi 1:4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa resi bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa resi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa resi dapat dibaca dari contoh: pertama 9 × Rp50.000 = Rp450.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ongkos kirim paket diambil kasus yang memuat memeriksa resi, lalu memeriksa resi dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa resi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa resi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp50.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp50.000 = Rp450.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp500.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ongkos kirim paket. Ruang subbab sebelumnya ("Menghitung total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa resi; sambungan materinya diteruskan pada bab berikutnya, "Tagihan listrik rumah".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total" sebagai bekal masuk; tanpa bekal itu, memeriksa resi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ongkos kirim paket untuk dipakai pada bab berikutnya, "Tagihan listrik rumah". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan ongkos kirim paket dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Menghitung total" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Tagihan listrik rumah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -2950,7 +1952,7 @@
 <details>
 <summary><h2>Bab 12: Tagihan listrik rumah</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca meteran; Menghitung pemakaian; Menghitung tagihan; Mengusulkan penghematan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tagihan listrik rumah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca meteran; Menghitung pemakaian; Menghitung tagihan; Mengusulkan penghematan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tagihan listrik rumah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca meteran</h3></summary>
@@ -2958,40 +1960,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca meteran secara tepat dalam rangkaian tagihan listrik rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca meteran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa membaca meteran dengan tepat, sebagai bagian dari penguasaan tagihan listrik rumah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca meteran dalam tagihan listrik rumah</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama tagihan listrik rumah dibedah dari sisi membaca meteran</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp630</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca meteran sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — membaca meteran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tagihan listrik rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami membaca meteran, pengertian pokok tagihan listrik rumah perlu ditegaskan lebih dulu. Pemakaian alat besar dalam kilowatt menentukan sumbangannya ke tagihan akhir bulan. Ilustrasinya, 4 berbanding 8 menyederhanakan menjadi 1:2. Pembeda nyatanya terletak pada keadaan berikut: 4 berbanding 5 menyederhanakan menjadi 4:5. Keadaan itu dipakai untuk menunjukkan maksud membaca meteran secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca meteran diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca meteran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan membaca meteran berjalan runtut: diawali 8 × Rp70.000 = Rp560.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca meteran dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada membaca meteran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca meteran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca meteran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp70.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp70.000 = Rp560.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp630.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tagihan listrik rumah. Ruang subbab berikutnya ("Menghitung pemakaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca meteran; pokok "Menghitung pemakaian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca meteran meletakkan bekal bagi seluruh rangkaian tagihan listrik rumah. Ke depan, hasilnya diteruskan ke "Menghitung pemakaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca meteran sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menghitung pemakaian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3001,43 +1988,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung pemakaian secara tepat dalam rangkaian tagihan listrik rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung pemakaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung pemakaian sebagai bekal menguasai tagihan listrik rumah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung pemakaian dalam tagihan listrik rumah</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti tagihan listrik rumah yang menjadi perhatian di sini ialah menghitung pemakaian</li>
+    <li>Keterampilan menyelesaikan soal "9 kali pembayaran yang sama" sampai memperoleh kunci Rp540</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung pemakaian sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — menghitung pemakaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tagihan listrik rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tagihan listrik adalah pemakaian kilowatt-jam dikali tarif per kilowatt-jam, ditambah biaya beban bila ada. Pada subbab ini tekanan diberikan pada menghitung pemakaian: Ilustrasinya, 2 berbanding 3 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung pemakaian diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung pemakaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menghitung pemakaian berjalan runtut: diawali 8 × Rp60.000 = Rp480.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung pemakaian dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menghitung pemakaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung pemakaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung pemakaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp60.000 dibayar selama 8 kali; berapa totalnya? Pengerjaan: 8 × Rp60.000 = Rp480.000. Latihan: 9 kali pembayaran yang sama. Kunci: Rp540.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tagihan listrik rumah. Ruang subbab sebelumnya ("Membaca meteran") dan subbab berikutnya ("Menghitung tagihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung pemakaian. Materi "Menghitung tagihan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca meteran" sebagai bekal masuk; tanpa bekal itu, menghitung pemakaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung tagihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung pemakaian sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Membaca meteran", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menghitung tagihan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung pemakaian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tagihan listrik rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menghitung pemakaian karena mengalikan tarif dengan banyak alat, bukan dengan pemakaian energinya. Pada pengerjaan 60.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -3047,43 +2018,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung tagihan secara tepat dalam rangkaian tagihan listrik rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung tagihan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung tagihan sebagai bekal menguasai tagihan listrik rumah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung tagihan dalam tagihan listrik rumah</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti tagihan listrik rumah yang menjadi perhatian di sini ialah menghitung tagihan</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp450</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung tagihan, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menghitung tagihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tagihan listrik rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menghitung tagihan, pengertian pokok tagihan listrik rumah perlu ditegaskan lebih dulu. Pemakaian alat besar dalam kilowatt menentukan sumbangannya ke tagihan akhir bulan. Ilustrasinya, 7 berbanding 6 menyederhanakan menjadi 7:6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung tagihan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung tagihan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menghitung tagihan berjalan runtut: diawali 9 × Rp45.000 = Rp405.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tagihan listrik rumah yang memuat menghitung tagihan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menghitung tagihan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung tagihan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung tagihan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp45.000 = Rp405.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp450.000. Angka 4 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tagihan listrik rumah. Ruang subbab sebelumnya ("Menghitung pemakaian") dan subbab berikutnya ("Mengusulkan penghematan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung tagihan; kelanjutannya pada "Mengusulkan penghematan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung pemakaian" sebagai bekal masuk; tanpa bekal itu, menghitung tagihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengusulkan penghematan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menghitung pemakaian", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Mengusulkan penghematan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung tagihan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menghitung tagihan adalah mengalikan tarif dengan banyak alat, bukan dengan pemakaian energinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 45.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -3093,40 +2048,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengusulkan penghematan secara tepat dalam rangkaian tagihan listrik rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengusulkan penghematan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengusulkan penghematan sebagai bekal menguasai tagihan listrik rumah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengusulkan penghematan dalam tagihan listrik rumah</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok tagihan listrik rumah ditinjau khusus lewat mengusulkan penghematan</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp450</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengusulkan penghematan dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (mengusulkan penghematan) diurai lebih dulu, sebab kekeliruan pada tagihan listrik rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tagihan listrik adalah pemakaian kilowatt-jam dikali tarif per kilowatt-jam, ditambah biaya beban bila ada. Tekanan subbab ini ada pada mengusulkan penghematan: Ilustrasinya, 4 berbanding 4 menyederhanakan menjadi 1:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengusulkan penghematan bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengusulkan penghematan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mengusulkan penghematan dapat dibaca dari contoh: pertama 9 × Rp45.000 = Rp405.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tagihan listrik rumah diambil kasus yang memuat mengusulkan penghematan, lalu mengusulkan penghematan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengusulkan penghematan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengusulkan penghematan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp45.000 = Rp405.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp450.000. Latihan memakai bilangan lain, antara lain 4 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tagihan listrik rumah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung tagihan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengusulkan penghematan; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung tagihan" sebagai bekal masuk; tanpa bekal itu, mengusulkan penghematan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan tagihan listrik rumah dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menghitung tagihan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3136,40 +2076,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tagihan listrik rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tagihan listrik rumah</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti tagihan listrik rumah yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "7 kali pembayaran yang sama" sampai memperoleh kunci Rp280</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tagihan listrik rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa hasil, pengertian pokok tagihan listrik rumah perlu ditegaskan lebih dulu. Pemakaian alat besar dalam kilowatt menentukan sumbangannya ke tagihan akhir bulan. Ilustrasinya, 7 berbanding 5 menyederhanakan menjadi 7:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × Rp40.000 = Rp240.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tagihan listrik rumah diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp40.000 dibayar selama 6 kali; berapa totalnya? Pengerjaan: 6 × Rp40.000 = Rp240.000. Latihan: 7 kali pembayaran yang sama. Kunci: Rp280.000. Latihan memakai bilangan lain, antara lain 3 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tagihan listrik rumah. Ruang subbab sebelumnya ("Mengusulkan penghematan") dan subbab berikutnya ("penerapan Membaca meteran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "penerapan Membaca meteran pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengusulkan penghematan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca meteran pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan tagihan listrik rumah dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Mengusulkan penghematan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Membaca meteran pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3179,43 +2104,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca meteran pada soal sehari-hari secara tepat dalam rangkaian tagihan listrik rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Membaca meteran pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Membaca meteran pada soal sehari-hari sebagai bekal menguasai tagihan listrik rumah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca meteran pada soal sehari-hari dalam tagihan listrik rumah</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok tagihan listrik rumah ditinjau khusus lewat penerapan Membaca meteran pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "10 kali pembayaran yang sama" sampai memperoleh kunci Rp450</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Membaca meteran pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (penerapan Membaca meteran pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada tagihan listrik rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tagihan listrik adalah pemakaian kilowatt-jam dikali tarif per kilowatt-jam, ditambah biaya beban bila ada. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Membaca meteran pada soal sehari-hari: Ilustrasinya, 4 berbanding 3 menyederhanakan menjadi 4:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Membaca meteran pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Membaca meteran pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Membaca meteran pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × Rp45.000 = Rp405.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Membaca meteran pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada penerapan Membaca meteran pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Membaca meteran pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Membaca meteran pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya tetap Rp45.000 dibayar selama 9 kali; berapa totalnya? Pengerjaan: 9 × Rp45.000 = Rp405.000. Latihan: 10 kali pembayaran yang sama. Kunci: Rp450.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tagihan listrik rumah. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Membaca meteran pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Biaya acara keluarga".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca meteran pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tagihan listrik rumah untuk dipakai pada bab berikutnya, "Biaya acara keluarga". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Membaca meteran pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Biaya acara keluarga". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Membaca meteran pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tagihan listrik rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Membaca meteran pada soal sehari-hari adalah mengalikan tarif dengan banyak alat, bukan dengan pemakaian energinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 45.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -3224,7 +2133,7 @@
 <details>
 <summary><h2>Bab 13: Biaya acara keluarga</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menyusun daftar kebutuhan; Menghitung porsi; Menghitung total; Menyiapkan dana cadangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan biaya acara keluarga sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menyusun daftar kebutuhan; Menghitung porsi; Menghitung total; Menyiapkan dana cadangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan biaya acara keluarga sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun daftar kebutuhan</h3></summary>
@@ -3232,43 +2141,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun daftar kebutuhan secara tepat dalam rangkaian biaya acara keluarga. Pada akhir subbab, pembaca sanggup membedakan menyusun daftar kebutuhan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya acara keluarga.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun daftar kebutuhan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun daftar kebutuhan dalam biaya acara keluarga</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti biaya acara keluarga yang menjadi perhatian di sini ialah menyusun daftar kebutuhan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 9 hari" sampai memperoleh kunci Rp81</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun daftar kebutuhan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menyusun daftar kebutuhan) diurai lebih dulu, sebab kekeliruan pada biaya acara keluarga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menyusun daftar kebutuhan, pengertian pokok biaya acara keluarga perlu ditegaskan lebih dulu. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Ilustrasinya, 4 berbanding 5 menyederhanakan menjadi 4:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun daftar kebutuhan diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun daftar kebutuhan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menyusun daftar kebutuhan berjalan runtut: diawali 8 × Rp9.000 = Rp72.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun daftar kebutuhan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menyusun daftar kebutuhan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun daftar kebutuhan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun daftar kebutuhan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp9.000 = Rp72.000. Latihan: uang saku Rp9.000 selama 9 hari. Kunci: Rp81.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini biaya acara keluarga dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung porsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyusun daftar kebutuhan. Materi "Menghitung porsi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun daftar kebutuhan meletakkan bekal bagi seluruh rangkaian biaya acara keluarga. Ke depan, hasilnya diteruskan ke "Menghitung porsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun daftar kebutuhan sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menghitung porsi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun daftar kebutuhan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam biaya acara keluarga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun daftar kebutuhan ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Obatnya, pengerjaan 9.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -3278,43 +2171,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung porsi secara tepat dalam rangkaian biaya acara keluarga. Pada akhir subbab, pembaca sanggup membedakan menghitung porsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya acara keluarga.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menghitung porsi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung porsi dalam biaya acara keluarga</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok biaya acara keluarga ditinjau khusus lewat menghitung porsi</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 9 hari" sampai memperoleh kunci Rp72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung porsi, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menghitung porsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya acara keluarga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Dalam subbab ini pengertian tersebut difokuskan pada menghitung porsi: Ilustrasinya, 7 berbanding 5 menyederhanakan menjadi 7:5. Satu gambaran yang hanya dibahas di sini: 8 berbanding 7 menyederhanakan menjadi 8:7. Dari gambaran itu pembaca melihat wujud nyata menghitung porsi dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung porsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung porsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menghitung porsi mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × Rp8.000 = Rp64.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya acara keluarga yang memuat menghitung porsi: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menghitung porsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung porsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung porsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp8.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp8.000 = Rp64.000. Latihan: uang saku Rp8.000 selama 9 hari. Kunci: Rp72.000. Angka 6 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Sari di halaman sekolah menghadapi keadaan ini: uang saku Rp11.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp11.000 = Rp88.000. Keadaan keseharian semacam itu sengaja dipilih agar menghitung porsi terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam biaya acara keluarga. Ruang subbab sebelumnya ("Menyusun daftar kebutuhan") dan subbab berikutnya ("Menghitung total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menghitung porsi; pokok "Menghitung total" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun daftar kebutuhan" sebagai bekal masuk; tanpa bekal itu, menghitung porsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung total", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menyusun daftar kebutuhan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menghitung total". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung porsi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menghitung porsi karena menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Pada pengerjaan 8.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -3324,43 +2201,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total secara tepat dalam rangkaian biaya acara keluarga. Pada akhir subbab, pembaca sanggup membedakan menghitung total dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya acara keluarga.</p>
-
+  <p>Di akhir subbab, pembaca mampu menghitung total sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total dalam biaya acara keluarga</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti biaya acara keluarga yang menjadi perhatian di sini ialah menghitung total</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 8 hari" sampai memperoleh kunci Rp40</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung total, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menghitung total — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya acara keluarga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menghitung total, pengertian pokok biaya acara keluarga perlu ditegaskan lebih dulu. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Ilustrasinya, 3 berbanding 3 menyederhanakan menjadi 1:1. Catatan pembeda subbab ini: 5 berbanding 8 menyederhanakan menjadi 5:8; gambaran itu menegaskan sisi menghitung total yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung total.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung total, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung total dapat dibaca dari contoh: pertama 7 × Rp5.000 = Rp35.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya acara keluarga yang memuat menghitung total: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menghitung total baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung total diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung total, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp5.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp5.000 = Rp35.000. Latihan: uang saku Rp5.000 selama 8 hari. Kunci: Rp40.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 4 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari lapangan kampung yang melibatkan Sinta: uang saku Rp10.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp10.000 = Rp80.000. Keadaan tambahan ini memperlihatkan bahwa menghitung total bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya acara keluarga. Ruang subbab sebelumnya ("Menghitung porsi") dan subbab berikutnya ("Menyiapkan dana cadangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung total. Materi "Menyiapkan dana cadangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung porsi" sebagai bekal masuk; tanpa bekal itu, menghitung total kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyiapkan dana cadangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menghitung porsi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyiapkan dana cadangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung total ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menghitung total karena menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Pada pengerjaan 5.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -3370,40 +2231,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyiapkan dana cadangan secara tepat dalam rangkaian biaya acara keluarga. Pada akhir subbab, pembaca sanggup membedakan menyiapkan dana cadangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya acara keluarga.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyiapkan dana cadangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyiapkan dana cadangan dalam biaya acara keluarga</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok biaya acara keluarga ditinjau khusus lewat menyiapkan dana cadangan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 10 hari" sampai memperoleh kunci Rp80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyiapkan dana cadangan dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — menyiapkan dana cadangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya acara keluarga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Dalam subbab ini pengertian tersebut difokuskan pada menyiapkan dana cadangan: Ilustrasinya, 2 berbanding 6 menyederhanakan menjadi 1:3. Satu gambaran yang hanya dibahas di sini: 6 berbanding 6 menyederhanakan menjadi 1:1. Dari gambaran itu pembaca melihat wujud nyata menyiapkan dana cadangan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyiapkan dana cadangan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyiapkan dana cadangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menyiapkan dana cadangan berjalan runtut: diawali 9 × Rp8.000 = Rp72.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya acara keluarga diambil kasus yang memuat menyiapkan dana cadangan, lalu menyiapkan dana cadangan dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyiapkan dana cadangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyiapkan dana cadangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp8.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp8.000 = Rp72.000. Latihan: uang saku Rp8.000 selama 10 hari. Kunci: Rp80.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 6, agar ketepatan langkah pembaca teruji. Di pasar pagi, Lala menjumpai persoalan berikut: uang saku Rp10.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp10.000 = Rp60.000. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya acara keluarga. Ruang subbab sebelumnya ("Menghitung total") dan subbab berikutnya ("Memeriksa rencana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyiapkan dana cadangan; pokok "Memeriksa rencana" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total" sebagai bekal masuk; tanpa bekal itu, menyiapkan dana cadangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa rencana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan biaya acara keluarga dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menghitung total", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa rencana". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3413,43 +2259,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa rencana secara tepat dalam rangkaian biaya acara keluarga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa rencana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa rencana dengan tepat, sebagai bagian dari penguasaan biaya acara keluarga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa rencana dalam biaya acara keluarga</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok biaya acara keluarga ditinjau khusus lewat memeriksa rencana</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 10 hari" sampai memperoleh kunci Rp110</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa rencana, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — memeriksa rencana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya acara keluarga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memeriksa rencana, pengertian pokok biaya acara keluarga perlu ditegaskan lebih dulu. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Ilustrasinya, 2 berbanding 5 menyederhanakan menjadi 2:5. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 5 berbanding 3 menyederhanakan menjadi 5:3, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 6 berbanding 5 menyederhanakan menjadi 6:5; keadaan tersebut menjadi ciri memeriksa rencana pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa rencana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa rencana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa rencana berjalan runtut: diawali 9 × Rp11.000 = Rp99.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya acara keluarga yang memuat memeriksa rencana: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada memeriksa rencana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa rencana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa rencana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp11.000 = Rp99.000. Latihan: uang saku Rp11.000 selama 10 hari. Kunci: Rp110.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari halaman sekolah yang melibatkan Joko: uang saku Rp8.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp8.000 = Rp64.000. Keadaan tambahan ini memperlihatkan bahwa memeriksa rencana bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam biaya acara keluarga. Ruang subbab sebelumnya ("Menyiapkan dana cadangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa rencana; sambungan materinya diteruskan pada bab berikutnya, "Memilih kemasan di toko".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyiapkan dana cadangan" sebagai bekal masuk; tanpa bekal itu, memeriksa rencana kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal biaya acara keluarga untuk dipakai pada bab berikutnya, "Memilih kemasan di toko". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menyiapkan dana cadangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Memilih kemasan di toko". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa rencana ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memeriksa rencana ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Karena itu hasil pengerjaan 11.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -3458,7 +2288,7 @@
 <details>
 <summary><h2>Bab 14: Memilih kemasan di toko</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca isi kemasan; Menghitung harga satuan; Memilih kemasan; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih kemasan di toko sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui membaca isi kemasan; Menghitung harga satuan; Memilih kemasan; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih kemasan di toko sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca isi kemasan</h3></summary>
@@ -3466,40 +2296,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca isi kemasan secara tepat dalam rangkaian memilih kemasan di toko. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca isi kemasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membaca isi kemasan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca isi kemasan dalam memilih kemasan di toko</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok memilih kemasan di toko ditinjau khusus lewat membaca isi kemasan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca isi kemasan dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (membaca isi kemasan) diurai lebih dulu, sebab kekeliruan pada memilih kemasan di toko umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Harga per 100 gram menyetarakan kemasan yang berbeda ukurannya. Pada subbab ini tekanan diberikan pada membaca isi kemasan: Ilustrasinya, 6 berbanding 3 menyederhanakan menjadi 2:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca isi kemasan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca isi kemasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan membaca isi kemasan berjalan runtut: diawali harga per 100 gram masing-masing Rp450 dan Rp400; diteruskan yang kedua lebih hemat; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih kemasan di toko diambil kasus yang memuat membaca isi kemasan, lalu membaca isi kemasan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca isi kemasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca isi kemasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan sabun 1100 gram seharga Rp4.950 dengan 2200 gram seharga Rp8.800. Pengerjaan: harga per 100 gram masing-masing Rp450 dan Rp400; yang kedua lebih hemat. Latihan: kemasan 1100 gram Rp5.500 per 100 gram berapa? Kunci: Rp500. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih kemasan di toko. Ruang subbab berikutnya ("Menghitung harga satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca isi kemasan; kelanjutannya pada "Menghitung harga satuan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca isi kemasan meletakkan bekal bagi seluruh rangkaian memilih kemasan di toko. Ke depan, hasilnya diteruskan ke "Menghitung harga satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memilih kemasan di toko dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Menghitung harga satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3509,43 +2324,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung harga satuan secara tepat dalam rangkaian memilih kemasan di toko. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung harga satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung harga satuan sebagai bekal menguasai memilih kemasan di toko.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung harga satuan dalam memilih kemasan di toko</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama memilih kemasan di toko dibedah dari sisi menghitung harga satuan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung harga satuan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menghitung harga satuan) diurai lebih dulu, sebab kekeliruan pada memilih kemasan di toko umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Harga per 100 gram menyetarakan kemasan yang berbeda ukurannya. Dalam subbab ini pengertian tersebut difokuskan pada menghitung harga satuan: Ilustrasinya, 6 berbanding 7 menyederhanakan menjadi 6:7. Sisi khas menghitung harga satuan tampak ketika 6 berbanding 6 menyederhanakan menjadi 1:1. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 5 berbanding 7 menyederhanakan menjadi 5:7. Keadaan itu dipakai untuk menunjukkan maksud menghitung harga satuan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung harga satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung harga satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menghitung harga satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula harga per 100 gram masing-masing Rp450 dan Rp400; sesudah itu yang kedua lebih hemat; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih kemasan di toko yang memuat menghitung harga satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menghitung harga satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung harga satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung harga satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan sabun 800 gram seharga Rp3.600 dengan 1600 gram seharga Rp6.400. Pengerjaan: harga per 100 gram masing-masing Rp450 dan Rp400; yang kedua lebih hemat. Latihan: kemasan 800 gram Rp4.000 per 100 gram berapa? Kunci: Rp500. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: bandingkan sabun 800 gram seharga Rp3.600 dengan 1600 gram seharga Rp6.400. Pengerjaan: harga per 100 gram masing-masing Rp450 dan Rp400; yang kedua lebih hemat. Keadaan keseharian semacam itu sengaja dipilih agar menghitung harga satuan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilih kemasan di toko. Ruang subbab sebelumnya ("Membaca isi kemasan") dan subbab berikutnya ("Memilih kemasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung harga satuan. Materi "Memilih kemasan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca isi kemasan" sebagai bekal masuk; tanpa bekal itu, menghitung harga satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih kemasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Membaca isi kemasan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih kemasan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung harga satuan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menghitung harga satuan karena menyatakan kemasan besar selalu lebih hemat tanpa menghitung per satuannya. Pada pengerjaan 800 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -3555,40 +2354,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih kemasan secara tepat dalam rangkaian memilih kemasan di toko. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih kemasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa memilih kemasan dengan tepat, sebagai bagian dari penguasaan memilih kemasan di toko.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih kemasan dalam memilih kemasan di toko</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok memilih kemasan di toko ditinjau khusus lewat memilih kemasan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih kemasan, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memilih kemasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih kemasan di toko, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memilih kemasan, pengertian pokok memilih kemasan di toko perlu ditegaskan lebih dulu. Harga per 100 gram menyetarakan kemasan yang berbeda ukurannya. Ilustrasinya, 3 berbanding 3 menyederhanakan menjadi 1:1. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2 berbanding 9 menyederhanakan menjadi 2:9, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas memilih kemasan tampak ketika 8 berbanding 7 menyederhanakan menjadi 8:7. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih kemasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih kemasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memilih kemasan mengikuti alur pengerjaan contohnya sendiri: mula-mula harga per 100 gram masing-masing Rp450 dan Rp400; sesudah itu yang kedua lebih hemat; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih kemasan di toko yang memuat memilih kemasan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memilih kemasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih kemasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih kemasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan sabun 800 gram seharga Rp3.600 dengan 1600 gram seharga Rp6.400. Pengerjaan: harga per 100 gram masing-masing Rp450 dan Rp400; yang kedua lebih hemat. Latihan: kemasan 800 gram Rp4.000 per 100 gram berapa? Kunci: Rp500. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Rudi di dapur rumah: bandingkan sabun 900 gram seharga Rp4.050 dengan 1800 gram seharga Rp7.200. Pengerjaan: harga per 100 gram masing-masing Rp450 dan Rp400; yang kedua lebih hemat. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memilih kemasan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih kemasan di toko. Ruang subbab sebelumnya ("Menghitung harga satuan") dan subbab berikutnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memilih kemasan; kelanjutannya pada "Memeriksa hitungan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung harga satuan" sebagai bekal masuk; tanpa bekal itu, memilih kemasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menghitung harga satuan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hitungan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3598,43 +2382,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hitungan secara tepat dalam rangkaian memilih kemasan di toko. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hitungan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hitungan dalam memilih kemasan di toko</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama memilih kemasan di toko dibedah dari sisi memeriksa hitungan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hitungan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — memeriksa hitungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih kemasan di toko. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Memeriksa hitungan kemasan di toko berarti menghitung ulang harga per satuan isi sesudah memilih kemasan, dan membandingkannya dengan harga kemasan lain sejenis di rak yang sama. Pilihan dinyatakan keliru bila kemasan terpilih ternyata lebih mahal per gramnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hitungan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hitungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung ulang harga per 100 gram kedua kemasan, urutkan dari termurah, dan betulkan pilihan dengan menyebutkan kemasan yang seharusnya dibeli serta hematnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih kemasan di toko diambil kasus yang memuat memeriksa hitungan, lalu memeriksa hitungan dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hitungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hitungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: terpilih kemasan 200 gram Rp3.400 (Rp1.700 per 100 gram) padahal ada kemasan 500 gram Rp7.500 (Rp1.500 per 100 gram). Pemeriksaan: pilihan keliru, kemasan besar hemat Rp200 per 100 gram. Latihan: kemasan 100 gram Rp1.600 per 100 gram berapa? Kunci: Rp1.600, lebih mahal dari keduanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih kemasan di toko dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih kemasan") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hitungan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih kemasan" sebagai bekal masuk; tanpa bekal itu, memeriksa hitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memilih kemasan di toko dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Memilih kemasan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hitungan, kekeliruan khas pembaca adalah tertukar antara memeriksa hitungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memeriksa hitungan ialah menyatakan kemasan besar selalu lebih hemat tanpa menghitung per satuannya. Karena itu hasil pengerjaan 600 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -3644,40 +2412,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian memilih kemasan di toko. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam memilih kemasan di toko</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama memilih kemasan di toko dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih kemasan di toko. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menulis kesimpulan, pengertian pokok memilih kemasan di toko perlu ditegaskan lebih dulu. Kemasan dibandingkan lewat harga per satuan isi; kemasan besar belum tentu lebih murah per gramnya. Ilustrasinya, 2 berbanding 4 menyederhanakan menjadi 1:2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: harga per 100 gram masing-masing Rp450 dan Rp400; dilanjutkan yang kedua lebih hemat; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih kemasan di toko diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan sabun 700 gram seharga Rp3.150 dengan 1400 gram seharga Rp5.600. Pengerjaan: harga per 100 gram masing-masing Rp450 dan Rp400; yang kedua lebih hemat. Latihan: kemasan 700 gram Rp3.500 per 100 gram berapa? Kunci: Rp500. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih kemasan di toko dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hitungan") dan subbab berikutnya ("penerapan Membaca isi kemasan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Membaca isi kemasan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hitungan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca isi kemasan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memilih kemasan di toko dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa hitungan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Membaca isi kemasan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3687,43 +2440,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca isi kemasan pada soal sehari-hari secara tepat dalam rangkaian memilih kemasan di toko. Pada akhir subbab, pembaca sanggup membedakan penerapan Membaca isi kemasan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih kemasan di toko.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Membaca isi kemasan pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca isi kemasan pada soal sehari-hari dalam memilih kemasan di toko</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama memilih kemasan di toko dibedah dari sisi penerapan Membaca isi kemasan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membaca isi kemasan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — penerapan Membaca isi kemasan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih kemasan di toko. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca isi kemasan dalam keseharian berarti memeriksa tulisan gram atau mililiter pada kemasan sebelum membandingkan harganya dengan kemasan lain. Pembeli yang membaca isi dengan cermat tidak tertipu kemasan besar berisi sedikit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membaca isi kemasan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membaca isi kemasan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Balikkan kemasan dan temukan isi bersihnya, samakan satuan dengan kemasan pembanding, lalu hitung harga per 100 gram sebelum memilih.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih kemasan di toko yang memuat penerapan Membaca isi kemasan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada penerapan Membaca isi kemasan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membaca isi kemasan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membaca isi kemasan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: kemasan kopi bertuliskan isi 180 gram seharga Rp9.000. Pengerjaan: harga per 100 gram adalah Rp5.000. Latihan: kemasan 250 gram seharga Rp11.000 per 100 gram berapa? Kunci: Rp4.400, lebih murah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih kemasan di toko dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Membaca isi kemasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Membaca isi kemasan pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Membaca isi kemasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca isi kemasan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Membaca isi kemasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Membaca isi kemasan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca isi kemasan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Membaca isi kemasan pada soal sehari-hari karena menyatakan kemasan besar selalu lebih hemat tanpa menghitung per satuannya. Pada pengerjaan 600 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -3733,43 +2470,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Membaca isi kemasan secara tepat dalam rangkaian memilih kemasan di toko. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Membaca isi kemasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dengan tepat, sebagai bagian dari penguasaan memilih kemasan di toko.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dalam memilih kemasan di toko</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti memilih kemasan di toko yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Membaca isi kemasan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Membaca isi kemasan) diurai lebih dulu, sebab kekeliruan pada memilih kemasan di toko umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Harga per 100 gram menyetarakan kemasan yang berbeda ukurannya. Pada subbab pemeriksaan hasil pekerjaan tentang Membaca isi kemasan, pengertian bab memilih kemasan di toko itu dipakai dalam keadaan khusus: 6 berbanding 9 menyederhanakan menjadi 2:3. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Membaca isi kemasan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dapat dibaca dari contoh: pertama harga per 100 gram masing-masing Rp450 dan Rp400; berikutnya yang kedua lebih hemat; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih kemasan di toko diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Membaca isi kemasan, lalu pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Membaca isi kemasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Dedi berada di pasar pagi dan menjumpai persoalan bandingkan sabun 600 gram seharga Rp2.700 dengan 1200 gram seharga Rp4.800. Ia menanganinya selangkah demi selangkah: harga per 100 gram masing-masing Rp450 dan Rp400; yang kedua lebih hemat. Sesudah berhasil, ia berlatih sendiri dengan soal kemasan 600 gram Rp3.000 per 100 gram berapa? Jawaban yang benar: Rp500.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih kemasan di toko dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Membaca isi kemasan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Membaca isi kemasan; sambungan materinya diteruskan pada bab berikutnya, "Taksiran uang belanja".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Membaca isi kemasan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Membaca isi kemasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilih kemasan di toko untuk dipakai pada bab berikutnya, "Taksiran uang belanja". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memilih kemasan di toko dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "penerapan Membaca isi kemasan pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran uang belanja". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Membaca isi kemasan, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Membaca isi kemasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat pemeriksaan hasil pekerjaan tentang Membaca isi kemasan karena menyatakan kemasan besar selalu lebih hemat tanpa menghitung per satuannya. Pada pengerjaan 600 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -3778,7 +2499,7 @@
 <details>
 <summary><h2>Bab 15: Taksiran uang belanja</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menaksir pengeluaran; Menyiapkan cadangan; Memutuskan jumlah dibawa; Memeriksa sisa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran uang belanja sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menaksir pengeluaran; Menyiapkan cadangan; Memutuskan jumlah dibawa; Memeriksa sisa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran uang belanja sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menaksir pengeluaran</h3></summary>
@@ -3786,43 +2507,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir pengeluaran secara tepat dalam rangkaian taksiran uang belanja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir pengeluaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menaksir pengeluaran sebagai bekal menguasai taksiran uang belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir pengeluaran dalam taksiran uang belanja</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama taksiran uang belanja dibedah dari sisi menaksir pengeluaran</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 8 hari" sampai memperoleh kunci Rp48</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir pengeluaran sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — menaksir pengeluaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran uang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Dalam subbab ini pengertian tersebut difokuskan pada menaksir pengeluaran: Ilustrasinya, 6 berbanding 9 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir pengeluaran diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir pengeluaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menaksir pengeluaran, langkah yang dilatih ialah: 7 × Rp6.000 = Rp42.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir pengeluaran dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menaksir pengeluaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir pengeluaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir pengeluaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp6.000 = Rp42.000. Latihan: uang saku Rp6.000 selama 8 hari. Kunci: Rp48.000. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran uang belanja. Ruang subbab berikutnya ("Menyiapkan cadangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menaksir pengeluaran; pokok "Menyiapkan cadangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menaksir pengeluaran meletakkan bekal bagi seluruh rangkaian taksiran uang belanja. Ke depan, hasilnya diteruskan ke "Menyiapkan cadangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir pengeluaran sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyiapkan cadangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir pengeluaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran uang belanja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menaksir pengeluaran ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Obatnya, pengerjaan 6.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -3832,40 +2537,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyiapkan cadangan secara tepat dalam rangkaian taksiran uang belanja. Pada akhir subbab, pembaca sanggup membedakan menyiapkan cadangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam taksiran uang belanja.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyiapkan cadangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyiapkan cadangan dalam taksiran uang belanja</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti taksiran uang belanja yang menjadi perhatian di sini ialah menyiapkan cadangan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 9 hari" sampai memperoleh kunci Rp99</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyiapkan cadangan, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menyiapkan cadangan) diurai lebih dulu, sebab kekeliruan pada taksiran uang belanja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Tekanan subbab ini ada pada menyiapkan cadangan: Ilustrasinya, 3 berbanding 9 menyederhanakan menjadi 1:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyiapkan cadangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyiapkan cadangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menyiapkan cadangan, langkah yang dilatih ialah: 8 × Rp11.000 = Rp88.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran uang belanja yang memuat menyiapkan cadangan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menyiapkan cadangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyiapkan cadangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyiapkan cadangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp11.000 = Rp88.000. Latihan: uang saku Rp11.000 selama 9 hari. Kunci: Rp99.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran uang belanja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menaksir pengeluaran") dan subbab berikutnya ("Memutuskan jumlah dibawa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyiapkan cadangan. Materi "Memutuskan jumlah dibawa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir pengeluaran" sebagai bekal masuk; tanpa bekal itu, menyiapkan cadangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memutuskan jumlah dibawa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Menaksir pengeluaran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memutuskan jumlah dibawa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3875,43 +2565,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutuskan jumlah dibawa secara tepat dalam rangkaian taksiran uang belanja. Pada akhir subbab, pembaca sanggup membedakan memutuskan jumlah dibawa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam taksiran uang belanja.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memutuskan jumlah dibawa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memutuskan jumlah dibawa dalam taksiran uang belanja</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti taksiran uang belanja yang menjadi perhatian di sini ialah memutuskan jumlah dibawa</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 6 hari" sampai memperoleh kunci Rp36</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memutuskan jumlah dibawa, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — memutuskan jumlah dibawa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran uang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memutuskan jumlah dibawa, pengertian pokok taksiran uang belanja perlu ditegaskan lebih dulu. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Ilustrasinya, 2 berbanding 7 menyederhanakan menjadi 2:7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memutuskan jumlah dibawa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memutuskan jumlah dibawa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memutuskan jumlah dibawa mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × Rp6.000 = Rp30.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran uang belanja yang memuat memutuskan jumlah dibawa: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memutuskan jumlah dibawa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memutuskan jumlah dibawa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memutuskan jumlah dibawa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp6.000 = Rp30.000. Latihan: uang saku Rp6.000 selama 6 hari. Kunci: Rp36.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran uang belanja. Ruang subbab sebelumnya ("Menyiapkan cadangan") dan subbab berikutnya ("Memeriksa sisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memutuskan jumlah dibawa; pokok "Memeriksa sisa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyiapkan cadangan" sebagai bekal masuk; tanpa bekal itu, memutuskan jumlah dibawa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menyiapkan cadangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa sisa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memutuskan jumlah dibawa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat memutuskan jumlah dibawa karena menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Pada pengerjaan 6.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -3921,40 +2595,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa secara tepat dalam rangkaian taksiran uang belanja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa sisa sebagai bekal menguasai taksiran uang belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisa dalam taksiran uang belanja</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama taksiran uang belanja dibedah dari sisi memeriksa sisa</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 9 hari" sampai memperoleh kunci Rp54</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisa dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran uang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Tekanan subbab ini ada pada memeriksa sisa: Ilustrasinya, 8 berbanding 4 menyederhanakan menjadi 2:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisa bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa sisa, langkah yang dilatih ialah: 8 × Rp6.000 = Rp48.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran uang belanja diambil kasus yang memuat memeriksa sisa, lalu memeriksa sisa dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp6.000 = Rp48.000. Latihan: uang saku Rp6.000 selama 9 hari. Kunci: Rp54.000. Latihan memakai bilangan lain, antara lain 4 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran uang belanja. Ruang subbab sebelumnya ("Memutuskan jumlah dibawa") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa sisa; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutuskan jumlah dibawa" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran uang belanja dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Memutuskan jumlah dibawa" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -3964,40 +2623,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian taksiran uang belanja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam taksiran uang belanja</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok taksiran uang belanja ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 10 hari" sampai memperoleh kunci Rp80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran uang belanja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menulis kesimpulan taksiran belanja merangkum taksiran awal, belanja sebenarnya, dan selisihnya dalam kalimat penutup yang menilai keandalan taksiran. Kesimpulan ini melatih kebiasaan membawa uang secukupnya tanpa berlebih jauh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sebutkan taksiran sesudah dibulatkan, total struk sebenarnya, selisih keduanya, dan putusan cukup atau kurangnya uang yang dibawa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran uang belanja yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kesimpulan: Taksiran belanja Rp95.000 ternyata dekat dengan struk sebenarnya Rp92.500, sehingga uang Rp100.000 yang dibawa cukup. Latihan: susun kesimpulan taksiran Rp80.000 dengan struk Rp87.000. Kunci: taksiran kurang, uang pas Rp80.000 tidak cukup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran uang belanja. Ruang subbab sebelumnya ("Memeriksa sisa") dan subbab berikutnya ("penerapan Menaksir pengeluaran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Menaksir pengeluaran pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sisa" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menaksir pengeluaran pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memeriksa sisa", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menaksir pengeluaran pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4007,43 +2651,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menaksir pengeluaran pada soal sehari-hari secara tepat dalam rangkaian taksiran uang belanja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menaksir pengeluaran pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menaksir pengeluaran pada soal sehari-hari sebagai bekal menguasai taksiran uang belanja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menaksir pengeluaran pada soal sehari-hari dalam taksiran uang belanja</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti taksiran uang belanja yang menjadi perhatian di sini ialah penerapan Menaksir pengeluaran pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp10.000 selama 9 hari" sampai memperoleh kunci Rp90</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menaksir pengeluaran pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menaksir pengeluaran pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran uang belanja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menaksir pengeluaran pada soal sehari-hari: Ilustrasinya, 6 berbanding 4 menyederhanakan menjadi 3:2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menaksir pengeluaran pada soal sehari-hari bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menaksir pengeluaran pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Menaksir pengeluaran pada soal sehari-hari berjalan runtut: diawali 8 × Rp10.000 = Rp80.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran uang belanja diambil kasus yang memuat penerapan Menaksir pengeluaran pada soal sehari-hari, lalu penerapan Menaksir pengeluaran pada soal sehari-hari dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menaksir pengeluaran pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menaksir pengeluaran pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp10.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp10.000 = Rp80.000. Latihan: uang saku Rp10.000 selama 9 hari. Kunci: Rp90.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran uang belanja. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menaksir pengeluaran pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Mencatat pengeluaran harian".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Menaksir pengeluaran pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal taksiran uang belanja untuk dipakai pada bab berikutnya, "Mencatat pengeluaran harian". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran uang belanja dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Mencatat pengeluaran harian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menaksir pengeluaran pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menaksir pengeluaran pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Menaksir pengeluaran pada soal sehari-hari ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Karena itu hasil pengerjaan 10.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -4052,7 +2680,7 @@
 <details>
 <summary><h2>Bab 16: Mencatat pengeluaran harian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menulis catatan; Menjumlah harian; Menghitung rata-rata; Memeriksa catatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mencatat pengeluaran harian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menulis catatan; Menjumlah harian; Menghitung rata-rata; Memeriksa catatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mencatat pengeluaran harian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis catatan</h3></summary>
@@ -4060,40 +2688,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan secara tepat dalam rangkaian mencatat pengeluaran harian. Pada akhir subbab, pembaca sanggup membedakan menulis catatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mencatat pengeluaran harian.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis catatan sebagai bekal menguasai mencatat pengeluaran harian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan dalam mencatat pengeluaran harian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok mencatat pengeluaran harian ditinjau khusus lewat menulis catatan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 8 hari" sampai memperoleh kunci Rp40</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis catatan, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menulis catatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mencatat pengeluaran harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menulis catatan pengeluaran harian berarti mengisi buku kecil dengan tanggal, keperluan, dan jumlah rupiah tiap pengeluaran hari itu. Catatan harian menjadi bahan memeriksa kebocoran uang dan menyusun anggaran berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis catatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis catatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis tanggal di awal baris, sebutkan keperluan secara singkat, catat rupiahnya persis dari struk atau ingatan yang masih segar, dan jumlahkan catatan di penghujung hari.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mencatat pengeluaran harian yang memuat menulis catatan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menulis catatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis catatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis catatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh catatan: "Senin — transport Rp10.000, jajan Rp7.000", total harian Rp17.000. Latihan: catat dua pengeluaran Rp5.000 dan Rp12.000. Kunci: total Rp17.000 pada hari itu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mencatat pengeluaran harian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menjumlah harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis catatan; pokok "Menjumlah harian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menulis catatan meletakkan bekal bagi seluruh rangkaian mencatat pengeluaran harian. Ke depan, hasilnya diteruskan ke "Menjumlah harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Menjumlah harian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4103,43 +2716,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah harian secara tepat dalam rangkaian mencatat pengeluaran harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjumlah harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menjumlah harian dengan tepat, sebagai bagian dari penguasaan mencatat pengeluaran harian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah harian dalam mencatat pengeluaran harian</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti mencatat pengeluaran harian yang menjadi perhatian di sini ialah menjumlah harian</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 10 hari" sampai memperoleh kunci Rp110</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah harian dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menjumlah harian) diurai lebih dulu, sebab kekeliruan pada mencatat pengeluaran harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menjumlah harian, pengertian pokok mencatat pengeluaran harian perlu ditegaskan lebih dulu. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Ilustrasinya, 4 berbanding 8 menyederhanakan menjadi 1:2. Catatan pembeda subbab ini: 7 berbanding 4 menyederhanakan menjadi 7:4; gambaran itu menegaskan sisi menjumlah harian yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah harian bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menjumlah harian mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × Rp11.000 = Rp99.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mencatat pengeluaran harian diambil kasus yang memuat menjumlah harian, lalu menjumlah harian dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp11.000 = Rp99.000. Latihan: uang saku Rp11.000 selama 10 hari. Kunci: Rp110.000. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mencatat pengeluaran harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis catatan") dan subbab berikutnya ("Menghitung rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah harian; kelanjutannya pada "Menghitung rata-rata" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan" sebagai bekal masuk; tanpa bekal itu, menjumlah harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mencatat pengeluaran harian dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis catatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menghitung rata-rata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah harian, kekeliruan khas pembaca adalah tertukar antara menjumlah harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menjumlah harian karena menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Pada pengerjaan 11.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -4149,43 +2746,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung rata-rata secara tepat dalam rangkaian mencatat pengeluaran harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menghitung rata-rata dengan tepat, sebagai bagian dari penguasaan mencatat pengeluaran harian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung rata-rata dalam mencatat pengeluaran harian</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama mencatat pengeluaran harian dibedah dari sisi menghitung rata-rata</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp7.000 selama 9 hari" sampai memperoleh kunci Rp63</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung rata-rata dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menghitung rata-rata) diurai lebih dulu, sebab kekeliruan pada mencatat pengeluaran harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Tekanan subbab ini ada pada menghitung rata-rata: Ilustrasinya, 3 berbanding 6 menyederhanakan menjadi 1:2. Sisi khas menghitung rata-rata tampak ketika 2 berbanding 8 menyederhanakan menjadi 1:4. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung rata-rata bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menghitung rata-rata dapat dibaca dari contoh: pertama 8 × Rp7.000 = Rp56.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mencatat pengeluaran harian diambil kasus yang memuat menghitung rata-rata, lalu menghitung rata-rata dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp7.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp7.000 = Rp56.000. Latihan: uang saku Rp7.000 selama 9 hari. Kunci: Rp63.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Lala di pasar pagi menghadapi keadaan ini: uang saku Rp6.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp6.000 = Rp42.000. Keadaan keseharian semacam itu sengaja dipilih agar menghitung rata-rata terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mencatat pengeluaran harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjumlah harian") dan subbab berikutnya ("Memeriksa catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung rata-rata. Materi "Memeriksa catatan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah harian" sebagai bekal masuk; tanpa bekal itu, menghitung rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa catatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mencatat pengeluaran harian dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menjumlah harian" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa catatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung rata-rata, kekeliruan khas pembaca adalah tertukar antara menghitung rata-rata dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menghitung rata-rata karena menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Pada pengerjaan 7.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -4195,40 +2776,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa catatan secara tepat dalam rangkaian mencatat pengeluaran harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa catatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa catatan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa catatan dalam mencatat pengeluaran harian</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama mencatat pengeluaran harian dibedah dari sisi memeriksa catatan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 8 hari" sampai memperoleh kunci Rp40</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa catatan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — memeriksa catatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mencatat pengeluaran harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam rangkaian mencatat pengeluaran harian, subbab memeriksa catatan bertumpu pada pengertian berikut. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Wujudnya terlihat ketika 4 berbanding 8 menyederhanakan menjadi 1:2; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa catatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa catatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa catatan berjalan runtut: diawali 7 × Rp5.000 = Rp35.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mencatat pengeluaran harian yang memuat memeriksa catatan: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada memeriksa catatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa catatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa catatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Putri berada di warung ibu dan menjumpai persoalan uang saku Rp5.000 per hari diterima selama 7 hari; berapa jumlahnya? Ia menanganinya selangkah demi selangkah: 7 × Rp5.000 = Rp35.000. Sesudah berhasil, ia berlatih sendiri dengan soal uang saku Rp5.000 selama 8 hari. Jawaban yang benar: Rp40.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mencatat pengeluaran harian. Ruang subbab sebelumnya ("Menghitung rata-rata") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa catatan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung rata-rata" sebagai bekal masuk; tanpa bekal itu, memeriksa catatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menghitung rata-rata" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4238,40 +2804,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian mencatat pengeluaran harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam mencatat pengeluaran harian</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama mencatat pengeluaran harian dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp7.000 selama 6 hari" sampai memperoleh kunci Rp42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mencatat pengeluaran harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 5 berbanding 5 menyederhanakan menjadi 1:1. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2 berbanding 8 menyederhanakan menjadi 1:4, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama 5 × Rp7.000 = Rp35.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mencatat pengeluaran harian diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp7.000 per hari diterima selama 5 hari; berapa jumlahnya? Pengerjaan: 5 × Rp7.000 = Rp35.000. Latihan: uang saku Rp7.000 selama 6 hari. Kunci: Rp42.000. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Sinta di warung ibu menghadapi keadaan ini: uang saku Rp6.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp6.000 = Rp36.000. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mencatat pengeluaran harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Proyek anggaran rumah".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa catatan" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mencatat pengeluaran harian untuk dipakai pada bab berikutnya, "Proyek anggaran rumah". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mencatat pengeluaran harian dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Memeriksa catatan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek anggaran rumah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4280,7 +2831,7 @@
 <details>
 <summary><h2>Bab 17: Proyek anggaran rumah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menyusun anggaran; Menghitung total; Menyajikan hasil; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek anggaran rumah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui menyusun anggaran; Menghitung total; Menyajikan hasil; Memeriksa hitungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek anggaran rumah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun anggaran</h3></summary>
@@ -4288,43 +2839,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun anggaran secara tepat dalam rangkaian proyek anggaran rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun anggaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyusun anggaran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun anggaran dalam proyek anggaran rumah</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok proyek anggaran rumah ditinjau khusus lewat menyusun anggaran</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 9 hari" sampai memperoleh kunci Rp54</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun anggaran sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menyusun anggaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek anggaran rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menyusun anggaran, pengertian pokok proyek anggaran rumah perlu ditegaskan lebih dulu. Pos anggaran dalam persen memudahkan melihat bagian terbesar penghasilan keluarga. Ilustrasinya, 3 berbanding 7 menyederhanakan menjadi 3:7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun anggaran diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun anggaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyusun anggaran dapat dibaca dari contoh: pertama 8 × Rp6.000 = Rp48.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun anggaran dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menyusun anggaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun anggaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun anggaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp6.000 = Rp48.000. Latihan: uang saku Rp6.000 selama 9 hari. Kunci: Rp54.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek anggaran rumah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun anggaran; pokok "Menghitung total" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun anggaran meletakkan bekal bagi seluruh rangkaian proyek anggaran rumah. Ke depan, hasilnya diteruskan ke "Menghitung total", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun anggaran sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menghitung total". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun anggaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek anggaran rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyusun anggaran ialah menyusun pos anggaran yang jumlahnya melebihi penghasilan keluarga. Karena itu hasil pengerjaan 6.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -4334,43 +2869,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung total secara tepat dalam rangkaian proyek anggaran rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung total tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung total tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung total dalam proyek anggaran rumah</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok proyek anggaran rumah ditinjau khusus lewat menghitung total</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 8 hari" sampai memperoleh kunci Rp72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung total sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menghitung total — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek anggaran rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menghitung total, pengertian pokok proyek anggaran rumah perlu ditegaskan lebih dulu. Anggaran rumah membagi penghasilan menjadi pos-pos yang jumlahnya tidak melebihi penghasilan; kelebihan pos adalah tabungan. Ilustrasinya, 5 berbanding 5 menyederhanakan menjadi 1:1. Pembeda nyatanya terletak pada keadaan berikut: 2 berbanding 5 menyederhanakan menjadi 2:5. Keadaan itu dipakai untuk menunjukkan maksud menghitung total secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung total diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung total pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menghitung total, langkah yang dilatih ialah: 7 × Rp9.000 = Rp63.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung total dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menghitung total, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung total yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung total dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp9.000 = Rp63.000. Latihan: uang saku Rp9.000 selama 8 hari. Kunci: Rp72.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek anggaran rumah. Ruang subbab sebelumnya ("Menyusun anggaran") dan subbab berikutnya ("Menyajikan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menghitung total; pokok "Menyajikan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun anggaran" sebagai bekal masuk; tanpa bekal itu, menghitung total kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung total sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menyusun anggaran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung total rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek anggaran rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menghitung total ialah menyusun pos anggaran yang jumlahnya melebihi penghasilan keluarga. Obatnya, pengerjaan 9.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -4380,40 +2899,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan hasil secara tepat dalam rangkaian proyek anggaran rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyajikan hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyajikan hasil sebagai bekal menguasai proyek anggaran rumah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan hasil dalam proyek anggaran rumah</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama proyek anggaran rumah dibedah dari sisi menyajikan hasil</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 10 hari" sampai memperoleh kunci Rp90</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyajikan hasil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menyajikan hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek anggaran rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pos anggaran dalam persen memudahkan melihat bagian terbesar penghasilan keluarga. Dalam subbab ini pengertian tersebut difokuskan pada menyajikan hasil: Ilustrasinya, 8 berbanding 9 menyederhanakan menjadi 8:9. Satu gambaran yang hanya dibahas di sini: 7 berbanding 3 menyederhanakan menjadi 7:3. Dari gambaran itu pembaca melihat wujud nyata menyajikan hasil dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyajikan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyajikan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menyajikan hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × Rp9.000 = Rp81.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek anggaran rumah yang memuat menyajikan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menyajikan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyajikan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyajikan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp9.000 = Rp81.000. Latihan: uang saku Rp9.000 selama 10 hari. Kunci: Rp90.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek anggaran rumah. Ruang subbab sebelumnya ("Menghitung total") dan subbab berikutnya ("Memeriksa hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyajikan hasil. Materi "Memeriksa hitungan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung total" sebagai bekal masuk; tanpa bekal itu, menyajikan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menghitung total", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hitungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4423,43 +2927,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hitungan secara tepat dalam rangkaian proyek anggaran rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hitungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hitungan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hitungan dalam proyek anggaran rumah</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok proyek anggaran rumah ditinjau khusus lewat memeriksa hitungan</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 10 hari" sampai memperoleh kunci Rp90</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hitungan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hitungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek anggaran rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memeriksa hitungan, pengertian pokok proyek anggaran rumah perlu ditegaskan lebih dulu. Pos anggaran dalam persen memudahkan melihat bagian terbesar penghasilan keluarga. Ilustrasinya, 4 berbanding 5 menyederhanakan menjadi 4:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hitungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hitungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hitungan berjalan runtut: diawali 9 × Rp9.000 = Rp81.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek anggaran rumah yang memuat memeriksa hitungan: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada memeriksa hitungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hitungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hitungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp9.000 = Rp81.000. Latihan: uang saku Rp9.000 selama 10 hari. Kunci: Rp90.000. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek anggaran rumah. Ruang subbab sebelumnya ("Menyajikan hasil") dan subbab berikutnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hitungan; pokok "Menilai hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa hitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menyajikan hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hitungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa hitungan ialah menyusun pos anggaran yang jumlahnya melebihi penghasilan keluarga. Obatnya, pengerjaan 9.000 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
+  
 
   </details>
 
@@ -4469,40 +2957,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai hasil secara tepat dalam rangkaian proyek anggaran rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menilai hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menilai hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai hasil dalam proyek anggaran rumah</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama proyek anggaran rumah dibedah dari sisi menilai hasil</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 8 hari" sampai memperoleh kunci Rp72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menilai hasil dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menilai hasil) diurai lebih dulu, sebab kekeliruan pada proyek anggaran rumah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menilai hasil, pengertian pokok proyek anggaran rumah perlu ditegaskan lebih dulu. Pos anggaran dalam persen memudahkan melihat bagian terbesar penghasilan keluarga. Ilustrasinya, 8 berbanding 7 menyederhanakan menjadi 8:7. Sisi khas menilai hasil tampak ketika 3 berbanding 6 menyederhanakan menjadi 1:2. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menilai hasil bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menilai hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menilai hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × Rp9.000 = Rp63.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek anggaran rumah diambil kasus yang memuat menilai hasil, lalu menilai hasil dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menilai hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menilai hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp9.000 = Rp63.000. Latihan: uang saku Rp9.000 selama 8 hari. Kunci: Rp72.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek anggaran rumah. Ruang subbab sebelumnya ("Memeriksa hitungan") dan subbab berikutnya ("penerapan Menyusun anggaran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menilai hasil; pokok "penerapan Menyusun anggaran pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hitungan" sebagai bekal masuk; tanpa bekal itu, menilai hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun anggaran pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek anggaran rumah dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa hitungan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Menyusun anggaran pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4512,43 +2985,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun anggaran pada soal sehari-hari secara tepat dalam rangkaian proyek anggaran rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Menyusun anggaran pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Menyusun anggaran pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun anggaran pada soal sehari-hari dalam proyek anggaran rumah</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok proyek anggaran rumah ditinjau khusus lewat penerapan Menyusun anggaran pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp8.000 selama 10 hari" sampai memperoleh kunci Rp80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menyusun anggaran pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — penerapan Menyusun anggaran pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek anggaran rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Anggaran rumah membagi penghasilan menjadi pos-pos yang jumlahnya tidak melebihi penghasilan; kelebihan pos adalah tabungan. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menyusun anggaran pada soal sehari-hari: Ilustrasinya, 4 berbanding 6 menyederhanakan menjadi 2:3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menyusun anggaran pada soal sehari-hari bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menyusun anggaran pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Menyusun anggaran pada soal sehari-hari, langkah yang dilatih ialah: 9 × Rp8.000 = Rp72.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek anggaran rumah diambil kasus yang memuat penerapan Menyusun anggaran pada soal sehari-hari, lalu penerapan Menyusun anggaran pada soal sehari-hari dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menyusun anggaran pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menyusun anggaran pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp8.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp8.000 = Rp72.000. Latihan: uang saku Rp8.000 selama 10 hari. Kunci: Rp80.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek anggaran rumah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menilai hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menyusun anggaran pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji hitung rumah tangga".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun anggaran pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyek anggaran rumah untuk dipakai pada bab berikutnya, "Menguji hitung rumah tangga". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek anggaran rumah dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menilai hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji hitung rumah tangga". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menyusun anggaran pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menyusun anggaran pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menyusun anggaran pada soal sehari-hari karena menyusun pos anggaran yang jumlahnya melebihi penghasilan keluarga. Pada pengerjaan 8.000 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
+  
 
   </details>
 
@@ -4557,7 +3014,7 @@
 <details>
 <summary><h2>Bab 18: Menguji hitung rumah tangga</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji hitung rumah tangga sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Hitung Rumah Tangga dan Belanja" (Bidang Matematika, cabang Aritmatika, kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji hitung rumah tangga sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4565,43 +3022,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji hitung rumah tangga. Pada akhir subbab, pembaca sanggup membedakan soal cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji hitung rumah tangga.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji hitung rumah tangga</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama menguji hitung rumah tangga dibedah dari sisi soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 7 hari" sampai memperoleh kunci Rp35</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji hitung rumah tangga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Pada subbab ini tekanan diberikan pada soal cepat: Ilustrasinya, 8 berbanding 5 menyederhanakan menjadi 8:5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cepat diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × Rp5.000 = Rp30.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp5.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp5.000 = Rp30.000. Latihan: uang saku Rp5.000 selama 7 hari. Kunci: Rp35.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji hitung rumah tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji hitung rumah tangga. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cepat sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal cepat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji hitung rumah tangga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab soal cepat adalah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5.000 dan memeriksa kewajaran hasil akhirnya.</p>
+  
+  
 
   </details>
 
@@ -4611,40 +3052,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji hitung rumah tangga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal campuran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji hitung rumah tangga</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti menguji hitung rumah tangga yang menjadi perhatian di sini ialah soal campuran</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 7 hari" sampai memperoleh kunci Rp42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji hitung rumah tangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami soal campuran, pengertian pokok menguji hitung rumah tangga perlu ditegaskan lebih dulu. Total belanja di pasar adalah jumlah harga tiap barang dikali banyak belinya; kembalian adalah pembayaran dikurangi total itu. Ilustrasinya, 8 berbanding 4 menyederhanakan menjadi 2:1. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 3 berbanding 3 menyederhanakan menjadi 1:1, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk soal campuran, langkah yang dilatih ialah: 6 × Rp6.000 = Rp36.000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji hitung rumah tangga yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 6 hari; berapa jumlahnya? Pengerjaan: 6 × Rp6.000 = Rp36.000. Latihan: uang saku Rp6.000 selama 7 hari. Kunci: Rp42.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji hitung rumah tangga. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal campuran; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4654,40 +3080,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji hitung rumah tangga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cerita dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal cerita sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji hitung rumah tangga</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji hitung rumah tangga ditinjau khusus lewat soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp6.000 selama 8 hari" sampai memperoleh kunci Rp48</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cerita sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (soal cerita) diurai lebih dulu, sebab kekeliruan pada menguji hitung rumah tangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami soal cerita, pengertian pokok menguji hitung rumah tangga perlu ditegaskan lebih dulu. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Ilustrasinya, 8 berbanding 4 menyederhanakan menjadi 2:1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cerita diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cerita pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan soal cerita berjalan runtut: diawali 7 × Rp6.000 = Rp42.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cerita dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada soal cerita, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cerita yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cerita dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp6.000 per hari diterima selama 7 hari; berapa jumlahnya? Pengerjaan: 7 × Rp6.000 = Rp42.000. Latihan: uang saku Rp6.000 selama 8 hari. Kunci: Rp48.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji hitung rumah tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal cerita. Materi "Memeriksa jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cerita sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Soal campuran" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4697,40 +3108,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji hitung rumah tangga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa jawaban secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji hitung rumah tangga</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menguji hitung rumah tangga ditinjau khusus lewat memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp11.000 selama 10 hari" sampai memperoleh kunci Rp110</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jawaban dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (memeriksa jawaban) diurai lebih dulu, sebab kekeliruan pada menguji hitung rumah tangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Pada subbab ini tekanan diberikan pada memeriksa jawaban: Ilustrasinya, 8 berbanding 7 menyederhanakan menjadi 8:7. Pembeda nyatanya terletak pada keadaan berikut: 3 berbanding 9 menyederhanakan menjadi 1:3. Keadaan itu dipakai untuk menunjukkan maksud memeriksa jawaban secara khusus. Satu gambaran yang hanya dibahas di sini: 5 berbanding 7 menyederhanakan menjadi 5:7. Dari gambaran itu pembaca melihat wujud nyata memeriksa jawaban dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jawaban bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa jawaban berjalan runtut: diawali 9 × Rp11.000 = Rp99.000; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji hitung rumah tangga diambil kasus yang memuat memeriksa jawaban, lalu memeriksa jawaban dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp11.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp11.000 = Rp99.000. Latihan: uang saku Rp11.000 selama 10 hari. Kunci: Rp110.000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Andi di pasar pagi menghadapi keadaan ini: uang saku Rp7.000 per hari diterima selama 9 hari; berapa jumlahnya? Pengerjaan: 9 × Rp7.000 = Rp63.000. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa jawaban terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji hitung rumah tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji hitung rumah tangga dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan strategi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4740,40 +3136,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji hitung rumah tangga. Pada akhir subbab, pembaca sanggup membedakan menjelaskan strategi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji hitung rumah tangga.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menjelaskan strategi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji hitung rumah tangga</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti menguji hitung rumah tangga yang menjadi perhatian di sini ialah menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp9.000 selama 9 hari" sampai memperoleh kunci Rp81</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjelaskan strategi dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menjelaskan strategi) diurai lebih dulu, sebab kekeliruan pada menguji hitung rumah tangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Tekanan subbab ini ada pada menjelaskan strategi: Ilustrasinya, 3 berbanding 5 menyederhanakan menjadi 3:5. Catatan pembeda subbab ini: 3 berbanding 8 menyederhanakan menjadi 3:8; gambaran itu menegaskan sisi menjelaskan strategi yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjelaskan strategi bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjelaskan strategi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menjelaskan strategi mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × Rp9.000 = Rp72.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji hitung rumah tangga diambil kasus yang memuat menjelaskan strategi, lalu menjelaskan strategi dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjelaskan strategi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjelaskan strategi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp9.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp9.000 = Rp72.000. Latihan: uang saku Rp9.000 selama 9 hari. Kunci: Rp81.000. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji hitung rumah tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji hitung rumah tangga dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Soal cepat pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
@@ -4783,43 +3164,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji hitung rumah tangga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Soal cepat pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Soal cepat pada soal sehari-hari sebagai bekal menguasai menguji hitung rumah tangga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji hitung rumah tangga</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok menguji hitung rumah tangga ditinjau khusus lewat penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp5.000 selama 9 hari" sampai memperoleh kunci Rp45</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Soal cepat pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Soal cepat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji hitung rumah tangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Tekanan subbab ini ada pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, 5 berbanding 7 menyederhanakan menjadi 5:7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Soal cepat pada soal sehari-hari diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Soal cepat pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama 8 × Rp5.000 = Rp40.000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Soal cepat pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada penerapan Soal cepat pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Soal cepat pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Soal cepat pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uang saku Rp5.000 per hari diterima selama 8 hari; berapa jumlahnya? Pengerjaan: 8 × Rp5.000 = Rp40.000. Latihan: uang saku Rp5.000 selama 9 hari. Kunci: Rp45.000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji hitung rumah tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Soal cepat pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Soal cepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Soal cepat pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Soal cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Soal cepat pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji hitung rumah tangga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Soal cepat pada soal sehari-hari ialah menjumlahkan harga satuan tanpa mengali banyak barang yang dibeli. Karena itu hasil pengerjaan 5.000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
+  
 
   </details>
 
@@ -4829,40 +3194,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji hitung rumah tangga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Soal cepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Soal cepat dengan tepat, sebagai bagian dari penguasaan menguji hitung rumah tangga.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji hitung rumah tangga</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menguji hitung rumah tangga dibedah dari sisi pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "uang saku Rp7.000 selama 6 hari" sampai memperoleh kunci Rp42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji hitung rumah tangga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Daftar belanja tertulis menjaga total tidak melebihi uang yang dibawa. Pada subbab pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian bab menguji hitung rumah tangga itu dipakai dalam keadaan khusus: 7 berbanding 7 menyederhanakan menjadi 1:1. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Soal cepat diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × Rp7.000 = Rp35.000; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada pemeriksaan hasil pekerjaan tentang Soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Rudi berada di lapangan kampung dan menjumpai persoalan uang saku Rp5.000 per hari diterima selama 9 hari; berapa jumlahnya? Ia menanganinya selangkah demi selangkah: 9 × Rp5.000 = Rp45.000. Sesudah berhasil, ia berlatih sendiri dengan soal uang saku Rp5.000 selama 10 hari. Jawaban yang benar: Rp50.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji hitung rumah tangga. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Perbandingan, Rasio &amp; Aritmatika Sosial. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Soal cepat sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §6.1.</p>
+  
+  
 
   </details>
 
