@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Arti kelipatan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui mengalikan berturut-turut; Mendaftar kelipatan; Pola kelipatan; Contoh penerapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti kelipatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui mengalikan berturut-turut; Mendaftar kelipatan; Pola kelipatan; Contoh penerapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti kelipatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengalikan berturut-turut</h3></summary>
@@ -15,43 +15,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengalikan berturut-turut secara tepat dalam rangkaian arti kelipatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengalikan berturut-turut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengalikan berturut-turut sebagai bekal menguasai arti kelipatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengalikan berturut-turut dalam arti kelipatan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti arti kelipatan yang menjadi perhatian di sini ialah mengalikan berturut-turut</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 6" sampai memperoleh kunci 36</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengalikan berturut-turut sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (mengalikan berturut-turut) diurai lebih dulu, sebab kekeliruan pada arti kelipatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan suatu bilangan adalah hasil kalinya dengan 1, 2, 3, dan seterusnya tanpa berhenti. Tekanan subbab ini ada pada mengalikan berturut-turut: Ilustrasinya, kelipatan 6 berjalan 6, 12, 18 dengan langkah tetap. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kelipatan 6 berjalan 6, 12, 18 dengan langkah tetap; keadaan tersebut menjadi ciri mengalikan berturut-turut pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengalikan berturut-turut diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengalikan berturut-turut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur mengalikan berturut-turut mengikuti alur pengerjaan contohnya sendiri: mula-mula kalikan berturut-turut, 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengalikan berturut-turut dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada mengalikan berturut-turut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengalikan berturut-turut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengalikan berturut-turut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Empat kelipatan positif pertama 4 adalah 4×1 = 4, 4×2 = 8, 4×3 = 12, 4×4 = 16. Latihan: Tuliskan empat kelipatan positif pertama 5. Kunci: 5, 10, 15, 20.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti kelipatan. Ruang subbab berikutnya ("Mendaftar kelipatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengalikan berturut-turut; kelanjutannya pada "Mendaftar kelipatan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengalikan berturut-turut meletakkan bekal bagi seluruh rangkaian arti kelipatan. Ke depan, hasilnya diteruskan ke "Mendaftar kelipatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengalikan berturut-turut sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mendaftar kelipatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengalikan berturut-turut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti kelipatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengalikan berturut-turut ialah memulai daftar kelipatan dari nol atau melompat tidak tetap. Obatnya, pengerjaan 4×1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -61,43 +44,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mendaftar kelipatan secara tepat dalam rangkaian arti kelipatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mendaftar kelipatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mendaftar kelipatan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mendaftar kelipatan dalam arti kelipatan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti arti kelipatan yang menjadi perhatian di sini ialah mendaftar kelipatan</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 6" sampai memperoleh kunci 36</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mendaftar kelipatan sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (mendaftar kelipatan) diurai lebih dulu, sebab kekeliruan pada arti kelipatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelipatan suatu bilangan adalah hasil kalinya dengan 1, 2, 3, dan seterusnya tanpa berhenti. Dalam subbab ini pengertian tersebut difokuskan pada mendaftar kelipatan: Ilustrasinya, kelipatan 7 berjalan 7, 14, 21 dengan langkah tetap. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kelipatan 7 berjalan 7, 14, 21 dengan langkah tetap, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: kelipatan 5 berjalan 5, 10, 15 dengan langkah tetap; gambaran itu menegaskan sisi mendaftar kelipatan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mendaftar kelipatan diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mendaftar kelipatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur mendaftar kelipatan mengikuti alur pengerjaan contohnya sendiri: mula-mula kalikan berturut-turut, 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mendaftar kelipatan dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada mendaftar kelipatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mendaftar kelipatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mendaftar kelipatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 6. Pengerjaan: kalikan berturut-turut, 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30. Latihan: kelipatan ke-6 dari 6. Kunci: 36. Latihan memakai bilangan lain, antara lain 4 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Rina di halaman sekolah: tuliskan lima kelipatan pertama dari 9. Pengerjaan: kalikan berturut-turut, 9×1 = 9, 9×2 = 18, 9×3 = 27, 9×4 = 36, 9×5 = 45. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mendaftar kelipatan tanpa bantuan lambang contoh utama. Satu lagi keadaan dari taman dekat rumah yang melibatkan Joko: tuliskan lima kelipatan pertama dari 8. Pengerjaan: kalikan berturut-turut, 8×1 = 8, 8×2 = 16, 8×3 = 24, 8×4 = 32, 8×5 = 40. Keadaan tambahan ini memperlihatkan bahwa mendaftar kelipatan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti kelipatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengalikan berturut-turut") dan subbab berikutnya ("Pola kelipatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mendaftar kelipatan; pokok "Pola kelipatan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengalikan berturut-turut" sebagai bekal masuk; tanpa bekal itu, mendaftar kelipatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pola kelipatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mendaftar kelipatan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Mengalikan berturut-turut" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Pola kelipatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mendaftar kelipatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti kelipatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab mendaftar kelipatan adalah memulai daftar kelipatan dari nol atau melompat tidak tetap. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6×1 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -107,40 +73,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola kelipatan secara tepat dalam rangkaian arti kelipatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pola kelipatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pola kelipatan dengan tepat, sebagai bagian dari penguasaan arti kelipatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola kelipatan dalam arti kelipatan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama arti kelipatan dibedah dari sisi pola kelipatan</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 11" sampai memperoleh kunci 66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pola kelipatan, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — pola kelipatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti kelipatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kelipatan suatu bilangan adalah hasil kalinya dengan 1, 2, 3, dan seterusnya tanpa berhenti. Pada subbab ini tekanan diberikan pada pola kelipatan: Ilustrasinya, kelipatan 5 berjalan 5, 10, 15 dengan langkah tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pola kelipatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pola kelipatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan pola kelipatan berjalan runtut: diawali kalikan berturut-turut, 11×1 = 11, 11×2 = 22, 11×3 = 33, 11×4 = 44, 11×5 = 55; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti kelipatan yang memuat pola kelipatan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada pola kelipatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pola kelipatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pola kelipatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 11. Pengerjaan: kalikan berturut-turut, 11×1 = 11, 11×2 = 22, 11×3 = 33, 11×4 = 44, 11×5 = 55. Latihan: kelipatan ke-6 dari 11. Kunci: 66. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti kelipatan. Ruang subbab sebelumnya ("Mendaftar kelipatan") dan subbab berikutnya ("Contoh penerapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pola kelipatan; pokok "Contoh penerapan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mendaftar kelipatan" sebagai bekal masuk; tanpa bekal itu, pola kelipatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh penerapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Mendaftar kelipatan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh penerapan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -150,43 +100,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh penerapan secara tepat dalam rangkaian arti kelipatan. Pada akhir subbab, pembaca sanggup membedakan contoh penerapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti kelipatan.</p>
-
+  <p>Pembaca diharapkan bisa contoh penerapan dengan tepat, sebagai bagian dari penguasaan arti kelipatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh penerapan dalam arti kelipatan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok arti kelipatan ditinjau khusus lewat contoh penerapan</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 11" sampai memperoleh kunci 66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh penerapan dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — contoh penerapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti kelipatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Contoh penerapan kelipatan memperlihatkan kelipatan muncul pada keadaan nyata, misalnya nomor halaman awal tiap bab yang berjarak tetap atau jadwal piket yang berulang. Pola tambah tetap pada keadaan itu adalah tanda kelipatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh penerapan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh penerapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kenali bilangan awal dan langkah tetap pada keadaan, tuliskan beberapa suku berikutnya sebagai kelipatan, dan pakai untuk menjawab pertanyaan keadaan itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti kelipatan diambil kasus yang memuat contoh penerapan, lalu contoh penerapan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh penerapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh penerapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bab-bab sebuah buku dimulai pada halaman 7, 14, 21, 28; halaman awal itu kelipatan 7. Pengerjaan: setiap bab mulai 7 halaman sesudah sebelumnya, jadi awal bab kelima ialah 35. Latihan: tuliskan empat kelipatan pertama dari 9 pada konteks yang sama. Kunci: 9, 18, 27, 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti kelipatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pola kelipatan") dan subbab berikutnya ("Memeriksa daftar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh penerapan. Materi "Memeriksa daftar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola kelipatan" sebagai bekal masuk; tanpa bekal itu, contoh penerapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa daftar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti kelipatan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Pola kelipatan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa daftar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh penerapan, kekeliruan khas pembaca adalah tertukar antara contoh penerapan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada contoh penerapan ialah memulai daftar kelipatan dari nol atau melompat tidak tetap. Obatnya, pengerjaan 11×1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -196,43 +129,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa daftar secara tepat dalam rangkaian arti kelipatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa daftar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa daftar tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa daftar dalam arti kelipatan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti arti kelipatan yang menjadi perhatian di sini ialah memeriksa daftar</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 11" sampai memperoleh kunci 66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa daftar dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memeriksa daftar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti kelipatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Pada subbab memeriksa daftar, pengertian bab arti kelipatan itu dipakai dalam keadaan khusus: kelipatan 6 berjalan 6, 12, 18 dengan langkah tetap. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa daftar bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa daftar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa daftar mengikuti alur pengerjaan contohnya sendiri: mula-mula kalikan berturut-turut, 11×1 = 11, 11×2 = 22, 11×3 = 33, 11×4 = 44, 11×5 = 55; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti kelipatan diambil kasus yang memuat memeriksa daftar, lalu memeriksa daftar dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa daftar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa daftar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Joko di perpustakaan kecil menghadapi soal tuliskan lima kelipatan pertama dari 10. Penyelesaiannya berjalan sebagai berikut: kalikan berturut-turut, 10×1 = 10, 10×2 = 20, 10×3 = 30, 10×4 = 40, 10×5 = 50. Soal latihan yang sejajar dengannya ialah kelipatan ke-6 dari 10. Kunci: 60.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti kelipatan. Ruang subbab sebelumnya ("Contoh penerapan") dan subbab berikutnya ("penerapan Mengalikan berturut-turut pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa daftar; pokok "penerapan Mengalikan berturut-turut pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh penerapan" sebagai bekal masuk; tanpa bekal itu, memeriksa daftar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Mengalikan berturut-turut pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti kelipatan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Contoh penerapan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Mengalikan berturut-turut pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa daftar, kekeliruan khas pembaca adalah tertukar antara memeriksa daftar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memeriksa daftar ialah memulai daftar kelipatan dari nol atau melompat tidak tetap. Karena itu hasil pengerjaan 11×1 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -242,43 +158,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Mengalikan berturut-turut pada soal sehari-hari secara tepat dalam rangkaian arti kelipatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Mengalikan berturut-turut pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Mengalikan berturut-turut pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Mengalikan berturut-turut pada soal sehari-hari dalam arti kelipatan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama arti kelipatan dibedah dari sisi penerapan Mengalikan berturut-turut pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 7" sampai memperoleh kunci 42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Mengalikan berturut-turut pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (penerapan Mengalikan berturut-turut pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada arti kelipatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Mengalikan berturut-turut pada soal sehari-hari, pengertian pokok arti kelipatan perlu ditegaskan lebih dulu. Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Ilustrasinya, kelipatan 9 berjalan 9, 18, 27 dengan langkah tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Mengalikan berturut-turut pada soal sehari-hari bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Mengalikan berturut-turut pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur penerapan Mengalikan berturut-turut pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti kelipatan diambil kasus yang memuat penerapan Mengalikan berturut-turut pada soal sehari-hari, lalu penerapan Mengalikan berturut-turut pada soal sehari-hari dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Mengalikan berturut-turut pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Mengalikan berturut-turut pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 7. Pengerjaan: kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35. Latihan: kelipatan ke-6 dari 7. Kunci: 42. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti kelipatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa daftar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Mengalikan berturut-turut pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kelipatan persekutuan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa daftar" sebagai bekal masuk; tanpa bekal itu, penerapan Mengalikan berturut-turut pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arti kelipatan untuk dipakai pada bab berikutnya, "Kelipatan persekutuan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti kelipatan dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Memeriksa daftar" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kelipatan persekutuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Mengalikan berturut-turut pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Mengalikan berturut-turut pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Mengalikan berturut-turut pada soal sehari-hari ialah memulai daftar kelipatan dari nol atau melompat tidak tetap. Obatnya, pengerjaan 7×1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -287,7 +186,7 @@
 <details>
 <summary><h2>Bab 2: Kelipatan persekutuan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui kelipatan dua bilangan; Mendaftar bersama; Yang pertama muncul; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelipatan persekutuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui kelipatan dua bilangan; Mendaftar bersama; Yang pertama muncul; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelipatan persekutuan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kelipatan dua bilangan</h3></summary>
@@ -295,43 +194,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelipatan dua bilangan secara tepat dalam rangkaian kelipatan persekutuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kelipatan dua bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat kelipatan dua bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kelipatan dua bilangan dalam kelipatan persekutuan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kelipatan persekutuan ditinjau khusus lewat kelipatan dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 14" sampai memperoleh kunci 42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kelipatan dua bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — kelipatan dua bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelipatan persekutuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab ini tekanan diberikan pada kelipatan dua bilangan: Ilustrasinya, KPK dari 11 dan 8 ialah 88.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kelipatan dua bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kelipatan dua bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk kelipatan dua bilangan, langkah yang dilatih ialah: kelipatan 6 berjalan 6, 12, 18, 24; dilanjutkan kelipatan 8 berjalan 8, 16, 24; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelipatan persekutuan yang memuat kelipatan dua bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada kelipatan dua bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kelipatan dua bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kelipatan dua bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 6 dan 8 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24; kelipatan 8 berjalan 8, 16, 24; bilangan pertama yang sama ialah 24. Latihan: KPK dari 6 dan 14. Kunci: 42. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kelipatan persekutuan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mendaftar bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas kelipatan dua bilangan; kelanjutannya pada "Mendaftar bersama" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kelipatan dua bilangan meletakkan bekal bagi seluruh rangkaian kelipatan persekutuan. Ke depan, hasilnya diteruskan ke "Mendaftar bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mendaftar bersama". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kelipatan dua bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab kelipatan dua bilangan adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -341,40 +223,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mendaftar bersama secara tepat dalam rangkaian kelipatan persekutuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mendaftar bersama — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu mendaftar bersama sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mendaftar bersama dalam kelipatan persekutuan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama kelipatan persekutuan dibedah dari sisi mendaftar bersama</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 18" sampai memperoleh kunci 198</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mendaftar bersama, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — mendaftar bersama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelipatan persekutuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami mendaftar bersama, pengertian pokok kelipatan persekutuan perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 7 dan 8 ialah 56. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 9 dan 11 ialah 99; keadaan tersebut menjadi ciri mendaftar bersama pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 7 dan 6 ialah 42; keadaan tersebut menjadi ciri mendaftar bersama pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mendaftar bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mendaftar bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mendaftar bersama dapat dibaca dari contoh: pertama kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; berikutnya kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelipatan persekutuan yang memuat mendaftar bersama: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada mendaftar bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mendaftar bersama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mendaftar bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 7 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; bilangan pertama yang sama ialah 77. Latihan: KPK dari 11 dan 18. Kunci: 198. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 4 menuntut pengerjaan baru dari awal. Di warung ibu, Rina menjumpai persoalan berikut: cari KPK dari 9 dan 5 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18, 27, 36, 45; kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45; bilangan pertama yang sama ialah 45. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kelipatan persekutuan. Ruang subbab sebelumnya ("Kelipatan dua bilangan") dan subbab berikutnya ("Yang pertama muncul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mendaftar bersama. Materi "Yang pertama muncul" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelipatan dua bilangan" sebagai bekal masuk; tanpa bekal itu, mendaftar bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Yang pertama muncul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Kelipatan dua bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Yang pertama muncul". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -384,40 +250,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan yang pertama muncul secara tepat dalam rangkaian kelipatan persekutuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai yang pertama muncul — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup yang pertama muncul sebagai bekal menguasai kelipatan persekutuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok yang pertama muncul dalam kelipatan persekutuan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kelipatan persekutuan ditinjau khusus lewat yang pertama muncul</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 14" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah yang pertama muncul, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — yang pertama muncul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kelipatan persekutuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab ini tekanan diberikan pada yang pertama muncul: Ilustrasinya, KPK dari 11 dan 5 ialah 55. Sisi khas yang pertama muncul tampak ketika KPK dari 7 dan 8 ialah 56. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 6 dan 7 ialah 42, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 9 dan 9 ialah 9, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks yang pertama muncul.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada yang pertama muncul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada yang pertama muncul dapat dibaca dari contoh: pertama kelipatan 7 berjalan 7; berikutnya kelipatan 7 berjalan 7; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelipatan persekutuan yang memuat yang pertama muncul: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada yang pertama muncul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada yang pertama muncul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada yang pertama muncul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 7 dan 7 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7; kelipatan 7 berjalan 7; bilangan pertama yang sama ialah 7. Latihan: KPK dari 7 dan 14. Kunci: 14. Latihan memakai bilangan lain, antara lain 5 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Dedi di warung ibu menghadapi keadaan ini: cari KPK dari 11 dan 5 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55; kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; bilangan pertama yang sama ialah 55. Keadaan keseharian semacam itu sengaja dipilih agar yang pertama muncul terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Sari di kelas seusai pelajaran: cari KPK dari 7 dan 8 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56; kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56; bilangan pertama yang sama ialah 56. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang yang pertama muncul tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kelipatan persekutuan. Ruang subbab sebelumnya ("Mendaftar bersama") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas yang pertama muncul; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mendaftar bersama" sebagai bekal masuk; tanpa bekal itu, yang pertama muncul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Mendaftar bersama" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -427,40 +277,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian kelipatan persekutuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam kelipatan persekutuan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama kelipatan persekutuan dibedah dari sisi contoh</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 22" sampai memperoleh kunci 22</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kelipatan persekutuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, KPK dari 5 dan 9 ialah 45. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 5 dan 8 ialah 40, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 8 dan 8 ialah 8. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus. Satu gambaran yang hanya dibahas di sini: KPK dari 9 dan 8 ialah 72. Dari gambaran itu pembaca melihat wujud nyata contoh dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama kelipatan 11 berjalan 11; berikutnya kelipatan 11 berjalan 11; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 11 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11; kelipatan 11 berjalan 11; bilangan pertama yang sama ialah 11. Latihan: KPK dari 11 dan 22. Kunci: 22. Angka 9 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: cari KPK dari 7 dan 10 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70; kelipatan 10 berjalan 10, 20, 30, 40, 50, 60, 70; bilangan pertama yang sama ialah 70. Keadaan keseharian semacam itu sengaja dipilih agar contoh terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Andi: cari KPK dari 11 dan 8 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88; kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88; bilangan pertama yang sama ialah 88. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Joko di dapur rumah: cari KPK dari 5 dan 5 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5; kelipatan 5 berjalan 5; bilangan pertama yang sama ialah 5. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kelipatan persekutuan. Ruang subbab sebelumnya ("Yang pertama muncul") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Yang pertama muncul" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Yang pertama muncul" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -470,40 +304,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kelipatan persekutuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa hasil dengan tepat, sebagai bagian dari penguasaan kelipatan persekutuan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam kelipatan persekutuan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok kelipatan persekutuan ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 14" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada kelipatan persekutuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, KPK dari 7 dan 6 ialah 42. Sisi khas memeriksa hasil tampak ketika KPK dari 6 dan 6 ialah 6. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: KPK dari 5 dan 5 ialah 5; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: KPK dari 5 dan 7 ialah 35; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama kelipatan 7 berjalan 7; berikutnya kelipatan 7 berjalan 7; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelipatan persekutuan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 7 dan 7 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7; kelipatan 7 berjalan 7; bilangan pertama yang sama ialah 7. Latihan: KPK dari 7 dan 14. Kunci: 14. Latihan memakai bilangan lain, antara lain 5 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Rina: cari KPK dari 7 dan 6 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42; kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42; bilangan pertama yang sama ialah 42. Keadaan tambahan ini memperlihatkan bahwa memeriksa hasil bekerja juga di luar soal bersimbol. Di perpustakaan kecil, Bima menjumpai persoalan berikut: cari KPK dari 11 dan 10 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88, 99, 110; kelipatan 10 berjalan 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110; bilangan pertama yang sama ialah 110. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kelipatan persekutuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "KPK dengan daftar kelipatan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kelipatan persekutuan untuk dipakai pada bab berikutnya, "KPK dengan daftar kelipatan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "KPK dengan daftar kelipatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -512,7 +330,7 @@
 <details>
 <summary><h2>Bab 3: KPK dengan daftar kelipatan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menyusun daftar; Membandingkan daftar; Menemukan yang pertama sama; Tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK dengan daftar kelipatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menyusun daftar; Membandingkan daftar; Menemukan yang pertama sama; Tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK dengan daftar kelipatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun daftar</h3></summary>
@@ -520,43 +338,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun daftar secara tepat dalam rangkaian KPK dengan daftar kelipatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun daftar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun daftar tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun daftar dalam KPK dengan daftar kelipatan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama kPK dengan daftar kelipatan dibedah dari sisi menyusun daftar</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 12" sampai memperoleh kunci 60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun daftar dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (menyusun daftar) diurai lebih dulu, sebab kekeliruan pada KPK dengan daftar kelipatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab ini tekanan diberikan pada menyusun daftar: Ilustrasinya, KPK dari 10 dan 8 ialah 40. Satu gambaran yang hanya dibahas di sini: KPK dari 7 dan 8 ialah 56. Dari gambaran itu pembaca melihat wujud nyata menyusun daftar dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 10 dan 5 ialah 10; keadaan tersebut menjadi ciri menyusun daftar pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun daftar bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun daftar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menyusun daftar mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; sesudah itu kelipatan 7 berjalan 7, 14, 21, 28, 35; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan daftar kelipatan diambil kasus yang memuat menyusun daftar, lalu menyusun daftar dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun daftar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun daftar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 7 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; kelipatan 7 berjalan 7, 14, 21, 28, 35; bilangan pertama yang sama ialah 35. Latihan: KPK dari 5 dan 12. Kunci: 60. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Bima di dapur rumah: cari KPK dari 8 dan 8 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8; kelipatan 8 berjalan 8; bilangan pertama yang sama ialah 8. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menyusun daftar tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Rina di perpustakaan kecil menghadapi keadaan ini: cari KPK dari 11 dan 9 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88, 99; kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99; bilangan pertama yang sama ialah 99. Keadaan keseharian semacam itu sengaja dipilih agar menyusun daftar terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK dengan daftar kelipatan. Ruang subbab berikutnya ("Membandingkan daftar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun daftar; kelanjutannya pada "Membandingkan daftar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun daftar meletakkan bekal bagi seluruh rangkaian KPK dengan daftar kelipatan. Ke depan, hasilnya diteruskan ke "Membandingkan daftar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan daftar kelipatan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan daftar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun daftar, kekeliruan khas pembaca adalah tertukar antara menyusun daftar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menyusun daftar karena mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -566,43 +367,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan daftar secara tepat dalam rangkaian KPK dengan daftar kelipatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan daftar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu membandingkan daftar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan daftar dalam KPK dengan daftar kelipatan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kPK dengan daftar kelipatan yang menjadi perhatian di sini ialah membandingkan daftar</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 20" sampai memperoleh kunci 20</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan daftar dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (membandingkan daftar) diurai lebih dulu, sebab kekeliruan pada KPK dengan daftar kelipatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Tekanan membandingkan daftar menjadi jelas lewat keadaan ini: KPK dari 8 dan 11 ialah 88. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab kPK dengan daftar kelipatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan daftar bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan daftar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan membandingkan daftar berjalan runtut: diawali kelipatan 10 berjalan 10; diteruskan kelipatan 10 berjalan 10; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan daftar kelipatan diambil kasus yang memuat membandingkan daftar, lalu membandingkan daftar dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan daftar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan daftar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Di pasar pagi, Sinta diminta menyelesaikan persoalan cari KPK dari 11 dan 7 dengan daftar. Cara ia menyelesaikannya tertulis runtut: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; bilangan pertama yang sama ialah 77. Sebagai latihan mandiri ia kemudian mengerjakan kPK dari 11 dan 18. Kunci: 198.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK dengan daftar kelipatan. Ruang subbab sebelumnya ("Menyusun daftar") dan subbab berikutnya ("Menemukan yang pertama sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membandingkan daftar. Materi "Menemukan yang pertama sama" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun daftar" sebagai bekal masuk; tanpa bekal itu, membandingkan daftar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menemukan yang pertama sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan daftar kelipatan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menyusun daftar", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menemukan yang pertama sama". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan daftar, kekeliruan khas pembaca adalah tertukar antara membandingkan daftar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membandingkan daftar ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -612,40 +396,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menemukan yang pertama sama secara tepat dalam rangkaian KPK dengan daftar kelipatan. Pada akhir subbab, pembaca sanggup membedakan menemukan yang pertama sama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK dengan daftar kelipatan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menemukan yang pertama sama sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menemukan yang pertama sama dalam KPK dengan daftar kelipatan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kPK dengan daftar kelipatan ditinjau khusus lewat menemukan yang pertama sama</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 13" sampai memperoleh kunci 91</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menemukan yang pertama sama, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — menemukan yang pertama sama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan daftar kelipatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menemukan yang pertama sama, pengertian pokok kPK dengan daftar kelipatan perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 5 dan 9 ialah 45.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menemukan yang pertama sama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menemukan yang pertama sama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menemukan yang pertama sama mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 7 berjalan 7, 14, 21, 28, 35, 42; sesudah itu kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK dengan daftar kelipatan yang memuat menemukan yang pertama sama: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menemukan yang pertama sama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menemukan yang pertama sama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menemukan yang pertama sama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 7 dan 6 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42; kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42; bilangan pertama yang sama ialah 42. Latihan: KPK dari 7 dan 13. Kunci: 91. Latihan memakai bilangan lain, antara lain 5 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK dengan daftar kelipatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan daftar") dan subbab berikutnya ("Tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menemukan yang pertama sama; kelanjutannya pada "Tiga bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan daftar" sebagai bekal masuk; tanpa bekal itu, menemukan yang pertama sama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Membandingkan daftar", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Tiga bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -655,43 +423,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga bilangan secara tepat dalam rangkaian KPK dengan daftar kelipatan. Pada akhir subbab, pembaca sanggup membedakan tiga bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK dengan daftar kelipatan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup tiga bilangan sebagai bekal menguasai kPK dengan daftar kelipatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tiga bilangan dalam KPK dengan daftar kelipatan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kPK dengan daftar kelipatan yang menjadi perhatian di sini ialah tiga bilangan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 18" sampai memperoleh kunci 126</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tiga bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — tiga bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK dengan daftar kelipatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami tiga bilangan, pengertian pokok kPK dengan daftar kelipatan perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 7 dan 7 ialah 7. Catatan pembeda subbab ini: KPK dari 8 dan 6 ialah 24; gambaran itu menegaskan sisi tiga bilangan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tiga bilangan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tiga bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur tiga bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; sesudah itu kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan daftar kelipatan diambil kasus yang memuat tiga bilangan, lalu tiga bilangan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tiga bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tiga bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 7 dan 11 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; bilangan pertama yang sama ialah 77. Latihan: KPK dari 7 dan 18. Kunci: 126. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Sari di kelas seusai pelajaran menghadapi keadaan ini: cari KPK dari 5 dan 5 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5; kelipatan 5 berjalan 5; bilangan pertama yang sama ialah 5. Keadaan keseharian semacam itu sengaja dipilih agar tiga bilangan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK dengan daftar kelipatan. Ruang subbab sebelumnya ("Menemukan yang pertama sama") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada tiga bilangan; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menemukan yang pertama sama" sebagai bekal masuk; tanpa bekal itu, tiga bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan daftar kelipatan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menemukan yang pertama sama" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada tiga bilangan, kekeliruan khas pembaca adalah tertukar antara tiga bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada tiga bilangan ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -701,40 +452,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian KPK dengan daftar kelipatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam KPK dengan daftar kelipatan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti kPK dengan daftar kelipatan yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 18" sampai memperoleh kunci 198</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan daftar kelipatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, KPK dari 8 dan 9 ialah 72. Sisi khas memeriksa hasil tampak ketika KPK dari 7 dan 5 ialah 35. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: KPK dari 5 dan 10 ialah 10. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; berikutnya kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 7 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; bilangan pertama yang sama ialah 77. Latihan: KPK dari 11 dan 18. Kunci: 198. Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: cari KPK dari 9 dan 9 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9; kelipatan 9 berjalan 9; bilangan pertama yang sama ialah 9. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK dengan daftar kelipatan. Ruang subbab sebelumnya ("Tiga bilangan") dan subbab berikutnya ("penerapan Menyusun daftar pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Menyusun daftar pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga bilangan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun daftar pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Tiga bilangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun daftar pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -744,43 +479,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun daftar pada soal sehari-hari secara tepat dalam rangkaian KPK dengan daftar kelipatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menyusun daftar pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Menyusun daftar pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun daftar pada soal sehari-hari dalam KPK dengan daftar kelipatan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama kPK dengan daftar kelipatan dibedah dari sisi penerapan Menyusun daftar pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 14" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menyusun daftar pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menyusun daftar pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan daftar kelipatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada penerapan Menyusun daftar pada soal sehari-hari: Ilustrasinya, KPK dari 7 dan 8 ialah 56. Catatan pembeda subbab ini: KPK dari 10 dan 5 ialah 10; gambaran itu menegaskan sisi penerapan Menyusun daftar pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menyusun daftar pada soal sehari-hari diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menyusun daftar pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Menyusun daftar pada soal sehari-hari berjalan runtut: diawali kelipatan 7 berjalan 7; diteruskan kelipatan 7 berjalan 7; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menyusun daftar pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada penerapan Menyusun daftar pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menyusun daftar pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menyusun daftar pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 7 dan 7 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7; kelipatan 7 berjalan 7; bilangan pertama yang sama ialah 7. Latihan: KPK dari 7 dan 14. Kunci: 14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK dengan daftar kelipatan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menyusun daftar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Menyusun daftar pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Menyusun daftar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun daftar pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menyusun daftar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menyusun daftar pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menyusun daftar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menyusun daftar pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam KPK dengan daftar kelipatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Menyusun daftar pada soal sehari-hari adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -790,43 +508,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menyusun daftar secara tepat dalam rangkaian KPK dengan daftar kelipatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Menyusun daftar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Menyusun daftar tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menyusun daftar dalam KPK dengan daftar kelipatan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok kPK dengan daftar kelipatan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Menyusun daftar</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 11" sampai memperoleh kunci 55</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Menyusun daftar, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Menyusun daftar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan daftar kelipatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Menyusun daftar, pengertian pokok kPK dengan daftar kelipatan perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 5 dan 5 ialah 5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Menyusun daftar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyusun daftar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Menyusun daftar mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 5 berjalan 5, 10, 15, 20, 25, 30; sesudah itu kelipatan 6 berjalan 6, 12, 18, 24, 30; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK dengan daftar kelipatan yang memuat pemeriksaan hasil pekerjaan tentang Menyusun daftar: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada pemeriksaan hasil pekerjaan tentang Menyusun daftar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Menyusun daftar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyusun daftar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 6 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30; kelipatan 6 berjalan 6, 12, 18, 24, 30; bilangan pertama yang sama ialah 30. Latihan: KPK dari 5 dan 11. Kunci: 55. Angka 3 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK dengan daftar kelipatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Menyusun daftar pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyusun daftar; sambungan materinya diteruskan pada bab berikutnya, "KPK dengan faktorisasi prima".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menyusun daftar pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menyusun daftar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal KPK dengan daftar kelipatan untuk dipakai pada bab berikutnya, "KPK dengan faktorisasi prima". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "penerapan Menyusun daftar pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "KPK dengan faktorisasi prima". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menyusun daftar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menyusun daftar ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -835,7 +536,7 @@
 <details>
 <summary><h2>Bab 4: KPK dengan faktorisasi prima</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui mengambil pangkat tertinggi; Menyusun langkah; Contoh bilangan besar; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK dengan faktorisasi prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui mengambil pangkat tertinggi; Menyusun langkah; Contoh bilangan besar; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK dengan faktorisasi prima sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengambil pangkat tertinggi</h3></summary>
@@ -843,40 +544,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengambil pangkat tertinggi secara tepat dalam rangkaian KPK dengan faktorisasi prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengambil pangkat tertinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengambil pangkat tertinggi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengambil pangkat tertinggi dalam KPK dengan faktorisasi prima</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kPK dengan faktorisasi prima yang menjadi perhatian di sini ialah mengambil pangkat tertinggi</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 16 dan 21" sampai memperoleh kunci 336</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengambil pangkat tertinggi, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mengambil pangkat tertinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan faktorisasi prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KPK dari faktorisasi prima diambil dengan memilih pangkat tertinggi tiap bilangan prima yang muncul. Pada subbab ini tekanan diberikan pada mengambil pangkat tertinggi: Ilustrasinya, KPK dari 11 dan 9 ialah 99.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengambil pangkat tertinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengambil pangkat tertinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk mengambil pangkat tertinggi, langkah yang dilatih ialah: 14 = 2 × 7 dan 21 = 3 × 7; dilanjutkan ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 × 7 = 42; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK dengan faktorisasi prima yang memuat mengambil pangkat tertinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada mengambil pangkat tertinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengambil pangkat tertinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengambil pangkat tertinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 14 dan 21 dengan faktorisasi prima. Pengerjaan: 14 = 2 × 7 dan 21 = 3 × 7; ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 × 7 = 42. Latihan: KPK dari 16 dan 21. Kunci: 336. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK dengan faktorisasi prima dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengambil pangkat tertinggi; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengambil pangkat tertinggi meletakkan bekal bagi seluruh rangkaian KPK dengan faktorisasi prima. Ke depan, hasilnya diteruskan ke "Menyusun langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menyusun langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -886,43 +571,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian KPK dengan faktorisasi prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyusun langkah secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam KPK dengan faktorisasi prima</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama kPK dengan faktorisasi prima dibedah dari sisi menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 20 dan 18" sampai memperoleh kunci 180</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun langkah sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menyusun langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK dengan faktorisasi prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dari uraian prima kedua bilangan, KPK menyusun pangkat terbesar setiap prima. Pada subbab ini tekanan diberikan pada menyusun langkah: Ilustrasinya, KPK dari 6 dan 6 ialah 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun langkah diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyusun langkah dapat dibaca dari contoh: pertama 18 = 2 × 3 pangkat 2 dan 18 = 2 × 3 pangkat 2; berikutnya ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 pangkat 2 = 18; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun langkah dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menyusun langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 18 dan 18 dengan faktorisasi prima. Pengerjaan: 18 = 2 × 3 pangkat 2 dan 18 = 2 × 3 pangkat 2; ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 pangkat 2 = 18. Latihan: KPK dari 20 dan 18. Kunci: 180. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK dengan faktorisasi prima. Ruang subbab sebelumnya ("Mengambil pangkat tertinggi") dan subbab berikutnya ("Contoh bilangan besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Contoh bilangan besar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengambil pangkat tertinggi" sebagai bekal masuk; tanpa bekal itu, menyusun langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh bilangan besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun langkah sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Mengambil pangkat tertinggi" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Contoh bilangan besar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam KPK dengan faktorisasi prima. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab menyusun langkah adalah mengambil pangkat terkecil pada KPK, tertukar dengan cara FPB. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2 × 3 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -932,43 +600,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bilangan besar secara tepat dalam rangkaian KPK dengan faktorisasi prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh bilangan besar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh bilangan besar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh bilangan besar dalam KPK dengan faktorisasi prima</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok kPK dengan faktorisasi prima ditinjau khusus lewat contoh bilangan besar</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 20 dan 15" sampai memperoleh kunci 60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh bilangan besar sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (contoh bilangan besar) diurai lebih dulu, sebab kekeliruan pada KPK dengan faktorisasi prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami contoh bilangan besar, pengertian pokok kPK dengan faktorisasi prima perlu ditegaskan lebih dulu. KPK dari faktorisasi prima diambil dengan memilih pangkat tertinggi tiap bilangan prima yang muncul. Ilustrasinya, KPK dari 8 dan 10 ialah 40. Catatan pembeda subbab ini: KPK dari 7 dan 5 ialah 35; gambaran itu menegaskan sisi contoh bilangan besar yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh bilangan besar diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh bilangan besar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh bilangan besar, langkah yang dilatih ialah: 18 = 2 × 3 pangkat 2 dan 15 = 3 × 5; dilanjutkan ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 pangkat 2 × 5 = 90; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh bilangan besar dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada contoh bilangan besar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh bilangan besar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh bilangan besar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 18 dan 15 dengan faktorisasi prima. Pengerjaan: 18 = 2 × 3 pangkat 2 dan 15 = 3 × 5; ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 pangkat 2 × 5 = 90. Latihan: KPK dari 20 dan 15. Kunci: 60. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK dengan faktorisasi prima. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh bilangan besar; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, contoh bilangan besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh bilangan besar sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menyusun langkah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh bilangan besar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam KPK dengan faktorisasi prima. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat contoh bilangan besar karena mengambil pangkat terkecil pada KPK, tertukar dengan cara FPB. Pada pengerjaan 2 × 3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -978,43 +629,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian KPK dengan faktorisasi prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam KPK dengan faktorisasi prima</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok kPK dengan faktorisasi prima ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 12 dan 18" sampai memperoleh kunci 36</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada KPK dengan faktorisasi prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa hasil, pengertian pokok kPK dengan faktorisasi prima perlu ditegaskan lebih dulu. KPK dari faktorisasi prima diambil dengan memilih pangkat tertinggi tiap bilangan prima yang muncul. Ilustrasinya, KPK dari 9 dan 7 ialah 63. Sisi khas memeriksa hasil tampak ketika KPK dari 8 dan 7 ialah 56. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: 10 = 2 × 5 dan 18 = 2 × 3 pangkat 2; dilanjutkan ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 pangkat 2 × 5 = 90; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan faktorisasi prima diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 18 dengan faktorisasi prima. Pengerjaan: 10 = 2 × 5 dan 18 = 2 × 3 pangkat 2; ambil pangkat tertinggi tiap prima, diperoleh 2 × 3 pangkat 2 × 5 = 90. Latihan: KPK dari 12 dan 18. Kunci: 36. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK dengan faktorisasi prima. Ruang subbab sebelumnya ("Contoh bilangan besar") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bilangan besar" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan faktorisasi prima dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Contoh bilangan besar", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah mengambil pangkat terkecil pada KPK, tertukar dengan cara FPB. Obatnya, pengerjaan 2 × 5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1024,40 +658,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian KPK dengan faktorisasi prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam KPK dengan faktorisasi prima</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok kPK dengan faktorisasi prima ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 14 dan 30" sampai memperoleh kunci 210</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK dengan faktorisasi prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dari uraian prima kedua bilangan, KPK menyusun pangkat terbesar setiap prima. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, KPK dari 11 dan 5 ialah 55.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula 12 = 2 pangkat 2 × 3 dan 30 = 2 × 3 × 5; sesudah itu ambil pangkat tertinggi tiap prima, diperoleh 2 pangkat 2 × 3 × 5 = 60; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan faktorisasi prima diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 12 dan 30 dengan faktorisasi prima. Pengerjaan: 12 = 2 pangkat 2 × 3 dan 30 = 2 × 3 × 5; ambil pangkat tertinggi tiap prima, diperoleh 2 pangkat 2 × 3 × 5 = 60. Latihan: KPK dari 14 dan 30. Kunci: 210. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK dengan faktorisasi prima. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "KPK bilangan saling prima".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal KPK dengan faktorisasi prima untuk dipakai pada bab berikutnya, "KPK bilangan saling prima". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan faktorisasi prima dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "KPK bilangan saling prima". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1066,7 +684,7 @@
 <details>
 <summary><h2>Bab 5: KPK bilangan saling prima</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui arti saling prima; Aturan khusus; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK bilangan saling prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui arti saling prima; Aturan khusus; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK bilangan saling prima sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti saling prima</h3></summary>
@@ -1074,40 +692,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti saling prima secara tepat dalam rangkaian KPK bilangan saling prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil arti saling prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu arti saling prima sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti saling prima dalam KPK bilangan saling prima</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kPK bilangan saling prima yang menjadi perhatian di sini ialah arti saling prima</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 16 bila saling prima" sampai memperoleh kunci 176</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti arti saling prima sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — arti saling prima — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan saling prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Arti saling prima ialah dua bilangan yang faktor persekutuan terbesarnya 1. Kedua bilangan boleh sama-sama komposit; yang dinilai bukan keprimaan masing-masing, melainkan tidak adanya faktor bersama selain 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur arti saling prima diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi arti saling prima pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Daftarkan faktor kedua bilangan, cari faktor yang sama, dan putuskan: hanya 1 berarti saling prima dengan FPB 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus arti saling prima dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada arti saling prima, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data arti saling prima yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang arti saling prima dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa 9 dan 10. Pengerjaan: faktor 9 ialah 1, 3, 9; faktor 10 ialah 1, 2, 5, 10; yang sama hanya 1, jadi 9 dan 10 saling prima walaupun dua-duanya komposit. Latihan: apakah 14 dan 15 saling prima? Kunci: ya, FPB-nya 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK bilangan saling prima. Ruang subbab berikutnya ("Aturan khusus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas arti saling prima; kelanjutannya pada "Aturan khusus" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arti saling prima meletakkan bekal bagi seluruh rangkaian KPK bilangan saling prima. Ke depan, hasilnya diteruskan ke "Aturan khusus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil arti saling prima sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Aturan khusus". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1117,40 +719,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan khusus secara tepat dalam rangkaian KPK bilangan saling prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aturan khusus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat aturan khusus secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan khusus dalam KPK bilangan saling prima</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok kPK bilangan saling prima ditinjau khusus lewat aturan khusus</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 16 bila saling prima" sampai memperoleh kunci 112</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aturan khusus, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — aturan khusus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan saling prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saling prima tidak berarti kedua bilangan prima; cukup tidak mempunyai faktor bersama selain 1. Tekanan aturan khusus menjadi jelas lewat keadaan ini: 8 dan 9 saling prima sehingga KPK-nya 72. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab kPK bilangan saling prima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aturan khusus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aturan khusus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur aturan khusus mengikuti alur pengerjaan contohnya sendiri: mula-mula faktor bersama terbesar keduanya 1, jadi saling prima; sesudah itu KPK = 5×16 = 80 karena tidak ada faktor bersama yang terbuang; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK bilangan saling prima yang memuat aturan khusus: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada aturan khusus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aturan khusus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aturan khusus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di warung ibu, Bima diminta menyelesaikan persoalan periksa apakah 7 dan 9 saling prima, lalu cari KPK-nya. Cara ia menyelesaikannya tertulis runtut: faktor bersama terbesar keduanya 1, jadi saling prima; KPK = 7×9 = 63 karena tidak ada faktor bersama yang terbuang. Sebagai latihan mandiri ia kemudian mengerjakan kPK dari 9 dan 9 bila saling prima. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK bilangan saling prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arti saling prima") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada aturan khusus; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti saling prima" sebagai bekal masuk; tanpa bekal itu, aturan khusus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Arti saling prima" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1160,40 +746,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian KPK bilangan saling prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam KPK bilangan saling prima</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kPK bilangan saling prima ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 9 bila saling prima" sampai memperoleh kunci 63</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK bilangan saling prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam rangkaian kPK bilangan saling prima, subbab contoh bertumpu pada pengertian berikut. Saling prima tidak berarti kedua bilangan prima; cukup tidak mempunyai faktor bersama selain 1. Wujudnya terlihat ketika 8 dan 9 saling prima sehingga KPK-nya 72; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula faktor bersama terbesar keduanya 1, jadi saling prima; sesudah itu KPK = 5×9 = 45 karena tidak ada faktor bersama yang terbuang; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK bilangan saling prima diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sari di perpustakaan kecil menghadapi soal periksa apakah 11 dan 8 saling prima, lalu cari KPK-nya. Penyelesaiannya berjalan sebagai berikut: faktor bersama terbesar keduanya 1, jadi saling prima; KPK = 11×8 = 88 karena tidak ada faktor bersama yang terbuang. Soal latihan yang sejajar dengannya ialah kPK dari 13 dan 8 bila saling prima. Kunci: 104.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK bilangan saling prima. Ruang subbab sebelumnya ("Aturan khusus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan khusus" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK bilangan saling prima dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Aturan khusus" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1203,40 +773,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian KPK bilangan saling prima. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK bilangan saling prima.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai kPK bilangan saling prima.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam KPK bilangan saling prima</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok kPK bilangan saling prima ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 10 bila saling prima" sampai memperoleh kunci 110</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan saling prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saling prima tidak berarti kedua bilangan prima; cukup tidak mempunyai faktor bersama selain 1. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 8 dan 9 saling prima sehingga KPK-nya 72.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali faktor bersama terbesar keduanya 1, jadi saling prima; diteruskan KPK = 9×10 = 90 karena tidak ada faktor bersama yang terbuang; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK bilangan saling prima yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa apakah 9 dan 10 saling prima, lalu cari KPK-nya. Pengerjaan: faktor bersama terbesar keduanya 1, jadi saling prima; KPK = 9×10 = 90 karena tidak ada faktor bersama yang terbuang. Latihan: KPK dari 11 dan 10 bila saling prima. Kunci: 110. Angka 5 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK bilangan saling prima. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1246,40 +800,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian KPK bilangan saling prima. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK bilangan saling prima.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam KPK bilangan saling prima</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kPK bilangan saling prima ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 9 dan 15 bila saling prima" sampai memperoleh kunci 45</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan saling prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menulis kesimpulan pada KPK bilangan saling prima menyatakan aturan khusus yang ditemukan: KPK dua bilangan saling prima adalah hasil kali keduanya. Kesimpulan ditulis lengkap dengan satu contoh pendukung dan syarat berlakunya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Rumuskan aturan dalam satu kalimat, sertakan contoh yang barusan dikerjakan, dan sebutkan syarat "bila FPB-nya 1" agar aturan tidak dipakai pada sembarang bilangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK bilangan saling prima diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh kesimpulan: 4 dan 9 saling prima, maka KPK-nya langsung 4×9 = 36 tanpa daftar panjang. Latihan: simpulkan KPK dari 5 dan 8 dengan cara yang sama. Kunci: 40, sebab FPB-nya 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK bilangan saling prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Arti saling prima pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Arti saling prima pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Arti saling prima pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK bilangan saling prima dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Arti saling prima pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1289,43 +827,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Arti saling prima pada soal sehari-hari secara tepat dalam rangkaian KPK bilangan saling prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Arti saling prima pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Arti saling prima pada soal sehari-hari sebagai bekal menguasai kPK bilangan saling prima.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Arti saling prima pada soal sehari-hari dalam KPK bilangan saling prima</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama kPK bilangan saling prima dibedah dari sisi penerapan Arti saling prima pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 9 bila saling prima" sampai memperoleh kunci 63</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Arti saling prima pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Arti saling prima pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK bilangan saling prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Saling prima tidak berarti kedua bilangan prima; cukup tidak mempunyai faktor bersama selain 1. Tekanan subbab ini ada pada penerapan Arti saling prima pada soal sehari-hari: Ilustrasinya, 8 dan 9 saling prima sehingga KPK-nya 72. Catatan pembeda subbab ini: 8 dan 9 saling prima sehingga KPK-nya 72; gambaran itu menegaskan sisi penerapan Arti saling prima pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Arti saling prima pada soal sehari-hari bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Arti saling prima pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Arti saling prima pada soal sehari-hari berjalan runtut: diawali faktor bersama terbesar keduanya 1, jadi saling prima; diteruskan KPK = 5×9 = 45 karena tidak ada faktor bersama yang terbuang; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK bilangan saling prima diambil kasus yang memuat penerapan Arti saling prima pada soal sehari-hari, lalu penerapan Arti saling prima pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Arti saling prima pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Arti saling prima pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa apakah 5 dan 9 saling prima, lalu cari KPK-nya. Pengerjaan: faktor bersama terbesar keduanya 1, jadi saling prima; KPK = 5×9 = 45 karena tidak ada faktor bersama yang terbuang. Latihan: KPK dari 7 dan 9 bila saling prima. Kunci: 63. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK bilangan saling prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Arti saling prima pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Jadwal dua kegiatan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Arti saling prima pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal KPK bilangan saling prima untuk dipakai pada bab berikutnya, "Jadwal dua kegiatan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK bilangan saling prima dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Jadwal dua kegiatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Arti saling prima pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Arti saling prima pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab penerapan Arti saling prima pada soal sehari-hari adalah menyangka dua bilangan genap bisa saling prima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×9 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1334,7 +855,7 @@
 <details>
 <summary><h2>Bab 6: Jadwal dua kegiatan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui periode dua kegiatan; Mencari waktu bertemu; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jadwal dua kegiatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui periode dua kegiatan; Mencari waktu bertemu; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jadwal dua kegiatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Periode dua kegiatan</h3></summary>
@@ -1342,40 +863,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan periode dua kegiatan secara tepat dalam rangkaian jadwal dua kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok periode dua kegiatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil periode dua kegiatan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok periode dua kegiatan dalam jadwal dua kegiatan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok jadwal dua kegiatan ditinjau khusus lewat periode dua kegiatan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: periode dua kegiatan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — periode dua kegiatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jadwal dua kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Waktu bertemu dua jadwal berkala adalah kelipatan persekutuan terkecil periodenya. Tekanan subbab ini ada pada periode dua kegiatan: Ilustrasinya, KPK dari 5 dan 8 ialah 40. Sisi khas periode dua kegiatan tampak ketika KPK dari 10 dan 6 ialah 30. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 6 dan 9 ialah 18. Keadaan itu dipakai untuk menunjukkan maksud periode dua kegiatan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada periode dua kegiatan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal periode dua kegiatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada periode dua kegiatan dapat dibaca dari contoh: pertama waktu bertemu lagi adalah KPK(6, 6) = 6 menit, jadi bersama lagi pukul 07.00 + 6 menit; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jadwal dua kegiatan diambil kasus yang memuat periode dua kegiatan, lalu periode dua kegiatan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data periode dua kegiatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga periode dua kegiatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 6 menit dan bus B tiap 6 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(6, 6) = 6 menit, jadi bersama lagi pukul 07.00 + 6 menit. Latihan: kegiatan tiap 7 hari dan 6 hari bertemu sesudah berapa hari? Kunci: 42 hari. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji. Di kelas seusai pelajaran, Sari menjumpai persoalan berikut: bus A berangkat tiap 11 menit dan bus B tiap 6 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(11, 6) = 66 menit, jadi bersama lagi pukul 07.00 + 66 menit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di dapur rumah, Dedi menjumpai persoalan berikut: bus A berangkat tiap 8 menit dan bus B tiap 7 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(8, 7) = 56 menit, jadi bersama lagi pukul 07.00 + 56 menit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jadwal dua kegiatan. Ruang subbab berikutnya ("Mencari waktu bertemu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya periode dua kegiatan. Materi "Mencari waktu bertemu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, periode dua kegiatan meletakkan bekal bagi seluruh rangkaian jadwal dua kegiatan. Ke depan, hasilnya diteruskan ke "Mencari waktu bertemu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jadwal dua kegiatan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mencari waktu bertemu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1385,43 +890,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari waktu bertemu secara tepat dalam rangkaian jadwal dua kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencari waktu bertemu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mencari waktu bertemu dengan tepat, sebagai bagian dari penguasaan jadwal dua kegiatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencari waktu bertemu dalam jadwal dua kegiatan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama jadwal dua kegiatan dibedah dari sisi mencari waktu bertemu</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencari waktu bertemu sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — mencari waktu bertemu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jadwal dua kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mencari waktu bertemu dua kegiatan dilakukan dengan mendaftar kelipatan kedua periode sampai ditemukan bilangan pertama yang sama. Waktu itu adalah KPK kedua periode dan dihitung dari saat keduanya mulai bersama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencari waktu bertemu diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencari waktu bertemu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis kelipatan periode pertama dan kedua secara berurutan, lingkari bilangan pertama yang muncul pada kedua daftar, dan nyatakan sebagai waktu bertemu berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencari waktu bertemu dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada mencari waktu bertemu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencari waktu bertemu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencari waktu bertemu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: kegiatan A tiap 8 hari dan B tiap 12 hari mulai bersama hari ini. Pengerjaan: kelipatan 8 ialah 8, 16, 24; kelipatan 12 ialah 12, 24; yang pertama sama ialah 24, jadi bertemu lagi 24 hari lagi. Latihan: kegiatan tiap 6 dan 9 hari. Kunci: 18 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jadwal dua kegiatan. Ruang subbab sebelumnya ("Periode dua kegiatan") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mencari waktu bertemu; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Periode dua kegiatan" sebagai bekal masuk; tanpa bekal itu, mencari waktu bertemu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencari waktu bertemu sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Periode dua kegiatan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencari waktu bertemu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jadwal dua kegiatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat mencari waktu bertemu karena menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Pada pengerjaan 00 + 30 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1431,40 +919,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian jadwal dua kegiatan. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jadwal dua kegiatan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam jadwal dua kegiatan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti jadwal dua kegiatan yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jadwal dua kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Contoh jadwal dua kegiatan mencari waktu pertemuan pertama dari dua periode berbeda dengan KPK. Kedua kegiatan dianggap mulai bersama pada waktu awal yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis periode kedua kegiatan, cari KPK-nya dengan daftar atau faktorisasi, lalu nyatakan pertemuan berikutnya dari waktu mulai bersama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jadwal dua kegiatan diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Rani les tiap 4 hari dan ke perpustakaan tiap 6 hari; keduanya dilakukan hari ini. Pengerjaan: KPK dari 4 dan 6 ialah 12, jadi keduanya terjadi bersama lagi 12 hari lagi. Latihan: kegiatan tiap 3 hari dan 5 hari bertemu lagi sesudah berapa hari? Kunci: 15 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jadwal dua kegiatan. Ruang subbab sebelumnya ("Mencari waktu bertemu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari waktu bertemu" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jadwal dua kegiatan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Mencari waktu bertemu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1474,40 +946,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jadwal dua kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam jadwal dua kegiatan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama jadwal dua kegiatan dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada jadwal dua kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Waktu bertemu dua jadwal berkala adalah kelipatan persekutuan terkecil periodenya. Pada subbab memeriksa hasil, pengertian bab jadwal dua kegiatan itu dipakai dalam keadaan khusus: KPK dari 5 dan 8 ialah 40. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: waktu bertemu lagi adalah KPK(6, 8) = 24 menit, jadi bersama lagi pukul 07.00 + 24 menit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Nina berada di taman dekat rumah dan menjumpai persoalan bus A berangkat tiap 9 menit dan bus B tiap 8 menit; keduanya berangkat bersama pukul 07.00. Ia menanganinya selangkah demi selangkah: waktu bertemu lagi adalah KPK(9, 8) = 72 menit, jadi bersama lagi pukul 07.00 + 72 menit. Sesudah berhasil, ia berlatih sendiri dengan soal kegiatan tiap 10 hari dan 8 hari bertemu sesudah berapa hari? Jawaban yang benar: 40 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jadwal dua kegiatan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1517,40 +973,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian jadwal dua kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam jadwal dua kegiatan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama jadwal dua kegiatan dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jadwal dua kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dua kegiatan berkala bertemu lagi sesudah waktu sebesar KPK kedua periodenya. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, KPK dari 8 dan 10 ialah 40. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 5 dan 5 ialah 5. Keadaan itu dipakai untuk menunjukkan maksud menulis kesimpulan secara khusus. Catatan pembeda subbab ini: KPK dari 7 dan 7 ialah 7; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali waktu bertemu lagi adalah KPK(5, 9) = 45 menit, jadi bersama lagi pukul 07.00 + 45 menit; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jadwal dua kegiatan diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 5 menit dan bus B tiap 9 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(5, 9) = 45 menit, jadi bersama lagi pukul 07.00 + 45 menit. Latihan: kegiatan tiap 6 hari dan 9 hari bertemu sesudah berapa hari? Kunci: 18 hari. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Sinta di perpustakaan kecil: bus A berangkat tiap 6 menit dan bus B tiap 5 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(6, 5) = 30 menit, jadi bersama lagi pukul 07.00 + 30 menit. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jadwal dua kegiatan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Jadwal tiga kegiatan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jadwal dua kegiatan untuk dipakai pada bab berikutnya, "Jadwal tiga kegiatan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jadwal dua kegiatan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Jadwal tiga kegiatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1559,7 +999,7 @@
 <details>
 <summary><h2>Bab 7: Jadwal tiga kegiatan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui tiga periode berbeda; KPK tiga bilangan; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jadwal tiga kegiatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui tiga periode berbeda; KPK tiga bilangan; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jadwal tiga kegiatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tiga periode berbeda</h3></summary>
@@ -1567,40 +1007,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga periode berbeda secara tepat dalam rangkaian jadwal tiga kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tiga periode berbeda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup tiga periode berbeda sebagai bekal menguasai jadwal tiga kegiatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tiga periode berbeda dalam jadwal tiga kegiatan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama jadwal tiga kegiatan dibedah dari sisi tiga periode berbeda</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tiga periode berbeda dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (tiga periode berbeda) diurai lebih dulu, sebab kekeliruan pada jadwal tiga kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dua kegiatan berkala bertemu lagi sesudah waktu sebesar KPK kedua periodenya. Dalam subbab ini pengertian tersebut difokuskan pada tiga periode berbeda: Ilustrasinya, KPK dari 9 dan 10 ialah 90. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 10 dan 8 ialah 40. Keadaan itu dipakai untuk menunjukkan maksud tiga periode berbeda secara khusus. Sisi khas tiga periode berbeda tampak ketika KPK dari 5 dan 5 ialah 5. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tiga periode berbeda bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tiga periode berbeda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada tiga periode berbeda dapat dibaca dari contoh: pertama waktu bertemu lagi adalah KPK(9, 5) = 45 menit, jadi bersama lagi pukul 07.00 + 45 menit; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jadwal tiga kegiatan diambil kasus yang memuat tiga periode berbeda, lalu tiga periode berbeda dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tiga periode berbeda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tiga periode berbeda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 9 menit dan bus B tiap 5 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(9, 5) = 45 menit, jadi bersama lagi pukul 07.00 + 45 menit. Latihan: kegiatan tiap 10 hari dan 5 hari bertemu sesudah berapa hari? Kunci: 10 hari. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Joko: bus A berangkat tiap 5 menit dan bus B tiap 11 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(5, 11) = 55 menit, jadi bersama lagi pukul 07.00 + 55 menit. Keadaan tambahan ini memperlihatkan bahwa tiga periode berbeda bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jadwal tiga kegiatan. Ruang subbab berikutnya ("KPK tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya tiga periode berbeda. Materi "KPK tiga bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga periode berbeda meletakkan bekal bagi seluruh rangkaian jadwal tiga kegiatan. Ke depan, hasilnya diteruskan ke "KPK tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jadwal tiga kegiatan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "KPK tiga bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1610,40 +1034,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPK tiga bilangan secara tepat dalam rangkaian jadwal tiga kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPK tiga bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa kPK tiga bilangan dengan tepat, sebagai bagian dari penguasaan jadwal tiga kegiatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok KPK tiga bilangan dalam jadwal tiga kegiatan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama jadwal tiga kegiatan dibedah dari sisi kPK tiga bilangan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPK tiga bilangan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (KPK tiga bilangan) diurai lebih dulu, sebab kekeliruan pada jadwal tiga kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK tiga bilangan diambil dari faktorisasi prima ketiganya: setiap prima yang muncul diambil dengan pangkat tertinggi di antara ketiga bilangan, lalu semuanya dikalikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPK tiga bilangan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPK tiga bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uraikan ketiga bilangan menjadi faktor prima, kumpulkan pangkat tertinggi tiap prima dari ketiga uraian, kalikan seluruhnya, dan periksa hasil habis dibagi ketiga bilangan awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jadwal tiga kegiatan diambil kasus yang memuat KPK tiga bilangan, lalu KPK tiga bilangan dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPK tiga bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPK tiga bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 4, 6, dan 10. Pengerjaan: 4 = 2 pangkat 2, 6 = 2×3, 10 = 2×5; pangkat tertinggi memberi 2 pangkat 2 × 3 × 5 = 60. Latihan: cari KPK dari 3, 5, dan 6. Kunci: 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jadwal tiga kegiatan. Ruang subbab sebelumnya ("Tiga periode berbeda") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kPK tiga bilangan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga periode berbeda" sebagai bekal masuk; tanpa bekal itu, KPK tiga bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jadwal tiga kegiatan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Tiga periode berbeda" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1653,43 +1061,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian jadwal tiga kegiatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam jadwal tiga kegiatan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok jadwal tiga kegiatan ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jadwal tiga kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Contoh jadwal tiga kegiatan mencari waktu pertama ketiga-tiganya terjadi bersama, yaitu KPK ketiga periodenya. Waktu itu harus habis dibagi periode pertama, kedua, dan ketiga sekaligus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cari KPK dua periode pertama, lalu cari KPK hasil itu dengan periode ketiga, dan periksa waktu akhir habis dibagi ketiganya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jadwal tiga kegiatan yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tiga kegiatan berperiode 2, 3, dan 4 hari mulai bersama hari ini. Pengerjaan: KPK(2, 3) = 6; KPK(6, 4) = 12; ketiganya bersama lagi 12 hari lagi. Latihan: periode 2, 4, dan 5 hari. Kunci: 20 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jadwal tiga kegiatan. Ruang subbab sebelumnya ("KPK tiga bilangan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "KPK tiga bilangan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "KPK tiga bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada contoh ialah menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Obatnya, pengerjaan 00 + 30 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1699,40 +1090,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jadwal tiga kegiatan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jadwal tiga kegiatan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam jadwal tiga kegiatan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok jadwal tiga kegiatan ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada jadwal tiga kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa hasil KPK tiga bilangan dilakukan dengan membagi hasil terhadap ketiga bilangan dan mencoba satu calon yang lebih kecil. Hasil dinyatakan benar bila ketiga pembagian habis dan calon lebih kecil gagal pada sekurang-kurangnya satu bilangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bagi waktu atau bilangan hasil dengan bilangan pertama, kedua, dan ketiga, lalu uji calon yang lebih kecil yang tampak menjanjikan, misalnya setengahnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jadwal tiga kegiatan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa KPK dari 4, 6, dan 10 yang dinyatakan 60. Pengerjaan: 60÷4 = 15, 60÷6 = 10, 60÷10 = 6, semuanya habis; calon 30 gagal karena tidak habis dibagi 4. Latihan: periksa apakah 60 adalah KPK dari 3, 4, dan 5. Kunci: benar, 60 habis dibagi 3, 4, dan 5 dan tidak ada yang lebih kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jadwal tiga kegiatan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1742,43 +1117,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian jadwal tiga kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam jadwal tiga kegiatan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok jadwal tiga kegiatan ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jadwal tiga kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua kegiatan berkala bertemu lagi sesudah waktu sebesar KPK kedua periodenya. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, KPK dari 11 dan 11 ialah 11. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 6 dan 11 ialah 66. Keadaan itu dipakai untuk menunjukkan maksud menulis kesimpulan secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 10 dan 7 ialah 70, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama waktu bertemu lagi adalah KPK(6, 9) = 18 menit, jadi bersama lagi pukul 07.00 + 18 menit; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jadwal tiga kegiatan diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 6 menit dan bus B tiap 9 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(6, 9) = 18 menit, jadi bersama lagi pukul 07.00 + 18 menit. Latihan: kegiatan tiap 7 hari dan 9 hari bertemu sesudah berapa hari? Kunci: 63 hari. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji. Di halaman sekolah, Fajar menjumpai persoalan berikut: bus A berangkat tiap 11 menit dan bus B tiap 8 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(11, 8) = 88 menit, jadi bersama lagi pukul 07.00 + 88 menit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jadwal tiga kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Tiga periode berbeda pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Tiga periode berbeda pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Tiga periode berbeda pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jadwal tiga kegiatan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Tiga periode berbeda pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis kesimpulan, kekeliruan khas pembaca adalah tertukar antara menulis kesimpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menulis kesimpulan karena menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Pada pengerjaan 00 + 18 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1788,43 +1146,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Tiga periode berbeda pada soal sehari-hari secara tepat dalam rangkaian jadwal tiga kegiatan. Pada akhir subbab, pembaca sanggup membedakan penerapan Tiga periode berbeda pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jadwal tiga kegiatan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Tiga periode berbeda pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Tiga periode berbeda pada soal sehari-hari dalam jadwal tiga kegiatan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok jadwal tiga kegiatan ditinjau khusus lewat penerapan Tiga periode berbeda pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Tiga periode berbeda pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — penerapan Tiga periode berbeda pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jadwal tiga kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Tiga periode berbeda pada soal sehari-hari, pengertian pokok jadwal tiga kegiatan perlu ditegaskan lebih dulu. Dua kegiatan berkala bertemu lagi sesudah waktu sebesar KPK kedua periodenya. Ilustrasinya, KPK dari 9 dan 7 ialah 63. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 7 dan 9 ialah 63. Keadaan itu dipakai untuk menunjukkan maksud penerapan Tiga periode berbeda pada soal sehari-hari secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Tiga periode berbeda pada soal sehari-hari bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Tiga periode berbeda pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Tiga periode berbeda pada soal sehari-hari berjalan runtut: diawali waktu bertemu lagi adalah KPK(5, 10) = 10 menit, jadi bersama lagi pukul 07.00 + 10 menit; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jadwal tiga kegiatan diambil kasus yang memuat penerapan Tiga periode berbeda pada soal sehari-hari, lalu penerapan Tiga periode berbeda pada soal sehari-hari dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Tiga periode berbeda pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Tiga periode berbeda pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 5 menit dan bus B tiap 10 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(5, 10) = 10 menit, jadi bersama lagi pukul 07.00 + 10 menit. Latihan: kegiatan tiap 6 hari dan 10 hari bertemu sesudah berapa hari? Kunci: 30 hari. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jadwal tiga kegiatan. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Tiga periode berbeda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Tiga periode berbeda pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Tiga periode berbeda" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Tiga periode berbeda pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Tiga periode berbeda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan jadwal tiga kegiatan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Tiga periode berbeda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Tiga periode berbeda pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Tiga periode berbeda pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Tiga periode berbeda pada soal sehari-hari ialah menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Karena itu hasil pengerjaan 00 + 10 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1834,43 +1175,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Tiga periode berbeda secara tepat dalam rangkaian jadwal tiga kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Tiga periode berbeda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Tiga periode berbeda dengan tepat, sebagai bagian dari penguasaan jadwal tiga kegiatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Tiga periode berbeda dalam jadwal tiga kegiatan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok jadwal tiga kegiatan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Tiga periode berbeda</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Tiga periode berbeda sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Tiga periode berbeda) diurai lebih dulu, sebab kekeliruan pada jadwal tiga kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Waktu bertemu dua jadwal berkala adalah kelipatan persekutuan terkecil periodenya. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Tiga periode berbeda: Ilustrasinya, KPK dari 9 dan 7 ialah 63. Sisi khas pemeriksaan hasil pekerjaan tentang Tiga periode berbeda tampak ketika KPK dari 5 dan 5 ialah 5. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Tiga periode berbeda diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Tiga periode berbeda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Tiga periode berbeda, langkah yang dilatih ialah: waktu bertemu lagi adalah KPK(7, 10) = 70 menit, jadi bersama lagi pukul 07.00 + 70 menit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Tiga periode berbeda dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada pemeriksaan hasil pekerjaan tentang Tiga periode berbeda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Tiga periode berbeda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Tiga periode berbeda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 7 menit dan bus B tiap 10 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(7, 10) = 70 menit, jadi bersama lagi pukul 07.00 + 70 menit. Latihan: kegiatan tiap 8 hari dan 10 hari bertemu sesudah berapa hari? Kunci: 40 hari. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jadwal tiga kegiatan. Ruang subbab sebelumnya ("penerapan Tiga periode berbeda pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Tiga periode berbeda; sambungan materinya diteruskan pada bab berikutnya, "Lampu berkedip bersama".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Tiga periode berbeda pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Tiga periode berbeda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jadwal tiga kegiatan untuk dipakai pada bab berikutnya, "Lampu berkedip bersama". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Tiga periode berbeda sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "penerapan Tiga periode berbeda pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Lampu berkedip bersama". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Tiga periode berbeda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jadwal tiga kegiatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat pemeriksaan hasil pekerjaan tentang Tiga periode berbeda karena menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Pada pengerjaan 00 + 70 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1879,7 +1203,7 @@
 <details>
 <summary><h2>Bab 8: Lampu berkedip bersama</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui periode kedipan; Waktu berkedip bersama; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lampu berkedip bersama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui periode kedipan; Waktu berkedip bersama; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lampu berkedip bersama sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Periode kedipan</h3></summary>
@@ -1887,43 +1211,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan periode kedipan secara tepat dalam rangkaian lampu berkedip bersama. Pada akhir subbab, pembaca sanggup membedakan periode kedipan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lampu berkedip bersama.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat periode kedipan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok periode kedipan dalam lampu berkedip bersama</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok lampu berkedip bersama ditinjau khusus lewat periode kedipan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti periode kedipan sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (periode kedipan) diurai lebih dulu, sebab kekeliruan pada lampu berkedip bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Waktu bertemu dua jadwal berkala adalah kelipatan persekutuan terkecil periodenya. Tekanan subbab ini ada pada periode kedipan: Ilustrasinya, KPK dari 10 dan 9 ialah 90. Catatan pembeda subbab ini: KPK dari 7 dan 9 ialah 63; gambaran itu menegaskan sisi periode kedipan yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 9 dan 10 ialah 90, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: KPK dari 6 dan 9 ialah 18. Dari gambaran itu pembaca melihat wujud nyata periode kedipan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur periode kedipan diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi periode kedipan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan periode kedipan berjalan runtut: diawali waktu bertemu lagi adalah KPK(11, 6) = 66 menit, jadi bersama lagi pukul 07.00 + 66 menit; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus periode kedipan dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada periode kedipan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data periode kedipan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang periode kedipan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 11 menit dan bus B tiap 6 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(11, 6) = 66 menit, jadi bersama lagi pukul 07.00 + 66 menit. Latihan: kegiatan tiap 12 hari dan 6 hari bertemu sesudah berapa hari? Kunci: 12 hari. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 3 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari dapur rumah yang melibatkan Nina: bus A berangkat tiap 11 menit dan bus B tiap 7 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(11, 7) = 77 menit, jadi bersama lagi pukul 07.00 + 77 menit. Keadaan tambahan ini memperlihatkan bahwa periode kedipan bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Rina di taman dekat rumah: bus A berangkat tiap 5 menit dan bus B tiap 8 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(5, 8) = 40 menit, jadi bersama lagi pukul 07.00 + 40 menit. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang periode kedipan tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Joko di halaman sekolah: bus A berangkat tiap 5 menit dan bus B tiap 10 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(5, 10) = 10 menit, jadi bersama lagi pukul 07.00 + 10 menit. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang periode kedipan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lampu berkedip bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Waktu berkedip bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada periode kedipan; pokok "Waktu berkedip bersama" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, periode kedipan meletakkan bekal bagi seluruh rangkaian lampu berkedip bersama. Ke depan, hasilnya diteruskan ke "Waktu berkedip bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil periode kedipan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Waktu berkedip bersama". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada periode kedipan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lampu berkedip bersama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab periode kedipan adalah menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 00 + 66 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1933,40 +1240,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu berkedip bersama secara tepat dalam rangkaian lampu berkedip bersama. Pada akhir subbab, pembaca sanggup membedakan waktu berkedip bersama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lampu berkedip bersama.</p>
-
+  <p>Di akhir subbab, pembaca mampu waktu berkedip bersama sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu berkedip bersama dalam lampu berkedip bersama</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama lampu berkedip bersama dibedah dari sisi waktu berkedip bersama</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu berkedip bersama, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — waktu berkedip bersama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lampu berkedip bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Waktu berkedip bersama adalah waktu pertama kedua lampu menyala pada saat yang sama sesudah awal, yaitu KPK kedua periode kedipannya. Daftar kelipatan kedua periode memperlihatkan waktu itu sebagai bilangan pertama yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu berkedip bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu berkedip bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Daftarkan waktu kedipan lampu pertama dan kedua dari nol, lingkari waktu pertama yang berimpit, dan periksa dengan membagi waktu itu terhadap kedua periode.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lampu berkedip bersama yang memuat waktu berkedip bersama: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada waktu berkedip bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu berkedip bersama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu berkedip bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: lampu A berkedip tiap 6 detik dan lampu B tiap 10 detik. Pengerjaan: kedipan A pada 6, 12, 18, 24, 30; kedipan B pada 10, 20, 30; berimpit pertama pada 30 detik. Latihan: lampu 8 dan 12 detik berimpit pertama pada detik berapa? Kunci: 24.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lampu berkedip bersama. Ruang subbab sebelumnya ("Periode kedipan") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya waktu berkedip bersama. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Periode kedipan" sebagai bekal masuk; tanpa bekal itu, waktu berkedip bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Periode kedipan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -1976,40 +1267,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian lampu berkedip bersama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam lampu berkedip bersama</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama lampu berkedip bersama dibedah dari sisi contoh</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lampu berkedip bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok lampu berkedip bersama perlu ditegaskan lebih dulu. Waktu bertemu dua jadwal berkala adalah kelipatan persekutuan terkecil periodenya. Ilustrasinya, KPK dari 5 dan 6 ialah 30. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 8 dan 10 ialah 40. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 6 dan 5 ialah 30, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula waktu bertemu lagi adalah KPK(9, 10) = 90 menit, jadi bersama lagi pukul 07.00 + 90 menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lampu berkedip bersama diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 9 menit dan bus B tiap 10 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(9, 10) = 90 menit, jadi bersama lagi pukul 07.00 + 90 menit. Latihan: kegiatan tiap 10 hari dan 10 hari bertemu sesudah berapa hari? Kunci: 10 hari. Latihan memakai bilangan lain, antara lain 7 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari pasar pagi yang melibatkan Andi: bus A berangkat tiap 8 menit dan bus B tiap 5 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(8, 5) = 40 menit, jadi bersama lagi pukul 07.00 + 40 menit. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Nina: bus A berangkat tiap 10 menit dan bus B tiap 5 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(10, 5) = 10 menit, jadi bersama lagi pukul 07.00 + 10 menit. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lampu berkedip bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Waktu berkedip bersama") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu berkedip bersama" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan lampu berkedip bersama dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Waktu berkedip bersama", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2019,40 +1294,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian lampu berkedip bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam lampu berkedip bersama</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama lampu berkedip bersama dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lampu berkedip bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Memeriksa hasil waktu berkedip bersama berarti memastikan waktu itu habis dibagi periode tiap lampu dan tidak ada waktu lebih kecil yang juga habis dibagi keduanya. Pembagian balik menjadi bukti pemeriksaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil waktu bersama yang diperoleh, bagi dengan periode lampu pertama dan kedua, dan uji satu waktu yang lebih kecil untuk memastikan belum ada pertemuan sebelumnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lampu berkedip bersama yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa bahwa lampu 6 detik dan 8 detik berkedip bersama tiap 24 detik. Pengerjaan: 24÷6 = 4 dan 24÷8 = 3, keduanya tanpa sisa; waktu 12 tidak habis dibagi 8, jadi 24 benar yang pertama. Latihan: periksa waktu bersama lampu 5 detik dan 7 detik. Kunci: 35 detik, sebab 35÷5 = 7 dan 35÷7 = 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lampu berkedip bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Variasi soal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Variasi soal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Variasi soal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Variasi soal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2062,43 +1321,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan variasi soal secara tepat dalam rangkaian lampu berkedip bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai variasi soal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa variasi soal dengan tepat, sebagai bagian dari penguasaan lampu berkedip bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok variasi soal dalam lampu berkedip bersama</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti lampu berkedip bersama yang menjadi perhatian di sini ialah variasi soal</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti variasi soal sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — variasi soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lampu berkedip bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Variasi soal lampu berkedip mengubah yang ditanyakan: bukan hanya pertemuan pertama, tetapi pertemuan kesekian atau waktu pada kedipan tertentu. Setiap pertemuan berikutnya berjarak tepat satu KPK periode dari pertemuan sebelumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur variasi soal diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi variasi soal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cari KPK kedua periode sebagai jarak antar pertemuan, kalikan dengan nomor pertemuan yang diminta, dan periksa dengan membagi terhadap kedua periode.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus variasi soal dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada variasi soal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data variasi soal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang variasi soal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: dua lampu berperiode 9 dan 12 detik berkedip bersama sekarang; kapan pertemuan kedua berikutnya? Pengerjaan: KPK(9, 12) = 36; pertemuan kedua berikutnya 2×36 = 72 detik lagi. Latihan: lampu 4 dan 10 detik; berapa jarak antar pertemuan bersamanya? Kunci: 20 detik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lampu berkedip bersama. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Periode kedipan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya variasi soal. Materi "penerapan Periode kedipan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, variasi soal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Periode kedipan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil variasi soal sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Periode kedipan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada variasi soal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lampu berkedip bersama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab variasi soal adalah menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 00 + 9 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2108,43 +1350,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Periode kedipan pada soal sehari-hari secara tepat dalam rangkaian lampu berkedip bersama. Pada akhir subbab, pembaca sanggup membedakan penerapan Periode kedipan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lampu berkedip bersama.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Periode kedipan pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Periode kedipan pada soal sehari-hari dalam lampu berkedip bersama</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama lampu berkedip bersama dibedah dari sisi penerapan Periode kedipan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Periode kedipan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (penerapan Periode kedipan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada lampu berkedip bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Waktu bertemu dua jadwal berkala adalah kelipatan persekutuan terkecil periodenya. Pada subbab ini tekanan diberikan pada penerapan Periode kedipan pada soal sehari-hari: Ilustrasinya, KPK dari 5 dan 5 ialah 5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Periode kedipan pada soal sehari-hari bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Periode kedipan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Periode kedipan pada soal sehari-hari dapat dibaca dari contoh: pertama waktu bertemu lagi adalah KPK(11, 5) = 55 menit, jadi bersama lagi pukul 07.00 + 55 menit; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lampu berkedip bersama diambil kasus yang memuat penerapan Periode kedipan pada soal sehari-hari, lalu penerapan Periode kedipan pada soal sehari-hari dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Periode kedipan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Periode kedipan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 11 menit dan bus B tiap 5 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(11, 5) = 55 menit, jadi bersama lagi pukul 07.00 + 55 menit. Latihan: kegiatan tiap 12 hari dan 5 hari bertemu sesudah berapa hari? Kunci: 60 hari. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lampu berkedip bersama. Ruang subbab sebelumnya ("Variasi soal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Periode kedipan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Roda gigi yang sefase".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Variasi soal" sebagai bekal masuk; tanpa bekal itu, penerapan Periode kedipan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lampu berkedip bersama untuk dipakai pada bab berikutnya, "Roda gigi yang sefase". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan lampu berkedip bersama dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Variasi soal", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Roda gigi yang sefase". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Periode kedipan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Periode kedipan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab penerapan Periode kedipan pada soal sehari-hari adalah menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 00 + 55 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2153,7 +1378,7 @@
 <details>
 <summary><h2>Bab 9: Roda gigi yang sefase</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui jumlah gigi; Banyak putaran; KPK; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan roda gigi yang sefase sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui jumlah gigi; Banyak putaran; KPK; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan roda gigi yang sefase sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah gigi</h3></summary>
@@ -2161,40 +1386,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah gigi secara tepat dalam rangkaian roda gigi yang sefase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jumlah gigi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil jumlah gigi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jumlah gigi dalam roda gigi yang sefase</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok roda gigi yang sefase ditinjau khusus lewat jumlah gigi</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 9" sampai memperoleh kunci 54</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jumlah gigi dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (jumlah gigi) diurai lebih dulu, sebab kekeliruan pada roda gigi yang sefase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami jumlah gigi, pengertian pokok roda gigi yang sefase perlu ditegaskan lebih dulu. Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Ilustrasinya, kelipatan 11 berjalan 11, 22, 33 dengan langkah tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jumlah gigi bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jumlah gigi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur jumlah gigi mengikuti alur pengerjaan contohnya sendiri: mula-mula kalikan berturut-turut, 9×1 = 9, 9×2 = 18, 9×3 = 27, 9×4 = 36, 9×5 = 45; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda gigi yang sefase diambil kasus yang memuat jumlah gigi, lalu jumlah gigi dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jumlah gigi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jumlah gigi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 9. Pengerjaan: kalikan berturut-turut, 9×1 = 9, 9×2 = 18, 9×3 = 27, 9×4 = 36, 9×5 = 45. Latihan: kelipatan ke-6 dari 9. Kunci: 54. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam roda gigi yang sefase. Ruang subbab berikutnya ("Banyak putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas jumlah gigi; kelanjutannya pada "Banyak putaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah gigi meletakkan bekal bagi seluruh rangkaian roda gigi yang sefase. Ke depan, hasilnya diteruskan ke "Banyak putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan roda gigi yang sefase dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Banyak putaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2204,43 +1413,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan banyak putaran secara tepat dalam rangkaian roda gigi yang sefase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai banyak putaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat banyak putaran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok banyak putaran dalam roda gigi yang sefase</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti roda gigi yang sefase yang menjadi perhatian di sini ialah banyak putaran</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 6" sampai memperoleh kunci 36</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: banyak putaran dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — banyak putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di roda gigi yang sefase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami banyak putaran, pengertian pokok roda gigi yang sefase perlu ditegaskan lebih dulu. Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Ilustrasinya, kelipatan 6 berjalan 6, 12, 18 dengan langkah tetap. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kelipatan 8 berjalan 8, 16, 24 dengan langkah tetap; keadaan tersebut menjadi ciri banyak putaran pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: kelipatan 8 berjalan 8, 16, 24 dengan langkah tetap. Keadaan itu dipakai untuk menunjukkan maksud banyak putaran secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada banyak putaran bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal banyak putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan banyak putaran berjalan runtut: diawali kalikan berturut-turut, 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda gigi yang sefase diambil kasus yang memuat banyak putaran, lalu banyak putaran dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data banyak putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga banyak putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 6. Pengerjaan: kalikan berturut-turut, 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30. Latihan: kelipatan ke-6 dari 6. Kunci: 36. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Joko di halaman sekolah: tuliskan lima kelipatan pertama dari 10. Pengerjaan: kalikan berturut-turut, 10×1 = 10, 10×2 = 20, 10×3 = 30, 10×4 = 40, 10×5 = 50. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang banyak putaran tanpa bantuan lambang contoh utama. Di pasar pagi, Rudi menjumpai persoalan berikut: tuliskan lima kelipatan pertama dari 7. Pengerjaan: kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini roda gigi yang sefase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jumlah gigi") dan subbab berikutnya ("KPK") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada banyak putaran; pokok "KPK" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah gigi" sebagai bekal masuk; tanpa bekal itu, banyak putaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "KPK", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan roda gigi yang sefase dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Jumlah gigi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "KPK". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada banyak putaran, kekeliruan khas pembaca adalah tertukar antara banyak putaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab banyak putaran adalah memulai daftar kelipatan dari nol atau melompat tidak tetap. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6×1 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2250,40 +1442,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPK secara tepat dalam rangkaian roda gigi yang sefase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPK tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa kPK dengan tepat, sebagai bagian dari penguasaan roda gigi yang sefase.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok KPK dalam roda gigi yang sefase</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama roda gigi yang sefase dibedah dari sisi kPK</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 16" sampai memperoleh kunci 48</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPK dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (KPK) diurai lebih dulu, sebab kekeliruan pada roda gigi yang sefase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Pada subbab ini tekanan diberikan pada kPK: Ilustrasinya, kelipatan 10 berjalan 10, 20, 30 dengan langkah tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPK bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPK dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur kPK mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 6 berjalan 6, 12, 18, 24, 30; sesudah itu kelipatan 10 berjalan 10, 20, 30; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi roda gigi yang sefase diambil kasus yang memuat KPK, lalu KPK dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPK dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPK harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 6 dan 10 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24, 30; kelipatan 10 berjalan 10, 20, 30; bilangan pertama yang sama ialah 30. Latihan: KPK dari 6 dan 16. Kunci: 48. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam roda gigi yang sefase. Ruang subbab sebelumnya ("Banyak putaran") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kPK. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Banyak putaran" sebagai bekal masuk; tanpa bekal itu, KPK kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan roda gigi yang sefase dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Banyak putaran", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2293,40 +1469,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian roda gigi yang sefase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai roda gigi yang sefase.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam roda gigi yang sefase</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama roda gigi yang sefase dibedah dari sisi contoh</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 7" sampai memperoleh kunci 42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda gigi yang sefase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok roda gigi yang sefase perlu ditegaskan lebih dulu. Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Ilustrasinya, kelipatan 6 berjalan 6, 12, 18 dengan langkah tetap. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kelipatan 11 berjalan 11, 22, 33 dengan langkah tetap; keadaan tersebut menjadi ciri contoh pada bab ini. Sisi khas contoh tampak ketika kelipatan 5 berjalan 5, 10, 15 dengan langkah tetap. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang roda gigi yang sefase yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 7. Pengerjaan: kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35. Latihan: kelipatan ke-6 dari 7. Kunci: 42. Angka 5 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Putri di dapur rumah menghadapi keadaan ini: tuliskan lima kelipatan pertama dari 9. Pengerjaan: kalikan berturut-turut, 9×1 = 9, 9×2 = 18, 9×3 = 27, 9×4 = 36, 9×5 = 45. Keadaan keseharian semacam itu sengaja dipilih agar contoh terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini roda gigi yang sefase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("KPK") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "KPK" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "KPK" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2336,43 +1496,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian roda gigi yang sefase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam roda gigi yang sefase</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti roda gigi yang sefase yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 11" sampai memperoleh kunci 66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam roda gigi yang sefase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Memeriksa hasil KPK roda gigi dilakukan dengan membagi hasil terhadap banyak gigi kedua roda: hasil harus utuh untuk kedua roda dan menunjukkan banyak putaran masing-masing sampai giginya sefase lagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bagi KPK yang diperoleh dengan gigi roda pertama dan kedua, baca hasil sebagai banyak putaran, dan pastikan keduanya bilangan utuh tanpa sisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa KPK gigi 12 dan 16 yang dinyatakan 48. Pengerjaan: 48÷12 = 4 putaran roda pertama dan 48÷16 = 3 putaran roda kedua, keduanya utuh, jadi 48 benar. Latihan: periksa waktu sefase roda bergigi 10 dan 15. Kunci: 30 satuan, dari 3 dan 2 putaran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam roda gigi yang sefase. Ruang subbab sebelumnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "KPK pada pecahan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal roda gigi yang sefase untuk dipakai pada bab berikutnya, "KPK pada pecahan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "KPK pada pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam roda gigi yang sefase. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah memulai daftar kelipatan dari nol atau melompat tidak tetap. Obatnya, pengerjaan 11×1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2381,7 +1524,7 @@
 <details>
 <summary><h2>Bab 10: KPK pada pecahan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menyamakan penyebut; KPK penyebut; Contoh penjumlahan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK pada pecahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menyamakan penyebut; KPK penyebut; Contoh penjumlahan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK pada pecahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyamakan penyebut</h3></summary>
@@ -2389,40 +1532,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyamakan penyebut secara tepat dalam rangkaian KPK pada pecahan. Pada akhir subbab, pembaca sanggup membedakan menyamakan penyebut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK pada pecahan.</p>
-
+  <p>Pembaca diharapkan bisa menyamakan penyebut dengan tepat, sebagai bagian dari penguasaan kPK pada pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyamakan penyebut dalam KPK pada pecahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kPK pada pecahan yang menjadi perhatian di sini ialah menyamakan penyebut</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 17" sampai memperoleh kunci 170</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyamakan penyebut dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menyamakan penyebut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK pada pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menyamakan penyebut, pengertian pokok kPK pada pecahan perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 6 dan 10 ialah 30. Sisi khas menyamakan penyebut tampak ketika KPK dari 5 dan 5 ialah 5. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyamakan penyebut bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyamakan penyebut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menyamakan penyebut berjalan runtut: diawali kelipatan 10 berjalan 10, 20, 30, 40, 50, 60, 70; diteruskan kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK pada pecahan diambil kasus yang memuat menyamakan penyebut, lalu menyamakan penyebut dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyamakan penyebut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyamakan penyebut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 7 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30, 40, 50, 60, 70; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70; bilangan pertama yang sama ialah 70. Latihan: KPK dari 10 dan 17. Kunci: 170. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di dapur rumah, Nina menjumpai persoalan berikut: cari KPK dari 6 dan 5 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24, 30; kelipatan 5 berjalan 5, 10, 15, 20, 25, 30; bilangan pertama yang sama ialah 30. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK pada pecahan. Ruang subbab berikutnya ("KPK penyebut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyamakan penyebut; kelanjutannya pada "KPK penyebut" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyamakan penyebut meletakkan bekal bagi seluruh rangkaian KPK pada pecahan. Ke depan, hasilnya diteruskan ke "KPK penyebut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK pada pecahan dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "KPK penyebut". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2432,43 +1559,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPK penyebut secara tepat dalam rangkaian KPK pada pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai KPK penyebut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat kPK penyebut secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok KPK penyebut dalam KPK pada pecahan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama kPK pada pecahan dibedah dari sisi kPK penyebut</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 16" sampai memperoleh kunci 80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPK penyebut dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — KPK penyebut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK pada pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada kPK penyebut: Ilustrasinya, KPK dari 10 dan 10 ialah 10. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 11 dan 5 ialah 55. Keadaan itu dipakai untuk menunjukkan maksud kPK penyebut secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 7 dan 5 ialah 35, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: KPK dari 5 dan 8 ialah 40; gambaran itu menegaskan sisi kPK penyebut yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPK penyebut bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPK penyebut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur kPK penyebut mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 10 berjalan 10, 20, 30; sesudah itu kelipatan 6 berjalan 6, 12, 18, 24, 30; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK pada pecahan diambil kasus yang memuat KPK penyebut, lalu KPK penyebut dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPK penyebut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPK penyebut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 6 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30; kelipatan 6 berjalan 6, 12, 18, 24, 30; bilangan pertama yang sama ialah 30. Latihan: KPK dari 10 dan 16. Kunci: 80. Angka 8 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Rudi di perpustakaan kecil: cari KPK dari 9 dan 7 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63; bilangan pertama yang sama ialah 63. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang kPK penyebut tanpa bantuan lambang contoh utama. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Tuti: cari KPK dari 8 dan 7 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56; bilangan pertama yang sama ialah 56. Keadaan tambahan ini memperlihatkan bahwa kPK penyebut bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Eko di warung ibu: cari KPK dari 10 dan 8 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30, 40; kelipatan 8 berjalan 8, 16, 24, 32, 40; bilangan pertama yang sama ialah 40. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang kPK penyebut tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK pada pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyamakan penyebut") dan subbab berikutnya ("Contoh penjumlahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kPK penyebut; pokok "Contoh penjumlahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyamakan penyebut" sebagai bekal masuk; tanpa bekal itu, KPK penyebut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh penjumlahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK pada pecahan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menyamakan penyebut" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Contoh penjumlahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada KPK penyebut, kekeliruan khas pembaca adalah tertukar antara KPK penyebut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat kPK penyebut karena mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2478,40 +1588,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh penjumlahan secara tepat dalam rangkaian KPK pada pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh penjumlahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh penjumlahan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh penjumlahan dalam KPK pada pecahan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama kPK pada pecahan dibedah dari sisi contoh penjumlahan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 15" sampai memperoleh kunci 30</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh penjumlahan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — contoh penjumlahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK pada pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Tekanan subbab ini ada pada contoh penjumlahan: Ilustrasinya, KPK dari 5 dan 10 ialah 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh penjumlahan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh penjumlahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan contoh penjumlahan berjalan runtut: diawali kelipatan 10 berjalan 10; diteruskan kelipatan 5 berjalan 5, 10; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh penjumlahan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada contoh penjumlahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh penjumlahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh penjumlahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 5 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10; kelipatan 5 berjalan 5, 10; bilangan pertama yang sama ialah 10. Latihan: KPK dari 10 dan 15. Kunci: 30. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK pada pecahan. Ruang subbab sebelumnya ("KPK penyebut") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh penjumlahan; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "KPK penyebut" sebagai bekal masuk; tanpa bekal itu, contoh penjumlahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh penjumlahan sebagai bahan mentahnya.</p>
+  <p>Sesudah "KPK penyebut", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2521,40 +1615,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian KPK pada pecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam KPK pada pecahan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama kPK pada pecahan dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 7 dan 18" sampai memperoleh kunci 126</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada KPK pada pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, KPK dari 11 dan 8 ialah 88. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 7 dan 6 ialah 42. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus. Sisi khas memeriksa hasil tampak ketika KPK dari 7 dan 8 ialah 56. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; diteruskan kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK pada pecahan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 7 dan 11 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; bilangan pertama yang sama ialah 77. Latihan: KPK dari 7 dan 18. Kunci: 126. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Bagas: cari KPK dari 11 dan 6 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66; kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66; bilangan pertama yang sama ialah 66. Keadaan tambahan ini memperlihatkan bahwa memeriksa hasil bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK pada pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh penjumlahan") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh penjumlahan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Contoh penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2564,40 +1642,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian KPK pada pecahan. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK pada pecahan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis kesimpulan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam KPK pada pecahan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok kPK pada pecahan ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 9 dan 15" sampai memperoleh kunci 45</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK pada pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, KPK dari 8 dan 11 ialah 88. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 11 dan 10 ialah 110; keadaan tersebut menjadi ciri menulis kesimpulan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 9 berjalan 9, 18; sesudah itu kelipatan 6 berjalan 6, 12, 18; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK pada pecahan yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 9 dan 6 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18; kelipatan 6 berjalan 6, 12, 18; bilangan pertama yang sama ialah 18. Latihan: KPK dari 9 dan 15. Kunci: 45. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK pada pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Menyamakan penyebut pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Menyamakan penyebut pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyamakan penyebut pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyamakan penyebut pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2607,43 +1669,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyamakan penyebut pada soal sehari-hari secara tepat dalam rangkaian KPK pada pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Menyamakan penyebut pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menyamakan penyebut pada soal sehari-hari sebagai bekal menguasai kPK pada pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyamakan penyebut pada soal sehari-hari dalam KPK pada pecahan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok kPK pada pecahan ditinjau khusus lewat penerapan Menyamakan penyebut pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 20" sampai memperoleh kunci 20</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menyamakan penyebut pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menyamakan penyebut pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK pada pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Tekanan subbab ini ada pada penerapan Menyamakan penyebut pada soal sehari-hari: Ilustrasinya, KPK dari 6 dan 6 ialah 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menyamakan penyebut pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menyamakan penyebut pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Menyamakan penyebut pada soal sehari-hari dapat dibaca dari contoh: pertama kelipatan 10 berjalan 10; berikutnya kelipatan 10 berjalan 10; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK pada pecahan yang memuat penerapan Menyamakan penyebut pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada penerapan Menyamakan penyebut pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menyamakan penyebut pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menyamakan penyebut pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 10 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10; kelipatan 10 berjalan 10; bilangan pertama yang sama ialah 10. Latihan: KPK dari 10 dan 20. Kunci: 20. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK pada pecahan. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menyamakan penyebut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Menyamakan penyebut pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Menyamakan penyebut" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Menyamakan penyebut pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menyamakan penyebut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Menyamakan penyebut". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menyamakan penyebut pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Menyamakan penyebut pada soal sehari-hari ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2653,40 +1698,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menyamakan penyebut secara tepat dalam rangkaian KPK pada pecahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Menyamakan penyebut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Menyamakan penyebut dengan tepat, sebagai bagian dari penguasaan kPK pada pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menyamakan penyebut dalam KPK pada pecahan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok kPK pada pecahan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Menyamakan penyebut</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 8 dan 15" sampai memperoleh kunci 120</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Menyamakan penyebut, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Menyamakan penyebut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK pada pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Menyamakan penyebut: Ilustrasinya, KPK dari 11 dan 11 ialah 11. Sisi khas pemeriksaan hasil pekerjaan tentang Menyamakan penyebut tampak ketika KPK dari 8 dan 8 ialah 8. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Menyamakan penyebut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyamakan penyebut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Menyamakan penyebut mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56; sesudah itu kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK pada pecahan yang memuat pemeriksaan hasil pekerjaan tentang Menyamakan penyebut: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada pemeriksaan hasil pekerjaan tentang Menyamakan penyebut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Menyamakan penyebut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyamakan penyebut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 8 dan 7 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56; bilangan pertama yang sama ialah 56. Latihan: KPK dari 8 dan 15. Kunci: 120. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK pada pecahan. Ruang subbab sebelumnya ("penerapan Menyamakan penyebut pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyamakan penyebut; sambungan materinya diteruskan pada bab berikutnya, "Kelipatan pada pola bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menyamakan penyebut pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menyamakan penyebut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal KPK pada pecahan untuk dipakai pada bab berikutnya, "Kelipatan pada pola bilangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "penerapan Menyamakan penyebut pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Kelipatan pada pola bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2695,7 +1724,7 @@
 <details>
 <summary><h2>Bab 11: Kelipatan pada pola bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui pola loncat; Kelipatan sebagai pola; Memprediksi suku; Memeriksa prediksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelipatan pada pola bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui pola loncat; Kelipatan sebagai pola; Memprediksi suku; Memeriksa prediksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelipatan pada pola bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pola loncat</h3></summary>
@@ -2703,40 +1732,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola loncat secara tepat dalam rangkaian kelipatan pada pola bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pola loncat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pola loncat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola loncat dalam kelipatan pada pola bilangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama kelipatan pada pola bilangan dibedah dari sisi pola loncat</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 7" sampai memperoleh kunci 42</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pola loncat, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pola loncat) diurai lebih dulu, sebab kekeliruan pada kelipatan pada pola bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Dalam subbab ini pengertian tersebut difokuskan pada pola loncat: Ilustrasinya, kelipatan 6 berjalan 6, 12, 18 dengan langkah tetap. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kelipatan 9 berjalan 9, 18, 27 dengan langkah tetap; keadaan tersebut menjadi ciri pola loncat pada bab ini. Catatan pembeda subbab ini: kelipatan 7 berjalan 7, 14, 21 dengan langkah tetap; gambaran itu menegaskan sisi pola loncat yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pola loncat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pola loncat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk pola loncat, langkah yang dilatih ialah: kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelipatan pada pola bilangan yang memuat pola loncat: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada pola loncat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pola loncat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pola loncat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 7. Pengerjaan: kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35. Latihan: kelipatan ke-6 dari 7. Kunci: 42. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari warung ibu yang melibatkan Maya: tuliskan lima kelipatan pertama dari 5. Pengerjaan: kalikan berturut-turut, 5×1 = 5, 5×2 = 10, 5×3 = 15, 5×4 = 20, 5×5 = 25. Keadaan tambahan ini memperlihatkan bahwa pola loncat bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kelipatan pada pola bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kelipatan sebagai pola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pola loncat; pokok "Kelipatan sebagai pola" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pola loncat meletakkan bekal bagi seluruh rangkaian kelipatan pada pola bilangan. Ke depan, hasilnya diteruskan ke "Kelipatan sebagai pola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Kelipatan sebagai pola". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2746,43 +1759,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelipatan sebagai pola secara tepat dalam rangkaian kelipatan pada pola bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kelipatan sebagai pola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil kelipatan sebagai pola tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kelipatan sebagai pola dalam kelipatan pada pola bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kelipatan pada pola bilangan yang menjadi perhatian di sini ialah kelipatan sebagai pola</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 5" sampai memperoleh kunci 30</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kelipatan sebagai pola, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (kelipatan sebagai pola) diurai lebih dulu, sebab kekeliruan pada kelipatan pada pola bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami kelipatan sebagai pola, pengertian pokok kelipatan pada pola bilangan perlu ditegaskan lebih dulu. Kelipatan suatu bilangan adalah hasil kalinya dengan 1, 2, 3, dan seterusnya tanpa berhenti. Ilustrasinya, kelipatan 7 berjalan 7, 14, 21 dengan langkah tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kelipatan sebagai pola.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kelipatan sebagai pola, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur kelipatan sebagai pola mengikuti alur pengerjaan contohnya sendiri: mula-mula kalikan berturut-turut, 5×1 = 5, 5×2 = 10, 5×3 = 15, 5×4 = 20, 5×5 = 25; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelipatan pada pola bilangan yang memuat kelipatan sebagai pola: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada kelipatan sebagai pola baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kelipatan sebagai pola diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kelipatan sebagai pola, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 5. Pengerjaan: kalikan berturut-turut, 5×1 = 5, 5×2 = 10, 5×3 = 15, 5×4 = 20, 5×5 = 25. Latihan: kelipatan ke-6 dari 5. Kunci: 30. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kelipatan pada pola bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pola loncat") dan subbab berikutnya ("Memprediksi suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kelipatan sebagai pola; pokok "Memprediksi suku" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola loncat" sebagai bekal masuk; tanpa bekal itu, kelipatan sebagai pola kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memprediksi suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Pola loncat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memprediksi suku". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kelipatan sebagai pola ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat kelipatan sebagai pola karena memulai daftar kelipatan dari nol atau melompat tidak tetap. Pada pengerjaan 5×1 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2792,40 +1788,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memprediksi suku secara tepat dalam rangkaian kelipatan pada pola bilangan. Pada akhir subbab, pembaca sanggup membedakan memprediksi suku dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kelipatan pada pola bilangan.</p>
-
+  <p>Di akhir subbab, pembaca mampu memprediksi suku sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memprediksi suku dalam kelipatan pada pola bilangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kelipatan pada pola bilangan yang menjadi perhatian di sini ialah memprediksi suku</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 8" sampai memperoleh kunci 48</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memprediksi suku dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memprediksi suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelipatan pada pola bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kelipatan suatu bilangan adalah hasil kalinya dengan 1, 2, 3, dan seterusnya tanpa berhenti. Dalam subbab ini pengertian tersebut difokuskan pada memprediksi suku: Ilustrasinya, kelipatan 5 berjalan 5, 10, 15 dengan langkah tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memprediksi suku bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memprediksi suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memprediksi suku, langkah yang dilatih ialah: kalikan berturut-turut, 8×1 = 8, 8×2 = 16, 8×3 = 24, 8×4 = 32, 8×5 = 40; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kelipatan pada pola bilangan diambil kasus yang memuat memprediksi suku, lalu memprediksi suku dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memprediksi suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memprediksi suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 8. Pengerjaan: kalikan berturut-turut, 8×1 = 8, 8×2 = 16, 8×3 = 24, 8×4 = 32, 8×5 = 40. Latihan: kelipatan ke-6 dari 8. Kunci: 48. Latihan memakai bilangan lain, antara lain 6 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kelipatan pada pola bilangan. Ruang subbab sebelumnya ("Kelipatan sebagai pola") dan subbab berikutnya ("Memeriksa prediksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memprediksi suku; pokok "Memeriksa prediksi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelipatan sebagai pola" sebagai bekal masuk; tanpa bekal itu, memprediksi suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa prediksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kelipatan pada pola bilangan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Kelipatan sebagai pola", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa prediksi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2835,40 +1815,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa prediksi secara tepat dalam rangkaian kelipatan pada pola bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa prediksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa prediksi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa prediksi dalam kelipatan pada pola bilangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok kelipatan pada pola bilangan ditinjau khusus lewat memeriksa prediksi</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 11" sampai memperoleh kunci 66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa prediksi sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa prediksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kelipatan pada pola bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan suatu bilangan adalah hasil kalinya dengan 1, 2, 3, dan seterusnya tanpa berhenti. Tekanan subbab ini ada pada memeriksa prediksi: Ilustrasinya, kelipatan 8 berjalan 8, 16, 24 dengan langkah tetap. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kelipatan 5 berjalan 5, 10, 15 dengan langkah tetap, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kelipatan 5 berjalan 5, 10, 15 dengan langkah tetap; keadaan tersebut menjadi ciri memeriksa prediksi pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa prediksi diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa prediksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memeriksa prediksi, langkah yang dilatih ialah: kalikan berturut-turut, 11×1 = 11, 11×2 = 22, 11×3 = 33, 11×4 = 44, 11×5 = 55; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa prediksi dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada memeriksa prediksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa prediksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa prediksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 11. Pengerjaan: kalikan berturut-turut, 11×1 = 11, 11×2 = 22, 11×3 = 33, 11×4 = 44, 11×5 = 55. Latihan: kelipatan ke-6 dari 11. Kunci: 66. Latihan memakai bilangan lain, antara lain 9 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Sari di warung ibu menghadapi keadaan ini: tuliskan lima kelipatan pertama dari 7. Pengerjaan: kalikan berturut-turut, 7×1 = 7, 7×2 = 14, 7×3 = 21, 7×4 = 28, 7×5 = 35. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa prediksi terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari taman dekat rumah yang melibatkan Lala: tuliskan lima kelipatan pertama dari 11. Pengerjaan: kalikan berturut-turut, 11×1 = 11, 11×2 = 22, 11×3 = 33, 11×4 = 44, 11×5 = 55. Keadaan tambahan ini memperlihatkan bahwa memeriksa prediksi bekerja juga di luar soal bersimbol. Di kelas seusai pelajaran, Sinta menjumpai persoalan berikut: tuliskan lima kelipatan pertama dari 10. Pengerjaan: kalikan berturut-turut, 10×1 = 10, 10×2 = 20, 10×3 = 30, 10×4 = 40, 10×5 = 50. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kelipatan pada pola bilangan. Ruang subbab sebelumnya ("Memprediksi suku") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa prediksi. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memprediksi suku" sebagai bekal masuk; tanpa bekal itu, memeriksa prediksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa prediksi sebagai bahan mentahnya.</p>
+  <p>Sesudah "Memprediksi suku", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2878,40 +1842,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian kelipatan pada pola bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai kelipatan pada pola bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam kelipatan pada pola bilangan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama kelipatan pada pola bilangan dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "kelipatan ke-6 dari 6" sampai memperoleh kunci 36</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis kesimpulan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kelipatan pada pola bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Daftar kelipatan naik dengan langkah tetap sebesar bilangan itu sendiri. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, kelipatan 10 berjalan 10, 20, 30 dengan langkah tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama kalikan berturut-turut, 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelipatan pada pola bilangan yang memuat menulis kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menulis kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tuliskan lima kelipatan pertama dari 6. Pengerjaan: kalikan berturut-turut, 6×1 = 6, 6×2 = 12, 6×3 = 18, 6×4 = 24, 6×5 = 30. Latihan: kelipatan ke-6 dari 6. Kunci: 36. Latihan memakai bilangan lain, antara lain 4 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kelipatan pada pola bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa prediksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "KPK dengan sisa yang sama".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa prediksi" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kelipatan pada pola bilangan untuk dipakai pada bab berikutnya, "KPK dengan sisa yang sama". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa prediksi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "KPK dengan sisa yang sama". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2920,7 +1868,7 @@
 <details>
 <summary><h2>Bab 12: KPK dengan sisa yang sama</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui bentuk soal khusus; Langkah pengerjaan; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK dengan sisa yang sama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui bentuk soal khusus; Langkah pengerjaan; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK dengan sisa yang sama sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Bentuk soal khusus</h3></summary>
@@ -2928,40 +1876,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk soal khusus secara tepat dalam rangkaian KPK dengan sisa yang sama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bentuk soal khusus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat bentuk soal khusus secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk soal khusus dalam KPK dengan sisa yang sama</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti kPK dengan sisa yang sama yang menjadi perhatian di sini ialah bentuk soal khusus</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 16" sampai memperoleh kunci 80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk soal khusus, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — bentuk soal khusus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan sisa yang sama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami bentuk soal khusus, pengertian pokok kPK dengan sisa yang sama perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 6 dan 7 ialah 42. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 7 dan 11 ialah 77, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk soal khusus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk soal khusus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan bentuk soal khusus berjalan runtut: diawali kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; diteruskan kelipatan 11 berjalan 11, 22, 33, 44, 55; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK dengan sisa yang sama yang memuat bentuk soal khusus: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada bentuk soal khusus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk soal khusus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk soal khusus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 11 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; kelipatan 11 berjalan 11, 22, 33, 44, 55; bilangan pertama yang sama ialah 55. Latihan: KPK dari 5 dan 16. Kunci: 80. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Tuti di lapangan kampung menghadapi keadaan ini: cari KPK dari 5 dan 6 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30; kelipatan 6 berjalan 6, 12, 18, 24, 30; bilangan pertama yang sama ialah 30. Keadaan keseharian semacam itu sengaja dipilih agar bentuk soal khusus terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK dengan sisa yang sama dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Langkah pengerjaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas bentuk soal khusus; kelanjutannya pada "Langkah pengerjaan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk soal khusus meletakkan bekal bagi seluruh rangkaian KPK dengan sisa yang sama. Ke depan, hasilnya diteruskan ke "Langkah pengerjaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Langkah pengerjaan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -2971,43 +1903,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan langkah pengerjaan secara tepat dalam rangkaian KPK dengan sisa yang sama. Pada akhir subbab, pembaca sanggup membedakan langkah pengerjaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK dengan sisa yang sama.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil langkah pengerjaan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok langkah pengerjaan dalam KPK dengan sisa yang sama</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kPK dengan sisa yang sama yang menjadi perhatian di sini ialah langkah pengerjaan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 8 dan 14" sampai memperoleh kunci 56</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: langkah pengerjaan dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — langkah pengerjaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan sisa yang sama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada langkah pengerjaan: Ilustrasinya, KPK dari 10 dan 5 ialah 10. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 9 dan 9 ialah 9. Keadaan itu dipakai untuk menunjukkan maksud langkah pengerjaan secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 7 dan 5 ialah 35; keadaan tersebut menjadi ciri langkah pengerjaan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada langkah pengerjaan bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal langkah pengerjaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk langkah pengerjaan, langkah yang dilatih ialah: kelipatan 8 berjalan 8, 16, 24; dilanjutkan kelipatan 6 berjalan 6, 12, 18, 24; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan sisa yang sama diambil kasus yang memuat langkah pengerjaan, lalu langkah pengerjaan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data langkah pengerjaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga langkah pengerjaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 8 dan 6 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24; kelipatan 6 berjalan 6, 12, 18, 24; bilangan pertama yang sama ialah 24. Latihan: KPK dari 8 dan 14. Kunci: 56. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal. Di warung ibu, Putri menjumpai persoalan berikut: cari KPK dari 10 dan 7 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30, 40, 50, 60, 70; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70; bilangan pertama yang sama ialah 70. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK dengan sisa yang sama. Ruang subbab sebelumnya ("Bentuk soal khusus") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada langkah pengerjaan; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk soal khusus" sebagai bekal masuk; tanpa bekal itu, langkah pengerjaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan sisa yang sama dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Bentuk soal khusus" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada langkah pengerjaan, kekeliruan khas pembaca adalah tertukar antara langkah pengerjaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat langkah pengerjaan ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3017,40 +1932,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian KPK dengan sisa yang sama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam KPK dengan sisa yang sama</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kPK dengan sisa yang sama yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 8 dan 18" sampai memperoleh kunci 72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan sisa yang sama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok kPK dengan sisa yang sama perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 11 dan 10 ialah 110. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 5 dan 8 ialah 40; keadaan tersebut menjadi ciri contoh pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 8 berjalan 8, 16, 24, 32, 40; sesudah itu kelipatan 10 berjalan 10, 20, 30, 40; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan sisa yang sama diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 8 dan 10 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40; kelipatan 10 berjalan 10, 20, 30, 40; bilangan pertama yang sama ialah 40. Latihan: KPK dari 8 dan 18. Kunci: 72. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 7, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Maya di perpustakaan kecil: cari KPK dari 6 dan 8 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24; kelipatan 8 berjalan 8, 16, 24; bilangan pertama yang sama ialah 24. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK dengan sisa yang sama. Ruang subbab sebelumnya ("Langkah pengerjaan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Langkah pengerjaan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan sisa yang sama dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Langkah pengerjaan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3060,43 +1959,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian KPK dengan sisa yang sama. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK dengan sisa yang sama.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai kPK dengan sisa yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam KPK dengan sisa yang sama</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kPK dengan sisa yang sama yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 17" sampai memperoleh kunci 102</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK dengan sisa yang sama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, KPK dari 11 dan 11 ialah 11. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 10 dan 5 ialah 10, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66; diteruskan kelipatan 11 berjalan 11, 22, 33, 44, 55, 66; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK dengan sisa yang sama diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 6 dan 11 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66; bilangan pertama yang sama ialah 66. Latihan: KPK dari 6 dan 17. Kunci: 102. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Tuti di taman dekat rumah menghadapi keadaan ini: cari KPK dari 5 dan 9 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45; kelipatan 9 berjalan 9, 18, 27, 36, 45; bilangan pertama yang sama ialah 45. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa hasil terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK dengan sisa yang sama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK dengan sisa yang sama dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab memeriksa hasil adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3106,43 +1988,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian KPK dengan sisa yang sama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam KPK dengan sisa yang sama</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kPK dengan sisa yang sama ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 17" sampai memperoleh kunci 102</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menulis kesimpulan) diurai lebih dulu, sebab kekeliruan pada KPK dengan sisa yang sama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, KPK dari 10 dan 5 ialah 10. Catatan pembeda subbab ini: KPK dari 10 dan 6 ialah 30; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66; dilanjutkan kelipatan 11 berjalan 11, 22, 33, 44, 55, 66; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 6 dan 11 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66; bilangan pertama yang sama ialah 66. Latihan: KPK dari 6 dan 17. Kunci: 102. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Sari menjumpai persoalan berikut: cari KPK dari 7 dan 10 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70; kelipatan 10 berjalan 10, 20, 30, 40, 50, 60, 70; bilangan pertama yang sama ialah 70. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK dengan sisa yang sama. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Bentuk soal khusus pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Bentuk soal khusus pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Bentuk soal khusus pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Bentuk soal khusus pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis kesimpulan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam KPK dengan sisa yang sama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menulis kesimpulan karena mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3152,43 +2017,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Bentuk soal khusus pada soal sehari-hari secara tepat dalam rangkaian KPK dengan sisa yang sama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Bentuk soal khusus pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Bentuk soal khusus pada soal sehari-hari sebagai bekal menguasai kPK dengan sisa yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Bentuk soal khusus pada soal sehari-hari dalam KPK dengan sisa yang sama</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kPK dengan sisa yang sama yang menjadi perhatian di sini ialah penerapan Bentuk soal khusus pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 12" sampai memperoleh kunci 60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Bentuk soal khusus pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — penerapan Bentuk soal khusus pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam KPK dengan sisa yang sama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada penerapan Bentuk soal khusus pada soal sehari-hari: Ilustrasinya, KPK dari 10 dan 10 ialah 10. Satu gambaran yang hanya dibahas di sini: KPK dari 11 dan 11 ialah 11. Dari gambaran itu pembaca melihat wujud nyata penerapan Bentuk soal khusus pada soal sehari-hari dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Bentuk soal khusus pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Bentuk soal khusus pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Bentuk soal khusus pada soal sehari-hari dapat dibaca dari contoh: pertama kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; berikutnya kelipatan 7 berjalan 7, 14, 21, 28, 35; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK dengan sisa yang sama yang memuat penerapan Bentuk soal khusus pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Bentuk soal khusus pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Bentuk soal khusus pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Bentuk soal khusus pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 7 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; kelipatan 7 berjalan 7, 14, 21, 28, 35; bilangan pertama yang sama ialah 35. Latihan: KPK dari 5 dan 12. Kunci: 60. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji. Di perpustakaan kecil, Sari menjumpai persoalan berikut: cari KPK dari 9 dan 7 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63; bilangan pertama yang sama ialah 63. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK dengan sisa yang sama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Bentuk soal khusus pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "KPK bilangan besar".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Bentuk soal khusus pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal KPK dengan sisa yang sama untuk dipakai pada bab berikutnya, "KPK bilangan besar". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "KPK bilangan besar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Bentuk soal khusus pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Bentuk soal khusus pada soal sehari-hari karena mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3197,7 +2045,7 @@
 <details>
 <summary><h2>Bab 13: KPK bilangan besar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui memakai faktorisasi; Langkah; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK bilangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui memakai faktorisasi; Langkah; Contoh; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan KPK bilangan besar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memakai faktorisasi</h3></summary>
@@ -3205,40 +2053,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai faktorisasi secara tepat dalam rangkaian KPK bilangan besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai faktorisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memakai faktorisasi dengan tepat, sebagai bagian dari penguasaan kPK bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai faktorisasi dalam KPK bilangan besar</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti kPK bilangan besar yang menjadi perhatian di sini ialah memakai faktorisasi</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 12" sampai memperoleh kunci 60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai faktorisasi dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memakai faktorisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memakai faktorisasi, pengertian pokok kPK bilangan besar perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 8 dan 7 ialah 56. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 9 dan 7 ialah 63; keadaan tersebut menjadi ciri memakai faktorisasi pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 6 dan 8 ialah 24, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai faktorisasi bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai faktorisasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memakai faktorisasi dapat dibaca dari contoh: pertama kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; berikutnya kelipatan 7 berjalan 7, 14, 21, 28, 35; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK bilangan besar diambil kasus yang memuat memakai faktorisasi, lalu memakai faktorisasi dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai faktorisasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai faktorisasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 7 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; kelipatan 7 berjalan 7, 14, 21, 28, 35; bilangan pertama yang sama ialah 35. Latihan: KPK dari 5 dan 12. Kunci: 60. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari halaman sekolah yang melibatkan Joko: cari KPK dari 5 dan 5 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5; kelipatan 5 berjalan 5; bilangan pertama yang sama ialah 5. Keadaan tambahan ini memperlihatkan bahwa memakai faktorisasi bekerja juga di luar soal bersimbol. Di pasar pagi, Bima menjumpai persoalan berikut: cari KPK dari 8 dan 11 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88; bilangan pertama yang sama ialah 88. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK bilangan besar. Ruang subbab berikutnya ("Langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memakai faktorisasi; kelanjutannya pada "Langkah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai faktorisasi meletakkan bekal bagi seluruh rangkaian KPK bilangan besar. Ke depan, hasilnya diteruskan ke "Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK bilangan besar dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Langkah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3248,43 +2080,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan langkah secara tepat dalam rangkaian KPK bilangan besar. Pada akhir subbab, pembaca sanggup membedakan langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK bilangan besar.</p>
-
+  <p>Pembaca diharapkan bisa langkah dengan tepat, sebagai bagian dari penguasaan kPK bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok langkah dalam KPK bilangan besar</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok kPK bilangan besar ditinjau khusus lewat langkah</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 8 dan 13" sampai memperoleh kunci 104</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: langkah dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Tekanan subbab ini ada pada langkah: Ilustrasinya, KPK dari 6 dan 8 ialah 24.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada langkah bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan langkah berjalan runtut: diawali kelipatan 8 berjalan 8, 16, 24, 32, 40; diteruskan kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK bilangan besar diambil kasus yang memuat langkah, lalu langkah dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 8 dan 5 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40; kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40; bilangan pertama yang sama ialah 40. Latihan: KPK dari 8 dan 13. Kunci: 104. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai faktorisasi") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas langkah; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai faktorisasi" sebagai bekal masuk; tanpa bekal itu, langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK bilangan besar dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Memakai faktorisasi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada langkah, kekeliruan khas pembaca adalah tertukar antara langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab langkah adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3294,40 +2109,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian KPK bilangan besar. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam KPK bilangan besar.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam KPK bilangan besar</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kPK bilangan besar ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 8 dan 17" sampai memperoleh kunci 136</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok kPK bilangan besar perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 7 dan 8 ialah 56.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk contoh, langkah yang dilatih ialah: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56, 64, 72; dilanjutkan kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63, 72; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi KPK bilangan besar diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 8 dan 9 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56, 64, 72; kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63, 72; bilangan pertama yang sama ialah 72. Latihan: KPK dari 8 dan 17. Kunci: 136. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam KPK bilangan besar. Ruang subbab sebelumnya ("Langkah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Langkah" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan KPK bilangan besar dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Langkah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3337,40 +2136,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian KPK bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa hasil dengan tepat, sebagai bagian dari penguasaan kPK bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam KPK bilangan besar</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kPK bilangan besar yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 22" sampai memperoleh kunci 22</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, KPK dari 5 dan 7 ialah 35. Sisi khas memeriksa hasil tampak ketika KPK dari 10 dan 5 ialah 10. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: kelipatan 11 berjalan 11; dilanjutkan kelipatan 11 berjalan 11; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang KPK bilangan besar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 11 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11; kelipatan 11 berjalan 11; bilangan pertama yang sama ialah 11. Latihan: KPK dari 11 dan 22. Kunci: 22. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di lapangan kampung, Bima menjumpai persoalan berikut: cari KPK dari 8 dan 5 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40; kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40; bilangan pertama yang sama ialah 40. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam KPK bilangan besar. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3380,40 +2163,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian KPK bilangan besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis kesimpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam KPK bilangan besar</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti kPK bilangan besar yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 16" sampai memperoleh kunci 176</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di KPK bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, KPK dari 6 dan 5 ialah 30.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 11 berjalan 11, 22, 33, 44, 55; sesudah itu kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 5 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55; kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; bilangan pertama yang sama ialah 55. Latihan: KPK dari 11 dan 16. Kunci: 176. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini KPK bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Taksiran nilai KPK".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal KPK bilangan besar untuk dipakai pada bab berikutnya, "Taksiran nilai KPK". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran nilai KPK". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3422,7 +2189,7 @@
 <details>
 <summary><h2>Bab 14: Taksiran nilai KPK</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menaksir hasil; Memeriksa taksiran; Kapan taksiran cukup; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran nilai KPK sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui menaksir hasil; Memeriksa taksiran; Kapan taksiran cukup; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran nilai KPK sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menaksir hasil</h3></summary>
@@ -3430,43 +2197,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir hasil secara tepat dalam rangkaian taksiran nilai KPK. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menaksir hasil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir hasil dalam taksiran nilai KPK</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti taksiran nilai KPK yang menjadi perhatian di sini ialah menaksir hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 18" sampai memperoleh kunci 198</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir hasil sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menaksir hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran nilai KPK, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menaksir hasil, pengertian pokok taksiran nilai KPK perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 9 dan 9 ialah 9. Satu gambaran yang hanya dibahas di sini: KPK dari 10 dan 9 ialah 90. Dari gambaran itu pembaca melihat wujud nyata menaksir hasil dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir hasil diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menaksir hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; sesudah itu kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir hasil dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menaksir hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 7 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; bilangan pertama yang sama ialah 77. Latihan: KPK dari 11 dan 18. Kunci: 198. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari pasar pagi yang melibatkan Sari: cari KPK dari 10 dan 9 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30, 40, 50, 60, 70, 80, 90; kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63, 72, 81, 90; bilangan pertama yang sama ialah 90. Keadaan tambahan ini memperlihatkan bahwa menaksir hasil bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran nilai KPK dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menaksir hasil. Materi "Memeriksa taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menaksir hasil meletakkan bekal bagi seluruh rangkaian taksiran nilai KPK. Ke depan, hasilnya diteruskan ke "Memeriksa taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir hasil sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Memeriksa taksiran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran nilai KPK. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menaksir hasil ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3476,43 +2226,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa taksiran secara tepat dalam rangkaian taksiran nilai KPK. Pada akhir subbab, pembaca sanggup membedakan memeriksa taksiran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam taksiran nilai KPK.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa taksiran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa taksiran dalam taksiran nilai KPK</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama taksiran nilai KPK dibedah dari sisi memeriksa taksiran</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 18" sampai memperoleh kunci 198</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa taksiran dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — memeriksa taksiran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran nilai KPK, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada memeriksa taksiran: Ilustrasinya, KPK dari 7 dan 10 ialah 70. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 7 dan 9 ialah 63, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa taksiran bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa taksiran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa taksiran mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; sesudah itu kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran nilai KPK diambil kasus yang memuat memeriksa taksiran, lalu memeriksa taksiran dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa taksiran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa taksiran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 7 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; bilangan pertama yang sama ialah 77. Latihan: KPK dari 11 dan 18. Kunci: 198. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 4 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari warung ibu yang melibatkan Bima: cari KPK dari 11 dan 7 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; bilangan pertama yang sama ialah 77. Keadaan tambahan ini memperlihatkan bahwa memeriksa taksiran bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran nilai KPK. Ruang subbab sebelumnya ("Menaksir hasil") dan subbab berikutnya ("Kapan taksiran cukup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa taksiran; pokok "Kapan taksiran cukup" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan taksiran cukup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran nilai KPK dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menaksir hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Kapan taksiran cukup". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa taksiran, kekeliruan khas pembaca adalah tertukar antara memeriksa taksiran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab memeriksa taksiran adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3522,43 +2255,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan taksiran cukup secara tepat dalam rangkaian taksiran nilai KPK. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan taksiran cukup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu kapan taksiran cukup sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kapan taksiran cukup dalam taksiran nilai KPK</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama taksiran nilai KPK dibedah dari sisi kapan taksiran cukup</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 15" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan taksiran cukup sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (kapan taksiran cukup) diurai lebih dulu, sebab kekeliruan pada taksiran nilai KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada kapan taksiran cukup: Ilustrasinya, KPK dari 10 dan 10 ialah 10. Sisi khas kapan taksiran cukup tampak ketika KPK dari 7 dan 9 ialah 63. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan taksiran cukup diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan taksiran cukup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada kapan taksiran cukup dapat dibaca dari contoh: pertama kelipatan 5 berjalan 5, 10; berikutnya kelipatan 10 berjalan 10; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan taksiran cukup dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada kapan taksiran cukup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan taksiran cukup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan taksiran cukup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 10 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10; kelipatan 10 berjalan 10; bilangan pertama yang sama ialah 10. Latihan: KPK dari 5 dan 15. Kunci: 15. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran nilai KPK dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa taksiran") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kapan taksiran cukup; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa taksiran" sebagai bekal masuk; tanpa bekal itu, kapan taksiran cukup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan taksiran cukup sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Memeriksa taksiran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan taksiran cukup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran nilai KPK. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab kapan taksiran cukup adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3568,40 +2284,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian taksiran nilai KPK. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam taksiran nilai KPK.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai taksiran nilai KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam taksiran nilai KPK</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti taksiran nilai KPK yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 15" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada taksiran nilai KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, KPK dari 5 dan 5 ialah 5. Satu gambaran yang hanya dibahas di sini: KPK dari 9 dan 10 ialah 90. Dari gambaran itu pembaca melihat wujud nyata contoh dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh, langkah yang dilatih ialah: kelipatan 5 berjalan 5, 10; dilanjutkan kelipatan 10 berjalan 10; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 10 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10; kelipatan 10 berjalan 10; bilangan pertama yang sama ialah 10. Latihan: KPK dari 5 dan 15. Kunci: 15. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran nilai KPK dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kapan taksiran cukup") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan taksiran cukup" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Sesudah "Kapan taksiran cukup", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3611,40 +2311,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian taksiran nilai KPK. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai taksiran nilai KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam taksiran nilai KPK</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti taksiran nilai KPK yang menjadi perhatian di sini ialah menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 20" sampai memperoleh kunci 20</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menulis kesimpulan) diurai lebih dulu, sebab kekeliruan pada taksiran nilai KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab menulis kesimpulan, pengertian bab taksiran nilai KPK itu dipakai dalam keadaan khusus: KPK dari 9 dan 8 ialah 72. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali kelipatan 10 berjalan 10; diteruskan kelipatan 10 berjalan 10; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Di pasar pagi, Maya diminta menyelesaikan persoalan cari KPK dari 9 dan 11 dengan daftar. Cara ia menyelesaikannya tertulis runtut: kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88, 99; bilangan pertama yang sama ialah 99. Sebagai latihan mandiri ia kemudian mengerjakan kPK dari 9 dan 20. Kunci: 180.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran nilai KPK. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("penerapan Menaksir hasil pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Menaksir hasil pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menaksir hasil pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Menaksir hasil pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3654,43 +2338,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menaksir hasil pada soal sehari-hari secara tepat dalam rangkaian taksiran nilai KPK. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menaksir hasil pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Menaksir hasil pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menaksir hasil pada soal sehari-hari dalam taksiran nilai KPK</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok taksiran nilai KPK ditinjau khusus lewat penerapan Menaksir hasil pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 15" sampai memperoleh kunci 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menaksir hasil pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Menaksir hasil pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran nilai KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Menaksir hasil pada soal sehari-hari, pengertian pokok taksiran nilai KPK perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 8 dan 8 ialah 8. Sisi khas penerapan Menaksir hasil pada soal sehari-hari tampak ketika KPK dari 7 dan 7 ialah 7. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menaksir hasil pada soal sehari-hari bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menaksir hasil pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Menaksir hasil pada soal sehari-hari, langkah yang dilatih ialah: kelipatan 5 berjalan 5, 10; dilanjutkan kelipatan 10 berjalan 10; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran nilai KPK diambil kasus yang memuat penerapan Menaksir hasil pada soal sehari-hari, lalu penerapan Menaksir hasil pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menaksir hasil pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menaksir hasil pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 10 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10; kelipatan 10 berjalan 10; bilangan pertama yang sama ialah 10. Latihan: KPK dari 5 dan 15. Kunci: 15. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran nilai KPK. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menaksir hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Menaksir hasil pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Menaksir hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Menaksir hasil pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menaksir hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran nilai KPK dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Menaksir hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menaksir hasil pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menaksir hasil pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Menaksir hasil pada soal sehari-hari ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3700,43 +2367,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menaksir hasil secara tepat dalam rangkaian taksiran nilai KPK. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Menaksir hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Menaksir hasil dengan tepat, sebagai bagian dari penguasaan taksiran nilai KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menaksir hasil dalam taksiran nilai KPK</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti taksiran nilai KPK yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Menaksir hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 22" sampai memperoleh kunci 22</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Menaksir hasil sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Menaksir hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran nilai KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Menaksir hasil: Ilustrasinya, KPK dari 9 dan 6 ialah 18. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 11 dan 5 ialah 55. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Menaksir hasil secara khusus. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 6 dan 11 ialah 66. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Menaksir hasil secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 11 dan 8 ialah 88, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Menaksir hasil diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Menaksir hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Menaksir hasil dapat dibaca dari contoh: pertama kelipatan 11 berjalan 11; berikutnya kelipatan 11 berjalan 11; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Menaksir hasil dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada pemeriksaan hasil pekerjaan tentang Menaksir hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Menaksir hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Menaksir hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 11 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11; kelipatan 11 berjalan 11; bilangan pertama yang sama ialah 11. Latihan: KPK dari 11 dan 22. Kunci: 22. Angka 9 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Sari: cari KPK dari 9 dan 6 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18; kelipatan 6 berjalan 6, 12, 18; bilangan pertama yang sama ialah 18. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Menaksir hasil bekerja juga di luar soal bersimbol. Satu lagi keadaan dari taman dekat rumah yang melibatkan Bima: cari KPK dari 9 dan 7 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63; bilangan pertama yang sama ialah 63. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Menaksir hasil bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: cari KPK dari 5 dan 9 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45; kelipatan 9 berjalan 9, 18, 27, 36, 45; bilangan pertama yang sama ialah 45. Keadaan keseharian semacam itu sengaja dipilih agar pemeriksaan hasil pekerjaan tentang Menaksir hasil terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran nilai KPK. Ruang subbab sebelumnya ("penerapan Menaksir hasil pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menaksir hasil; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim KPK".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menaksir hasil pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menaksir hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal taksiran nilai KPK untuk dipakai pada bab berikutnya, "Kesalahan lazim KPK". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Menaksir hasil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "penerapan Menaksir hasil pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim KPK". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Menaksir hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran nilai KPK. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat pemeriksaan hasil pekerjaan tentang Menaksir hasil karena mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3745,7 +2395,7 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim KPK</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui mengambil pangkat terendah; Lupa satu faktor; Salah menyusun daftar; Memeriksa ulang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim KPK sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui mengambil pangkat terendah; Lupa satu faktor; Salah menyusun daftar; Memeriksa ulang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim KPK sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengambil pangkat terendah</h3></summary>
@@ -3753,40 +2403,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengambil pangkat terendah secara tepat dalam rangkaian kesalahan lazim KPK. Pada akhir subbab, pembaca sanggup membedakan mengambil pangkat terendah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim KPK.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengambil pangkat terendah secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengambil pangkat terendah dalam kesalahan lazim KPK</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok kesalahan lazim KPK ditinjau khusus lewat mengambil pangkat terendah</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 9 dan 16" sampai memperoleh kunci 144</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengambil pangkat terendah, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (mengambil pangkat terendah) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami mengambil pangkat terendah, pengertian pokok kesalahan lazim KPK perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 11 dan 9 ialah 99. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 8 dan 6 ialah 24. Keadaan itu dipakai untuk menunjukkan maksud mengambil pangkat terendah secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengambil pangkat terendah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengambil pangkat terendah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur mengambil pangkat terendah mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63; sesudah itu kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim KPK yang memuat mengambil pangkat terendah: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada mengambil pangkat terendah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengambil pangkat terendah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengambil pangkat terendah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 9 dan 7 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63; bilangan pertama yang sama ialah 63. Latihan: KPK dari 9 dan 16. Kunci: 144. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Lala menjumpai persoalan berikut: cari KPK dari 8 dan 11 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88; bilangan pertama yang sama ialah 88. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim KPK dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa satu faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengambil pangkat terendah; pokok "Lupa satu faktor" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengambil pangkat terendah meletakkan bekal bagi seluruh rangkaian kesalahan lazim KPK. Ke depan, hasilnya diteruskan ke "Lupa satu faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Lupa satu faktor". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3796,40 +2430,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa satu faktor secara tepat dalam rangkaian kesalahan lazim KPK. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa satu faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil lupa satu faktor tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa satu faktor dalam kesalahan lazim KPK</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama kesalahan lazim KPK dibedah dari sisi lupa satu faktor</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 16" sampai memperoleh kunci 80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa satu faktor sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (lupa satu faktor) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab ini tekanan diberikan pada lupa satu faktor: Ilustrasinya, KPK dari 6 dan 7 ialah 42. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 9 dan 10 ialah 90; keadaan tersebut menjadi ciri lupa satu faktor pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 5 dan 5 ialah 5; keadaan tersebut menjadi ciri lupa satu faktor pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa satu faktor diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa satu faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada lupa satu faktor dapat dibaca dari contoh: pertama kelipatan 10 berjalan 10, 20, 30; berikutnya kelipatan 6 berjalan 6, 12, 18, 24, 30; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa satu faktor dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada lupa satu faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa satu faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa satu faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 6 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30; kelipatan 6 berjalan 6, 12, 18, 24, 30; bilangan pertama yang sama ialah 30. Latihan: KPK dari 10 dan 16. Kunci: 80. Latihan memakai bilangan lain, antara lain 8 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Joko di warung ibu: cari KPK dari 9 dan 6 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18; kelipatan 6 berjalan 6, 12, 18; bilangan pertama yang sama ialah 18. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang lupa satu faktor tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim KPK. Ruang subbab sebelumnya ("Mengambil pangkat terendah") dan subbab berikutnya ("Salah menyusun daftar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada lupa satu faktor; pokok "Salah menyusun daftar" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengambil pangkat terendah" sebagai bekal masuk; tanpa bekal itu, lupa satu faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menyusun daftar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa satu faktor sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Mengambil pangkat terendah" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah menyusun daftar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3839,43 +2457,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menyusun daftar secara tepat dalam rangkaian kesalahan lazim KPK. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menyusun daftar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa salah menyusun daftar dengan tepat, sebagai bagian dari penguasaan kesalahan lazim KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menyusun daftar dalam kesalahan lazim KPK</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kesalahan lazim KPK yang menjadi perhatian di sini ialah salah menyusun daftar</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 16" sampai memperoleh kunci 80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah menyusun daftar sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (salah menyusun daftar) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Dalam subbab ini pengertian tersebut difokuskan pada salah menyusun daftar: Ilustrasinya, KPK dari 5 dan 11 ialah 55. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 9 dan 9 ialah 9. Keadaan itu dipakai untuk menunjukkan maksud salah menyusun daftar secara khusus. Sisi khas salah menyusun daftar tampak ketika KPK dari 6 dan 8 ialah 24. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah menyusun daftar diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah menyusun daftar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk salah menyusun daftar, langkah yang dilatih ialah: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; dilanjutkan kelipatan 11 berjalan 11, 22, 33, 44, 55; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah menyusun daftar dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada salah menyusun daftar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah menyusun daftar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah menyusun daftar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 11 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; kelipatan 11 berjalan 11, 22, 33, 44, 55; bilangan pertama yang sama ialah 55. Latihan: KPK dari 5 dan 16. Kunci: 80. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Tuti: cari KPK dari 11 dan 7 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77; bilangan pertama yang sama ialah 77. Keadaan tambahan ini memperlihatkan bahwa salah menyusun daftar bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim KPK dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa satu faktor") dan subbab berikutnya ("Memeriksa ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah menyusun daftar; kelanjutannya pada "Memeriksa ulang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa satu faktor" sebagai bekal masuk; tanpa bekal itu, salah menyusun daftar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah menyusun daftar sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Lupa satu faktor" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa ulang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah menyusun daftar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim KPK. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat salah menyusun daftar ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3885,40 +2486,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ulang secara tepat dalam rangkaian kesalahan lazim KPK. Pada akhir subbab, pembaca sanggup membedakan memeriksa ulang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim KPK.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa ulang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa ulang dalam kesalahan lazim KPK</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama kesalahan lazim KPK dibedah dari sisi memeriksa ulang</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 11" sampai memperoleh kunci 66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa ulang, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — memeriksa ulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam rangkaian kesalahan lazim KPK, subbab memeriksa ulang bertumpu pada pengertian berikut. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Wujudnya terlihat ketika KPK dari 10 dan 9 ialah 90; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa ulang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa ulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa ulang berjalan runtut: diawali kelipatan 6 berjalan 6, 12, 18, 24, 30; diteruskan kelipatan 5 berjalan 5, 10, 15, 20, 25, 30; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim KPK yang memuat memeriksa ulang: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada memeriksa ulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa ulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa ulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Dedi tengah beraktivitas di kelas seusai pelajaran ketika muncul soal cari KPK dari 5 dan 10 dengan daftar. Ia menulis langkahnya dengan teliti: kelipatan 5 berjalan 5, 10; kelipatan 10 berjalan 10; bilangan pertama yang sama ialah 10. Latihan penutup untuknya berbunyi kPK dari 5 dan 15. Kunci: 15.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim KPK. Ruang subbab sebelumnya ("Salah menyusun daftar") dan subbab berikutnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa ulang; pokok "Latihan bertingkat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menyusun daftar" sebagai bekal masuk; tanpa bekal itu, memeriksa ulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Salah menyusun daftar", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan bertingkat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3928,40 +2513,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan bertingkat secara tepat dalam rangkaian kesalahan lazim KPK. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan bertingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil latihan bertingkat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan bertingkat dalam kesalahan lazim KPK</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok kesalahan lazim KPK ditinjau khusus lewat latihan bertingkat</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 12" sampai memperoleh kunci 60</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan bertingkat, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — latihan bertingkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Tekanan subbab ini ada pada latihan bertingkat: Ilustrasinya, KPK dari 8 dan 5 ialah 40. Satu gambaran yang hanya dibahas di sini: KPK dari 5 dan 5 ialah 5. Dari gambaran itu pembaca melihat wujud nyata latihan bertingkat dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan bertingkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan bertingkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan latihan bertingkat berjalan runtut: diawali kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; diteruskan kelipatan 7 berjalan 7, 14, 21, 28, 35; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim KPK yang memuat latihan bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada latihan bertingkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan bertingkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 7 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35; kelipatan 7 berjalan 7, 14, 21, 28, 35; bilangan pertama yang sama ialah 35. Latihan: KPK dari 5 dan 12. Kunci: 60. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Nina di kelas seusai pelajaran: cari KPK dari 6 dan 8 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24; kelipatan 8 berjalan 8, 16, 24; bilangan pertama yang sama ialah 24. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang latihan bertingkat tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim KPK. Ruang subbab sebelumnya ("Memeriksa ulang") dan subbab berikutnya ("penerapan Mengambil pangkat terendah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya latihan bertingkat. Materi "penerapan Mengambil pangkat terendah pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ulang" sebagai bekal masuk; tanpa bekal itu, latihan bertingkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Mengambil pangkat terendah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa ulang" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Mengambil pangkat terendah pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -3971,43 +2540,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Mengambil pangkat terendah pada soal sehari-hari secara tepat dalam rangkaian kesalahan lazim KPK. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Mengambil pangkat terendah pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Mengambil pangkat terendah pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan kesalahan lazim KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Mengambil pangkat terendah pada soal sehari-hari dalam kesalahan lazim KPK</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti kesalahan lazim KPK yang menjadi perhatian di sini ialah penerapan Mengambil pangkat terendah pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 12" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Mengambil pangkat terendah pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — penerapan Mengambil pangkat terendah pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim KPK, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Mengambil pangkat terendah pada soal sehari-hari: Ilustrasinya, KPK dari 9 dan 10 ialah 90.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Mengambil pangkat terendah pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Mengambil pangkat terendah pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Mengambil pangkat terendah pada soal sehari-hari dapat dibaca dari contoh: pertama kelipatan 6 berjalan 6; berikutnya kelipatan 6 berjalan 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim KPK yang memuat penerapan Mengambil pangkat terendah pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada penerapan Mengambil pangkat terendah pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Mengambil pangkat terendah pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Mengambil pangkat terendah pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 6 dan 6 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6; kelipatan 6 berjalan 6; bilangan pertama yang sama ialah 6. Latihan: KPK dari 6 dan 12. Kunci: 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim KPK. Ruang subbab sebelumnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Mengambil pangkat terendah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita KPK".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan bertingkat" sebagai bekal masuk; tanpa bekal itu, penerapan Mengambil pangkat terendah pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim KPK untuk dipakai pada bab berikutnya, "Soal cerita KPK". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Latihan bertingkat" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita KPK". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Mengambil pangkat terendah pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab penerapan Mengambil pangkat terendah pada soal sehari-hari adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4016,7 +2568,7 @@
 <details>
 <summary><h2>Bab 16: Soal cerita KPK</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui membedakan dari FPB; Menyusun langkah; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita KPK sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui membedakan dari FPB; Menyusun langkah; Memeriksa hasil; Menulis kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita KPK sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membedakan dari FPB</h3></summary>
@@ -4024,40 +2576,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membedakan dari FPB secara tepat dalam rangkaian soal cerita KPK. Pada akhir subbab, pembaca sanggup membedakan membedakan dari FPB dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita KPK.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membedakan dari FPB sebagai bekal menguasai soal cerita KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membedakan dari FPB dalam soal cerita KPK</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti soal cerita KPK yang menjadi perhatian di sini ialah membedakan dari FPB</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 10" sampai memperoleh kunci 10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membedakan dari FPB dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (membedakan dari FPB) diurai lebih dulu, sebab kekeliruan pada soal cerita KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membedakan dari FPB, pengertian pokok soal cerita KPK perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 6 dan 8 ialah 24. Sisi khas membedakan dari FPB tampak ketika KPK dari 11 dan 7 ialah 77. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membedakan dari FPB bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membedakan dari FPB dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur membedakan dari FPB mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 5 berjalan 5; sesudah itu kelipatan 5 berjalan 5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita KPK diambil kasus yang memuat membedakan dari FPB, lalu membedakan dari FPB dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membedakan dari FPB dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membedakan dari FPB harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 5 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5; kelipatan 5 berjalan 5; bilangan pertama yang sama ialah 5. Latihan: KPK dari 5 dan 10. Kunci: 10. Angka 3 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita KPK dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membedakan dari FPB; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membedakan dari FPB meletakkan bekal bagi seluruh rangkaian soal cerita KPK. Ke depan, hasilnya diteruskan ke "Menyusun langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita KPK dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4067,43 +2603,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian soal cerita KPK. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun langkah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam soal cerita KPK</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama soal cerita KPK dibedah dari sisi menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 9 dan 18" sampai memperoleh kunci 18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun langkah, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menyusun langkah) diurai lebih dulu, sebab kekeliruan pada soal cerita KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Tekanan subbab ini ada pada menyusun langkah: Ilustrasinya, KPK dari 7 dan 7 ialah 7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menyusun langkah dapat dibaca dari contoh: pertama kelipatan 9 berjalan 9; berikutnya kelipatan 9 berjalan 9; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita KPK yang memuat menyusun langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menyusun langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 9 dan 9 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9; kelipatan 9 berjalan 9; bilangan pertama yang sama ialah 9. Latihan: KPK dari 9 dan 18. Kunci: 18. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita KPK. Ruang subbab sebelumnya ("Membedakan dari FPB") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun langkah; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membedakan dari FPB" sebagai bekal masuk; tanpa bekal itu, menyusun langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membedakan dari FPB" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyusun langkah ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4113,40 +2632,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal cerita KPK. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam soal cerita KPK</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama soal cerita KPK dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 16" sampai memperoleh kunci 80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada soal cerita KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, KPK dari 9 dan 8 ialah 72. Catatan pembeda subbab ini: KPK dari 11 dan 7 ialah 77; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: KPK dari 5 dan 6 ialah 30. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 9 dan 5 ialah 45; keadaan tersebut menjadi ciri memeriksa hasil pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 10 berjalan 10, 20, 30; sesudah itu kelipatan 6 berjalan 6, 12, 18, 24, 30; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita KPK yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 6 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30; kelipatan 6 berjalan 6, 12, 18, 24, 30; bilangan pertama yang sama ialah 30. Latihan: KPK dari 10 dan 16. Kunci: 80. Angka 8 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Maya di pasar pagi: cari KPK dari 6 dan 9 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18; kelipatan 9 berjalan 9, 18; bilangan pertama yang sama ialah 18. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa hasil tanpa bantuan lambang contoh utama. Satu lagi keadaan dari lapangan kampung yang melibatkan Tuti: cari KPK dari 6 dan 11 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66; kelipatan 11 berjalan 11, 22, 33, 44, 55, 66; bilangan pertama yang sama ialah 66. Keadaan tambahan ini memperlihatkan bahwa memeriksa hasil bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita KPK. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menyusun langkah", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4156,40 +2659,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian soal cerita KPK. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan soal cerita KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam soal cerita KPK</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama soal cerita KPK dibedah dari sisi menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 20" sampai memperoleh kunci 220</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menulis kesimpulan) diurai lebih dulu, sebab kekeliruan pada soal cerita KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menulis kesimpulan, pengertian pokok soal cerita KPK perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 7 dan 10 ialah 70.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88, 99; sesudah itu kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 9 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88, 99; kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99; bilangan pertama yang sama ialah 99. Latihan: KPK dari 11 dan 20. Kunci: 220. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita KPK. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyusun soal serupa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "Menyusun soal serupa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun soal serupa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menyusun soal serupa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4199,43 +2686,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun soal serupa secara tepat dalam rangkaian soal cerita KPK. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun soal serupa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun soal serupa sebagai bekal menguasai soal cerita KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun soal serupa dalam soal cerita KPK</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama soal cerita KPK dibedah dari sisi menyusun soal serupa</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 13" sampai memperoleh kunci 78</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun soal serupa, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menyusun soal serupa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Tekanan subbab ini ada pada menyusun soal serupa: Ilustrasinya, KPK dari 11 dan 10 ialah 110.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun soal serupa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun soal serupa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menyusun soal serupa, langkah yang dilatih ialah: kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42; dilanjutkan kelipatan 7 berjalan 7, 14, 21, 28, 35, 42; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita KPK yang memuat menyusun soal serupa: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menyusun soal serupa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun soal serupa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun soal serupa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 6 dan 7 dengan daftar. Pengerjaan: kelipatan 6 berjalan 6, 12, 18, 24, 30, 36, 42; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42; bilangan pertama yang sama ialah 42. Latihan: KPK dari 6 dan 13. Kunci: 78. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita KPK. Ruang subbab sebelumnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun soal serupa; sambungan materinya diteruskan pada bab berikutnya, "Proyek menyusun jadwal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, menyusun soal serupa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita KPK untuk dipakai pada bab berikutnya, "Proyek menyusun jadwal". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek menyusun jadwal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun soal serupa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyusun soal serupa ialah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4244,7 +2714,7 @@
 <details>
 <summary><h2>Bab 17: Proyek menyusun jadwal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui memilih kegiatan; Menghitung periode; Menyajikan jadwal; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek menyusun jadwal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui memilih kegiatan; Menghitung periode; Menyajikan jadwal; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek menyusun jadwal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih kegiatan</h3></summary>
@@ -4252,40 +2722,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih kegiatan secara tepat dalam rangkaian proyek menyusun jadwal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih kegiatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memilih kegiatan sebagai bekal menguasai proyek menyusun jadwal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih kegiatan dalam proyek menyusun jadwal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok proyek menyusun jadwal ditinjau khusus lewat memilih kegiatan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih kegiatan, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memilih kegiatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menyusun jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Memilih kegiatan untuk proyek jadwal berarti menetapkan dua atau tiga kegiatan yang berulang dengan periode jelas, misalnya piket kelas dan kunjungan perpustakaan. Kegiatan terpilih harus mempunyai periode yang dapat dihitung dalam satuan hari yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih kegiatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih kegiatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Daftarkan calon kegiatan beserta keterangan pengulangannya, ubah menjadi periode berhari-hari, pilih yang periodenya berbeda, dan catat alasan pemilihannya untuk laporan proyek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek menyusun jadwal yang memuat memilih kegiatan: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada memilih kegiatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih kegiatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih kegiatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: proyek memilih piket tiap 4 hari dan kunjungan perpustakaan tiap 6 hari. Pengerjaan: periodenya 4 dan 6; KPK-nya 12, jadi jadwal proyek dapat direncanakan dalam putaran 12 hari. Latihan: kegiatan berperiode 3 dan 6 hari direncanakan dalam putaran berapa hari? Kunci: 6 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek menyusun jadwal. Ruang subbab berikutnya ("Menghitung periode") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memilih kegiatan. Materi "Menghitung periode" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih kegiatan meletakkan bekal bagi seluruh rangkaian proyek menyusun jadwal. Ke depan, hasilnya diteruskan ke "Menghitung periode", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Menghitung periode". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4295,43 +2749,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung periode secara tepat dalam rangkaian proyek menyusun jadwal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung periode — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menghitung periode dengan tepat, sebagai bagian dari penguasaan proyek menyusun jadwal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung periode dalam proyek menyusun jadwal</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti proyek menyusun jadwal yang menjadi perhatian di sini ialah menghitung periode</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung periode dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menghitung periode — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menyusun jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menghitung periode pada proyek jadwal berarti menentukan selang berulangnya tiap kegiatan dari keterangan proyek, misalnya latihan tiap Senin-Kamis berarti berperiode tertentu dalam hari. Periode yang tepat menjadi bahan mencari waktu bersama dengan KPK.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung periode bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung periode dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca keterangan tiap kegiatan, ubah menjadi periode dalam satuan yang sama, tuliskan daftarnya, dan siapkan untuk dicari KPK-nya pada langkah proyek berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek menyusun jadwal diambil kasus yang memuat menghitung periode, lalu menghitung periode dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung periode dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung periode harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: proyek mencatat latihan musik tiap 3 hari dan latihan tari tiap 4 hari. Pengerjaan: periodenya 3 dan 4 hari; KPK-nya 12, jadi jadwal proyek menampilkan pertemuan bersama tiap 12 hari. Latihan: kegiatan berperiode 5 dan 6 hari bertemu tiap berapa hari? Kunci: 30 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek menyusun jadwal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih kegiatan") dan subbab berikutnya ("Menyajikan jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung periode. Materi "Menyajikan jadwal" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih kegiatan" sebagai bekal masuk; tanpa bekal itu, menghitung periode kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek menyusun jadwal dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Memilih kegiatan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan jadwal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung periode, kekeliruan khas pembaca adalah tertukar antara menghitung periode dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menghitung periode karena menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Pada pengerjaan 00 + 72 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4341,43 +2778,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan jadwal secara tepat dalam rangkaian proyek menyusun jadwal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyajikan jadwal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyajikan jadwal sebagai bekal menguasai proyek menyusun jadwal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan jadwal dalam proyek menyusun jadwal</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok proyek menyusun jadwal ditinjau khusus lewat menyajikan jadwal</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyajikan jadwal sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menyajikan jadwal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menyusun jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dua kegiatan berkala bertemu lagi sesudah waktu sebesar KPK kedua periodenya. Tekanan subbab ini ada pada menyajikan jadwal: Ilustrasinya, KPK dari 10 dan 8 ialah 40. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 6 dan 5 ialah 30. Keadaan itu dipakai untuk menunjukkan maksud menyajikan jadwal secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyajikan jadwal diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyajikan jadwal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menyajikan jadwal berjalan runtut: diawali waktu bertemu lagi adalah KPK(7, 9) = 63 menit, jadi bersama lagi pukul 07.00 + 63 menit; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyajikan jadwal dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menyajikan jadwal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyajikan jadwal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyajikan jadwal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 7 menit dan bus B tiap 9 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(7, 9) = 63 menit, jadi bersama lagi pukul 07.00 + 63 menit. Latihan: kegiatan tiap 8 hari dan 9 hari bertemu sesudah berapa hari? Kunci: 72 hari. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Eko di halaman sekolah menghadapi keadaan ini: bus A berangkat tiap 7 menit dan bus B tiap 8 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(7, 8) = 56 menit, jadi bersama lagi pukul 07.00 + 56 menit. Keadaan keseharian semacam itu sengaja dipilih agar menyajikan jadwal terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek menyusun jadwal. Ruang subbab sebelumnya ("Menghitung periode") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyajikan jadwal; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung periode" sebagai bekal masuk; tanpa bekal itu, menyajikan jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyajikan jadwal sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menghitung periode", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyajikan jadwal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek menyusun jadwal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menyajikan jadwal karena menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Pada pengerjaan 00 + 63 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4387,40 +2807,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian proyek menyusun jadwal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam proyek menyusun jadwal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama proyek menyusun jadwal dibedah dari sisi memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek menyusun jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua kegiatan berkala bertemu lagi sesudah waktu sebesar KPK kedua periodenya. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, KPK dari 7 dan 7 ialah 7. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 10 dan 6 ialah 30. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus. Pembeda nyatanya terletak pada keadaan berikut: KPK dari 7 dan 5 ialah 35. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus. Catatan pembeda subbab ini: KPK dari 6 dan 6 ialah 6; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula waktu bertemu lagi adalah KPK(10, 8) = 40 menit, jadi bersama lagi pukul 07.00 + 40 menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek menyusun jadwal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 10 menit dan bus B tiap 8 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(10, 8) = 40 menit, jadi bersama lagi pukul 07.00 + 40 menit. Latihan: kegiatan tiap 11 hari dan 8 hari bertemu sesudah berapa hari? Kunci: 88 hari. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal. Di kelas seusai pelajaran, Tuti menjumpai persoalan berikut: bus A berangkat tiap 10 menit dan bus B tiap 7 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(10, 7) = 70 menit, jadi bersama lagi pukul 07.00 + 70 menit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari halaman sekolah yang melibatkan Maya: bus A berangkat tiap 10 menit dan bus B tiap 5 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(10, 5) = 10 menit, jadi bersama lagi pukul 07.00 + 10 menit. Keadaan tambahan ini memperlihatkan bahwa memeriksa hasil bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek menyusun jadwal. Ruang subbab sebelumnya ("Menyajikan jadwal") dan subbab berikutnya ("Menilai jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menilai jadwal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan jadwal" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek menyusun jadwal dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menyajikan jadwal" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menilai jadwal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4430,40 +2834,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai jadwal secara tepat dalam rangkaian proyek menyusun jadwal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menilai jadwal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menilai jadwal secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai jadwal dalam proyek menyusun jadwal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok proyek menyusun jadwal ditinjau khusus lewat menilai jadwal</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menilai jadwal, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — menilai jadwal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek menyusun jadwal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menilai jadwal berarti memeriksa jadwal yang disusun kelompok lain: periode yang tercatat, waktu pertemuan bersama, dan keteraturan pengulangan. Jadwal dinyatakan baik bila waktu bersamanya sama dengan KPK periode dan tidak ada pertemuan yang terlewat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menilai jadwal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menilai jadwal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil jadwal yang dinilai, hitung ulang KPK periodenya, cocokkan dengan waktu bersama tertulis, dan beri nilai beserta perbaikan bila waktunya meleset.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek menyusun jadwal yang memuat menilai jadwal: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menilai jadwal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menilai jadwal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menilai jadwal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah jadwal menulis kegiatan 6 dan 12 hari bertemu tiap 18 hari. Penilaian: KPK dari 6 dan 12 ialah 12, jadi jadwal itu keliru dan harus diperbaiki menjadi 12 hari. Latihan: nilai klaim kegiatan 9 dan 12 hari bertemu tiap 36 hari. Kunci: benar, KPK-nya 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek menyusun jadwal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("penerapan Memilih kegiatan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menilai jadwal. Materi "penerapan Memilih kegiatan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menilai jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Memilih kegiatan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Memilih kegiatan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4473,43 +2861,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Memilih kegiatan pada soal sehari-hari secara tepat dalam rangkaian proyek menyusun jadwal. Pada akhir subbab, pembaca sanggup membedakan penerapan Memilih kegiatan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek menyusun jadwal.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Memilih kegiatan pada soal sehari-hari sebagai bekal menguasai proyek menyusun jadwal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Memilih kegiatan pada soal sehari-hari dalam proyek menyusun jadwal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti proyek menyusun jadwal yang menjadi perhatian di sini ialah penerapan Memilih kegiatan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Memilih kegiatan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — penerapan Memilih kegiatan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek menyusun jadwal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dua kegiatan berkala bertemu lagi sesudah waktu sebesar KPK kedua periodenya. Tekanan subbab ini ada pada penerapan Memilih kegiatan pada soal sehari-hari: Ilustrasinya, KPK dari 11 dan 5 ialah 55. Sisi khas penerapan Memilih kegiatan pada soal sehari-hari tampak ketika KPK dari 5 dan 10 ialah 10. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Memilih kegiatan pada soal sehari-hari bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Memilih kegiatan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Memilih kegiatan pada soal sehari-hari, langkah yang dilatih ialah: waktu bertemu lagi adalah KPK(10, 11) = 110 menit, jadi bersama lagi pukul 07.00 + 110 menit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek menyusun jadwal diambil kasus yang memuat penerapan Memilih kegiatan pada soal sehari-hari, lalu penerapan Memilih kegiatan pada soal sehari-hari dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Memilih kegiatan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Memilih kegiatan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bus A berangkat tiap 10 menit dan bus B tiap 11 menit; keduanya berangkat bersama pukul 07.00. Pengerjaan: waktu bertemu lagi adalah KPK(10, 11) = 110 menit, jadi bersama lagi pukul 07.00 + 110 menit. Latihan: kegiatan tiap 11 hari dan 11 hari bertemu sesudah berapa hari? Kunci: 11 hari. Latihan memakai bilangan lain, antara lain 8 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek menyusun jadwal. Ruang subbab sebelumnya ("Menilai jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Memilih kegiatan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji KPK".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai jadwal" sebagai bekal masuk; tanpa bekal itu, penerapan Memilih kegiatan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyek menyusun jadwal untuk dipakai pada bab berikutnya, "Menguji KPK". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek menyusun jadwal dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menilai jadwal" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji KPK". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Memilih kegiatan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Memilih kegiatan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Memilih kegiatan pada soal sehari-hari karena menjumlahkan dua periode untuk mencari waktu bertemu, bukan mencari KPK. Pada pengerjaan 00 + 110 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4518,7 +2889,7 @@
 <details>
 <summary><h2>Bab 18: Menguji KPK</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji KPK sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Kelipatan dan KPK dalam Jadwal" (Bidang Matematika, cabang Aritmatika, kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji KPK sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4526,40 +2897,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji KPK. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa soal cepat dengan tepat, sebagai bagian dari penguasaan menguji KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji KPK</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti menguji KPK yang menjadi perhatian di sini ialah soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 5 dan 14" sampai memperoleh kunci 70</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — soal cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami soal cepat, pengertian pokok menguji KPK perlu ditegaskan lebih dulu. Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Ilustrasinya, KPK dari 7 dan 6 ialah 42.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cepat diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45; sesudah itu kelipatan 9 berjalan 9, 18, 27, 36, 45; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 5 dan 9 dengan daftar. Pengerjaan: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45; kelipatan 9 berjalan 9, 18, 27, 36, 45; bilangan pertama yang sama ialah 45. Latihan: KPK dari 5 dan 14. Kunci: 70. Latihan memakai bilangan lain, antara lain 3 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji KPK. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji KPK. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cepat sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4569,40 +2924,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji KPK. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji KPK.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal campuran sebagai bekal menguasai menguji KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji KPK</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti menguji KPK yang menjadi perhatian di sini ialah soal campuran</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 10 dan 16" sampai memperoleh kunci 80</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji KPK, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Dalam subbab ini pengertian tersebut difokuskan pada soal campuran: Ilustrasinya, KPK dari 5 dan 7 ialah 35. Sisi khas soal campuran tampak ketika KPK dari 5 dan 8 ialah 40. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: KPK dari 6 dan 8 ialah 24; gambaran itu menegaskan sisi soal campuran yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal campuran dapat dibaca dari contoh: pertama kelipatan 10 berjalan 10, 20, 30; berikutnya kelipatan 6 berjalan 6, 12, 18, 24, 30; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji KPK diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 10 dan 6 dengan daftar. Pengerjaan: kelipatan 10 berjalan 10, 20, 30; kelipatan 6 berjalan 6, 12, 18, 24, 30; bilangan pertama yang sama ialah 30. Latihan: KPK dari 10 dan 16. Kunci: 80. Angka 8 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di kelas seusai pelajaran, Rina menjumpai persoalan berikut: cari KPK dari 7 dan 7 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7; kelipatan 7 berjalan 7; bilangan pertama yang sama ialah 7. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji KPK. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji KPK dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4612,43 +2951,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji KPK. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cerita dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal cerita sebagai bekal menguasai menguji KPK.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji KPK</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama menguji KPK dibedah dari sisi soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 9 dan 15" sampai memperoleh kunci 45</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal cerita dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — soal cerita — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami soal cerita, pengertian pokok menguji KPK perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 6 dan 6 ialah 6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal cerita bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal cerita dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk soal cerita, langkah yang dilatih ialah: kelipatan 9 berjalan 9, 18; dilanjutkan kelipatan 6 berjalan 6, 12, 18; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji KPK diambil kasus yang memuat soal cerita, lalu soal cerita dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal cerita dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal cerita harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 9 dan 6 dengan daftar. Pengerjaan: kelipatan 9 berjalan 9, 18; kelipatan 6 berjalan 6, 12, 18; bilangan pertama yang sama ialah 18. Latihan: KPK dari 9 dan 15. Kunci: 45. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji KPK. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji KPK dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal cerita, kekeliruan khas pembaca adalah tertukar antara soal cerita dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat soal cerita karena mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4658,40 +2980,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji KPK. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji KPK</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama menguji KPK dibedah dari sisi memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 6 dan 11" sampai memperoleh kunci 66</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jawaban, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji KPK, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Pada subbab memeriksa jawaban, pengertian bab menguji KPK itu dipakai dalam keadaan khusus: KPK dari 9 dan 10 ialah 90. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jawaban.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jawaban, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa jawaban dapat dibaca dari contoh: pertama kelipatan 6 berjalan 6, 12, 18, 24, 30; berikutnya kelipatan 5 berjalan 5, 10, 15, 20, 25, 30; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji KPK yang memuat memeriksa jawaban: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada memeriksa jawaban baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jawaban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jawaban, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Di kelas seusai pelajaran, Rina diminta menyelesaikan persoalan cari KPK dari 5 dan 11 dengan daftar. Cara ia menyelesaikannya tertulis runtut: kelipatan 5 berjalan 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55; kelipatan 11 berjalan 11, 22, 33, 44, 55; bilangan pertama yang sama ialah 55. Sebagai latihan mandiri ia kemudian mengerjakan kPK dari 5 dan 16. Kunci: 80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji KPK. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan strategi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Soal cerita", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan strategi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4701,40 +3007,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji KPK. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjelaskan strategi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menjelaskan strategi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji KPK</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama menguji KPK dibedah dari sisi menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 8 dan 18" sampai memperoleh kunci 72</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjelaskan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menjelaskan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Pada subbab ini tekanan diberikan pada menjelaskan strategi: Ilustrasinya, KPK dari 11 dan 10 ialah 110. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: KPK dari 6 dan 10 ialah 30, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjelaskan strategi diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjelaskan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menjelaskan strategi mengikuti alur pengerjaan contohnya sendiri: mula-mula kelipatan 8 berjalan 8, 16, 24, 32, 40; sesudah itu kelipatan 10 berjalan 10, 20, 30, 40; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjelaskan strategi dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menjelaskan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjelaskan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjelaskan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 8 dan 10 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40; kelipatan 10 berjalan 10, 20, 30, 40; bilangan pertama yang sama ialah 40. Latihan: KPK dari 8 dan 18. Kunci: 72. Latihan memakai bilangan lain, antara lain 6 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di dapur rumah, Andi menjumpai persoalan berikut: cari KPK dari 7 dan 9 dengan daftar. Pengerjaan: kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56, 63; kelipatan 9 berjalan 9, 18, 27, 36, 45, 54, 63; bilangan pertama yang sama ialah 63. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji KPK. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjelaskan strategi; pokok "penerapan Soal cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjelaskan strategi sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Soal cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
+  
 
   </details>
 
@@ -4744,43 +3034,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji KPK. Pada akhir subbab, pembaca sanggup membedakan penerapan Soal cepat pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji KPK.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Soal cepat pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji KPK</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama menguji KPK dibedah dari sisi penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 11 dan 19" sampai memperoleh kunci 209</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Soal cepat pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (penerapan Soal cepat pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menguji KPK umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelipatan persekutuan adalah bilangan yang muncul pada daftar kelipatan kedua bilangan; yang terkecil disebut KPK. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, KPK dari 8 dan 9 ialah 72. Sisi khas penerapan Soal cepat pada soal sehari-hari tampak ketika KPK dari 9 dan 10 ialah 90. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Soal cepat pada soal sehari-hari bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Soal cepat pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Soal cepat pada soal sehari-hari berjalan runtut: diawali kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88; diteruskan kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji KPK diambil kasus yang memuat penerapan Soal cepat pada soal sehari-hari, lalu penerapan Soal cepat pada soal sehari-hari dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Soal cepat pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Soal cepat pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 11 dan 8 dengan daftar. Pengerjaan: kelipatan 11 berjalan 11, 22, 33, 44, 55, 66, 77, 88; kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88; bilangan pertama yang sama ialah 88. Latihan: KPK dari 11 dan 19. Kunci: 209. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji KPK dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Soal cepat pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Soal cepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji KPK dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Soal cepat pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Soal cepat pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Soal cepat pada soal sehari-hari karena mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4790,43 +3063,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji KPK. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Soal cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji KPK.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji KPK</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok menguji KPK ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "KPK dari 8 dan 15" sampai memperoleh kunci 120</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Soal cepat, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Soal cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji KPK. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian pokok menguji KPK perlu ditegaskan lebih dulu. KPK ditemukan pada bilangan pertama yang muncul bersama pada dua daftar kelipatan. Ilustrasinya, KPK dari 7 dan 10 ialah 70. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu KPK dari 5 dan 11 ialah 55; keadaan tersebut menjadi ciri pemeriksaan hasil pekerjaan tentang Soal cepat pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk pemeriksaan hasil pekerjaan tentang Soal cepat, langkah yang dilatih ialah: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56; dilanjutkan kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji KPK yang memuat pemeriksaan hasil pekerjaan tentang Soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada pemeriksaan hasil pekerjaan tentang Soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cari KPK dari 8 dan 7 dengan daftar. Pengerjaan: kelipatan 8 berjalan 8, 16, 24, 32, 40, 48, 56; kelipatan 7 berjalan 7, 14, 21, 28, 35, 42, 49, 56; bilangan pertama yang sama ialah 56. Latihan: KPK dari 8 dan 15. Kunci: 120. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji KPK. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Pembagian, Kelipatan &amp; Faktorisasi. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §2.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Soal cepat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab pemeriksaan hasil pekerjaan tentang Soal cepat adalah mengambil kelipatan persekutuan yang besar padahal yang lebih kecil sudah muncul. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
