@@ -8,6 +8,7 @@
 <li><strong>Domisili:</strong> Aceh — Pidie, Delima, Sigli. Zona waktu WIB (UTC+7).</li>
 <li><strong>Usia:</strong> 19.</li>
 <li><strong>Status:</strong> Masih mempelajari bahasa pemrograman (Python, Json &amp; Script Shell). Pemahaman tentang pemrograman juga masih mendasar dan akan berusaha menguasai nya.</li>
+<li><strong>Dua jalur usaha:</strong> (1) <strong>Penulis &amp; penjual buku</strong> digital di Amazon KDP dan etalase lain; (2) <strong>Developer</strong> yang membangun <strong>Aplikasi &amp; Game</strong> memanfaatkan <strong>Google AI Studio</strong>. Kode sumbernya ada di <strong>repository sebelah</strong>.</li>
 <li><strong>Peran:</strong></li>
 </ul>
 
@@ -103,12 +104,33 @@ flowchart TD
 <p><strong>Di luar alur utama, kadang gua pakai untuk belajar &amp; eksperimen:</strong><br>
 Hugging Face, Linear, GitLab, Figma.</p>
 
+<h3>Jalur kedua — Aplikasi &amp; Game (Google AI Studio)</h3>
+
+<p>Selain buku, gua juga membangun <strong>Aplikasi &amp; Game</strong> memanfaatkan <strong>Google AI Studio</strong>. Kode sumbernya tersimpan di <strong>repository sebelah</strong>, lalu hasilnya gua publikasikan ke <strong>Google Play Store</strong>, <strong>itch.io</strong>, &amp; <strong>Creative Market</strong>.</p>
+
+```mermaid
+flowchart TD
+    AIS["🧠 Google AI Studio<br/>membangun Aplikasi dan Game<br/>dibantu AI"]
+    REPO[("📦 Repository sebelah<br/>kode sumber<br/>Aplikasi dan Game")]
+    ET["🏪 Etalase publikasi<br/>Google Play Store<br/>itch.io<br/>Creative Market"]
+
+    AIS --> REPO
+    REPO --> ET
+    classDef ungu  fill:#5b21b6,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
+    classDef biru  fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
+    classDef merah fill:#b91c1c,stroke:#fecaca,stroke-width:2px,color:#ffffff
+    class AIS ungu
+    class REPO biru
+    class ET merah
+```
+
 <hr>
 
 <h2>5. PETA REPOSITORI</h2>
 
 <ul>
-<li><strong>Repo:</strong> <code>pusakamediaid-dotcom/Stepping-Stone</code> — <strong>private</strong> (tidak dipublikasikan).</li>
+<li><strong>Repo utama (blueprint buku):</strong> <code>pusakamediaid-dotcom/Stepping-Stone</code> — <strong>private</strong> (tidak dipublikasikan).</li>
+<li><strong>Repository sebelah (kode):</strong> berisi kode sumber <strong>Aplikasi &amp; Game</strong> yang dibangun memanfaatkan <strong>Google AI Studio</strong>, sebelum dipublikasikan ke <strong>Google Play Store</strong>, <strong>itch.io</strong>, &amp; <strong>Creative Market</strong>.</li>
 </ul>
 
 <h3>Struktur folder <code>BLUEPRINT_PRODUKSI_EBOOK</code></h3>
