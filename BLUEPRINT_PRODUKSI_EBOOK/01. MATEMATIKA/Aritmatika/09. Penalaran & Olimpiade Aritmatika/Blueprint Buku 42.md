@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Pernyataan dan nilai kebenaran</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menentukan benar atau salah; Contoh; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan dan nilai kebenaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menentukan benar atau salah; pernyataan terbuka dan kuantor; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan dan nilai kebenaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menentukan benar atau salah</h3></summary>
@@ -29,9 +29,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pernyataan “8 adalah kelipatan 3” salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Latihan: Apakah “15 adalah kelipatan 3” benar? Kunci: benar, 15=3×5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menentukan benar atau salah; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada menentukan benar atau salah; pokok "Pernyataan terbuka dan kuantor" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Pernyataan terbuka dan kuantor". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menentukan benar atau salah ialah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -39,28 +39,29 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Pernyataan terbuka dan kuantor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sesudah mempelajari Contoh pada Pernyataan dan nilai kebenaran, pembaca sanggup menyelesaikan latihan "benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh." dan membuktikan sendiri bahwa kunci benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh. memang tercapai.</p>
+  <p>Di akhir subbab, pembaca mampu membedakan pernyataan terbuka dari pernyataan tertutup dan menilai pernyataan terbuka untuk nilai peubah yang diberikan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti subbab ini dirumuskan begini: Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
-    <li>Latihan pengujinya berbunyi "benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh." dengan kunci benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh..</li>
-    <li>Kedudukannya menjembatani Menentukan benar atau salah menuju Menguji dengan contoh di dalam Pernyataan dan nilai kebenaran.</li>
+    <li>Pernyataan terbuka memuat peubah dan belum mempunyai nilai kebenaran sebelum peubahnya ditentukan.</li>
+    <li>Menilai pernyataan terbuka dilakukan dengan menggantikan peubah oleh nilai yang diberikan.</li>
+    <li>Kuantor seperti "semua" dan "ada" menyatakan lingkup berlakunya suatu pernyataan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab contoh menerapkan pengertian pernyataan dan nilai kebenaran itu pada keadaan khasnya sendiri: kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar. Penerapan tersebut dijaga dari kekeliruan menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Berbeda dari menentukan benar atau salah yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah menguji dengan contoh dikerjakan.</p>
+  <p>Pernyataan terbuka ialah kalimat yang nilai kebenarannya bergantung pada nilai peubahnya, misalnya x+1 &gt; 3; kalimat itu belum benar dan belum salah sebelum x ditentukan. Kuantor ialah kata yang menyatakan lingkup berlakunya pernyataan, seperti "semua" dan "ada".</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja contoh pada pernyataan dan nilai kebenaran dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah contoh pada subbab ini dipilih sebagai wakil paling jelas dari pernyataan dan nilai kebenaran sebelum kegiatan lain dikerjakan dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
+  <p>Untuk menilai pernyataan terbuka, gantikan peubah dengan nilai yang diberikan, hitung, lalu putuskan benar atau salah untuk nilai itu saja. Pernyataan tertutup pada subbab sebelumnya dinilai tanpa penggantian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di lapangan kampung, Nina yang tengah membantu pekerjaan rumah diminta menuntaskan pernyataan "8 adalah kelipatan 3" salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Cara menyelesaikannya:  Contoh pada subbab ini dipilih sebagai wakil paling jelas dari pernyataan dan nilai kebenaran sebelum kegiatan lain dikerjakan. Latihan lanjutannya berbunyi apakah "15 adalah kelipatan 3" benar? Kunci: benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh.</p>
+  <p>Contoh: x+1 &gt; 3 belum memiliki nilai kebenaran sebelum x ditentukan; untuk x = 3 menjadi 4 &gt; 3 yang benar, sedangkan untuk x = 1 menjadi 2 &gt; 3 yang salah. Latihan: nilai x+2 = 5 untuk x = 3 dan x = 1. Kunci: benar untuk x = 3, salah untuk x = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkupnya berhenti pada Contoh dalam Pernyataan dan nilai kebenaran. Pokok Menguji dengan contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Menentukan benar atau salah tidak dibuka kembali di sini.</p>
+  <p>Pembahasan berhenti pada pernyataan terbuka satu peubah dan penilaiannya pada nilai tertentu; menguji pernyataan berkuantor "semua" dengan contoh penyangkal dibahas pada subbab Menguji dengan contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari Menentukan benar atau salah dibawa masuk, lalu diarahkan khusus menuju Contoh; dari sini jalan belajar berlanjut ke Menguji dengan contoh dalam Pernyataan dan nilai kebenaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Sesudah Menentukan benar atau salah untuk pernyataan tertutup, pembahasan berlanjut ke Pernyataan terbuka dan kuantor; bekal ini dipakai ketika Menguji dengan contoh. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
   
   
   
@@ -94,7 +95,7 @@
   <p>Subbab ini melatih pembaca agar dapat menguji dengan contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Di antara contoh dan memeriksa celah bukti, hanya subbab inilah yang menuntaskan menguji dengan contoh dalam rangkaian pernyataan dan nilai kebenaran.</li>
+    <li>Di antara Pernyataan terbuka dan kuantor dan memeriksa celah bukti, hanya subbab inilah yang menuntaskan menguji dengan contoh dalam rangkaian pernyataan dan nilai kebenaran.</li>
     <li>Keterampilan menuntaskan "Apakah "15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci benar, 15=3×5</li>
     <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada menguji dengan contoh wajib dihindari — sebagai pernyataan yang bernilai benar</li>
   </ul>
@@ -107,7 +108,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai pernyataan dan nilai kebenaran; kelanjutan berupa memeriksa celah bukti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan pernyataan dan nilai kebenaran berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Sesudah Pernyataan terbuka dan kuantor, urutan pernyataan dan nilai kebenaran berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Jebakan khas menguji dengan contoh adalah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Karena itu latihan "Apakah "15 adalah kelipatan 3" benar?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci benar, 15=3×5 melalui cara kedua.</p>
   
@@ -154,7 +155,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja memeriksa celah bukti pada pernyataan dan nilai kebenaran dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan pernyataan dan nilai kebenaran dengan tuntutan soalnya satu per satu dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Eko di taman dekat rumah tentang pernyataan "8 adalah kelipatan 3" salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Eko menjawab sambil menulis:  Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan pernyataan dan nilai kebenaran dengan tuntutan soalnya satu per satu. Guru menutup dengan latihan apakah "15 adalah kelipatan 3" benar? Kunci: benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki menyusun argumen.</p>
+  <p>Contoh: klaim "semua bilangan prima adalah ganjil" dicoba dibenarkan dengan contoh 3, 5, 7 yang semuanya prima ganjil. Celahnya: contoh-contoh itu tidak mencakup bilangan prima 2, dan 2 adalah prima yang genap, jadi klaim runtuh oleh satu contoh penyangkal. Latihan: uji klaim "semua kelipatan 3 adalah ganjil". Kunci: salah; 6 = 3×2 adalah kelipatan 3 yang genap.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menyusun argumen, wilayahnya sudah berpindah ke subbab berikutnya dalam pernyataan dan nilai kebenaran. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -198,9 +199,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, menyusun argumen dibedakan oleh tekanannya sendiri di dalam pernyataan dan nilai kebenaran. Pernyataan adalah kalimat yang dapat ditentukan benar atau salahnya, yang di dalam subbab menyusun argumen ditekankan secara khusus, tidak keduanya sekaligus; kalimat perintah dan pertanyaan bukan pernyataan. Keadaan penandanya: kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar. Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Menentukan benar atau salah pada soal sehari-hari, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada pernyataan dan nilai kebenaran, pengerjaan menyusun argumen mengikuti alur contohnya sendiri: ; sesudah itu latihan "Apakah "15 adalah kelipatan 3" benar?" dikerjakan dan dicocokkan dengan kunci benar, 15=3×5.</p>
+  <p>Susunan argumennya: tulis premis, turunkan satu langkah beralasan, dan tutup dengan kesimpulan. Contoh langkahnya: premis n genap berarti n = 2k untuk suatu bilangan bulat k; maka n+2 = 2k+2 = 2(k+1), jadi n+2 genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Joko di balai warga selagi menimbang bahan prakarya menghadapi pernyataan "8 adalah kelipatan 3" salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Penyelesaiannya berjalan sebagai berikut:  Soal sejajar untuk latihan ialah apakah "15 adalah kelipatan 3" benar? Kunci: benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki penerapan Menentukan benar atau salah pada soal sehari-hari.</p>
+  <p>Contoh: buktikan n+2 genap bila n genap. Premis: n genap, jadi n = 2k untuk suatu k bilangan bulat. Langkah: n+2 = 2(k+1). Kesimpulan: n+2 adalah dua kali bilangan bulat k+1, jadi n+2 genap. Latihan: buktikan jika n ganjil maka n+2 ganjil. Kunci: n = 2k+1, sehingga n+2 = 2(k+1)+1, berbentuk ganjil.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyusun argumen pada pernyataan dan nilai kebenaran berhenti sebelum pokok penerapan Menentukan benar atau salah pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
@@ -253,7 +254,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pisahkan pernyataan-pernyataan argumen, periksa kaitan tiap pernyataan dengan kesimpulan, dan tandai pernyataan yang tidak menopang kesimpulan sama sekali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: "48 habis dibagi 8; 8 genap; jadi 48 genap" — pernyataan "8 genap" benar tetapi tidak menopang kesimpulan dengan jalan yang sah, walaupun kesimpulan akhirnya benar secara kebetulan. Latihan: apakah "9 ganjil" menopang "27 habis dibagi 9"? Kunci: tidak secara langsung; yang menopang 27 = 9×3.</p>
+  <p>Contoh sah: 48 habis dibagi 8, sehingga 48 = 8k untuk suatu bilangan bulat k. Karena 8 = 2×4, maka 48 = 2(4k), jadi 48 genap; argumen ini sah. Contoh yang tidak sah: "6 genap, maka 6 kelipatan 3 karena semua bilangan genap kelipatan 3" — kesimpulan 6 kelipatan 3 memang benar, tetapi aturan yang dipakai salah: 2 genap dan bukan kelipatan 3. Latihan: apakah "9 ganjil" menopang "27 habis dibagi 9"? Kunci: tidak secara langsung; yang menopang ialah 27 = 9×3.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Menentukan benar atau salah pada soal sehari-hari dalam bingkai pernyataan dan nilai kebenaran; kelanjutan berupa contoh pendukung dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menentukan benar atau salah pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>

@@ -50,11 +50,11 @@
     <li>Kewaspadaan terhadap menerapkan operasi yang — kekeliruan yang pada menyusun calon jawaban wajib dihindari — sama, bukan kebalikannya, untuk menemukan bilangan yang hilang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Susunan pola menyimpan bilangan misteri dalam hubungan gambar: banyak titik pada gambar ke-n disebut suku ke-n. Susunan pola 3, 5, 7 menyimpan aturan yang sama seperti barisan bilangan naik biasa.</p>
+  <p>Menyusun calon jawaban berarti mengajukan satu bilangan calon untuk bilangan yang hilang, yang diperoleh dari petunjuk pertama dengan operasi balik. Calon itu belum menjadi jawaban akhir; ia baru diuji terhadap petunjuk-petunjuk berikutnya pada subbab sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung banyak titik pada dua gambar pertama, tentukan penambahnya, dan nyatakan gambar ke-n dengan aturan kedudukannya sebelum menggambar lebih jauh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gambar memuat 4, 6, 8 titik (bertambah 2); gambar ke-9 memuat 4 + 8×2 = 20 titik. Pengerjaan: selisih gambar adalah selisih barisan. Latihan: banyak titik gambar ke-7 pada pola +3 dari 5. Kunci: 23.</p>
+  <p>Contoh: diketahui x bilangan cacah dan x+4 = 11. Calon disusun dengan operasi balik: x = 11−4 = 7. Pengerjaan: penjumlahan dibalik menjadi pengurangan dengan bilangan yang sama. Latihan: susun calon untuk x+5 = 13. Kunci: calon 8, sebab 13−5 = 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyusun calon jawaban dalam bingkai bilangan yang hilang; kelanjutan berupa menguji tebakan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bilangan yang hilang ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun calon jawaban ini.</p>
   <h4>Keterkaitan</h4>
@@ -197,7 +197,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa semua petunjuk mengikuti alur pengerjaan contohnya sendiri: mula-mula sesudah jawaban diperoleh, semua petunjuk dibaca ulang dan dicocokkan satu per satu; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Petunjuk: suatu bilangan ditambah 4 sama dengan 11; mengurangkan 4 memberi 11−4=7, dan 7+4=11. Pengerjaan: sesudah jawaban diperoleh, semua petunjuk dibaca ulang dan dicocokkan satu per satu;  Latihan: Suatu bilangan ditambah 3 sama dengan 12. Kunci: 9, karena 9+3=12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: kandidat 7 diuji pada dua petunjuk sekaligus: x+4 = 11 dan 2x = 14. Keduanya terpenuhi, sebab 7+4 = 11 dan 2×7 = 14, jadi kandidat 7 diterima. Latihan: uji kandidat untuk x+2 = 8 dan 3x = 18. Kunci: x = 6, sebab 6+2 = 8 dan 3×6 = 18.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa semua petunjuk; kelanjutannya pada "penerapan Membaca petunjuk pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -226,7 +226,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Membaca petunjuk pada soal sehari-hari dalam bilangan yang hilang, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari penerapan membaca petunjuk pada soal sehari-hari membuktikan bahwa bilangan yang hilang bekerja pada peristiwa nyata, bukan hanya pada soal tertulis — kemudian menguji diri pada "Suatu bilangan ditambah 3 sama dengan 12." yang jawabannya 9, karena 9+3=12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Sari di kelas seusai pelajaran tentang petunjuk: suatu bilangan ditambah 3 sama dengan 12; mengurangkan 3 memberi 12−3=9, dan 9+3=12. Sari menjawab sambil menulis:  penerapan Membaca petunjuk pada soal sehari-hari membuktikan bahwa bilangan yang hilang bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Guru menutup dengan latihan suatu bilangan ditambah 3 sama dengan 12. Kunci: 9, karena 9+3=12. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki usia sekarang.</p>
+  <p>Contoh: 12 buku dibagi ke dua rak; 5 buku di rak pertama, sisanya di rak kedua berisi 12−5 = 7 buku. Pengerjaan: yang diketahui dipakai mengurangi seluruh buku untuk memperoleh isi rak kedua. Latihan: 15 buku dengan 6 buku di rak pertama; berapa isi rak kedua? Kunci: 9 buku.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Membaca petunjuk pada soal sehari-hari saja. Begitu pembahasan menyentuh usia sekarang, wilayahnya sudah berpindah ke subbab berikutnya dalam bilangan yang hilang. Penanda batasnya pada bilangan yang hilang ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Membaca petunjuk pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>

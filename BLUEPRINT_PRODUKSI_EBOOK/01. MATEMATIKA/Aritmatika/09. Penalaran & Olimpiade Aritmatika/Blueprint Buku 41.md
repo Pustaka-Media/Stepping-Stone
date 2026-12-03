@@ -151,7 +151,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, mencoba kasus kecil dikerjakan dengan membaca soal membaca soal olimpiade, meniru alur contoh dari langkah , lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di bengkel sepeda dan memperoleh soal soal: 4 kotak berisi masing-masing 4 kelereng; diketahui 4 kotak dan 4 per kotak; jumlah 4×4=16. Ia menulis langkahnya dengan teliti:  Latihan penutup untuknya: untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya? Kunci: 5, 2 per kotak, total 10. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki menulis jawaban lengkap.</p>
+  <p>Contoh: untuk 1, 2, 3 kotak yang masing-masing berisi 4 kelereng, totalnya berturut-turut 4, 8, 12. Polanya bertambah 4 setiap kotak ditambah, sehingga untuk 4 kotak totalnya 16. Alasan umumnya: n kotak masing-masing berisi 4 kelereng memuat 4n kelereng; kasus kecil memperlihatkan pola itu sebelum alasan umumnya dipakai. Latihan: tulis total untuk 1, 2, 3 kotak berisi 3 kelereng, lalu total 4 kotak. Kunci: 3, 6, 9, lalu 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup mencoba kasus kecil pada membaca soal olimpiade berhenti sebelum pokok menulis jawaban lengkap; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada membaca soal olimpiade ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba kasus kecil ini.</p>
   <h4>Keterkaitan</h4>

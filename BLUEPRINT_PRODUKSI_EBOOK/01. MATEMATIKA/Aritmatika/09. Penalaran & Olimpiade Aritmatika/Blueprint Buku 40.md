@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Mengelompokkan pasangan bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui pasangan berjumlah sepuluh; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengelompokkan pasangan bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui pasangan berjumlah sepuluh; pasangan pelengkap seratus; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengelompokkan pasangan bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pasangan berjumlah sepuluh</h3></summary>
@@ -29,36 +29,37 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pasangkan 7 dan 3 menjadi 10; 7+3+6=10+6=16. Latihan: Kelompokkan 8+5+2. Kunci: (8+2)+5=15.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya pasangan berjumlah sepuluh. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya pasangan berjumlah sepuluh. Materi "Pasangan pelengkap seratus" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Pasangan pelengkap seratus". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Pasangan pelengkap seratus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu mengenali pasangan bilangan berjumlah seratus dan memakainya untuk menjumlahkan tiga bilangan dengan cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti mengelompokkan pasangan bilangan yang menjadi perhatian di sini ialah contoh</li>
-    <li>Keterampilan menyelesaikan soal "Kelompokkan 8+5+2" sampai memperoleh kunci (8+2)+5=15</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Pasangan pelengkap seratus ialah dua bilangan yang berjumlah tepat 100, seperti 64 dan 36.</li>
+    <li>Pasangan seratus dikerjakan lebih dahulu sebelum suku ketiga ditambahkan.</li>
+    <li>Pelengkap seratus berbeda dari pelengkap sepuluh pada subbab sebelumnya karena target jumlahnya 100.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh, pengertian pokok mengelompokkan pasangan bilangan perlu ditegaskan lebih dulu. Pasangan berjumlah sepuluh adalah dua bilangan yang jumlahnya sepuluh; mengelompokkannya lebih dulu mempercepat penjumlahan panjang. Ilustrasinya, 7 dan 3 dikepalkan lebih dulu menjadi 10 sebelum ditambah bilangan lain.</p>
+  <p>Pasangan pelengkap seratus ialah dua bilangan yang berjumlah tepat 100, misalnya 64 dan 36. Pasangan ini dipakai untuk mengelompokkan penjumlahan menjadi seratus lebih dahulu, berbeda dari pelengkap sepuluh pada subbab sebelumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh, langkah yang dilatih ialah: baca soal dengan teliti; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Cari dua suku yang berjumlah 100, jumlahkan keduanya lebih dahulu, lalu tambahkan suku sisanya. Periksa pasangan dengan pengurangan: 100 dikurangi suku pertama harus menghasilkan suku pasangannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pasangkan 7 dan 3 menjadi 10; 7+3+2=10+2=12. Pengerjaan:  Latihan: Kelompokkan 8+5+2. Kunci: (8+2)+5=15. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: 64+36+7 = (64+36)+7 = 100+7 = 107. Pengerjaan: 64 dan 36 adalah pelengkap seratus sehingga dikerjakan pertama. Latihan: 72+28+5. Kunci: 105.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Membandingkan dengan cara biasa" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Pembahasan berhenti pada pasangan berjumlah seratus untuk penjumlahan; pelengkap sepuluh dibahas pada subbab sebelumnya dan perbandingan cara biasa pada subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pasangan berjumlah sepuluh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membandingkan dengan cara biasa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Sesudah Pasangan berjumlah sepuluh, pembahasan naik ke Pasangan pelengkap seratus; bekal ini dipakai lagi ketika Membandingkan dengan cara biasa. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
+  
   
 
   </details>
@@ -81,11 +82,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membandingkan dengan cara biasa pada rangkaian mengelompokkan pasangan bilangan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "Kelompokkan 8+5+2.", dan diakhiri pencocokan dengan kunci (8+2)+5=15 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bima beraktivitas menyiapkan laporan kelompok di kelas seusai pelajaran dan memperoleh soal pasangkan 6 dan 4 menjadi 10; 6+4+2=10+2=12. Ia menulis langkahnya dengan teliti:  Latihan penutup untuknya: kelompokkan 8+5+2. Kunci: (8+2)+5=15.</p>
+  <p>Contoh: hitung 8+5+2 dengan dua cara. Cara biasa dari kiri: (8+5)+2 = 13+2 = 15. Cara pasangan sepuluh: (8+2)+5 = 10+5 = 15. Kedua cara memberi hasil sama; cara pasangan lebih cepat karena membuat sepuluh lebih dahulu. Latihan: hitung 6+9+4 dengan dua cara itu. Kunci: (6+9)+4 = 19 dan (6+4)+9 = 19.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup membandingkan dengan cara biasa pada mengelompokkan pasangan bilangan berhenti sebelum pokok menguji trik pada bilangan lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengelompokkan pasangan bilangan ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan mengelompokkan pasangan bilangan berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Sesudah Pasangan pelengkap seratus, urutan mengelompokkan pasangan bilangan berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat membandingkan dengan cara biasa karena mengelompokkan pasangan yang berjumlah sebelas dan menyebutnya pasangan sepuluh. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci (8+2)+5=15 terbukti kembali.</p>
   

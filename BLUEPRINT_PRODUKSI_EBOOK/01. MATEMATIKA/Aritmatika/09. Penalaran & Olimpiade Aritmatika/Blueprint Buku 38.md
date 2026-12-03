@@ -52,9 +52,9 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi aturan yang membentuk susunan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada pola bilangan naik: Ilustrasinya, blok ●▲ yang diulang menentukan gambar pada semua posisi ganjil adalah ●.</p>
+  <p>Barisan bilangan naik ketat ialah barisan yang setiap suku sesudahnya lebih besar daripada suku sebelumnya: u(n+1) &gt; u(n) untuk setiap kedudukan n. Pada pola bertambah 2 dari 2 diperoleh 2, 4, 6, 8; tetapi naik tidak selalu berarti selisih tetap — barisan 1, 2, 4, 7 juga naik dengan selisih 1, 2, 3 yang berubah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pola bilangan naik berjalan runtut: diawali baca soal dengan teliti; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Untuk memeriksa barisan naik, bandingkan setiap suku dengan suku sesudahnya dan pastikan selalu bertambah; untuk pola berselisih tetap d, suku berikutnya diperoleh dengan menambahkan d. Uji: 1, 2, 4, 7 naik karena 2 &gt; 1, 4 &gt; 2, dan 7 &gt; 4, tetapi selisihnya 1, 2, 3 tidak tetap.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di B, berikan aturan +2 pada 2,4,6 sehingga suku berikutnya 8; latihan aturan +3 pada 3,6,9 berkunci 12.</p>
   <h4>Batas Cakupan</h4>
@@ -132,7 +132,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk aturan pembentuk pola dalam mengenali pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari  — kemudian menguji diri pada "Pola ■, ○, ■, ○, …: apa gambar posisi 6?" yang jawabannya ○, sebab posisi genap pada blok itu ○.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu memeriksa ukuran peralatan di gudang kecil sekolah, Putri menerima tantangan pola gambar berulang ●, ▲, ●, ▲, … memiliki blok [●, ▲]; gambar posisi 5 adalah ●. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: pola ■, ○, ■, ○, …: apa gambar posisi 6? Kunci: ○, sebab posisi genap pada blok itu ○. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki melanjutkan pola.</p>
+  <p>Contoh: aturan posisi u(n) = 2n+1 untuk n mulai dari 1 memberi u(1) = 3, u(2) = 5, u(3) = 7. Pengerjaan: kedudukan n dikalikan 2 lalu ditambah 1, sehingga suku berikutnya u(4) = 9. Latihan: hitung u(6) dengan aturan yang sama. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup aturan pembentuk pola pada mengenali pola berhenti sebelum pokok melanjutkan pola; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengenali pola ialah besaran, satuan, dan alat yang menjadi ciri subbab aturan pembentuk pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -181,7 +181,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan dugaan pengubah mulai gambar pertama, tandai gambar pertama yang hasilnya menyimpang, dan gunakan penyimpangan itu untuk memperbaiki dugaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tebakan "+2 kursi" untuk pola 4, 7, 10, 13 lolos karena 4+3 = 7 — tebakan "+2" sebenarnya gugur di gambar kedua; yang benar +3. Latihan: uji tebakan +4 pada 5, 9, 14. Kunci: gugur di 14, sebab 9+4 = 13.</p>
+  <p>Contoh: tebakan "+2" untuk pola 4, 7, 10, 13 gagal pada transisi pertama karena 4+2 = 6, bukan 7. Tebakan "+3" cocok pada seluruh pola: 4+3 = 7, 7+3 = 10, 10+3 = 13, jadi pola dilanjutkan dengan tambah 3. Latihan: uji tebakan +4 pada 5, 9, 14. Kunci: gugur di 14, sebab 9+4 = 13.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup melanjutkan pola pada mengenali pola berhenti sebelum pokok penerapan Pola gambar berulang pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengenali pola ialah besaran, satuan, dan alat yang menjadi ciri subbab melanjutkan pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -232,7 +232,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan Pola gambar berulang pada soal sehari-hari dapat ditulis bernomor: (1) baca persoalan mengenali pola dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu pada penerapan pola gambar berulang pada soal sehari-hari, hitungan mengenali pola dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu; (3) uji pada latihan "Pola ■, ○, ■, ○, …: apa gambar posisi 6?"; (4) cocokkan dengan kunci ○, sebab posisi genap pada blok itu ○.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Dedi beraktivitas menimbang bahan prakarya di kios fotokopi dan memperoleh soal pola gambar berulang ●, ▲, ●, ▲, … memiliki blok [●, ▲]; gambar posisi 5 adalah ●. Ia menulis langkahnya dengan teliti:  Pada penerapan Pola gambar berulang pada soal sehari-hari, hitungan mengenali pola dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Latihan penutup untuknya: pola ■, ○, ■, ○, …: apa gambar posisi 6? Kunci: ○, sebab posisi genap pada blok itu ○. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menentukan beda.</p>
+  <p>Contoh: ubin merah, biru, hijau berulang dalam urutan tetap; posisi dihitung mulai dari 1. Posisi 8 adalah biru sebab 8 = 3×2+2, yaitu sisa 2 pada blok [merah, biru, hijau]. Pengerjaan: bagi nomor posisi dengan panjang blok 3 dan baca sisanya. Latihan: warna ubin posisi 10. Kunci: merah, sebab 10 = 3×3+1 bersisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Pola gambar berulang pada soal sehari-hari dalam bingkai mengenali pola; kelanjutan berupa menentukan beda dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengenali pola ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Pola gambar berulang pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
