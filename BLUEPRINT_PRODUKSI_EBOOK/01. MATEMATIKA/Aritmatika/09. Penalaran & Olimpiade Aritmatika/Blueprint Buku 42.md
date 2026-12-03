@@ -1755,11 +1755,11 @@
     <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada membalik pernyataan wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bukti tak langsung atau pembuktian dengan kontradiksi berangkat dari pengandaian lawan kesimpulan. Yang dicari bukan kesimpulan langsung, melainkan pertentangan dengan yang diketahui benar.</p>
+  <p>Membalik pernyataan pada kontraposisi berarti menukar tempat syarat dan kesimpulan sekaligus menegasikan keduanya: "jika P maka Q" menjadi "jika bukan Q maka bukan P". Kedua bentuk itu setara, sehingga membuktikan kontraposisinya berarti membuktikan pernyataan awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Andaikan kesimpulan salah, tarik akibat pengandaian itu langkah demi langkah, dan berhenti ketika akibatnya bertentangan dengan fakta yang diberikan.</p>
+  <p>Tulis implikasi awal, bentuk kontraposisinya dengan membalik dan menegasikan syarat serta kesimpulan, buktikan bentuk baru itu, dan nyatakan pernyataan awal terbukti karena keduanya setara.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: andaikan jumlah dua bilangan genap adalah ganjil; jumlahnya 2m+2n = 2(m+n) yang genap — bertentangan dengan pengandaian, jadi jumlahnya genap. Latihan: andaikan 9 ganjil dikurangi genap hasilnya genap; apa akibatnya? Kunci: 9−genap tetap ganjil, kontradiksi.</p>
+  <p>Contoh: pernyataan "jika n kelipatan 4 maka n genap" kontraposisinya adalah "jika n tidak genap (ganjil) maka n bukan kelipatan 4". Pengerjaan: syarat dan kesimpulan ditukar tempatnya, lalu keduanya dinegasikan. Latihan: bentuk kontraposisi "jika n kuadrat genap maka n genap". Kunci: jika n ganjil maka n kuadrat ganjil.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membalik pernyataan dalam bingkai bukti dengan kontraposisi; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab membalik pernyataan ini.</p>
   <h4>Keterkaitan</h4>
@@ -3024,7 +3024,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa membandingkan ruas: mulai dari kunci 9 &gt; 2, telusuri kembali langkah contoh pada ketaksamaan sederhana, dan pastikan latihan "9 &gt; 5 dan 5 &gt; 2, simpulkan." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu membantu pekerjaan rumah di teras rumah tetangga, Nina menerima tantangan contoh ketaksamaan: 9 &gt; 2 dan 2 &gt; 4 maka 9 &gt; 4 karena urutan membesar bersifat menular (transitif). Ia menjawab tantangan itu langkah demi langkah: kedua perbandingan dirantai pada bilangan tengah yang sama. Tantangan penutupnya: 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki contoh.</p>
+  <p>Contoh: perhatikan contoh ketaksamaan: 9 &gt; 6 dan 6 &gt; 4, maka 9 &gt; 4 karena urutan membesar bersifat menular (transitif). Pengerjaan: 9 lebih besar daripada 6, dan 6 lebih besar daripada 4, sehingga 9 pasti lebih besar daripada 4. Latihan: 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membandingkan ruas dalam bingkai ketaksamaan sederhana; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan ruas ini.</p>
   <h4>Keterkaitan</h4>

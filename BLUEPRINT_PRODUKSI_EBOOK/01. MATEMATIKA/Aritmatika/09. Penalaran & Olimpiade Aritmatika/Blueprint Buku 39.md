@@ -52,7 +52,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menyusun calon jawaban berarti mengajukan satu bilangan calon untuk bilangan yang hilang, yang diperoleh dari petunjuk pertama dengan operasi balik. Calon itu belum menjadi jawaban akhir; ia baru diuji terhadap petunjuk-petunjuk berikutnya pada subbab sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung banyak titik pada dua gambar pertama, tentukan penambahnya, dan nyatakan gambar ke-n dengan aturan kedudukannya sebelum menggambar lebih jauh.</p>
+  <p>Baca petunjuk pertama, tentukan operasi yang menimpa bilangan yang hilang, terapkan operasi kebalikannya pada hasil yang diketahui, dan tulis bilangan yang diperoleh sebagai calon. Contohnya: x+4 = 11 dibalik menjadi x = 11−4 = 7; calon itu baru diuji pada petunjuk berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: diketahui x bilangan cacah dan x+4 = 11. Calon disusun dengan operasi balik: x = 11−4 = 7. Pengerjaan: penjumlahan dibalik menjadi pengurangan dengan bilangan yang sama. Latihan: susun calon untuk x+5 = 13. Kunci: calon 8, sebab 13−5 = 8.</p>
   <h4>Batas Cakupan</h4>

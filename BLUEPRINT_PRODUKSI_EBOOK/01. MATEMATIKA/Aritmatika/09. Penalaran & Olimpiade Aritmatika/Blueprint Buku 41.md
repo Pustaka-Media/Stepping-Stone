@@ -2999,7 +2999,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu prinsip dasar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menyatakan prinsip dasar kandang merpati dan menerapkannya pada soal benda dan wadah.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada prinsip dasar: pengertian pokoknya dalam soal kandang merpati</li>
@@ -3007,11 +3007,11 @@
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada prinsip dasar wajib dihindari — hubungan banyak benda dan kotak tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Strategi bekerja mundur pada peringkat olimpiade dimulai dari keadaan akhir yang diketahui lalu membalikkan operasi satu per satu. Strategi dipilih mundur bila hasil akhir diberikan sedangkan awalnya ditanyakan.</p>
+  <p>Prinsip dasar kandang merpati (prinsip sarang merpati): bila banyak benda lebih besar daripada banyak wadahnya, sekurang-kurangnya satu wadah berisi dua benda atau lebih. Delapan burung yang masuk tujuh sangkar memaksa sekurang-kurangnya satu sangkar berisi 2 burung atau lebih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai keadaan akhir, tuliskan operasi soal dari akhir ke awal dengan operasi kebalikannya, dan jalankan sampai keadaan awal ditemukan.</p>
+  <p>Hitung banyak benda dan banyak wadahnya; bila benda lebih banyak daripada wadah, simpulkan sekurang-kurangnya satu wadah berisi minimal dua benda. Bila benda sebanyak wadah atau lebih sedikit, kesimpulan itu tidak dapat ditarik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sesudah ditambah 5 menjadi 20; mundur berarti 20−5 = 15 adalah awalnya. Pengerjaan: penjumlahan dibalik pengurangan dari hasil akhir. Latihan: mundur dari 30 sesudah dikali 2. Kunci: 15.</p>
+  <p>Contoh: 8 burung masuk ke 7 sangkar. Karena 8 lebih besar daripada 7, sekurang-kurangnya satu sangkar berisi 2 burung atau lebih. Pengerjaan: bila tiap sangkar berisi maksimal 1 burung, kapasitas seluruhnya hanya 7, padahal burungnya 8. Latihan: 13 siswa dan 12 bulan kelahiran; apa yang pasti terjadi? Kunci: sekurang-kurangnya dua siswa lahir pada bulan yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan prinsip dasar saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam soal kandang merpati. Penanda batasnya pada soal kandang merpati ialah besaran, satuan, dan alat yang menjadi ciri subbab prinsip dasar ini.</p>
   <h4>Keterkaitan</h4>
