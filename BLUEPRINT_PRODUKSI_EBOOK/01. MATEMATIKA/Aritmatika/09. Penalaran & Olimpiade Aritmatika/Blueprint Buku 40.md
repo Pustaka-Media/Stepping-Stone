@@ -46,7 +46,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pasangan pelengkap seratus ialah dua bilangan yang berjumlah tepat 100, seperti 64 dan 36.</li>
-    <li>Pasangan seratus dikerjakan lebih dahulu sebelum suku ketiga ditambahkan.</li>
+    <li>Pasangan seratus dikerjakan lebih dahulu sebelum suku ketiga ditambahkan. Keterampilan itu diuji pada latihan "72+28+5." berkunci 105.</li>
     <li>Pelengkap seratus berbeda dari pelengkap sepuluh pada subbab sebelumnya karena target jumlahnya 100.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -336,7 +336,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Menguji trik pada bilangan lain, tekanan di sini terletak sepenuhnya pada Memilih trik yang tepat.</li>
-    <li>Pengertian yang dipakai: Memilih trik yang tepat perlu dibaca dari pengertiannya, bukan dari judulnya saja.</li>
+    <li>Pengertian yang dipakai: Memilih trik yang tepat perlu dibaca dari pengertiannya, bukan dari judulnya saja. Keterampilan itu diuji pada latihan "lanjutannya berbunyi 6×(3+4)" berkunci 42.</li>
     <li>Ukurannya ialah latihan "42." yang berkunci 42.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -390,8 +390,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Trik setengah dari sepuluh, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "16×5 dengan cara ×10÷2." sampai hasilnya cocok dengan kunci 80       Kewaspadaan terhadap mengalikan dua puluh — kekeliruan yang pada trik setengah dari sepuluh wajib dihindari — lima dengan membagi dua, tertukar dengan cara mengalikan lima.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Contoh: Tuti sedang mengatur jadwal piket di warung ibu ketika menjumpai persoalan 8×25 dihitung 8×100÷4 = 800÷4 = 200. Sesudah contoh itu, kerjakan 16×5 dengan cara ×10÷2. Kunci: 80       Kewaspadaan terhadap mengalikan dua puluh — kekeliruan yang pada trik setengah dari sepuluh wajib dihindari — lima dengan membagi dua, tertukar dengan cara mengalikan lima.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh terhitung: Contoh: Tuti sedang mengatur jadwal piket di warung ibu ketika menjumpai persoalan 8×25 dihitung 8×100÷4 = 800÷4 = 200. Sesudah contoh itu, kerjakan 16×5 dengan cara ×10÷2. Kunci: 80\n  <h4>Batas Cakupan</h4>
   <p>Batasnya tegas: pengertian dan latihan Trik setengah dari sepuluh masuk, sedangkan Trik seperempat dari seratus dan pengulangan Memilih trik yang tepat berada di luar uraian subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Hubungannya dua arah: ia menerima bekal Memilih trik yang tepat dan menyiapkan pembaca menghadapi Trik seperempat dari seratus, dengan Trik setengah dari sepuluh sebagai mata rantai tengahnya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -878,8 +877,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutannya: baca persoalan Mengalikan dengan sembilan dan sebelas, tiru alur contoh yang diberikan, dan tutup dengan latihan "23×11 dengan menyisipkan 2+3."; berhenti hanya bila kunci 253       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: Contoh: Dedi sedang menyusun data untuk mading di kelas seusai pelajaran ketika menjumpai persoalan 4×9 = 4×10−4 = 40−4 = 36. Kerjakan dengan pengertian Memilih trik yang tepat langkah demi langkah, lalu lanjutkan ke latihan 23×11 dengan menyisipkan 2+3. Kunci: 253       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh: Perhatikan persoalan berikut: Contoh: Dedi sedang menyusun data untuk mading di kelas seusai pelajaran ketika menjumpai persoalan 4×9 = 4×10−4 = 40−4 = 36. Kerjakan dengan pengertian Memilih trik yang tepat langkah demi langkah, lalu lanjutkan ke latihan 23×11 dengan menyisipkan 2+3. Kunci: 253\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memilih trik yang tepat saja. Begitu pembahasan menyentuh trik meminjam cepat, wilayahnya sudah berpindah ke subbab berikutnya dalam mengalikan dengan sembilan dan sebelas. Penanda batasnya pada mengalikan dengan sembilan dan sebelas ialah besaran, satuan, dan alat yang menjadi ciri subbab memilih trik yang tepat ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menguji trik pada bilangan lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memilih trik yang tepat sebagai tekanan baru pada mengalikan dengan sembilan dan sebelas. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -1415,7 +1413,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga hal dibedakan sejak awal: pengertian Membandingkan dengan cara biasa, cara mengerjakannya pada Jumlah bilangan berurutan, dan latihan penutup "penutup untuknya: 1+…+10".</li>
-    <li>Pengertiannya: Pokok membandingkan dengan cara biasa dalam jumlah bilangan berurutan berdiri di atas pengertian berikut.</li>
+    <li>Pengertiannya: Pokok membandingkan dengan cara biasa dalam jumlah bilangan berurutan berdiri di atas pengertian berikut. Keterampilan itu diuji pada latihan "jumlah 1 sampai 30 dengan dua cara." berkunci 465.</li>
     <li>Kunci 55. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2207,8 +2205,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulailah dari pengertian Memilih trik yang tepat, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci ganjil       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya untuk latihan "paritas 14+27.".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Memilih trik yang tepat, seorang siswa menghadapi persoalan ini: Contoh: Fajar sedang menyiapkan laporan kelompok di warung ibu ketika menjumpai persoalan 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebih dulu. Ia menutup latihan dengan paritas 14+27. Kunci: ganjil       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh: Sewaktu berlatih Memilih trik yang tepat, seorang siswa menghadapi persoalan ini: Contoh: Fajar sedang menyiapkan laporan kelompok di warung ibu ketika menjumpai persoalan 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebih dulu. Ia menutup latihan dengan paritas 14+27. Kunci: ganjil\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memilih trik yang tepat pada paritas sebagai jalan pintas berhenti sebelum pokok penerapan Genap dan ganjil pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada paritas sebagai jalan pintas ialah besaran, satuan, dan alat yang menjadi ciri subbab memilih trik yang tepat ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menguji trik pada bilangan lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memilih trik yang tepat sebagai tekanan baru pada paritas sebagai jalan pintas. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -2438,8 +2435,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulailah dari pengertian Menguji trik pada bilangan lain, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci ya, jumlah angka 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji trik pada bilangan lain wajib dihindari — pokok bagipintas tanpa memeriksa langkah dan syarat soalnya untuk latihan "apakah 4.215 habis dibagi 3?".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Menguji trik pada bilangan lain, seorang siswa menghadapi persoalan ini: 312 habis dibagi 3 sebab jumlah angkanya 6 habis dibagi 3; 312÷3 = 104. Ia menutup latihan dengan apakah 4.215 habis dibagi 3? Kunci: ya, jumlah angka 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji trik pada bilangan lain wajib dihindari — pokok bagipintas tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh: Sewaktu berlatih Menguji trik pada bilangan lain, seorang siswa menghadapi persoalan ini: 312 habis dibagi 3 sebab jumlah angkanya 6 habis dibagi 3; 312÷3 = 104. Ia menutup latihan dengan apakah 4.215 habis dibagi 3? Kunci: ya, jumlah angka 12\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji trik pada bilangan lain dalam bingkai keterbagian sebagai jalan pintas; kelanjutan berupa memilih trik yang tepat dibiarkan untuk subbab sesudahnya. Penanda batasnya pada keterbagian sebagai jalan pintas ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji trik pada bilangan lain ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari membandingkan dengan cara biasa dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji trik pada bilangan lain sebagai tekanan baru pada keterbagian sebagai jalan pintas. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -2536,8 +2532,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutannya: baca persoalan Taksiran cepat, tiru alur contoh yang diberikan, dan tutup dengan latihan "taksir 38×12."; berhenti hanya bila kunci kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456)       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membulatkan wajib dihindari — pokok taksircepat tanpa memeriksa langkah dan syarat soalnya tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: Contoh: Nina sedang memeriksa ukuran peralatan di perpustakaan kecil ketika menjumpai persoalan 49×21 ditaksir 50×20 = 1.000; hasil sebenarnya 1.029, dekat dengan taksiran. Kerjakan dengan pengertian Membulatkan langkah demi langkah, lalu lanjutkan ke latihan taksir 38×12. Kunci: kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456)       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membulatkan wajib dihindari — pokok taksircepat tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh: Perhatikan persoalan berikut: Contoh: Nina sedang memeriksa ukuran peralatan di perpustakaan kecil ketika menjumpai persoalan 49×21 ditaksir 50×20 = 1.000; hasil sebenarnya 1.029, dekat dengan taksiran. Kerjakan dengan pengertian Membulatkan langkah demi langkah, lalu lanjutkan ke latihan taksir 38×12. Kunci: kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456)\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup membulatkan pada taksiran cepat berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada taksiran cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab membulatkan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari memilih trik yang tepat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membulatkan sebagai tekanan baru pada taksiran cepat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -3461,7 +3456,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembaca memasuki Menyiapkan soal dari arah penerapan Salah menerapkan trik pada soal sehari-hari: bekal sebelumnya dipakai, tekanannya berganti.</li>
-    <li>Pengertian pegangannya ialah: Pengertian yang bekerja pada menyiapkan soal ialah ini: Latihan berwaktu melatih hitungan pokok dijawab cepat dan tepat dalam batas detik, yang di dalam subbab menyiapkan soal ditekankan secara khusus, dengan kunci diperiksa sesudah satu rangkaian selesai.</li>
+    <li>Pengertian pegangannya ialah: Pengertian yang bekerja pada menyiapkan soal ialah ini: Latihan berwaktu melatih hitungan pokok dijawab cepat dan tepat dalam batas detik, yang di dalam subbab menyiapkan soal ditekankan secara khusus, dengan kunci diperiksa sesudah satu rangkaian selesai. Keterampilan itu diuji pada latihan "12×5. Kerjakan dengan pengertian Menyiapkan soal langkah demi langkah, lalu lanjutkan ke latihan berwaktu: 12×5" berkunci 60.</li>
     <li>Latihan "12×5. Kerjakan dengan pengertian Menyiapkan soal langkah demi langkah, lalu lanjutkan ke latihan berwaktu: 12×5" berkunci 60. menutup pembahasan subbab ini.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3497,7 +3492,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Menentukan batas waktu pada Latihan berwaktu.</li>
-    <li>Dasarnya dirumuskan: Apa yang dimaksud menentukan batas waktu pada latihan berwaktu? Jawabannya bertumpu pada pengertian ini: Latihan berwaktu melatih hitungan pokok dijawab cepat dan tepat dalam batas detik, yang di dalam subbab menentukan batas waktu ditekankan secara khusus, dengan kunci diperiksa sesudah satu rangkaian selesai.</li>
+    <li>Dasarnya dirumuskan: Apa yang dimaksud menentukan batas waktu pada latihan berwaktu? Jawabannya bertumpu pada pengertian ini: Latihan berwaktu melatih hitungan pokok dijawab cepat dan tepat dalam batas detik, yang di dalam subbab menentukan batas waktu ditekankan secara khusus, dengan kunci diperiksa sesudah satu rangkaian selesai. Keterampilan itu diuji pada latihan "12×5. Latihan penutupnya: berwaktu: 12×5" berkunci 60.</li>
     <li>Pembuktian penguasaan diserahkan kepada latihan "12×5. Latihan penutupnya: berwaktu: 12×5" dengan kunci 60.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>

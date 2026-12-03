@@ -676,7 +676,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Mencoba kasus kecil, tekanan di sini terletak sepenuhnya pada Membandingkan strategi.</li>
-    <li>Pengertian yang dipakai: Perhatikan pengertian ini sebelum mengerjakan membandingkan strategi.</li>
+    <li>Pengertian yang dipakai: Perhatikan pengertian ini sebelum mengerjakan membandingkan strategi. Keterampilan itu diuji pada latihan "bilangan dua digit terbesar dari digit 2, 6, 9 dengan dua strategi." berkunci 96.</li>
     <li>Ukurannya ialah latihan "Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: dari angka 5, 3, 1 bi" yang berkunci 753.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -998,7 +998,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kata bersama lagi, bertemu kembali, dan menyala bersamaan menunjuk KPK.</li>
-    <li>Kata kelompok sama besar terbanyak menunjuk FPB.</li>
+    <li>Kata kelompok sama besar terbanyak menunjuk FPB. Keterampilan itu diuji pada latihan "24 dan 36 permen dibagi kelompok sama besar terbanyak memakai apa?" berkunci FPB 12.</li>
     <li>Ciri soal dibaca sebelum angka soal dimasukkan ke daftar kelipatan atau faktor.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1154,7 +1154,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Daftar kelipatan dan faktorisasi prima dibandingkan pada soal KPK dan FPB yang sama.</li>
-    <li>Kedua jalan wajib berhenti pada bilangan yang persis sama.</li>
+    <li>Kedua jalan wajib berhenti pada bilangan yang persis sama. Keterampilan itu diuji pada latihan "KPK(8, 12) dua jalan." berkunci 24.</li>
     <li>Perbedaan kedua strategi terletak pada kecepatan, bukan pada jawaban akhir.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1426,7 +1426,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tabel umur dan lambang x dibandingkan pada soal selisih umur yang sama.</li>
-    <li>Selisih umur menjadi jembatan antara cara tabel dan cara aljabar sederhana.</li>
+    <li>Selisih umur menjadi jembatan antara cara tabel dan cara aljabar sederhana. Keterampilan itu diuji pada latihan "selisih 6, jumlah 30." berkunci 12 dan 18 tahun.</li>
     <li>Kedua jalan harus menghasilkan pasangan umur yang sama persis.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1543,8 +1543,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Laju kerja, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "laju 1/4 dan 1/4 per jam; waktu bersama?" sampai hasilnya cocok dengan kunci 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada laju kerja wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Sesudah contoh itu, kerjakan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada laju kerja wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh terhitung: Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Sesudah contoh itu, kerjakan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup laju kerja pada soal kerja bersama berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab laju kerja ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke laju kerja dalam rangkaian soal kerja bersama. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -1969,8 +1968,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulailah dari pengertian Mencoba kasus kecil, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci Rp8.000 per kg       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mencoba kasus kecil wajib dihindari — kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya untuk latihan "1 kg Rp6.000 dan 1 kg Rp10.000.".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Mencoba kasus kecil, seorang siswa menghadapi persoalan ini: Contoh: Fajar sedang menyiapkan laporan kelompok di lapangan kampung ketika menjumpai persoalan 2 kg beras Rp8.000 per kg dicampur 3 kg beras Rp10.000 per kg; harga campuran Rp9.200 per kg. Ia menutup latihan dengan 1 kg Rp6.000 dan 1 kg Rp10.000. Kunci: Rp8.000 per kg       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mencoba kasus kecil wajib dihindari — kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh: Sewaktu berlatih Mencoba kasus kecil, seorang siswa menghadapi persoalan ini: Contoh: Fajar sedang menyiapkan laporan kelompok di lapangan kampung ketika menjumpai persoalan 2 kg beras Rp8.000 per kg dicampur 3 kg beras Rp10.000 per kg; harga campuran Rp9.200 per kg. Ia menutup latihan dengan 1 kg Rp6.000 dan 1 kg Rp10.000. Kunci: Rp8.000 per kg\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan mencoba kasus kecil saja. Begitu pembahasan menyentuh membandingkan strategi, wilayahnya sudah berpindah ke subbab berikutnya dalam soal campuran bahan. Penanda batasnya pada soal campuran bahan ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba kasus kecil ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian soal campuran bahan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -2065,7 +2063,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jawaban campuran lengkap memuat kadar awal, tambahan bahan, total akhir, dan kadar akhir.</li>
-    <li>Pemeriksaan rentang ditulis sebagai kalimat terakhir jawaban.</li>
+    <li>Pemeriksaan rentang ditulis sebagai kalimat terakhir jawaban. Keterampilan itu diuji pada latihan "gula 30 dari 150 ditambah air 50." berkunci 15%.</li>
     <li>Satuan gram atau mililiter menyertai setiap bilangan dalam jawaban.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2119,7 +2117,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kadar kuah di dapur dibaca dari gram garam dibagi seluruh gram kuah.</li>
-    <li>Menambah air hanya memperbesar pembagi, gram garamnya tetap.</li>
+    <li>Menambah air hanya memperbesar pembagi, gram garamnya tetap. Keterampilan itu diuji pada latihan "300 gram berkadar 10% ditambah 200 gram air." berkunci 6%.</li>
     <li>Kadar sesudah ditambah air selalu lebih rendah daripada kadar kuah semula.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2419,8 +2417,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Contoh, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "3 topi dan 4 syal." sampai hasilnya cocok dengan kunci 12 cara       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — gabungan pilihan bertahap tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: itu langkah demi langkah: tiap baju dipasangkan dengan semua celana. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal menghitung banyak cara ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah contoh itu, kerjakan 3 topi dan 4 syal. Kunci: 12 cara       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — gabungan pilihan bertahap tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh terhitung: itu langkah demi langkah: tiap baju dipasangkan dengan semua celana. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal menghitung banyak cara ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah contoh itu, kerjakan 3 topi dan 4 syal. Kunci: 12 cara\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah contoh dalam bingkai soal menghitung banyak cara; kelanjutan berupa mencoba kasus kecil dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal menghitung banyak cara ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung aturan perkalian yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian soal menghitung banyak cara. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -2460,7 +2457,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga hal dibedakan sejak awal: pengertian Mencoba kasus kecil, cara mengerjakannya pada Soal menghitung banyak cara, dan latihan penutup "3 topi dan 4 syal.".</li>
-    <li>Pengertiannya: Dalam soal menghitung banyak cara, kedudukan mencoba kasus kecil bertumpu pada pengertian berikut.</li>
+    <li>Pengertiannya: Dalam soal menghitung banyak cara, kedudukan mencoba kasus kecil bertumpu pada pengertian berikut. Keterampilan itu diuji pada latihan "3 topi dan 4 syal." berkunci 12 cara.</li>
     <li>Kunci 12 cara. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2512,7 +2509,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembaca memasuki Membandingkan strategi dari arah Mencoba kasus kecil: bekal sebelumnya dipakai, tekanannya berganti.</li>
-    <li>Pengertian pegangannya ialah: Pokok ini ditegaskan lagi dari sisi gabungan pilihan bertahap agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
+    <li>Pengertian pegangannya ialah: Pokok ini ditegaskan lagi dari sisi gabungan pilihan bertahap agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keterampilan itu diuji pada latihan "5 topi dan 3 syal dengan dua strategi." berkunci 15 paduan.</li>
     <li>Latihan "3 topi dan 4 syal." berkunci 12 cara. menutup pembahasan subbab ini.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3276,7 +3273,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kembalian dihitung dengan pengurangan langsung dan dengan menambah naik menuju uang bayar.</li>
-    <li>Lompatan naik melewati bilangan bulat terdekat, misalnya 37 menuju 40 lalu 50 ribu.</li>
+    <li>Lompatan naik melewati bilangan bulat terdekat, misalnya 37 menuju 40 lalu 50 ribu. Keterampilan itu diuji pada latihan "kembalian 75 ribu untuk harga 49 ribu." berkunci 26 ribu.</li>
     <li>Kedua jalan dipilih menurut lompatan yang paling mudah terlihat oleh penghitung.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -4124,7 +4121,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Mengatur waktu, tekanan di sini terletak sepenuhnya pada Membahas bersama.</li>
-    <li>Pengertian yang dipakai: Membahas simulasi bersama berarti jawaban yang berbeda dibuka alasannya di depan kelas: satu kelompok menjelaskan mengapa memilih KPK, kelompok lain mengapa FPB.</li>
+    <li>Pengertian yang dipakai: Membahas simulasi bersama berarti jawaban yang berbeda dibuka alasannya di depan kelas: satu kelompok menjelaskan mengapa memilih KPK, kelompok lain mengapa FPB. Keterampilan itu diuji pada latihan "ciri pengesah untuk soal kelompok sama besar." berkunci FPB.</li>
     <li>Ukurannya ialah latihan "ciri pengesah untuk soal kelompok sama besar" yang berkunci FPB.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>

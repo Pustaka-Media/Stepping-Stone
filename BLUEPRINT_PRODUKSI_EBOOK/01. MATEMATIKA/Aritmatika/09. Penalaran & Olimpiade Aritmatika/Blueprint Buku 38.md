@@ -1119,8 +1119,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Contoh, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "Catatan kerja Dedi: persoalan yang dihadapi ialah Putri beraktivitas menimbang bahan prakarya di taman dekat r" sampai hasilnya cocok dengan kunci 12.       Kedudukannya menjembatani Mengenali dua aturan menuju Melanjutkan pola di dalam Pola dua aturan bergantian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: pola 3, 5, 8, 10, … memakai aturan +2, +3 bergantian; suku berikutnya 13. Ia menulis langkahnya dengan teliti: sesudah +3 kembali +2. Latihan: pola 2, 5, 7, 10, … suku berikutnya? Kunci: 12.       Kedudukannya menjembatani Mengenali dua aturan menuju Melanjutkan pola di dalam Pola dua aturan bergantian.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh terhitung: pola 3, 5, 8, 10, … memakai aturan +2, +3 bergantian; suku berikutnya 13. Ia menulis langkahnya dengan teliti: sesudah +3 kembali +2. Latihan: pola 2, 5, 7, 10, … suku berikutnya? Kunci: 12.\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkupnya berhenti pada Contoh dalam Pola dua aturan bergantian. Pokok Melanjutkan pola sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Mengenali dua aturan tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari Mengenali dua aturan dibawa masuk, lalu diarahkan khusus menuju Contoh; dari sini jalan belajar berlanjut ke Melanjutkan pola dalam Pola dua aturan bergantian. Sumber belajar yang sejalan untuk pokok pola dua aturan bergantian pada subbab contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -1203,50 +1202,12 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sesudah mempelajari Menjelaskan aturan pola pada Pola dua aturan bergantian, pembaca sanggup menyelesaikan latihan "2, 5, 7, 10, … berikutnya?" dan membuktikan sendiri bahwa kunci 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya. memang tercapai.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menjelaskan aturan pola pada pola dua aturan bergantian pada pola dua aturan bergantian, pembaca mampu menangani pokok menjelaskan aturan pola pada pola dua aturan bergantian secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti subbab ini dirumuskan begini: Menjelaskan aturan pola perlu dibaca dari pengertiannya, bukan dari judulnya saja.</li>
-    <li>Latihan pengujinya berbunyi "2, 5, 7, 10, … berikutnya?" dengan kunci 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</li>
-    <li>Kedudukannya menjembatani Melanjutkan pola menuju Membuat tabel pola di dalam Pola dua aturan bergantian.</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menjelaskan aturan pola pada pola dua aturan bergantian sebagaimana dipakai dalam pola dua aturan bergantian, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan pengujinya berbunyi "2, 5, 7, 10, … berikutnya?" dengan kunci 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menjelaskan aturan pola pada pola dua aturan bergantian — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menjelaskan aturan pola perlu dibaca dari pengertiannya, bukan dari judulnya saja. Menjelaskan aturan pola berarti menyatakan dengan kata-kata sendiri bagaimana suku berikutnya diperoleh dari suku sebelumnya atau dari kedudukannya. Dalam pola dua aturan bergantian hal itu bertumpu pada pengertian: pola dua aturan bergantian memakai dua aturan yang dipakai berselang-seling, misalnya tambah dua lalu tambah tiga lalu tambah dua lagi. Satu hal yang dijaga sejak awal: jangan sampai melompat ke jawaban pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan Menjelaskan aturan pola dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "2, 5, 7, 10, … berikutnya?" berkunci 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pengerjaan: pola 4, 6, 9, 11, … memakai aturan +2, +3 bergantian; suku berikutnya 14. Cara menyelesaikannya: sesudah +3 kembali +2. Latihan penutupnya: 2, 5, 7, 10, … berikutnya? Kunci: 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkupnya berhenti pada Menjelaskan aturan pola dalam Pola dua aturan bergantian. Pokok Membuat tabel pola sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Melanjutkan pola tidak dibuka kembali di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari Melanjutkan pola dibawa masuk, lalu diarahkan khusus menuju Menjelaskan aturan pola; dari sini jalan belajar berlanjut ke Membuat tabel pola dalam Pola dua aturan bergantian. Sumber belajar yang sejalan untuk pokok pola dua aturan bergantian pada subbab menjelaskan aturan pola: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada pola dua aturan bergantian, menjelaskan aturan pola pada pola dua aturan bergantian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh pengerjaan: pola 4, 6, 9, 11, … memakai aturan +2, +3 bergantian; suku berikutnya 14. Cara menyelesaikannya: sesudah +3 kembali +2. Latihan penutupnya: 2, 5, 7, 10, … berikutnya? Kunci: 12\n</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menjelaskan aturan pola pada pola dua aturan bergantian mengikuti alur contoh subbab ini: Contoh pengerjaan: pola 4, 6, 9, 11, … memakai aturan +2, +3 bergantian; suku berikutnya 14. Cara menyelesaikannya: sesudah +3 kembali +2. Latihan penutupnya: 2, 5, 7, 10, … berikutnya? Kunci: 12\n Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh pengerjaan: pola 4, 6, 9, 11, … memakai aturan +2, +3 bergantian; suku berikutnya 14. Cara menyelesaikannya: sesudah +3 kembali +2. Latihan penutupnya: 2, 5, 7, 10, … berikutnya? Kunci: 12\n  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menjelaskan aturan pola pada pola dua aturan bergantian dalam pola dua aturan bergantian; pokok membuat tabel pola pada pola dua aturan bergantian sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung melanjutkan pola pada pola dua aturan bergantian yang sudah dikuasai pembaca, lalu mengarah pada membuat tabel pola pada pola dua aturan bergantian. Sumber belajar yang sejalan untuk pokok pola dua aturan bergantian pada subbab menjelaskan aturan pola pada pola dua aturan bergantian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  </details>
 
   <details>
   <summary><h3>E. Membuat tabel pola pada pola dua aturan bergantian</h3></summary>
@@ -1266,8 +1227,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulailah dari pengertian Membuat tabel pola, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membuat tabel pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya untuk latihan "2, 5, 7, 10, … berikutnya?".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Membuat tabel pola, seorang siswa menghadapi persoalan ini: pola 5, 7, 10, 12, … memakai aturan +2, +3 bergantian; suku berikutnya 15. Ia menulis langkahnya dengan teliti: sesudah +3 kembali +2. Ia menutup latihan dengan 2, 5, 7, 10, … berikutnya? Kunci: 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membuat tabel pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh: Sewaktu berlatih Membuat tabel pola, seorang siswa menghadapi persoalan ini: pola 5, 7, 10, 12, … memakai aturan +2, +3 bergantian; suku berikutnya 15. Ia menulis langkahnya dengan teliti: sesudah +3 kembali +2. Ia menutup latihan dengan 2, 5, 7, 10, … berikutnya? Kunci: 12\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membuat tabel pola saja. Begitu pembahasan menyentuh batang korek api, wilayahnya sudah berpindah ke subbab berikutnya dalam pola dua aturan bergantian. Penanda batasnya pada pola dua aturan bergantian ialah besaran, satuan, dan alat yang menjadi ciri subbab membuat tabel pola ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menjelaskan aturan pola yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membuat tabel pola dalam rangkaian pola dua aturan bergantian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
@@ -1316,7 +1276,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Membuat tabel pola, tekanan di sini terletak sepenuhnya pada Batang korek api.</li>
-    <li>Pengertian yang dipakai: Suku ke-n pola pada peringkat campuran adalah suku yang ruangnya dihitung dari kedudukannya.</li>
+    <li>Pengertian yang dipakai: Suku ke-n pola pada peringkat campuran adalah suku yang ruangnya dihitung dari kedudukannya. Keterampilan itu diuji pada latihan "suku ke-8 dari aturan 3n+2." berkunci 26.</li>
     <li>Ukurannya ialah latihan "suku ke-8 dari aturan 3n+2" yang berkunci 26.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3024,7 +2984,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Menaksir nilai berarti memperkirakan suku berkedudukan besar dari aturan pola, bukan dari menebak lompatan terakhir.</li>
-    <li>Aturan pola yang ditemukan pada suku-suku awal dipakai sebagai dasar taksiran.</li>
+    <li>Aturan pola yang ditemukan pada suku-suku awal dipakai sebagai dasar taksiran. Keterampilan itu diuji pada latihan "taksir suku ke-50 pola 4, 9, 14 dengan aturan tambah 5." berkunci 249.</li>
     <li>Taksiran dinyatakan dengan kata kira-kira dan selalu dapat diperiksa kembali dengan hitungan tepat.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3724,13 +3684,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab memeriksa suku berikutnya pada proyek galeri pola pada proyek galeri pola, pembaca mampu menangani pokok memeriksa suku berikutnya pada proyek galeri pola secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil memeriksa suku berikutnya pada proyek galeri pola dalam rangkaian proyek galeri pola tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah memeriksa suku berikutnya pada proyek galeri pola sebagaimana dipakai dalam proyek galeri pola, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "barisan 7, 10, … suku ke-4." sampai memperoleh kunci 16</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa suku berikutnya pada proyek galeri pola — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah memeriksa suku berikutnya pada proyek galeri pola: pengertian, pengerjaan, dan pemeriksaannya di dalam proyek galeri pola.</li>\n    <li>Keterampilan menuntaskan "barisan 7, 10, … suku ke-4." sampai memperoleh kunci 16</li>\n    <li>Kebiasaan memeriksa kembali jawaban memeriksa suku berikutnya pada proyek galeri pola dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada proyek galeri pola, memeriksa suku berikutnya pada proyek galeri pola dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh dalam kisah: di balai warga, Andi yang tengah menyiapkan laporan kelompok diminta menuntaskan barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada </p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memeriksa suku berikutnya pada proyek galeri pola mengikuti alur contoh subbab ini: Contoh dalam kisah: di balai warga, Andi yang tengah menyiapkan laporan kelompok diminta menuntaskan barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ca Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Memeriksa suku berikutnya pada proyek galeri pola berarti pokok yang dikerjakan pada contoh berikut dalam proyek galeri pola: Contoh dalam kisah: di balai warga, Andi yang tengah menyiapkan laporan kelompok diminta menuntaskan barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur memeriksa suku berikutnya pada proyek galeri pola: tiru pengerjaan contohnya (Contoh dalam kisah: di balai warga, Andi yang tengah menyiapkan laporan kelompok diminta menuntaskan barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada ), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh dalam kisah: di balai warga, Andi yang tengah menyiapkan laporan kelompok diminta menuntaskan barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Cara menyelesaikannya: suku berikutnya 16. Latihan lanjutannya berbunyi barisan 7, 10, … suku ke-4. Kunci: 16.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memeriksa suku berikutnya pada proyek galeri pola dalam proyek galeri pola; pokok penerapan mengumpulkan contoh pola pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung melanjutkan pola pada proyek galeri pola yang sudah dikuasai pembaca, lalu mengarah pada penerapan mengumpulkan contoh pola pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok proyek galeri pola pada subbab memeriksa suku berikutnya pada proyek galeri pola: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah memeriksa suku berikutnya pada proyek galeri pola saja; begitu pembahasan menyentuh penerapan mengumpulkan contoh pola pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam proyek galeri pola.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah melanjutkan pola pada proyek galeri pola, pembahasan bergerak ke memeriksa suku berikutnya pada proyek galeri pola dan hasilnya menjadi modal memasuki penerapan mengumpulkan contoh pola pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok proyek galeri pola pada subbab memeriksa suku berikutnya pada proyek galeri pola: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Mengumpulkan contoh pola pada soal sehari-hari</h3></summary>

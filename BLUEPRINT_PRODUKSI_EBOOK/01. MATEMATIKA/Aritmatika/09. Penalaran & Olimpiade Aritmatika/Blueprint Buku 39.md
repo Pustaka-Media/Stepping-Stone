@@ -1980,7 +1980,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Waktu bersama selalu lebih singkat daripada waktu pekerja tercepat sendirian.</li>
-    <li>Jawaban bersama yang lebih lama daripada pekerja tercepat langsung dicoret.</li>
+    <li>Jawaban bersama yang lebih lama daripada pekerja tercepat langsung dicoret. Keterampilan itu diuji pada latihan "pekerja 4 jam dan 4 jam bersama." berkunci 2 jam.</li>
     <li>Menghilangkan jawaban mustahil lebih cepat daripada menghitung semua pilihan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2145,7 +2145,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kadar dibaca dari perbandingan gula murni terhadap seluruh sirup, bukan dari rasa manisnya.</li>
-    <li>Volume gula dan volume sirup harus memakai satuan mililiter yang sama sebelum dibagi.</li>
+    <li>Volume gula dan volume sirup harus memakai satuan mililiter yang sama sebelum dibagi. Keterampilan itu diuji pada latihan "30 ml gula dalam 200 ml sirup." berkunci 15%.</li>
     <li>Tiap 100 ml menjadi patokan persen: 20 ml gula dalam 100 ml berarti 20%.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2354,7 +2354,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Semua petunjuk campuran diperiksa berurutan: jumlah volume, kadar gabungan, lalu total akhir.</li>
-    <li>Satu petunjuk yang gagal sudah cukup menolak susunan campuran yang diusulkan.</li>
+    <li>Satu petunjuk yang gagal sudah cukup menolak susunan campuran yang diusulkan. Keterampilan itu diuji pada latihan "gula dari 200 ml berkadar 20%." berkunci 40 ml.</li>
     <li>Kadar gabungan wajib berada di antara kadar dua bahan yang dicampurkan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2577,7 +2577,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga hal dibedakan sejak awal: pengertian Memeriksa semua petunjuk, cara mengerjakannya pada Teka-teki logika angka, dan latihan penutup "Catatan kerja Rina di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah pernyataan "semua bi".</li>
-    <li>Pengertiannya: Pengertian yang bekerja pada memeriksa semua petunjuk ialah ini: Teka-teki logika angka memakai pernyataan tentang bilangan yang dinilai benar atau salah, yang di dalam subbab memeriksa semua petunjuk ditekankan secara khusus, lalu kemungkinan yang bertentangan disingkirkan satu demi satu.</li>
+    <li>Pengertiannya: Pengertian yang bekerja pada memeriksa semua petunjuk ialah ini: Teka-teki logika angka memakai pernyataan tentang bilangan yang dinilai benar atau salah, yang di dalam subbab memeriksa semua petunjuk ditekankan secara khusus, lalu kemungkinan yang bertentangan disingkirkan satu demi satu. Keterampilan itu diuji pada latihan "bilangan genap kelipatan 5 antara 31 dan 49." berkunci 40 saja.</li>
     <li>Kunci salah, 6 kelipatan 3 yang genap. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2786,7 +2786,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembaca memasuki Menyusun urutan dari arah Petunjuk posisi: bekal sebelumnya dipakai, tekanannya berganti.</li>
-    <li>Pengertian pegangannya ialah: Melanjutkan pola pada teka-teki bilangan berarti aturan yang ditemukan pada suku awal dipakai untuk suku berikutnya tanpa ganti aturan di tengah jalan.</li>
+    <li>Pengertian pegangannya ialah: Melanjutkan pola pada teka-teki bilangan berarti aturan yang ditemukan pada suku awal dipakai untuk suku berikutnya tanpa ganti aturan di tengah jalan. Keterampilan itu diuji pada latihan "susun A, B, C, D bila B di ujung kanan dan A tepat di kiri B." berkunci C.</li>
     <li>Latihan "dua suku sesudah 7, 11, 15." berkunci 19 dan 23. menutup pembahasan subbab ini.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2828,7 +2828,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dua anak yang selalu bersebelahan dihitung sebagai satu blok urutan.</li>
-    <li>Urutan di dalam blok dapat bertukar sehingga susunan luar dikalikan dua.</li>
+    <li>Urutan di dalam blok dapat bertukar sehingga susunan luar dikalikan dua. Keterampilan itu diuji pada latihan "blok bersebelahan di antara 3 anak lain selain blok." berkunci 48 susunan.</li>
     <li>Blok bersebelahan mengurangi banyak tempat bebas yang perlu disusun.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2934,7 +2934,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Jumlah sisi berlawanan pada Teka-teki dadu.</li>
-    <li>Dasarnya dirumuskan: Pokok jumlah sisi berlawanan dalam teka-teki dadu berdiri di atas pengertian berikut.</li>
+    <li>Dasarnya dirumuskan: Pokok jumlah sisi berlawanan dalam teka-teki dadu berdiri di atas pengertian berikut. Keterampilan itu diuji pada latihan "lanjutannya berbunyi atas 6, bawah berapa?" berkunci 1.</li>
     <li>Pembuktian penguasaan diserahkan kepada latihan "lanjutannya berbunyi atas 6, bawah berapa?" dengan kunci 1.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>

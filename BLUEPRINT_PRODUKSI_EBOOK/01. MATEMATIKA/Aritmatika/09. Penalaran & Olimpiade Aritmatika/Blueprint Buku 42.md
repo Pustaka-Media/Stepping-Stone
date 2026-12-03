@@ -48,7 +48,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pernyataan terbuka memuat peubah dan belum mempunyai nilai kebenaran sebelum peubahnya ditentukan.</li>
-    <li>Menilai pernyataan terbuka dilakukan dengan menggantikan peubah oleh nilai yang diberikan.</li>
+    <li>Menilai pernyataan terbuka dilakukan dengan menggantikan peubah oleh nilai yang diberikan. Keterampilan itu diuji pada latihan "nilai x+2 = 5 untuk x = 3 dan x = 1." berkunci benar untuk x = 3.</li>
     <li>Kuantor seperti "semua" dan "ada" menyatakan lingkup berlakunya suatu pernyataan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -511,8 +511,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Premis dan kesimpulan, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" sampai hasilnya cocok dengan kunci 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan premis dan kesimpulan saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran deduktif. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab premis dan kesimpulan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke premis dan kesimpulan dalam rangkaian penalaran deduktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
@@ -1029,7 +1028,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Menguji dengan contoh, tekanan di sini terletak sepenuhnya pada Memeriksa celah bukti.</li>
-    <li>Pengertian yang dipakai: Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal.</li>
+    <li>Pengertian yang dipakai: Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal. Keterampilan itu diuji pada latihan "dugaan suku berikutnya 5, 10, 15." berkunci 20 sebagai dugaan.</li>
     <li>Ukurannya ialah latihan "dugaan suku berikutnya 5, 10, 15" yang berkunci 20 sebagai dugaan, bukan bukti.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1143,7 +1142,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Langkah pertama bukti langsung selalu menulis bentuk bilangan dari hipotesisnya.</li>
-    <li>n genap ditulis n = 2m sebelum operasi apa pun dilakukan.</li>
+    <li>n genap ditulis n = 2m sebelum operasi apa pun dilakukan. Keterampilan itu diuji pada latihan "n genap, tunjukkan n + 6 genap." berkunci 2(m + 3).</li>
     <li>Setiap baris berikutnya hanya memakai bentuk yang sudah ditulis sebelumnya.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1394,7 +1393,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Harga jajan dalam ribu dinyatakan sebagai bilangan genap 2a dan 2b.</li>
-    <li>Faktor dua dikeluarkan sesudah kedua harga dijumlahkan.</li>
+    <li>Faktor dua dikeluarkan sesudah kedua harga dijumlahkan. Keterampilan itu diuji pada latihan "jumlah 6 ribu dan 14 ribu dalam bentuk itu." berkunci 2×10 = 20 ribu.</li>
     <li>Kesimpulan harian berbunyi jumlah dua harga genap ribu tetap genap ribu.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2048,7 +2047,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Membagi menjadi kasus dipelajari sebagai pekerjaan khas Bukti dengan membagi kasus, dengan pengertian: Pokok membagi menjadi kasus dalam bukti dengan membagi kasus berdiri di atas pengertian berikut.</li>
-    <li>Pekerjaan itu diuji pada "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi warung i"; kunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. adalah tanda berhenti yang sah.</li>
+    <li>Keterampilan menuntaskan "paritas hasil kali 7×8" dalam konteks bukti dengan membagi kasus sampai memperoleh kunci genap sebab ada faktor 8</li>
     <li>Sesudah subbab ini pembaca bergerak menuju Contoh.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2102,7 +2101,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Membagi menjadi kasus, tekanan di sini terletak sepenuhnya pada Contoh.</li>
-    <li>Pengertian yang dipakai: Yang dimaksud contoh ialah sebagai berikut.</li>
+    <li>Pengertian yang dipakai: Yang dimaksud contoh ialah sebagai berikut. Keterampilan itu diuji pada latihan "penutup untuknya: paritas hasil kali 7×8" berkunci genap sebab ada faktor 8.</li>
     <li>Ukurannya ialah latihan "penutup untuknya: paritas hasil kali 7×8" yang berkunci genap sebab ada faktor 8.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2253,7 +2252,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kesimpulan tiap kasus ditulis terpisah sebelum keduanya digabungkan.</li>
-    <li>Kalimat penutup menyebut semua kasus yang mungkin sudah habis dibahas.</li>
+    <li>Kalimat penutup menyebut semua kasus yang mungkin sudah habis dibahas. Keterampilan itu diuji pada latihan "dua kasus paritas n untuk n kuadrat." berkunci genap menghasilkan genap.</li>
     <li>Alasan pada kasus genap tidak dicampur dengan alasan pada kasus ganjil.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2307,7 +2306,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Setiap keadaan cuaca pada rencana perjalanan harus mempunyai tindakan sendiri.</li>
-    <li>Keadaan tanpa tindakan menandakan rencana kasus yang belum lengkap.</li>
+    <li>Keadaan tanpa tindakan menandakan rencana kasus yang belum lengkap. Keterampilan itu diuji pada latihan "keadaan ketiga yang harus ditambah pada rencana bersepeda." berkunci misalnya ban kempis membawa pompa.</li>
     <li>Daftar keadaan diperiksa satu per satu sama seperti daftar kasus dalam bukti.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2595,7 +2594,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga hal dibedakan sejak awal: pengertian Contoh, cara mengerjakannya pada Keterbagian dalam pembuktian, dan latihan penutup "tunjukkan 132 habis dibagi 11.".</li>
-    <li>Pengertiannya: Bilangan 144 habis dibagi 12 karena 144 = 12×12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal.</li>
+    <li>Pengertiannya: Bilangan 144 habis dibagi 12 karena 144 = 12×12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal. Keterampilan itu diuji pada latihan "tunjukkan 132 habis dibagi 11." berkunci 132 = 11×12.</li>
     <li>Kunci 132 = 11×12. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2745,8 +2744,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulailah dari pengertian Menyusun argumen, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci ya semua       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya untuk latihan "apakah 42 kelipatan 6, 2, dan 3?".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Menyusun argumen, seorang siswa menghadapi persoalan ini: contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menulis langkahnya dengan teliti: 42 = 2×21 = 3×14. Ia menutup latihan dengan apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Contoh: Sewaktu berlatih Menyusun argumen, seorang siswa menghadapi persoalan ini: contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menulis langkahnya dengan teliti: 42 = 2×21 = 3×14. Ia menutup latihan dengan apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyusun argumen pada keterbagian dalam pembuktian berhenti sebelum pokok penerapan Aturan keterbagian pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah memeriksa celah bukti, urutan keterbagian dalam pembuktian berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
@@ -3283,7 +3281,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembaca memasuki Memeriksa celah bukti dari arah Menulis bukti: bekal sebelumnya dipakai, tekanannya berganti.</li>
-    <li>Pengertian pegangannya ialah: Bandingkan dengan subbab tetangganya, memeriksa celah bukti dibedakan oleh tekanannya sendiri di dalam invarian dan kemonotonan.</li>
+    <li>Pengertian pegangannya ialah: Bandingkan dengan subbab tetangganya, memeriksa celah bukti dibedakan oleh tekanannya sendiri di dalam invarian dan kemonotonan. Keterampilan itu diuji pada latihan "jumlah 4+9+4 sesudah ditukar urutan." berkunci tetap 17.</li>
     <li>Latihan "jumlah 4+9+4 sesudah ditukar urutan." berkunci tetap 17. menutup pembahasan subbab ini.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3437,7 +3435,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Struktur argumen pada Menulis argumen runtut.</li>
-    <li>Dasarnya dirumuskan: Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit.</li>
+    <li>Dasarnya dirumuskan: Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit. Keterampilan itu diuji pada latihan "susun argumen 63 habis dibagi 9." berkunci karena 63 = 9×7.</li>
     <li>Pembuktian penguasaan diserahkan kepada latihan "susun argumen 63 habis dibagi 9" dengan kunci karena 63 = 9×7.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
