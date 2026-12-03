@@ -4,10 +4,10 @@
 
 <p><strong>Batas Cakupan:</strong> Buku "Pembuktian dan Penalaran" menguraikan 18 bab berikut: Bab 1 Pernyataan dan nilai kebenaran; Bab 2 Contoh dan contoh penyangkal; Bab 3 Penalaran deduktif; Bab 4 Penalaran induktif; Bab 5 Bukti langsung; Bab 6 Bukti dengan kontradiksi; Bab 7 Bukti dengan kontraposisi; Bab 8 Bukti dengan membagi kasus; Bab 9 Paritas dalam pembuktian; Bab 10 Keterbagian dalam pembuktian; Bab 11 Ketaksamaan sederhana; Bab 12 Invarian dan kemonotonan; Bab 13 Menulis argumen runtut; Bab 14 Memeriksa celah argumen; Bab 15 Kesalahan lazim penalaran; Bab 16 Soal cerita penalaran; Bab 17 Proyek poster pembuktian; Bab 18 Menguji penalaran — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika yang sama — Buku 38 ("Pola Bilangan dan Barisan"); Buku 39 ("Teka-teki Aritmatika") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
-<details>
+
 <summary><h2>Bab 1: Pernyataan dan nilai kebenaran</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menentukan benar atau salah; Pernyataan terbuka dan kuantor; Menguji dengan contoh; Memeriksa celah bukti; Menyusun argumen; penerapan Menentukan benar atau salah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan dan nilai kebenaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menentukan benar atau salah; Pernyataan terbuka dan kuantor; Menguji dengan contoh pada pernyataan dan nilai kebenaran; Memeriksa celah bukti pada pernyataan dan nilai kebenaran; Menyusun argumen pada pernyataan dan nilai kebenaran; penerapan Menentukan benar atau salah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan dan nilai kebenaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menentukan benar atau salah</h3></summary>
@@ -87,7 +87,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji dengan contoh</h3></summary>
+  <summary><h3>C. Menguji dengan contoh pada pernyataan dan nilai kebenaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -138,7 +138,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada pernyataan dan nilai kebenaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -184,7 +184,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada pernyataan dan nilai kebenaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -290,7 +290,7 @@
 <details>
 <summary><h2>Bab 2: Contoh dan contoh penyangkal</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Contoh pendukung; Contoh penyangkal; Menguji dengan contoh; Memeriksa celah bukti; Menyusun argumen — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh dan contoh penyangkal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Contoh pendukung; Contoh penyangkal; Menguji dengan contoh pada contoh dan contoh penyangkal; Memeriksa celah bukti pada contoh dan contoh penyangkal; Menyusun argumen pada contoh dan contoh penyangkal — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh dan contoh penyangkal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Contoh pendukung</h3></summary>
@@ -393,7 +393,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji dengan contoh</h3></summary>
+  <summary><h3>C. Menguji dengan contoh pada contoh dan contoh penyangkal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -412,9 +412,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Perhatikan persoalan berikut: Contoh: Contoh penyangkal: klaim "semua bilangan prima ganjil" disangkal oleh 2 yang prima tetapi genap. Kerjakan dengan pengertian Menguji dengan contoh langkah demi langkah, lalu lanjutkan ke latihan sangkal "semua kelipatan 4 habis dibagi 8" Kunci: 12 kelipatan 4 tetapi tidak habis dibagi 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menguji dengan contoh; pokok "Memeriksa celah bukti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada menguji dengan contoh; pokok "Memeriksa celah bukti pada contoh dan contoh penyangkal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh penyangkal" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa celah bukti". Materi ini sejalan dengan Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  <p>Subbab ini menyambung "Contoh penyangkal" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa celah bukti pada contoh dan contoh penyangkal". Materi ini sejalan dengan Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menguji dengan contoh karena mengira satu contoh pendukung sudah membuktikan klaim untuk semua. Pada pengerjaan 2 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -422,7 +422,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada contoh dan contoh penyangkal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -473,7 +473,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada contoh dan contoh penyangkal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -525,7 +525,7 @@
 <details>
 <summary><h2>Bab 3: Penalaran deduktif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Premis dan kesimpulan; Contoh; Menguji dengan contoh; Memeriksa celah bukti; Menyusun argumen; penerapan Premis dan kesimpulan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran deduktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Premis dan kesimpulan; Contoh pada penalaran deduktif; Menguji dengan contoh pada penalaran deduktif; Memeriksa celah bukti pada penalaran deduktif; Menyusun argumen pada penalaran deduktif; penerapan Premis dan kesimpulan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran deduktif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Premis dan kesimpulan</h3></summary>
@@ -578,7 +578,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada penalaran deduktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -631,7 +631,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji dengan contoh</h3></summary>
+  <summary><h3>C. Menguji dengan contoh pada penalaran deduktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -684,7 +684,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada penalaran deduktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -735,7 +735,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada penalaran deduktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -895,7 +895,7 @@
 <details>
 <summary><h2>Bab 4: Penalaran induktif</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pola menuju generalisasi; Contoh; Menguji dengan contoh; Memeriksa celah bukti; Menyusun argumen — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran induktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pola menuju generalisasi; Contoh pada penalaran induktif; Menguji dengan contoh pada penalaran induktif; Memeriksa celah bukti pada penalaran induktif; Menyusun argumen pada penalaran induktif — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran induktif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pola menuju generalisasi</h3></summary>
@@ -949,7 +949,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada penalaran induktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1001,7 +1001,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji dengan contoh</h3></summary>
+  <summary><h3>C. Menguji dengan contoh pada penalaran induktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1054,7 +1054,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada penalaran induktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1108,7 +1108,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada penalaran induktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1165,7 +1165,7 @@
 <details>
 <summary><h2>Bab 5: Bukti langsung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun langkah; Contoh; Menulis bukti; Memeriksa celah bukti; Menguji dengan contoh; penerapan Menyusun langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti langsung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun langkah; Contoh pada bukti langsung; Menulis bukti pada bukti langsung; Memeriksa celah bukti pada bukti langsung; Menguji dengan contoh pada bukti langsung; penerapan Menyusun langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti langsung sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun langkah</h3></summary>
@@ -1222,7 +1222,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada bukti langsung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1274,7 +1274,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada bukti langsung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1324,7 +1324,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada bukti langsung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1373,7 +1373,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh</h3></summary>
+  <summary><h3>E. Menguji dengan contoh pada bukti langsung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1475,7 +1475,7 @@
 <details>
 <summary><h2>Bab 6: Bukti dengan kontradiksi</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Mengandaikan ingkaran; Contoh; Menulis bukti; Memeriksa celah bukti; Menguji dengan contoh — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontradiksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Mengandaikan ingkaran; Contoh pada bukti dengan kontradiksi; Menulis bukti pada bukti dengan kontradiksi; Memeriksa celah bukti pada bukti dengan kontradiksi; Menguji dengan contoh pada bukti dengan kontradiksi — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontradiksi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengandaikan ingkaran</h3></summary>
@@ -1529,7 +1529,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada bukti dengan kontradiksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1583,7 +1583,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada bukti dengan kontradiksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1634,7 +1634,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada bukti dengan kontradiksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1682,7 +1682,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh</h3></summary>
+  <summary><h3>E. Menguji dengan contoh pada bukti dengan kontradiksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1739,7 +1739,7 @@
 <details>
 <summary><h2>Bab 7: Bukti dengan kontraposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membalik pernyataan; Contoh; Menulis bukti; Memeriksa celah bukti; Menguji dengan contoh; penerapan Membalik pernyataan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Membalik pernyataan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontraposisi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membalik pernyataan; Contoh pada bukti dengan kontraposisi; Menulis bukti pada bukti dengan kontraposisi; Memeriksa celah bukti pada bukti dengan kontraposisi; Menguji dengan contoh pada bukti dengan kontraposisi; penerapan Membalik pernyataan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Membalik pernyataan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontraposisi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membalik pernyataan</h3></summary>
@@ -1795,7 +1795,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada bukti dengan kontraposisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1846,7 +1846,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada bukti dengan kontraposisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1899,7 +1899,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada bukti dengan kontraposisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1950,7 +1950,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh</h3></summary>
+  <summary><h3>E. Menguji dengan contoh pada bukti dengan kontraposisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2110,7 +2110,7 @@
 <details>
 <summary><h2>Bab 8: Bukti dengan membagi kasus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membagi menjadi kasus; Contoh; Menulis bukti; Memeriksa celah bukti; Menyusun argumen; penerapan Membagi menjadi kasus pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan membagi kasus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membagi menjadi kasus; Contoh pada bukti dengan membagi kasus; Menulis bukti pada bukti dengan membagi kasus; Memeriksa celah bukti pada bukti dengan membagi kasus; Menyusun argumen pada bukti dengan membagi kasus; penerapan Membagi menjadi kasus pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan membagi kasus sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi menjadi kasus</h3></summary>
@@ -2167,7 +2167,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada bukti dengan membagi kasus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2220,7 +2220,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada bukti dengan membagi kasus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2271,7 +2271,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada bukti dengan membagi kasus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2322,7 +2322,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada bukti dengan membagi kasus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2434,7 +2434,7 @@
 <details>
 <summary><h2>Bab 9: Paritas dalam pembuktian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Genap dan ganjil; Contoh; Menulis bukti; Memeriksa celah bukti; Menguji dengan contoh — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan paritas dalam pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Genap dan ganjil; Contoh pada paritas dalam pembuktian; Menulis bukti pada paritas dalam pembuktian; Memeriksa celah bukti pada paritas dalam pembuktian; Menguji dengan contoh pada paritas dalam pembuktian — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan paritas dalam pembuktian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Genap dan ganjil</h3></summary>
@@ -2477,7 +2477,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada paritas dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2521,7 +2521,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada paritas dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2564,54 +2564,20 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada paritas dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai paritas dalam pembuktian.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memeriksa celah bukti pada paritas dalam pembuktian pada paritas dalam pembuktian, pembaca mampu menangani pokok memeriksa celah bukti pada paritas dalam pembuktian secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukan memeriksa celah bukti terhadap subbab sebelum dan sesudahnya dalam paritas dalam pembuktian</li>
-    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memeriksa celah bukti pada paritas dalam pembuktian sebagaimana dipakai dalam paritas dalam pembuktian, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa celah bukti pada paritas dalam pembuktian — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Paritas dalam pembuktian memakai sifat genap dan ganjil: genap berbentuk 2m dan ganjil berbentuk 2m tambah satu untuk bilangan bulat m. Subbab memeriksa celah bukti menerapkan pengertian paritas dalam pembuktian itu pada keadaan khasnya sendiri: keadaan khas memeriksa celah bukti di dalam rangkaian paritas dalam pembuktian yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menulis bukti dan sebelum menguji dengan contoh, dan tekanan memeriksa celah bukti tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa memeriksa celah bukti: mulai dari kunci genap, telusuri kembali langkah contoh pada paritas dalam pembuktian, dan pastikan latihan "paritas 14×7." memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada paritas dalam pembuktian, memeriksa celah bukti pada paritas dalam pembuktian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pas</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memeriksa celah bukti pada paritas dalam pembuktian mengikuti alur contoh subbab ini: Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Tulisannya Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Tulisannya berbunyi:  Pada memeriksa celah bukti, pekerjaan paritas dalam pembuktian diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Di bawah catatan itu ia menambahkan latihan paritas 14×7. Kunci: genap. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menguji dengan contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menguji dengan contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam paritas dalam pembuktian. Penanda batasnya pada paritas dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian paritas dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memeriksa celah bukti pada paritas dalam pembuktian dalam paritas dalam pembuktian; pokok menguji dengan contoh pada paritas dalam pembuktian sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menulis bukti pada paritas dalam pembuktian yang sudah dikuasai pembaca, lalu mengarah pada menguji dengan contoh pada paritas dalam pembuktian. Sumber belajar yang sejalan untuk pokok paritas dalam pembuktian pada subbab memeriksa celah bukti pada paritas dalam pembuktian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh</h3></summary>
+  <summary><h3>E. Menguji dengan contoh pada paritas dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2632,7 +2598,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menguji dengan contoh; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian dalam pembuktian".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa celah bukti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian dalam pembuktian". Sumber belajar yang sejalan untuk pokok paritas dalam pembuktian pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Bekal dari "Memeriksa celah bukti pada paritas dalam pembuktian" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian dalam pembuktian". Sumber belajar yang sejalan untuk pokok paritas dalam pembuktian pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2644,7 +2610,7 @@
 <details>
 <summary><h2>Bab 10: Keterbagian dalam pembuktian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan keterbagian; Contoh; Menulis bukti; Memeriksa celah bukti; Menyusun argumen; penerapan Aturan keterbagian pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Aturan keterbagian — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian dalam pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan keterbagian; Contoh pada keterbagian dalam pembuktian; Menulis bukti pada keterbagian dalam pembuktian; Memeriksa celah bukti pada keterbagian dalam pembuktian; Menyusun argumen pada keterbagian dalam pembuktian; penerapan Aturan keterbagian pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Aturan keterbagian — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian dalam pembuktian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan keterbagian</h3></summary>
@@ -2698,7 +2664,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada keterbagian dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2750,7 +2716,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada keterbagian dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2799,7 +2765,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada keterbagian dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2848,7 +2814,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada keterbagian dalam pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3004,7 +2970,7 @@
 <details>
 <summary><h2>Bab 11: Ketaksamaan sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membandingkan ruas; Contoh; Menulis bukti; Memeriksa celah bukti; Menguji dengan contoh — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketaksamaan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membandingkan ruas; Contoh pada ketaksamaan sederhana; Menulis bukti pada ketaksamaan sederhana; Memeriksa celah bukti pada ketaksamaan sederhana; Menguji dengan contoh pada ketaksamaan sederhana — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketaksamaan sederhana sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membandingkan ruas</h3></summary>
@@ -3053,7 +3019,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada ketaksamaan sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3100,7 +3066,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada ketaksamaan sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3147,7 +3113,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada ketaksamaan sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3192,7 +3158,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh</h3></summary>
+  <summary><h3>E. Menguji dengan contoh pada ketaksamaan sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3240,7 +3206,7 @@
 <details>
 <summary><h2>Bab 12: Invarian dan kemonotonan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Arti invarian; Contoh; Menulis bukti; Memeriksa celah bukti; Menyusun argumen; penerapan Arti invarian pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan invarian dan kemonotonan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Arti invarian; Contoh pada invarian dan kemonotonan; Menulis bukti pada invarian dan kemonotonan; Memeriksa celah bukti pada invarian dan kemonotonan; Menyusun argumen pada invarian dan kemonotonan; penerapan Arti invarian pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan invarian dan kemonotonan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti invarian</h3></summary>
@@ -3291,7 +3257,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada invarian dan kemonotonan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3342,7 +3308,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada invarian dan kemonotonan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3394,7 +3360,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada invarian dan kemonotonan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3440,7 +3406,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada invarian dan kemonotonan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3545,7 +3511,7 @@
 <details>
 <summary><h2>Bab 13: Menulis argumen runtut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Struktur argumen; Kata penghubung; Menulis bukti; Memeriksa celah bukti; Menyusun argumen — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis argumen runtut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Struktur argumen; Kata penghubung; Menulis bukti pada menulis argumen runtut; Memeriksa celah bukti pada menulis argumen runtut; Menyusun argumen pada menulis argumen runtut — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis argumen runtut sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Struktur argumen</h3></summary>
@@ -3655,7 +3621,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada menulis argumen runtut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3706,7 +3672,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada menulis argumen runtut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3757,7 +3723,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada menulis argumen runtut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3814,7 +3780,7 @@
 <details>
 <summary><h2>Bab 14: Memeriksa celah argumen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Contoh argumen cacat; Menemukan celah; Menulis bukti; Memeriksa celah bukti; Menguji dengan contoh; penerapan Contoh argumen cacat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Contoh argumen cacat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa celah argumen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Contoh argumen cacat; Menemukan celah; Menulis bukti pada memeriksa celah argumen; Memeriksa celah bukti pada memeriksa celah argumen; Menguji dengan contoh pada memeriksa celah argumen; penerapan Contoh argumen cacat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Contoh argumen cacat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa celah argumen sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Contoh argumen cacat</h3></summary>
@@ -3920,7 +3886,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada memeriksa celah argumen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3973,7 +3939,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada memeriksa celah argumen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4026,7 +3992,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh</h3></summary>
+  <summary><h3>E. Menguji dengan contoh pada memeriksa celah argumen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4187,7 +4153,7 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim penalaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Generalisasi terlalu dini; Salah kontraposisi; Menguji dengan contoh; Memeriksa celah bukti; Menyusun argumen; penerapan Generalisasi terlalu dini pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Generalisasi terlalu dini; Salah kontraposisi; Menguji dengan contoh pada kesalahan lazim penalaran; Memeriksa celah bukti pada kesalahan lazim penalaran; Menyusun argumen pada kesalahan lazim penalaran; penerapan Generalisasi terlalu dini pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim penalaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Generalisasi terlalu dini</h3></summary>
@@ -4227,25 +4193,25 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti kesalahan lazim penalaran yang menjadi perhatian di sini ialah salah kontraposisi</li>
-    <li>Keterampilan menyelesaikan soal "barisan 8, 11, … suku ke-4" sampai memperoleh kunci 17</li>
+    <li>Keterampilan menyelesaikan soal "periksa klaim suku ke-6 barisan 11, 15, … ialah 27" sampai memperoleh kunci klaim salah; suku ke-6 ialah 31; suku ke-6 ialah 31</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bab kesalahan lazim penalaran dan pembuktian mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Pada subbab ini tekanan diberikan pada salah kontraposisi: Ilustrasinya, kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah kontraposisi, langkah yang dilatih ialah: suku berikutnya 17; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Periksa klaim pada salah kontraposisi dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 8, 11, … ialah 20, bukan 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 8, 11, 14, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 17. Latihan: barisan 8, 11, … suku ke-4. Kunci: 17. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh klaim yang keliru: barisan 8, 11, … disebut bersuku ke-5 sebesar 17; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 3, sehingga suku ke-5 ialah 8 + 4×3 = 20. Latihan: periksa klaim suku ke-6 barisan 11, 15, … ialah 27. Kunci: klaim salah; suku ke-6 ialah 31, sebab 11 + 5×4 = 31.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah kontraposisi. Materi "Menguji dengan contoh" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya salah kontraposisi. Materi "Menguji dengan contoh pada kesalahan lazim penalaran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Generalisasi terlalu dini", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji dengan contoh". Sumber belajar yang sejalan untuk pokok kesalahan lazim penalaran pada subbab salah kontraposisi: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Sesudah "Generalisasi terlalu dini", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji dengan contoh pada kesalahan lazim penalaran". Sumber belajar yang sejalan untuk pokok kesalahan lazim penalaran pada subbab salah kontraposisi: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Menguji dengan contoh</h3></summary>
+  <summary><h3>C. Menguji dengan contoh pada kesalahan lazim penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4276,7 +4242,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada kesalahan lazim penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4307,7 +4273,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada kesalahan lazim penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4358,7 +4324,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Generalisasi terlalu dini pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita penalaran".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun argumen" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita penalaran". Sumber belajar yang sejalan untuk pokok kesalahan lazim penalaran pada subbab penerapan generalisasi terlalu dini pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Subbab ini menyambung "Menyusun argumen pada kesalahan lazim penalaran" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita penalaran". Sumber belajar yang sejalan untuk pokok kesalahan lazim penalaran pada subbab penerapan generalisasi terlalu dini pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat penerapan Generalisasi terlalu dini pada soal sehari-hari karena melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -4370,7 +4336,7 @@
 <details>
 <summary><h2>Bab 16: Soal cerita penalaran</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun langkah; Memberi alasan; Menulis bukti; Memeriksa celah bukti; Menyusun argumen — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun langkah; Memberi alasan; Menulis bukti pada soal cerita penalaran; Memeriksa celah bukti pada soal cerita penalaran; Menyusun argumen pada soal cerita penalaran — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penalaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun langkah</h3></summary>
@@ -4382,27 +4348,22 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat menyusun langkah</li>
-    <li>Keterampilan menyelesaikan soal "barisan 6, 10, … suku ke-4" sampai memperoleh kunci 18</li>
+    <li>Keterampilan menyelesaikan soal "lembar latihan penalaran mulai 9 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 39</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Soal cerita penalaran dan pembuktian menuntut soal keseharian diterjemahkan menjadi hitungan penalaran dan pembuktian, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Tekanan subbab ini ada pada menyusun langkah: Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun langkah berjalan runtut: diawali suku berikutnya 18; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Selesaikan soal cerita pada menyusun langkah dengan membaca pertambahan tetapnya, menghitung banyak langkah dari hari pertama ke hari yang ditanya, lalu mengalikannya dengan pertambahan itu; pada contoh, hari ke-5 ialah 6 + 4×4 = 22.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 18. Latihan: barisan 6, 10, … suku ke-4. Kunci: 18. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh soal cerita: lembar latihan penalaran bertambah 4 setiap hari dari 6 pada hari pertama; hari ke-5 jumlahnya 6 + 4×4 = 22. Pengerjaan: pertambahan tetap 4 per hari dikalikan banyaknya langkah dari hari pertama. Latihan: lembar latihan penalaran mulai 9 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7? Kunci: 39, sebab 9 + 6×5 = 39.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memberi alasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Memberi alasan". Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab menyusun langkah: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menyusun langkah adalah melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memberi alasan</h3></summary>
+  <p>Kekeliruan khas pada menyusun langkah ialah mengalikan pertambahan dengan nomor harinya langsung, misalnya 4×5 untuk hari ke-5; obatnya, langkah dari hari pertama ke hari ke-5 hanya 4, sehingga yang dihitung 6 + 4×4.</p>
+  </details>\n\n  <details>\n  <summary><h3>B. Memberi alasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4421,9 +4382,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 36 permen untuk 6 anak adalah 6 permen per anak karena 36 dibagi 6 sama dengan 6. Latihan: alasan untuk 5 kotak kali 8 pensil. Kunci: karena 5 x 8 = 40 pensil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memberi alasan; pokok "Menulis bukti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada memberi alasan; pokok "Menulis bukti pada soal cerita penalaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis bukti". Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab memberi alasan: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis bukti pada soal cerita penalaran". Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab memberi alasan: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat memberi alasan karena melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -4431,7 +4392,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis bukti</h3></summary>
+  <summary><h3>C. Menulis bukti pada soal cerita penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4440,20 +4401,20 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat menulis bukti</li>
-    <li>Keterampilan menyelesaikan soal "barisan 5, 9, … suku ke-4" sampai memperoleh kunci 17</li>
+    <li>Keterampilan menyelesaikan soal "lembar latihan penalaran mulai 8 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 38</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada soal cerita penalaran, menulis bukti dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: bukti ditulis sebagai rangkaian langkah yang</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis bukti mengikuti alur pengerjaan contohnya sendiri: mula-mula bukti ditulis sebagai rangkaian langkah yang tiap langkahnya mempunyai alasan; sesudah itu suku berikutnya 17; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Selesaikan soal cerita pada menulis bukti pada soal cerita penalaran dengan membaca pertambahan tetapnya, menghitung banyak langkah dari hari pertama ke hari yang ditanya, lalu mengalikannya dengan pertambahan itu; pada contoh, hari ke-5 ialah 5 + 4×4 = 21.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: bukti ditulis sebagai rangkaian langkah yang tiap langkahnya mempunyai alasan; suku berikutnya 17. Latihan: barisan 5, 9, … suku ke-4. Kunci: 17. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh soal cerita: lembar latihan penalaran bertambah 4 setiap hari dari 5 pada hari pertama; hari ke-5 jumlahnya 5 + 4×4 = 21. Pengerjaan: pertambahan tetap 4 per hari dikalikan banyaknya langkah dari hari pertama. Latihan: lembar latihan penalaran mulai 8 dan bertambah 5 per hari; berapa jumlahnya pada hari ke-7? Kunci: 38, sebab 8 + 6×5 = 38.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada menulis bukti dalam soal cerita penalaran; pokok memeriksa celah bukti sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung memberi alasan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa celah bukti. Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  </details>\n\n  <details>\n  <summary><h3>D. Memeriksa celah bukti pada soal cerita penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4481,40 +4442,19 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada soal cerita penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyusun argumen tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menyusun argumen pada soal cerita penalaran pada soal cerita penalaran, pembaca mampu menangani pokok menyusun argumen pada soal cerita penalaran secara mandiri, dibuktikan dengan menuntaskan latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 29.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama soal cerita penalaran dibedah dari sisi menyusun argumen</li>
-    <li>Keterampilan menyelesaikan soal "barisan 8, 10, … suku ke-4" sampai memperoleh kunci 14</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menyusun argumen pada soal cerita penalaran sebagaimana dipakai dalam soal cerita penalaran, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menyelesaikan soal "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" sampai memperoleh kunci 29</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menyusun argumen pada soal cerita penalaran — latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 29.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok cerita42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menyusun argumen: Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun argumen berjalan runtut: diawali alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; diteruskan suku berikutnya 14; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; suku berikutnya 14. Latihan: barisan 8, 10, … suku ke-4. Kunci: 14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun argumen; sambungan materinya diteruskan pada bab berikutnya, "Proyek poster pembuktian".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa celah bukti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek poster pembuktian". Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab menyusun argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada soal cerita penalaran, menyusun argumen pada soal cerita penalaran dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh soal cerita: lembar latihan penalaran bertambah 2 setiap hari dari 8 pada hari pertama; hari ke-5 jumlahnya 8 + 4×2 = 16. Pengerjaan: pertambahan tetap 2 per hari dikalikan banyaknya langkah da</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menyusun argumen pada soal cerita penalaran mengikuti alur contoh subbab ini: Contoh soal cerita: lembar latihan penalaran bertambah 2 setiap hari dari 8 pada hari pertama; hari ke-5 jumlahnya 8 + 4×2 = 16. Pengerjaan: pertambahan tetap 2 per hari dikalikan banyaknya langkah dari hari pertama. Lat Sesudah langkah itu dikuasai, uji diri pada latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" dan berhenti hanya bila kunci 29 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh soal cerita: lembar latihan penalaran bertambah 2 setiap hari dari 8 pada hari pertama; hari ke-5 jumlahnya 8 + 4×2 = 16. Pengerjaan: pertambahan tetap 2 per hari dikalikan banyaknya langkah dari hari pertama. Latihan: lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7? Kunci: 29, sebab 11 + 6×3 = 29.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menyusun argumen pada soal cerita penalaran dalam soal cerita penalaran; pokok memilih pernyataan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memeriksa celah bukti pada soal cerita penalaran yang sudah dikuasai pembaca, lalu mengarah pada memilih pernyataan. Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab menyusun argumen pada soal cerita penalaran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada menyusun argumen pada soal cerita penalaran ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "lembar latihan penalaran mulai 11 dan bertambah 3 per hari; berapa jumlahnya pada hari ke-7?" dari syaratnya, lalu cocokkan dengan kunci 29.</p>\n  </details>\n  </details>\n\n  <details>\n  <summary><h2>Bab 17: Proyek poster pembuktian</h2></summary>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Proyek poster pembuktian</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memilih pernyataan; Menyusun bukti; Menyajikan hasil; Memeriksa celah bukti; Menguji dengan contoh; penerapan Memilih pernyataan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek poster pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memilih pernyataan; Menyusun bukti; Menyajikan hasil; Memeriksa celah bukti pada proyek poster pembuktian; Menguji dengan contoh pada proyek poster pembuktian; penerapan Memilih pernyataan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek poster pembuktian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih pernyataan</h3></summary>
@@ -4559,27 +4499,22 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok proyek poster pembuktian ditinjau khusus lewat menyusun bukti</li>
-    <li>Keterampilan menyelesaikan soal "barisan 6, 10, … suku ke-4" sampai memperoleh kunci 18</li>
+    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 9 dan bertambah 5 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 66</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Dalam subbab ini pengertian tersebut difokuskan pada menyusun bukti: Ilustrasinya, hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun bukti, langkah yang dilatih ialah: suku berikutnya 18; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Kerjakan proyek pada menyusun bukti dengan mencatat suku pertama dan pertambahan tetapnya, menuliskan catatan tiap pekan, lalu menjumlahkannya; pada contoh, jumlah 4 pekan pertama ialah 48 dari deret 6, 10, 14, 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 18. Latihan: barisan 6, 10, … suku ke-4. Kunci: 18. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 4 tiap pekan dari 6 pada pekan pertama; sesudah 4 pekan tercatat 6, 10, 14, 18 dengan jumlah 48. Pengerjaan: tiap pekan ditambah 4 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 9 dan bertambah 5 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyusun bukti; kelanjutannya pada "Menyajikan hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Memilih pernyataan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menyajikan hasil". Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab menyusun bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun bukti ialah melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
+  <p>Kekeliruan khas pada menyusun bukti ialah mencatat pertambahan yang berubah-ubah di tengah proyek; obatnya, tetapkan pertambahan tetap 4 sejak pekan pertama dan periksa tiap catatan sebagai suku sebelumnya ditambah 4.</p>
+  </details>\n\n  <details>\n  <summary><h3>C. Menyajikan hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4609,7 +4544,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa celah bukti</h3></summary>
+  <summary><h3>D. Memeriksa celah bukti pada proyek poster pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4641,69 +4576,29 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji dengan contoh</h3></summary>
+  <summary><h3>E. Menguji dengan contoh pada proyek poster pembuktian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menguji dengan contoh dengan tepat, sebagai bagian dari penguasaan proyek poster pembuktian.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menguji dengan contoh pada proyek poster pembuktian pada proyek poster pembuktian, pembaca mampu menangani pokok menguji dengan contoh pada proyek poster pembuktian secara mandiri, dibuktikan dengan menuntaskan latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 68.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok proyek poster pembuktian ditinjau khusus lewat menguji dengan contoh</li>
-    <li>Keterampilan menyelesaikan soal "barisan 8, 11, … suku ke-4" sampai memperoleh kunci 17</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menguji dengan contoh pada proyek poster pembuktian sebagaimana dipakai dalam proyek poster pembuktian, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 68</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menguji dengan contoh pada proyek poster pembuktian — latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 68.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi pokok proyek42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menguji dengan contoh: Ilustrasinya, hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menguji dengan contoh, langkah yang dilatih ialah: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku; dilanjutkan suku berikutnya 17; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 8, 11, 14, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku; suku berikutnya 17. Latihan: barisan 8, 11, … suku ke-4. Kunci: 17. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menguji dengan contoh. Materi "penerapan Memilih pernyataan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa celah bukti" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Memilih pernyataan pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Memilih pernyataan pada soal sehari-hari</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada proyek poster pembuktian, menguji dengan contoh pada proyek poster pembuktian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 8 pada pekan pertama; sesudah 4 pekan tercatat 8, 11, 14, 17 dengan jumlah 50. Pengerjaan: tiap pekan ditamba</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menguji dengan contoh pada proyek poster pembuktian mengikuti alur contoh subbab ini: Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 8 pada pekan pertama; sesudah 4 pekan tercatat 8, 11, 14, 17 dengan jumlah 50. Pengerjaan: tiap pekan ditambah 3 dari pekan sebel Sesudah langkah itu dikuasai, uji diri pada latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dan berhenti hanya bila kunci 68 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 8 pada pekan pertama; sesudah 4 pekan tercatat 8, 11, 14, 17 dengan jumlah 50. Pengerjaan: tiap pekan ditambah 3 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 68.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menguji dengan contoh pada proyek poster pembuktian dalam proyek poster pembuktian; pokok penerapan memilih pernyataan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memeriksa celah bukti pada proyek poster pembuktian yang sudah dikuasai pembaca, lalu mengarah pada penerapan memilih pernyataan pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab menguji dengan contoh pada proyek poster pembuktian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada menguji dengan contoh pada proyek poster pembuktian ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "rancangan serupa mulai 11 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dari syaratnya, lalu cocokkan dengan kunci 68.</p>\n  </details>\n\n  <details>\n  <summary><h3>F. penerapan Memilih pernyataan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Memilih pernyataan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan memilih pernyataan pada soal sehari-hari dalam rangkaian proyek poster pembuktian tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" berkunci 64 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok proyek poster pembuktian ditinjau khusus lewat penerapan Memilih pernyataan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 10, … suku ke-4" sampai memperoleh kunci 16</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan memilih pernyataan pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam proyek poster pembuktian.</li>\n    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 64</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan memilih pernyataan pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" yang berkunci 64.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Pada subbab ini tekanan diberikan pada penerapan Memilih pernyataan pada soal sehari-hari: Ilustrasinya, hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Memilih pernyataan pada soal sehari-hari dapat dibaca dari contoh: pertama suku berikutnya 16; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 16. Latihan: barisan 7, 10, … suku ke-4. Kunci: 16. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Memilih pernyataan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji penalaran".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menguji dengan contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji penalaran". Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab penerapan memilih pernyataan pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Memilih pernyataan pada soal sehari-hari ialah melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
+  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Memilih pernyataan pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam proyek poster pembuktian: Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 10, 13, 16 dengan jumlah 46. Pengerjaan: tiap pekan ditamba Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan memilih pernyataan pada soal sehari-hari: tiru pengerjaan contohnya (Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 10, 13, 16 dengan jumlah 46. Pengerjaan: tiap pekan ditamba), terapkan langkah yang sama pada latihan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?", lalu cocokkan hasilnya dengan kunci 64.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh proyek: kelompok mencatat lembar latihan penalaran yang bertambah 3 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 10, 13, 16 dengan jumlah 46. Pengerjaan: tiap pekan ditambah 3 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 64.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan memilih pernyataan pada soal sehari-hari saja; begitu pembahasan menyentuh soal cepat, wilayahnya berpindah ke subbab berikutnya dalam proyek poster pembuktian.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah menguji dengan contoh pada proyek poster pembuktian, pembahasan bergerak ke penerapan memilih pernyataan pada soal sehari-hari dan hasilnya menjadi modal memasuki soal cepat. Sumber belajar yang sejalan untuk pokok proyek poster pembuktian pada subbab penerapan memilih pernyataan pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan memilih pernyataan pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "rancangan serupa mulai 10 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 64.</p>\n  </details>\n  </details>\n\n  <details>\n  <summary><h2>Bab 18: Menguji penalaran</h2></summary>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Menguji penalaran</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Menguji dengan contoh; Menyusun argumen; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Menguji dengan contoh pada menguji penalaran; Menyusun argumen pada menguji penalaran; penerapan Soal cepat pada soal sehari-hari; Memeriksa kembali argumen — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penalaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4715,15 +4610,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok menguji penalaran ditinjau khusus lewat soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "barisan 5, 7, … suku ke-4" sampai memperoleh kunci 11</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 8, 11, …" sampai memperoleh kunci 70</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ujian penalaran dan pembuktian mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada soal cepat: Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal cepat dapat dibaca dari contoh: pertama suku berikutnya 11; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Hadapi soal campuran pada soal cepat dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 15 sedangkan jumlah 4 suku pertama 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 11. Latihan: barisan 5, 7, … suku ke-4. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh ujian pada soal cepat: (1) suku ke-6 barisan 5, 7, … ialah 5 + 5×2 = 15; (2) jumlah 4 suku pertamanya 32; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 8, 11, …. Kunci: 70, sebab 5×8 + 10×3 = 70.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -4768,30 +4663,16 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan menguji penalaran.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab soal cerita pada menguji penalaran, pembaca mampu menangani pokok soal cerita secara mandiri, dibuktikan dengan menuntaskan latihan "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok menguji penalaran ditinjau khusus lewat soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah soal cerita sebagaimana dipakai dalam menguji penalaran, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada soal cerita — latihan "jumlah 5 suku pertama barisan 10, 13, …" wajib dihitung sendiri sebelum dicocokkan dengan kunci 80.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi pokok ujian42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada soal cerita: Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal cerita berjalan runtut: diawali suku berikutnya 13; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cerita; pokok "Menguji dengan contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji dengan contoh". Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab soal cerita: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada menguji penalaran, soal cerita dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memaka</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan soal cerita mengikuti alur contoh subbab ini: Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) seda Sesudah langkah itu dikuasai, uji diri pada latihan "jumlah 5 suku pertama barisan 10, 13, …" dan berhenti hanya bila kunci 80 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 13, …. Kunci: 80, sebab 5×10 + 10×3 = 80.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada soal cerita dalam menguji penalaran; pokok menguji dengan contoh pada menguji penalaran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung soal campuran yang sudah dikuasai pembaca, lalu mengarah pada menguji dengan contoh pada menguji penalaran. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab soal cerita: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  </details>
 
   <details>
-  <summary><h3>D. Menguji dengan contoh</h3></summary>
+  <summary><h3>D. Menguji dengan contoh pada menguji penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4825,94 +4706,28 @@
   </details>
 
   <details>
-  <summary><h3>E. Menyusun argumen</h3></summary>
+  <summary><h3>E. Menyusun argumen pada menguji penalaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyusun argumen tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menyusun argumen pada menguji penalaran dalam rangkaian menguji penalaran tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "jumlah 5 suku pertama barisan 10, 13, …" berkunci 80 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama menguji penalaran dibedah dari sisi menyusun argumen</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menyusun argumen pada menguji penalaran: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji penalaran.</li>\n    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>\n    <li>Kebiasaan memeriksa kembali jawaban menyusun argumen pada menguji penalaran dengan jalan balik, terutama sesudah mengerjakan "jumlah 5 suku pertama barisan 10, 13, …" yang berkunci 80.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ujian penalaran dan pembuktian mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Pada subbab ini tekanan diberikan pada menyusun argumen: Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyusun argumen mengikuti alur pengerjaan contohnya sendiri: mula-mula alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; sesudah itu suku berikutnya 13; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyusun argumen; pokok "penerapan Soal cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menguji dengan contoh", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab menyusun argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menyusun argumen ialah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menyusun argumen pada menguji penalaran berarti pokok yang dikerjakan pada contoh berikut dalam menguji penalaran: Contoh ujian pada menyusun argumen pada menguji penalaran: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang s Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menyusun argumen pada menguji penalaran: tiru pengerjaan contohnya (Contoh ujian pada menyusun argumen pada menguji penalaran: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang s), terapkan langkah yang sama pada latihan "jumlah 5 suku pertama barisan 10, 13, …", lalu cocokkan hasilnya dengan kunci 80.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh ujian pada menyusun argumen pada menguji penalaran: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 13, …. Kunci: 80, sebab 5×10 + 10×3 = 80.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menyusun argumen pada menguji penalaran saja; begitu pembahasan menyentuh penerapan soal cepat pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam menguji penalaran.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah menguji dengan contoh pada menguji penalaran, pembahasan bergerak ke menyusun argumen pada menguji penalaran dan hasilnya menjadi modal memasuki penerapan soal cepat pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab menyusun argumen pada menguji penalaran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada menyusun argumen pada menguji penalaran karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "jumlah 5 suku pertama barisan 10, 13, …" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 80.</p>\n  </details>\n\n  <details>\n  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Soal cepat pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan soal cepat pada soal sehari-hari diharapkan sanggup bekerja sendiri pada menguji penalaran: ia menyelesaikan "jumlah 5 suku pertama barisan 10, 13, …" dan mencocokkannya dengan kunci 80.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Letak penerapan Soal cepat pada soal sehari-hari di antara subbab-subbab menguji penalaran beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Soal cepat pada soal sehari-hari wajib dihindari — pokok ujian42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan soal cepat pada soal sehari-hari pada menguji penalaran, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan soal cepat pada soal sehari-hari: contoh memberi jalan, sedangkan "jumlah 5 suku pertama barisan 10, 13, …" menuntut hitungan baru berkunci 80.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada penerapan Soal cepat pada soal sehari-hari ialah ini: Pokok ini ditegaskan lagi dari sisi pokok ujian42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai. Karena itu pembahasan penerapan Soal cepat pada soal sehari-hari tidak dapat ditukar dengan subbab lain dalam menguji penalaran, apalagi bila sampai melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Soal cepat pada soal sehari-hari, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 7, 9, … suku ke-4." yang jawabannya 13. Pemeriksaan balik menutup rangkaian penerapan Soal cepat pada soal sehari-hari ini.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Sari beraktivitas menimbang bahan prakarya di taman dekat rumah dan memperoleh soal barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 13. Latihan penutup untuknya: barisan 7, 9, … suku ke-4. Kunci: 13.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup penerapan Soal cepat pada soal sehari-hari pada menguji penalaran berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Soal cepat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menyusun argumen, urutan menguji penalaran berlanjut ke penerapan Soal cepat pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab penerapan soal cepat pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Soal cepat pada soal sehari-hari karena melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 13 terbukti kembali.</p>
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan soal cepat pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yan — dan pengertian itu tidak dicampur dengan pokok pemeriksaan hasil pekerjaan tentang soal cepat maupun menyusun argumen pada menguji penalaran.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan soal cepat pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga s), mengulangi langkah yang sama pada "jumlah 5 suku pertama barisan 10, 13, …", dan memeriksa jawaban akhir terhadap kunci 80.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 13, …. Kunci: 80, sebab 5×10 + 10×3 = 80.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan soal cepat pada soal sehari-hari pada menguji penalaran dibatasi sampai latihan berkunci 80; bahasan pemeriksaan hasil pekerjaan tentang soal cepat dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan soal cepat pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang soal cepat dan berdiri di atas bekal menyusun argumen pada menguji penalaran. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab penerapan soal cepat pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan soal cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "jumlah 5 suku pertama barisan 10, 13, …" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 80.</p>\n  </details>\n\n  <details>\n  <summary><h3>G. Memeriksa kembali argumen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Soal cepat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji penalaran ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 10, … suku ke-4" sampai memperoleh kunci 16</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian pokok menguji penalaran perlu ditegaskan lebih dulu. Ujian penalaran dan pembuktian mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Soal cepat berjalan runtut: diawali suku berikutnya 16; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 16. Latihan: barisan 7, 10, … suku ke-4. Kunci: 16. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab pemeriksaan hasil pekerjaan tentang soal cepat: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Soal cepat ialah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-</details>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab ini, pembaca mampu memeriksa kembali hasil pekerjaan penalaran orang lain maupun milik sendiri: menelusuri tiap langkah argumen, menguji langkah yang mencurigakan dengan bilangan pengganti, dan menyatakan dengan tepat di mana letak kesalahannya.</p>\n  <h4>Poin bahasan</h4>\n  <ul>\n    <li>Memeriksa argumen berarti menelusuri langkah demi langkah dan menunjuk langkah pertama yang keliru, bukan hanya menilai jawaban akhir.</li>\n    <li>Keterampilan menuntaskan "periksa argumen 'setiap kelipatan 6 adalah kelipatan 3, maka setiap kelipatan 3 adalah kelipatan 6'" dalam konteks menguji penalaran sampai memperoleh kunci keliru; 9 kelipatan 3 tetapi bukan kelipatan 6</li>\n    <li>Kewaspadaan terhadap membalik arah implikasi — dari "setiap kelipatan 4 adalah genap" tidak boleh disimpulkan kebalikannya.</li>\n  </ul>\n  <h4>Definisi &amp; notasi</h4>\n  <p>Memeriksa hasil pekerjaan penalaran berarti menguji argumen yang sudah tertulis langkah demi langkah: setiap langkah harus mengikuti langkah sebelumnya atau aturan yang sudah terbukti, dan kesimpulan hanya diterima bila tidak ada langkah yang melompat. Pemeriksaan dinyatakan selesai dengan menunjuk langkah pertama yang keliru, bukan sekadar menyatakan jawaban akhirnya salah.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Telusuri argumen dari baris pertama, tandai langkah yang pertama kali tidak mengikuti langkah sebelumnya, uji langkah itu dengan satu bilangan pengganti, lalu nyatakan perbaikannya; pada contoh di bawah, langkah yang keliru ialah menyimpulkan suatu bilangan genap hanya karena bilangan itu kelipatan 4 dibalik arahnya.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh pemeriksaan: argumen "setiap kelipatan 4 adalah genap, maka setiap bilangan genap adalah kelipatan 4" ditolak, sebab 6 genap tetapi bukan kelipatan 4; langkah kelirunya ialah membalik arah implikasi. Latihan: periksa argumen "setiap kelipatan 6 adalah kelipatan 3, maka setiap kelipatan 3 adalah kelipatan 6". Kunci: keliru; 9 kelipatan 3 tetapi bukan kelipatan 6.</p>\n  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah memeriksa argumen yang sudah tertulis sampai ditemukan langkah keliru pertamanya; menyusun argumen baru dari awal bukan bagian subbab ini dalam Menguji penalaran.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menutup Menguji penalaran sesudah penerapan Soal cepat pada soal sehari-hari; keterampilan memeriksa argumen menjadi bekal membaca bukti pada bab-bab penalaran sebelumnya dengan lebih kritis. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab memeriksa kembali argumen: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas saat memeriksa argumen ialah hanya menguji kesimpulan akhir dengan satu contoh yang kebetulan cocok, misalnya membenarkan "setiap bilangan genap adalah kelipatan 4" karena 8 memenuhi; obatnya, cari satu penyangkal — 6 genap tetapi bukan kelipatan 4 — dan tunjuk langkah pembalikan arahnya.</p>\n  </details>\n  </details>\n\n  <details>\n  

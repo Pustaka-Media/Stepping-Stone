@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Mengelompokkan pasangan bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pasangan berjumlah sepuluh; Pasangan pelengkap seratus; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Pasangan berjumlah sepuluh pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengelompokkan pasangan bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pasangan berjumlah sepuluh; Pasangan pelengkap seratus; Membandingkan dengan cara biasa pada mengelompokkan pasangan bilangan; Menguji trik pada bilangan lain pada mengelompokkan pasangan bilangan; Memilih trik yang tepat pada mengelompokkan pasangan bilangan; penerapan Pasangan berjumlah sepuluh pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengelompokkan pasangan bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pasangan berjumlah sepuluh</h3></summary>
@@ -65,7 +65,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada mengelompokkan pasangan bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -102,7 +102,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada mengelompokkan pasangan bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -139,7 +139,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada mengelompokkan pasangan bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -160,7 +160,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih trik yang tepat. Materi "penerapan Pasangan berjumlah sepuluh pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menguji trik pada bilangan lain" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Pasangan berjumlah sepuluh pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok mengelompokkan pasangan bilangan pada subbab memilih trik yang tepat: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Subbab ini menyambung "Menguji trik pada bilangan lain pada mengelompokkan pasangan bilangan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Pasangan berjumlah sepuluh pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok mengelompokkan pasangan bilangan pada subbab memilih trik yang tepat: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
   
 
   </details>
@@ -187,7 +187,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Pasangan berjumlah sepuluh pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Sifat penyebaran untuk hitung cepat".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih trik yang tepat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat penyebaran untuk hitung cepat". Sumber belajar yang sejalan untuk pokok mengelompokkan pasangan bilangan pada subbab penerapan pasangan berjumlah sepuluh pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Bekal dari "Memilih trik yang tepat pada mengelompokkan pasangan bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat penyebaran untuk hitung cepat". Sumber belajar yang sejalan untuk pokok mengelompokkan pasangan bilangan pada subbab penerapan pasangan berjumlah sepuluh pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab penerapan Pasangan berjumlah sepuluh pada soal sehari-hari adalah mengelompokkan pasangan yang berjumlah sebelas dan menyebutnya pasangan sepuluh. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 8 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -199,7 +199,7 @@
 <details>
 <summary><h2>Bab 2: Sifat penyebaran untuk hitung cepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memecah bilangan; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat penyebaran untuk hitung cepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memecah bilangan; Contoh pada sifat penyebaran untuk hitung cepat; Membandingkan dengan cara biasa pada sifat penyebaran untuk hitung cepat; Menguji trik pada bilangan lain pada sifat penyebaran untuk hitung cepat; Memilih trik yang tepat pada sifat penyebaran untuk hitung cepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat penyebaran untuk hitung cepat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memecah bilangan</h3></summary>
@@ -243,7 +243,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada sifat penyebaran untuk hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -279,7 +279,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada sifat penyebaran untuk hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -324,7 +324,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada sifat penyebaran untuk hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -365,7 +365,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada sifat penyebaran untuk hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -408,7 +408,7 @@
 <details>
 <summary><h2>Bab 3: Mengalikan dengan lima dan dua puluh lima</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik setengah dari sepuluh; Trik seperempat dari seratus; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Trik setengah dari sepuluh pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Trik setengah dari sepuluh — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengalikan dengan lima dan dua puluh lima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik setengah dari sepuluh; Trik seperempat dari seratus; Membandingkan dengan cara biasa pada mengalikan dengan lima dan dua puluh lima; Menguji trik pada bilangan lain pada mengalikan dengan lima dan dua puluh lima; Memilih trik yang tepat pada mengalikan dengan lima dan dua puluh lima; penerapan Trik setengah dari sepuluh pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Trik setengah dari sepuluh — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengalikan dengan lima dan dua puluh lima sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Trik setengah dari sepuluh</h3></summary>
@@ -506,7 +506,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada mengalikan dengan lima dan dua puluh lima</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -557,7 +557,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada mengalikan dengan lima dan dua puluh lima</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -599,7 +599,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada mengalikan dengan lima dan dua puluh lima</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -746,7 +746,7 @@
 <details>
 <summary><h2>Bab 4: Mengalikan dengan sembilan dan sebelas</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik sembilan; Trik sebelas; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengalikan dengan sembilan dan sebelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik sembilan; Trik sebelas; Membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas; Menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas; Memilih trik yang tepat pada mengalikan dengan sembilan dan sebelas — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengalikan dengan sembilan dan sebelas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Trik sembilan</h3></summary>
@@ -844,54 +844,20 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan dengan cara biasa sebagai bekal menguasai mengalikan dengan sembilan dan sebelas.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas pada mengalikan dengan sembilan dan sebelas, pembaca mampu menangani pokok membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah trik sebelas dan sebelum menguji trik pada bilangan lain, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "23×11 dengan menyisipkan 2+3." dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 253</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas sebagaimana dipakai dalam mengalikan dengan sembilan dan sebelas, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "23×11 dengan menyisipkan 2+3." dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 253</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebelum membandingkan dengan cara biasa dikerjakan, pengertian mengalikan dengan sembilan dan sebelas berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi pokok kali911 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas membandingkan dengan cara biasa di dalam rangkaian mengalikan dengan sembilan dan sebelas yang tidak dibahas subbab lain; di situlah letak khas membandingkan dengan cara biasa. Kedudukannya khas: subbab ini berdiri sesudah trik sebelas dan sebelum menguji trik pada bilangan lain, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan dengan cara biasa pada rangkaian mengalikan dengan sembilan dan sebelas bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "23×11 dengan menyisipkan 2+3.", dan diakhiri pencocokan dengan kunci 253 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengalikan dengan sembilan dan sebelas, membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan 4×9 = 4×10−4 = 40−4 = 36. Cara menyelesaikannya: Latihan lanjutannya berbunyi 23×11 dengan menyisip</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas mengikuti alur contoh subbab ini: Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan 4×9 = 4×10−4 = 40−4 = 36. Cara menyelesaikannya: Latihan lanjutannya berbunyi 23×11 dengan menyisipkan 2+3. Kunci: 253. Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan 4×9 = 4×10−4 = 40−4 = 36. Cara menyelesaikannya:  Latihan lanjutannya berbunyi 23×11 dengan menyisipkan 2+3. Kunci: 253. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji trik pada bilangan lain.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas berhenti sebelum pokok menguji trik pada bilangan lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengalikan dengan sembilan dan sebelas ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung trik sebelas yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membandingkan dengan cara biasa dalam rangkaian mengalikan dengan sembilan dan sebelas. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dengan cara biasa ialah melompat ke jawaban pokok kali911 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 253 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas dalam mengalikan dengan sembilan dan sebelas; pokok menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung trik sebelas yang sudah dikuasai pembaca, lalu mengarah pada menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas. Sumber belajar yang sejalan untuk pokok mengalikan dengan sembilan dan sebelas pada subbab membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syaratnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -943,7 +909,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada mengalikan dengan sembilan dan sebelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -992,7 +958,7 @@
 <details>
 <summary><h2>Bab 5: Mengurangkan dari bilangan bulat</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik meminjam cepat; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Trik meminjam cepat pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurangkan dari bilangan bulat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik meminjam cepat; Contoh pada mengurangkan dari bilangan bulat; Membandingkan dengan cara biasa pada mengurangkan dari bilangan bulat; Menguji trik pada bilangan lain pada mengurangkan dari bilangan bulat; Memilih trik yang tepat pada mengurangkan dari bilangan bulat; penerapan Trik meminjam cepat pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurangkan dari bilangan bulat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Trik meminjam cepat</h3></summary>
@@ -1045,7 +1011,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada mengurangkan dari bilangan bulat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1083,7 +1049,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada mengurangkan dari bilangan bulat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1135,7 +1101,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada mengurangkan dari bilangan bulat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1188,7 +1154,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada mengurangkan dari bilangan bulat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1285,7 +1251,7 @@
 <details>
 <summary><h2>Bab 6: Selisih kuadrat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Rumus selisih kuadrat; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selisih kuadrat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Rumus selisih kuadrat; Contoh pada selisih kuadrat; Membandingkan dengan cara biasa pada selisih kuadrat; Menguji trik pada bilangan lain pada selisih kuadrat; Memilih trik yang tepat pada selisih kuadrat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selisih kuadrat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Rumus selisih kuadrat</h3></summary>
@@ -1329,7 +1295,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada selisih kuadrat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1369,7 +1335,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada selisih kuadrat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1412,7 +1378,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada selisih kuadrat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1465,7 +1431,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada selisih kuadrat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1505,7 +1471,7 @@
 <details>
 <summary><h2>Bab 7: Jumlah bilangan berurutan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menjumlah berpasangan; Rumus jumlah; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Menjumlah berpasangan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menjumlah berpasangan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jumlah bilangan berurutan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menjumlah berpasangan; Rumus jumlah; Membandingkan dengan cara biasa pada jumlah bilangan berurutan; Menguji trik pada bilangan lain pada jumlah bilangan berurutan; Memilih trik yang tepat pada jumlah bilangan berurutan; penerapan Menjumlah berpasangan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menjumlah berpasangan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jumlah bilangan berurutan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah berpasangan</h3></summary>
@@ -1604,7 +1570,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada jumlah bilangan berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1656,7 +1622,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada jumlah bilangan berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1704,7 +1670,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada jumlah bilangan berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1839,7 +1805,7 @@
 <details>
 <summary><h2>Bab 8: Perkalian dua bilangan berdekatan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik bilangan dekat seratus; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Trik bilangan dekat seratus pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dua bilangan berdekatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Trik bilangan dekat seratus; Contoh pada perkalian dua bilangan berdekatan; Membandingkan dengan cara biasa pada perkalian dua bilangan berdekatan; Menguji trik pada bilangan lain pada perkalian dua bilangan berdekatan; Memilih trik yang tepat pada perkalian dua bilangan berdekatan; penerapan Trik bilangan dekat seratus pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dua bilangan berdekatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Trik bilangan dekat seratus</h3></summary>
@@ -1882,7 +1848,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada perkalian dua bilangan berdekatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1924,7 +1890,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada perkalian dua bilangan berdekatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1974,7 +1940,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada perkalian dua bilangan berdekatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2027,7 +1993,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada perkalian dua bilangan berdekatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2117,7 +2083,7 @@
 <details>
 <summary><h2>Bab 9: Pembagian cepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membagi dengan faktor; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian cepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membagi dengan faktor; Contoh pada pembagian cepat; Membandingkan dengan cara biasa pada pembagian cepat; Menguji trik pada bilangan lain pada pembagian cepat; Memilih trik yang tepat pada pembagian cepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian cepat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi dengan faktor</h3></summary>
@@ -2159,7 +2125,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada pembagian cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2197,7 +2163,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada pembagian cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2248,7 +2214,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada pembagian cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2296,7 +2262,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada pembagian cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2343,7 +2309,7 @@
 <details>
 <summary><h2>Bab 10: Paritas sebagai jalan pintas</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Genap dan ganjil; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Genap dan ganjil pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Genap dan ganjil — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan paritas sebagai jalan pintas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Genap dan ganjil; Contoh pada paritas sebagai jalan pintas; Membandingkan dengan cara biasa pada paritas sebagai jalan pintas; Menguji trik pada bilangan lain pada paritas sebagai jalan pintas; Memilih trik yang tepat pada paritas sebagai jalan pintas; penerapan Genap dan ganjil pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Genap dan ganjil — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan paritas sebagai jalan pintas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Genap dan ganjil</h3></summary>
@@ -2393,7 +2359,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada paritas sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2440,60 +2406,20 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada paritas sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dengan cara biasa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dengan cara biasa pada paritas sebagai jalan pintas dalam rangkaian paritas sebagai jalan pintas tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "paritas 14+27" berkunci ganjil sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan membandingkan dengan cara biasa; sesudahnya barulah menguji trik pada bilangan lain dikerjakan.</li>
-    <li>Keterampilan menuntaskan "paritas 14+27" dalam konteks paritas sebagai jalan pintas sampai memperoleh kunci ganjil</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah membandingkan dengan cara biasa pada paritas sebagai jalan pintas: pengertian, pengerjaan, dan pemeriksaannya di dalam paritas sebagai jalan pintas.</li>\n    <li>Keterampilan menuntaskan "paritas 14+27" dalam konteks paritas sebagai jalan pintas sampai memperoleh kunci ganjil</li>\n    <li>Kebiasaan memeriksa kembali jawaban membandingkan dengan cara biasa pada paritas sebagai jalan pintas dengan jalan balik, terutama sesudah mengerjakan "paritas 14+27" yang berkunci ganjil.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, membandingkan dengan cara biasa dibedakan oleh tekanannya sendiri di dalam paritas sebagai jalan pintas. Pokok ini ditegaskan lagi dari sisi sifat genap dan ganjil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas membandingkan dengan cara biasa di dalam rangkaian paritas sebagai jalan pintas yang tidak dibahas subbab lain. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan membandingkan dengan cara biasa; sesudahnya barulah menguji trik pada bilangan lain dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, membandingkan dengan cara biasa dikerjakan dengan membaca soal paritas sebagai jalan pintas, meniru alur contoh dari langkah genap tambah ganjil selalu ganjil, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Membandingkan dengan cara biasa pada paritas sebagai jalan pintas berarti pokok yang dikerjakan pada contoh berikut dalam paritas sebagai jalan pintas: Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di gudang kecil sekolah dan memperoleh soal 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebi Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur membandingkan dengan cara biasa pada paritas sebagai jalan pintas: tiru pengerjaan contohnya (Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di gudang kecil sekolah dan memperoleh soal 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebi), terapkan langkah yang sama pada latihan "paritas 14+27", lalu cocokkan hasilnya dengan kunci ganjil.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di gudang kecil sekolah dan memperoleh soal 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebih dulu. Ia menulis langkahnya dengan teliti: genap tambah ganjil selalu ganjil. Latihan penutup untuknya: paritas 14+27. Kunci: ganjil. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki menguji trik pada bilangan lain.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membandingkan dengan cara biasa saja. Begitu pembahasan menyentuh menguji trik pada bilangan lain, wilayahnya sudah berpindah ke subbab berikutnya dalam paritas sebagai jalan pintas. Penanda batasnya pada paritas sebagai jalan pintas ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membandingkan dengan cara biasa dalam rangkaian paritas sebagai jalan pintas. Sumber belajar yang sejalan untuk pokok paritas sebagai jalan pintas pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan dengan cara biasa karena melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci ganjil terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah membandingkan dengan cara biasa pada paritas sebagai jalan pintas saja; begitu pembahasan menyentuh menguji trik pada bilangan lain pada paritas sebagai jalan pintas, wilayahnya berpindah ke subbab berikutnya dalam paritas sebagai jalan pintas.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah contoh pada paritas sebagai jalan pintas, pembahasan bergerak ke membandingkan dengan cara biasa pada paritas sebagai jalan pintas dan hasilnya menjadi modal memasuki menguji trik pada bilangan lain pada paritas sebagai jalan pintas. Sumber belajar yang sejalan untuk pokok paritas sebagai jalan pintas pada subbab membandingkan dengan cara biasa pada paritas sebagai jalan pintas: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada membandingkan dengan cara biasa pada paritas sebagai jalan pintas karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "paritas 14+27" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci ganjil.</p>\n  </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada paritas sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2546,7 +2472,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada paritas sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2675,7 +2601,7 @@
 <details>
 <summary><h2>Bab 11: Keterbagian sebagai jalan pintas</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan keterbagian; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian sebagai jalan pintas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan keterbagian; Contoh pada keterbagian sebagai jalan pintas; Membandingkan dengan cara biasa pada keterbagian sebagai jalan pintas; Menguji trik pada bilangan lain pada keterbagian sebagai jalan pintas; Memilih trik yang tepat pada keterbagian sebagai jalan pintas — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian sebagai jalan pintas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan keterbagian</h3></summary>
@@ -2715,7 +2641,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada keterbagian sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2756,7 +2682,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada keterbagian sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2806,7 +2732,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada keterbagian sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2855,7 +2781,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada keterbagian sebagai jalan pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2901,7 +2827,7 @@
 <details>
 <summary><h2>Bab 12: Taksiran cepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membulatkan; Contoh; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Membulatkan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran cepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membulatkan; Contoh pada taksiran cepat; Membandingkan dengan cara biasa pada taksiran cepat; Menguji trik pada bilangan lain pada taksiran cepat; Memilih trik yang tepat pada taksiran cepat; penerapan Membulatkan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran cepat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membulatkan</h3></summary>
@@ -2954,7 +2880,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada taksiran cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3001,7 +2927,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada taksiran cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3054,7 +2980,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada taksiran cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3107,7 +3033,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada taksiran cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3212,7 +3138,7 @@
 <details>
 <summary><h2>Bab 13: Memeriksa hasil cara kedua</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membalik operasi; Memeriksa paritas; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa hasil cara kedua sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membalik operasi; Memeriksa paritas; Membandingkan dengan cara biasa pada memeriksa hasil cara kedua; Menguji trik pada bilangan lain pada memeriksa hasil cara kedua; Memilih trik yang tepat pada memeriksa hasil cara kedua — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa hasil cara kedua sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membalik operasi</h3></summary>
@@ -3319,7 +3245,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada memeriksa hasil cara kedua</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3371,7 +3297,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>D. Menguji trik pada bilangan lain pada memeriksa hasil cara kedua</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3422,7 +3348,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada memeriksa hasil cara kedua</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3476,7 +3402,7 @@
 <details>
 <summary><h2>Bab 14: Mengenali bentuk bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Ciri bilangan yang mudah; Contoh; Membandingkan dengan cara biasa; Memilih trik yang tepat; Menguji trik pada bilangan lain; penerapan Ciri bilangan yang mudah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Ciri bilangan yang mudah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenali bentuk bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Ciri bilangan yang mudah; Contoh pada mengenali bentuk bilangan; Membandingkan dengan cara biasa pada mengenali bentuk bilangan; Memilih trik yang tepat pada mengenali bentuk bilangan; Menguji trik pada bilangan lain pada mengenali bentuk bilangan; penerapan Ciri bilangan yang mudah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Ciri bilangan yang mudah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenali bentuk bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Ciri bilangan yang mudah</h3></summary>
@@ -3524,7 +3450,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada mengenali bentuk bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3565,7 +3491,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada mengenali bentuk bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3610,7 +3536,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memilih trik yang tepat</h3></summary>
+  <summary><h3>D. Memilih trik yang tepat pada mengenali bentuk bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3652,7 +3578,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>E. Menguji trik pada bilangan lain pada mengenali bentuk bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3716,7 +3642,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Ciri bilangan yang mudah pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Ciri bilangan yang mudah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menguji trik pada bilangan lain" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Ciri bilangan yang mudah". Sumber belajar yang sejalan untuk pokok mengenali bentuk bilangan pada subbab penerapan ciri bilangan yang mudah pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Subbab ini menyambung "Menguji trik pada bilangan lain pada mengenali bentuk bilangan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Ciri bilangan yang mudah". Sumber belajar yang sejalan untuk pokok mengenali bentuk bilangan pada subbab penerapan ciri bilangan yang mudah pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab penerapan Ciri bilangan yang mudah pada soal sehari-hari adalah melompat ke jawaban pokok bentukbil tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 45 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3761,7 +3687,7 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim hitung cepat</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah menerapkan trik; Salah tanda; Membandingkan dengan cara biasa; Menguji trik pada bilangan lain; Memilih trik yang tepat; penerapan Salah menerapkan trik pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim hitung cepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah menerapkan trik; Salah tanda; Membandingkan dengan cara biasa pada kesalahan lazim hitung cepat; Menguji trik pada bilangan lain pada kesalahan lazim hitung cepat; Memilih trik yang tepat pada kesalahan lazim hitung cepat; penerapan Salah menerapkan trik pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim hitung cepat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menerapkan trik</h3></summary>
@@ -3773,30 +3699,22 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan salah menerapkan trik dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4" sampai memperoleh kunci 17</li>
+    <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 8, 13, … ialah 28" sampai memperoleh kunci klaim salah; suku ke-6 ialah 33; suku ke-6 ialah 33</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada salah menerapkan trik wajib dihindari — pokok kesalahan40 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok kesalahan40 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab salah menerapkan trik menerapkan pengertian kesalahan lazim hitung cepat itu pada keadaan khasnya sendiri: kesalahan pada hitung cepat dibetulkan dengan memeriksa syarat soal lebih dulu. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok kesalahan40 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah menerapkan trik bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 5, 9, … suku ke-4", dan diakhiri pencocokan dengan kunci 17 serta pengerjaan balik khas kesalahan lazim hitung cepat.</p>
+  <p>Periksa klaim pada salah menerapkan trik dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 5, 9, … ialah 21, bukan 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Dedi beraktivitas menyusun data untuk mading di balai warga dan memperoleh soal barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 17. Latihan penutup untuknya: barisan 5, 9, … suku ke-4. Kunci: 17.</p>
+  <p>Contoh klaim yang keliru: barisan 5, 9, … disebut bersuku ke-5 sebesar 17; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 4, sehingga suku ke-5 ialah 5 + 4×4 = 21. Latihan: periksa klaim suku ke-6 barisan 8, 13, … ialah 28. Kunci: klaim salah; suku ke-6 ialah 33, sebab 8 + 5×5 = 33.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan salah menerapkan trik saja. Begitu pembahasan menyentuh salah tanda, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim hitung cepat.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah pemeriksaan hasil pekerjaan tentang Ciri bilangan yang mudah, urutan kesalahan lazim hitung cepat berlanjut ke salah menerapkan trik; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab salah menerapkan trik: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas salah menerapkan trik adalah melompat ke jawaban pokok kesalahan40 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 9, … suku ke-4" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 17 melalui cara kedua.</p>
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tanda</h3></summary>
+  <p>Kekeliruan khas pada salah menerapkan trik ialah berhenti satu suku terlalu dini, seperti menyebut 17 sebagai suku ke-5 barisan 5, 9, …; obatnya, kalikan beda dengan (n−1), bukan dengan n−2, sebelum menambah suku pertama.</p>
+  </details>\n\n  <details>\n  <summary><h3>B. Salah tanda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3805,62 +3723,49 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama kesalahan lazim hitung cepat dibedah dari sisi salah tanda</li>
-    <li>Keterampilan menyelesaikan soal "barisan 6, 10, … suku ke-4" sampai memperoleh kunci 18</li>
+    <li>Keterampilan menyelesaikan soal "periksa klaim suku ke-6 barisan 9, 14, … ialah 29" sampai memperoleh kunci klaim salah; suku ke-6 ialah 34; suku ke-6 ialah 34</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami salah tanda, pengertian pokok kesalahan lazim hitung cepat perlu ditegaskan lebih dulu. Bab kesalahan lazim hitung cepat mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Ilustrasinya, kesalahan pada hitung cepat dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan salah tanda berjalan runtut: diawali suku berikutnya 18; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Periksa klaim pada salah tanda dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 6, 10, … ialah 22, bukan 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 18. Latihan: barisan 6, 10, … suku ke-4. Kunci: 18. Angka 6 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh klaim yang keliru: barisan 6, 10, … disebut bersuku ke-5 sebesar 18; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 4, sehingga suku ke-5 ialah 6 + 4×4 = 22. Latihan: periksa klaim suku ke-6 barisan 9, 14, … ialah 29. Kunci: klaim salah; suku ke-6 ialah 34, sebab 9 + 5×5 = 34.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah tanda; kelanjutannya pada "Membandingkan dengan cara biasa" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas salah tanda; kelanjutannya pada "Membandingkan dengan cara biasa pada kesalahan lazim hitung cepat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah menerapkan trik" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membandingkan dengan cara biasa". Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab salah tanda: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Subbab ini menyambung "Salah menerapkan trik" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membandingkan dengan cara biasa pada kesalahan lazim hitung cepat". Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab salah tanda: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada kesalahan lazim hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan dengan cara biasa sebagai bekal menguasai kesalahan lazim hitung cepat.</p>
+  <p>Di akhir subbab membandingkan dengan cara biasa pada kesalahan lazim hitung cepat pada kesalahan lazim hitung cepat, pembaca mampu menangani pokok membandingkan dengan cara biasa pada kesalahan lazim hitung cepat secara mandiri, dibuktikan dengan menuntaskan latihan "periksa klaim suku ke-6 barisan 11, 14, … ialah 23" sampai memperoleh kunci klaim salah; suku ke-6 ialah 26, sebab 11 + 5×3 = 26.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa membandingkan dengan cara biasa ditempatkan pada rangkaian kesalahan lazim hitung cepat dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "barisan 8, 10, … suku ke-4." dalam konteks kesalahan lazim hitung cepat sampai memperoleh kunci 14</li>
+    <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 11, 14, … ialah 23" dalam konteks kesalahan lazim hitung cepat sampai memperoleh kunci klaim salah; suku ke-6 ialah 26; suku ke-6 ialah 26</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok kesalahan40 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kesalahan lazim hitung cepat, kedudukan membandingkan dengan cara biasa bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok kesalahan40 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika kesalahan pada hitung cepat dibetulkan dengan memeriksa syarat soal lebih dulu; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok kesalahan40 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama membandingkan dengan cara biasa. Kedudukannya khas: subbab ini berdiri sesudah salah tanda dan sebelum menguji trik pada bilangan lain, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</p>
+  <p>Pada kesalahan lazim hitung cepat, membandingkan dengan cara biasa pada kesalahan lazim hitung cepat dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh klaim yang keliru: barisan 8, 10, … disebut bersuku ke-5 sebesar 14; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 8 + 4×2 = 16.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada kesalahan lazim hitung cepat, pengerjaan membandingkan dengan cara biasa mengikuti alur contohnya sendiri: suku berikutnya 14; sesudah itu latihan "barisan 8, 10, … suku ke-4." dikerjakan dan dicocokkan dengan kunci 14.</p>
+  <p>Periksa klaim pada membandingkan dengan cara biasa pada kesalahan lazim hitung cepat dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 8, 10, … ialah 16, bukan 14.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menimbang bahan prakarya di kelas seusai pelajaran, Andi menerima tantangan barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menjawab tantangan itu langkah demi langkah: suku berikutnya 14. Tantangan penutupnya: barisan 8, 10, … suku ke-4. Kunci: 14. Hasil pengerjaan itu menjadi bekal Andi sebelum memasuki menguji trik pada bilangan lain.</p>
+  <p>Contoh klaim yang keliru: barisan 8, 10, … disebut bersuku ke-5 sebesar 14; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 8 + 4×2 = 16. Latihan: periksa klaim suku ke-6 barisan 11, 14, … ialah 23. Kunci: klaim salah; suku ke-6 ialah 26, sebab 11 + 5×3 = 26.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membandingkan dengan cara biasa saja. Begitu pembahasan menyentuh menguji trik pada bilangan lain, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim hitung cepat. Penanda batasnya pada kesalahan lazim hitung cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
+  <p>Cakupan subbab ini berhenti pada membandingkan dengan cara biasa pada kesalahan lazim hitung cepat dalam kesalahan lazim hitung cepat; pokok menguji trik pada bilangan lain pada kesalahan lazim hitung cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah salah tanda, urutan kesalahan lazim hitung cepat berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
+  <p>Subbab ini menyambung salah tanda yang sudah dikuasai pembaca, lalu mengarah pada menguji trik pada bilangan lain pada kesalahan lazim hitung cepat. Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab membandingkan dengan cara biasa pada kesalahan lazim hitung cepat: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas membandingkan dengan cara biasa adalah melompat ke jawaban pokok kesalahan40 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 8, 10, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 14 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menguji trik pada bilangan lain</h3></summary>
+  <p>Kekeliruan khas pada membandingkan dengan cara biasa pada kesalahan lazim hitung cepat ialah berhenti satu suku terlalu dini, seperti menyebut 14 sebagai suku ke-5 barisan 8, 10, …; obatnya, kalikan beda dengan (n−1), bukan dengan n−2, sebelum menambah suku pertama.</p>
+  </details>\n\n  <details>\n  <summary><h3>D. Menguji trik pada bilangan lain pada kesalahan lazim hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3895,67 +3800,29 @@
   </details>
 
   <details>
-  <summary><h3>E. Memilih trik yang tepat</h3></summary>
+  <summary><h3>E. Memilih trik yang tepat pada kesalahan lazim hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memilih trik yang tepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memilih trik yang tepat pada kesalahan lazim hitung cepat pada kesalahan lazim hitung cepat, pembaca mampu menangani pokok memilih trik yang tepat pada kesalahan lazim hitung cepat secara mandiri, dibuktikan dengan menuntaskan latihan "periksa klaim suku ke-6 barisan 10, 13, … ialah 22" sampai memperoleh kunci klaim salah; suku ke-6 ialah 25.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti kesalahan lazim hitung cepat yang menjadi perhatian di sini ialah memilih trik yang tepat</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memilih trik yang tepat pada kesalahan lazim hitung cepat sebagaimana dipakai dalam kesalahan lazim hitung cepat, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menyelesaikan soal "periksa klaim suku ke-6 barisan 10, 13, … ialah 22" sampai memperoleh kunci klaim salah; suku ke-6 ialah 25; suku ke-6 ialah 25</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memilih trik yang tepat pada kesalahan lazim hitung cepat — latihan "periksa klaim suku ke-6 barisan 10, 13, … ialah 22" wajib dihitung sendiri sebelum dicocokkan dengan kunci klaim salah; suku ke-6 ialah 25.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim hitung cepat mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Pada subbab ini tekanan diberikan pada memilih trik yang tepat: Ilustrasinya, kesalahan pada hitung cepat dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memilih trik yang tepat mengikuti alur pengerjaan contohnya sendiri: mula-mula suku berikutnya 13; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memilih trik yang tepat; pokok "penerapan Salah menerapkan trik pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menguji trik pada bilangan lain" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Salah menerapkan trik pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab memilih trik yang tepat: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Salah menerapkan trik pada soal sehari-hari</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada kesalahan lazim hitung cepat, memilih trik yang tepat pada kesalahan lazim hitung cepat dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh klaim yang keliru: barisan 7, 9, … disebut bersuku ke-5 sebesar 13; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 7 + 4×2 = 15. Latihan: periksa kla</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memilih trik yang tepat pada kesalahan lazim hitung cepat mengikuti alur contoh subbab ini: Contoh klaim yang keliru: barisan 7, 9, … disebut bersuku ke-5 sebesar 13; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 7 + 4×2 = 15. Latihan: periksa klaim suku ke-6 barisan Sesudah langkah itu dikuasai, uji diri pada latihan "periksa klaim suku ke-6 barisan 10, 13, … ialah 22" dan berhenti hanya bila kunci klaim salah; suku ke-6 ialah 25 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh klaim yang keliru: barisan 7, 9, … disebut bersuku ke-5 sebesar 13; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 7 + 4×2 = 15. Latihan: periksa klaim suku ke-6 barisan 10, 13, … ialah 22. Kunci: klaim salah; suku ke-6 ialah 25, sebab 10 + 5×3 = 25.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memilih trik yang tepat pada kesalahan lazim hitung cepat dalam kesalahan lazim hitung cepat; pokok penerapan salah menerapkan trik pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menguji trik pada bilangan lain pada kesalahan lazim hitung cepat yang sudah dikuasai pembaca, lalu mengarah pada penerapan salah menerapkan trik pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab memilih trik yang tepat pada kesalahan lazim hitung cepat: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <summary><h3>F. penerapan Salah menerapkan trik pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Salah menerapkan trik pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan salah menerapkan trik pada soal sehari-hari dalam rangkaian kesalahan lazim hitung cepat tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa klaim suku ke-6 barisan 8, 11, … ialah 20" berkunci klaim salah; suku ke-6 ialah 23 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok kesalahan lazim hitung cepat ditinjau khusus lewat penerapan Salah menerapkan trik pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "barisan 5, 7, … suku ke-4" sampai memperoleh kunci 11</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan salah menerapkan trik pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam kesalahan lazim hitung cepat.</li>\n    <li>Keterampilan menyelesaikan soal "periksa klaim suku ke-6 barisan 8, 11, … ialah 20" sampai memperoleh kunci klaim salah; suku ke-6 ialah 23; suku ke-6 ialah 23</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan salah menerapkan trik pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "periksa klaim suku ke-6 barisan 8, 11, … ialah 20" yang berkunci klaim salah; suku ke-6 ialah 23.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bab kesalahan lazim hitung cepat mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Tekanan subbab ini ada pada penerapan Salah menerapkan trik pada soal sehari-hari: Ilustrasinya, kesalahan pada hitung cepat dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Salah menerapkan trik pada soal sehari-hari dapat dibaca dari contoh: pertama suku berikutnya 11; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 11. Latihan: barisan 5, 7, … suku ke-4. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Salah menerapkan trik pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Latihan berwaktu".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memilih trik yang tepat" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Latihan berwaktu". Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab penerapan salah menerapkan trik pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Salah menerapkan trik pada soal sehari-hari adalah melompat ke jawaban pokok kesalahan40 tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Salah menerapkan trik pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam kesalahan lazim hitung cepat: Contoh klaim yang keliru: barisan 5, 7, … disebut bersuku ke-5 sebesar 11; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 5 + 4×2 = 13. Latihan: periksa kla Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan salah menerapkan trik pada soal sehari-hari: tiru pengerjaan contohnya (Contoh klaim yang keliru: barisan 5, 7, … disebut bersuku ke-5 sebesar 11; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 5 + 4×2 = 13. Latihan: periksa kla), terapkan langkah yang sama pada latihan "periksa klaim suku ke-6 barisan 8, 11, … ialah 20", lalu cocokkan hasilnya dengan kunci klaim salah; suku ke-6 ialah 23.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh klaim yang keliru: barisan 5, 7, … disebut bersuku ke-5 sebesar 11; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 5 + 4×2 = 13. Latihan: periksa klaim suku ke-6 barisan 8, 11, … ialah 20. Kunci: klaim salah; suku ke-6 ialah 23, sebab 8 + 5×3 = 23.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan salah menerapkan trik pada soal sehari-hari saja; begitu pembahasan menyentuh menyiapkan soal, wilayahnya berpindah ke subbab berikutnya dalam kesalahan lazim hitung cepat.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah memilih trik yang tepat pada kesalahan lazim hitung cepat, pembahasan bergerak ke penerapan salah menerapkan trik pada soal sehari-hari dan hasilnya menjadi modal memasuki menyiapkan soal. Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab penerapan salah menerapkan trik pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan salah menerapkan trik pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "periksa klaim suku ke-6 barisan 8, 11, … ialah 20" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci klaim salah; suku ke-6 ialah 23.</p>\n  </details>\n  </details>\n\n  <details>\n  <summary><h2>Bab 16: Latihan berwaktu</h2></summary>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Latihan berwaktu</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyiapkan soal; Menentukan batas waktu; Membandingkan dengan cara biasa; Memilih trik yang tepat; Menguji trik pada bilangan lain — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan berwaktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyiapkan soal; Menentukan batas waktu; Membandingkan dengan cara biasa pada latihan berwaktu; Memilih trik yang tepat pada latihan berwaktu; Menguji trik pada bilangan lain pada latihan berwaktu — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan berwaktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyiapkan soal</h3></summary>
@@ -4036,7 +3903,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan dengan cara biasa</h3></summary>
+  <summary><h3>C. Membandingkan dengan cara biasa pada latihan berwaktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4078,7 +3945,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memilih trik yang tepat</h3></summary>
+  <summary><h3>D. Memilih trik yang tepat pada latihan berwaktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4117,7 +3984,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menguji trik pada bilangan lain</h3></summary>
+  <summary><h3>E. Menguji trik pada bilangan lain pada latihan berwaktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4165,7 +4032,7 @@
 <details>
 <summary><h2>Bab 17: Proyek kartu trik berhitung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menulis trik pada kartu; Menguji kartu; Menyajikan hasil; Memilih trik yang tepat; Melatih trik; penerapan Menulis trik pada kartu pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek kartu trik berhitung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menulis trik pada kartu; Menguji kartu; Menyajikan hasil; Memilih trik yang tepat pada proyek kartu trik berhitung; Melatih trik; penerapan Menulis trik pada kartu pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek kartu trik berhitung sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis trik pada kartu</h3></summary>
@@ -4206,56 +4073,32 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama proyek kartu trik berhitung dibedah dari sisi menguji kartu</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
+    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 10 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 58</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Proyek hitung cepat meminta kelompok mengumpulkan data atau benda nyata, mengolahnya dengan hitung cepat, dan menyajikan hasilnya untuk dinilai ketepatannya. Dalam subbab ini pengertian tersebut difokuskan pada menguji kartu: Ilustrasinya, hasil proyek hitung cepat diumumkan bersama tabel hitungannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menguji kartu, langkah yang dilatih ialah: suku berikutnya 13; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Kerjakan proyek pada menguji kartu dengan mencatat suku pertama dan pertambahan tetapnya, menuliskan catatan tiap pekan, lalu menjumlahkannya; pada contoh, jumlah 4 pekan pertama ialah 40 dari deret 7, 9, 11, 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh proyek: kelompok mencatat poin latihan hitung yang bertambah 2 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 9, 11, 13 dengan jumlah 40. Pengerjaan: tiap pekan ditambah 2 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 10 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 58.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menguji kartu; pokok "Menyajikan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menulis trik pada kartu" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan hasil". Sumber belajar yang sejalan untuk pokok proyek kartu trik berhitung pada subbab menguji kartu: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menguji kartu ialah melompat ke jawaban pokok proyek40 tanpa memeriksa langkah dan syarat soalnya. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
+  <p>Kekeliruan khas pada menguji kartu ialah mencatat pertambahan yang berubah-ubah di tengah proyek; obatnya, tetapkan pertambahan tetap 2 sejak pekan pertama dan periksa tiap catatan sebagai suku sebelumnya ditambah 2.</p>
+  </details>\n\n  <details>\n  <summary><h3>C. Menyajikan hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyajikan hasil sebagai bekal menguasai proyek kartu trik berhitung.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menyajikan hasil pada proyek kartu trik berhitung, pembaca mampu menangani pokok menyajikan hasil secara mandiri, dibuktikan dengan menuntaskan latihan "rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 50.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama proyek kartu trik berhitung dibedah dari sisi menyajikan hasil</li>
-    <li>Keterampilan menyelesaikan soal "barisan 5, 7, … suku ke-4" sampai memperoleh kunci 11</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menyajikan hasil sebagaimana dipakai dalam proyek kartu trik berhitung, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 50</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menyajikan hasil — latihan "rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 50.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok proyek40 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menyajikan hasil: Ilustrasinya, hasil proyek hitung cepat diumumkan bersama tabel hitungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menyajikan hasil dapat dibaca dari contoh: pertama hasil disajikan dalam tabel dan uraian singkat yang dapat diikuti pembaca lain; berikutnya suku berikutnya 11; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: hasil disajikan dalam tabel dan uraian singkat yang dapat diikuti pembaca lain; suku berikutnya 11. Latihan: barisan 5, 7, … suku ke-4. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyajikan hasil; pokok "Memilih trik yang tepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menguji kartu", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih trik yang tepat". Sumber belajar yang sejalan untuk pokok proyek kartu trik berhitung pada subbab menyajikan hasil: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyajikan hasil karena melompat ke jawaban pokok proyek40 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memilih trik yang tepat</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada proyek kartu trik berhitung, menyajikan hasil dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh proyek: kelompok mencatat poin latihan hitung yang bertambah 2 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 7, 9, 11 dengan jumlah 32. Pengerjaan: tiap pekan ditambah 2 dar</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menyajikan hasil mengikuti alur contoh subbab ini: Contoh proyek: kelompok mencatat poin latihan hitung yang bertambah 2 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 7, 9, 11 dengan jumlah 32. Pengerjaan: tiap pekan ditambah 2 dari pekan sebelumnya,  Sesudah langkah itu dikuasai, uji diri pada latihan "rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dan berhenti hanya bila kunci 50 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh proyek: kelompok mencatat poin latihan hitung yang bertambah 2 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 7, 9, 11 dengan jumlah 32. Pengerjaan: tiap pekan ditambah 2 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 50.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menyajikan hasil dalam proyek kartu trik berhitung; pokok memilih trik yang tepat pada proyek kartu trik berhitung sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menguji kartu yang sudah dikuasai pembaca, lalu mengarah pada memilih trik yang tepat pada proyek kartu trik berhitung. Sumber belajar yang sejalan untuk pokok proyek kartu trik berhitung pada subbab menyajikan hasil: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada menyajikan hasil ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dari syaratnya, lalu cocokkan dengan kunci 50.</p>\n  </details>\n\n  <details>\n  <summary><h3>D. Memilih trik yang tepat pada proyek kartu trik berhitung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4316,36 +4159,15 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Menulis trik pada kartu pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan menulis trik pada kartu pada soal sehari-hari diharapkan sanggup bekerja sendiri pada proyek kartu trik berhitung: ia menyelesaikan "rancangan serupa mulai 9 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dan mencocokkannya dengan kunci 60.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok proyek kartu trik berhitung ditinjau khusus lewat penerapan Menulis trik pada kartu pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "barisan 6, 9, … suku ke-4" sampai memperoleh kunci 15</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan menulis trik pada kartu pada soal sehari-hari pada proyek kartu trik berhitung, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 9 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 60</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan menulis trik pada kartu pada soal sehari-hari: contoh memberi jalan, sedangkan "rancangan serupa mulai 9 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" menuntut hitungan baru berkunci 60.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Menulis trik pada kartu pada soal sehari-hari, pengertian pokok proyek kartu trik berhitung perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok proyek40 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, hasil proyek hitung cepat diumumkan bersama tabel hitungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Menulis trik pada kartu pada soal sehari-hari, langkah yang dilatih ialah: suku berikutnya 15; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 6, 9, 12, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 15. Latihan: barisan 6, 9, … suku ke-4. Kunci: 15. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menulis trik pada kartu pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji hitung cepat".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Melatih trik" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji hitung cepat". Sumber belajar yang sejalan untuk pokok proyek kartu trik berhitung pada subbab penerapan menulis trik pada kartu pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Menulis trik pada kartu pada soal sehari-hari adalah melompat ke jawaban pokok proyek40 tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6 dan memeriksa kewajaran hasil akhirnya.</p>
-  
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan menulis trik pada kartu pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh proyek: kelompok mencatat poin latihan hitung yang bertambah 3 tiap pekan dari 6 pada pekan pertama; sesudah 4 pekan tercatat 6, 9, 12, 15 dengan jumlah 42. Pengerjaan: tiap pekan ditambah 3 da — dan pengertian itu tidak dicampur dengan pokok soal cepat maupun melatih trik.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan menulis trik pada kartu pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh proyek: kelompok mencatat poin latihan hitung yang bertambah 3 tiap pekan dari 6 pada pekan pertama; sesudah 4 pekan tercatat 6, 9, 12, 15 dengan jumlah 42. Pengerjaan: tiap), mengulangi langkah yang sama pada "rancangan serupa mulai 9 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?", dan memeriksa jawaban akhir terhadap kunci 60.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh proyek: kelompok mencatat poin latihan hitung yang bertambah 3 tiap pekan dari 6 pada pekan pertama; sesudah 4 pekan tercatat 6, 9, 12, 15 dengan jumlah 42. Pengerjaan: tiap pekan ditambah 3 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 9 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 60.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan menulis trik pada kartu pada soal sehari-hari pada proyek kartu trik berhitung dibatasi sampai latihan berkunci 60; bahasan soal cepat dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan menulis trik pada kartu pada soal sehari-hari dipakai lagi pada soal cepat dan berdiri di atas bekal melatih trik. Sumber belajar yang sejalan untuk pokok proyek kartu trik berhitung pada subbab penerapan menulis trik pada kartu pada soal sehari-hari: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan menulis trik pada kartu pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "rancangan serupa mulai 9 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 60.</p>\n  </details>\n  </details>\n\n  <details>\n  <summary><h2>Bab 18: Menguji hitung cepat</h2></summary>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Menguji hitung cepat</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Memilih trik yang tepat; Melatih trik; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji hitung cepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Strategi Menghitung Cepat" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Memilih trik yang tepat pada menguji hitung cepat; Melatih trik; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji hitung cepat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4455,7 +4277,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memilih trik yang tepat</h3></summary>
+  <summary><h3>D. Memilih trik yang tepat pada menguji hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 

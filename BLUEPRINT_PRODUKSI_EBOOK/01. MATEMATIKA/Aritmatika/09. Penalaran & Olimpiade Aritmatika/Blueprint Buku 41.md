@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Membaca soal olimpiade</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menandai yang diketahui; Menandai yang ditanya; Mengenali jebakan; Mencoba kasus kecil; Menulis jawaban lengkap; penerapan Menandai yang diketahui pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca soal olimpiade sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menandai yang diketahui; Menandai yang ditanya; Mengenali jebakan; Mencoba kasus kecil pada membaca soal olimpiade; Menulis jawaban lengkap pada membaca soal olimpiade; penerapan Menandai yang diketahui pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca soal olimpiade sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menandai yang diketahui</h3></summary>
@@ -134,7 +134,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Mencoba kasus kecil</h3></summary>
+  <summary><h3>D. Mencoba kasus kecil pada membaca soal olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -178,7 +178,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada membaca soal olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -287,7 +287,7 @@
 <details>
 <summary><h2>Bab 2: Mencoba kasus kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun tabel kasus; Mengamati pola; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mencoba kasus kecil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun tabel kasus; Mengamati pola; Mencoba kasus kecil pada mencoba kasus kecil; Membandingkan strategi pada mencoba kasus kecil; Menulis jawaban lengkap pada mencoba kasus kecil — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mencoba kasus kecil sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun tabel kasus</h3></summary>
@@ -394,7 +394,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada mencoba kasus kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -445,7 +445,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada mencoba kasus kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -499,7 +499,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada mencoba kasus kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -554,7 +554,7 @@
 <details>
 <summary><h2>Bab 3: Soal bilangan dan digit</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun bilangan dari digit; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap; penerapan Menyusun bilangan dari digit pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal bilangan dan digit sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun bilangan dari digit; Contoh pada soal bilangan dan digit; Mencoba kasus kecil pada soal bilangan dan digit; Membandingkan strategi pada soal bilangan dan digit; Menulis jawaban lengkap pada soal bilangan dan digit; penerapan Menyusun bilangan dari digit pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal bilangan dan digit sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun bilangan dari digit</h3></summary>
@@ -610,7 +610,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -653,7 +653,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -704,7 +704,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -758,7 +758,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -916,7 +916,7 @@
 <details>
 <summary><h2>Bab 4: Soal sisa dan keterbagian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memakai aturan sisa; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal sisa dan keterbagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memakai aturan sisa; Contoh pada soal sisa dan keterbagian; Mencoba kasus kecil pada soal sisa dan keterbagian; Membandingkan strategi pada soal sisa dan keterbagian; Menulis jawaban lengkap pada soal sisa dan keterbagian — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal sisa dan keterbagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memakai aturan sisa</h3></summary>
@@ -970,7 +970,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1020,7 +1020,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1071,7 +1071,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1124,7 +1124,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1179,7 +1179,7 @@
 <details>
 <summary><h2>Bab 5: Soal KPK dan FPB</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca ciri soal; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap; penerapan Membaca ciri soal pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal KPK dan FPB sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca ciri soal; Contoh pada soal kpk dan fpb; Mencoba kasus kecil pada soal kpk dan fpb; Membandingkan strategi pada soal kpk dan fpb; Menulis jawaban lengkap pada soal kpk dan fpb; penerapan Membaca ciri soal pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal KPK dan FPB sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca ciri soal</h3></summary>
@@ -1236,7 +1236,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1287,7 +1287,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1338,7 +1338,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1392,55 +1392,17 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis jawaban lengkap secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menulis jawaban lengkap pada soal kpk dan fpb pada soal kpk dan fpb, pembaca mampu menangani pokok menulis jawaban lengkap pada soal kpk dan fpb secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Di antara membandingkan strategi dan penerapan Membaca ciri soal pada soal sehari-hari, hanya subbab inilah yang menuntaskan menulis jawaban lengkap dalam rangkaian soal KPK dan FPB.</li>
-    <li>Keterampilan menuntaskan "KPK 3 dan 5; FPB 18 dan 24." dalam konteks soal KPK dan FPB sampai memperoleh kunci 15; 6</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis jawaban lengkap wajib dihindari — pokok kpkfpbsoal tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menulis jawaban lengkap pada soal kpk dan fpb sebagaimana dipakai dalam soal kpk dan fpb, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "KPK 3 dan 5; FPB 18 dan 24." dalam konteks soal KPK dan FPB sampai memperoleh kunci 15; 6</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menulis jawaban lengkap pada soal kpk dan fpb — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Apa yang dimaksud menulis jawaban lengkap pada soal KPK dan FPB? Jawabannya bertumpu pada pengertian ini: Soal cerita KPK dikenali dari peristiwa yang bertemu atau berulang bersama, yang di dalam subbab menulis jawaban lengkap ditekankan secara khusus, soal FPB dikenali dari membagi rata ke kelompok terbesar yang sama banyak. Contoh keadaannya ialah keadaan khas menulis jawaban lengkap di dalam rangkaian soal KPK dan FPB yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda menulis jawaban lengkap dari subbab tetangganya. Di antara membandingkan strategi dan penerapan Membaca ciri soal pada soal sehari-hari, hanya subbab inilah yang menuntaskan menulis jawaban lengkap dalam rangkaian soal KPK dan FPB.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada soal KPK dan FPB, pengerjaan menulis jawaban lengkap mengikuti alur contohnya sendiri: KPK untuk bertemu, FPB untuk membagi rata; sesudah itu latihan "KPK 3 dan 5; FPB 18 dan 24." dikerjakan dan dicocokkan dengan kunci 15; 6.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada soal kpk dan fpb, menulis jawaban lengkap pada soal kpk dan fpb dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi r</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menulis jawaban lengkap pada soal kpk dan fpb mengikuti alur contoh subbab ini: Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Penyelesaiannya berjalan sebagai berikut: KPK untuk bertemu, FPB untuk membagi rata. Soal sejajar untuk latihan ialah kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki penerapan Membaca ciri soal pada soal sehari-hari.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup menulis jawaban lengkap pada soal KPK dan FPB berhenti sebelum pokok penerapan Membaca ciri soal pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal KPK dan FPB ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis jawaban lengkap ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membandingkan strategi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada soal KPK dan FPB. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menulis jawaban lengkap pada soal kpk dan fpb dalam soal kpk dan fpb; pokok penerapan membaca ciri soal pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung membandingkan strategi pada soal kpk dan fpb yang sudah dikuasai pembaca, lalu mengarah pada penerapan membaca ciri soal pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok soal kpk dan fpb pada subbab menulis jawaban lengkap pada soal kpk dan fpb: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Membaca ciri soal pada soal sehari-hari</h3></summary>
@@ -1500,7 +1462,7 @@
 <details>
 <summary><h2>Bab 6: Soal umur dan perbandingan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun hubungan; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal umur dan perbandingan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun hubungan; Contoh pada soal umur dan perbandingan; Mencoba kasus kecil pada soal umur dan perbandingan; Membandingkan strategi pada soal umur dan perbandingan; Menulis jawaban lengkap pada soal umur dan perbandingan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal umur dan perbandingan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun hubungan</h3></summary>
@@ -1553,7 +1515,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1596,7 +1558,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1648,7 +1610,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1701,7 +1663,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1754,7 +1716,7 @@
 <details>
 <summary><h2>Bab 7: Soal kerja bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Laju kerja; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap; penerapan Laju kerja pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Laju kerja — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kerja bersama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Laju kerja; Contoh pada soal kerja bersama; Mencoba kasus kecil pada soal kerja bersama; Membandingkan strategi pada soal kerja bersama; Menulis jawaban lengkap pada soal kerja bersama; penerapan Laju kerja pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Laju kerja — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kerja bersama sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Laju kerja</h3></summary>
@@ -1808,7 +1770,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1861,7 +1823,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1912,60 +1874,20 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan strategi sebagai bekal menguasai soal kerja bersama.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi pada soal kerja bersama dalam rangkaian soal kerja bersama tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Berbeda dari mencoba kasus kecil yang mendahuluinya, subbab ini menekankan membandingkan strategi; sesudahnya barulah menulis jawaban lengkap dikerjakan.</li>
-    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks soal kerja bersama sampai memperoleh kunci 2 jam</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah membandingkan strategi pada soal kerja bersama: pengertian, pengerjaan, dan pemeriksaannya di dalam soal kerja bersama.</li>\n    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks soal kerja bersama sampai memperoleh kunci 2 jam</li>\n    <li>Kebiasaan memeriksa kembali jawaban membandingkan strategi pada soal kerja bersama dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud membandingkan strategi ialah sebagai berikut. Membandingkan strategi berarti mengerjakan soal yang sama dengan dua jalan berbeda lalu mencocokkan hasilnya; dua jalan yang bertemu pada jawaban sama membuat jawaban itu kokoh. Dalam soal kerja bersama hal itu bertumpu pada pengertian: soal kerja bersama memakai laju sebagai bagian pekerjaan per satuan waktu; waktu bersama selalu lebih singkat daripada waktu pekerja tercepat sendirian. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mulailah dari pengertian Membandingkan strategi, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya untuk latihan "laju 1/4 dan 1/4 per jam; waktu bersama?".</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Membandingkan strategi pada soal kerja bersama berarti pokok yang dikerjakan pada contoh berikut dalam soal kerja bersama: Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan ani menyelesaikan p Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur membandingkan strategi pada soal kerja bersama: tiru pengerjaan contohnya (Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan ani menyelesaikan p), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Ia menutup latihan dengan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah membandingkan strategi dalam bingkai soal kerja bersama; kelanjutan berupa menulis jawaban lengkap dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan strategi ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah mencoba kasus kecil, urutan soal kerja bersama berlanjut ke membandingkan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan strategi karena melompat ke jawaban laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2 jam terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah membandingkan strategi pada soal kerja bersama saja; begitu pembahasan menyentuh menulis jawaban lengkap pada soal kerja bersama, wilayahnya berpindah ke subbab berikutnya dalam soal kerja bersama.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah mencoba kasus kecil pada soal kerja bersama, pembahasan bergerak ke membandingkan strategi pada soal kerja bersama dan hasilnya menjadi modal memasuki menulis jawaban lengkap pada soal kerja bersama. Sumber belajar yang sejalan untuk pokok soal kerja bersama pada subbab membandingkan strategi pada soal kerja bersama: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada membandingkan strategi pada soal kerja bersama karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2124,7 +2046,7 @@
 <details>
 <summary><h2>Bab 8: Soal campuran bahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Kadar; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap; penerapan Kadar pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal campuran bahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Kadar; Contoh pada soal campuran bahan; Mencoba kasus kecil pada soal campuran bahan; Membandingkan strategi pada soal campuran bahan; Menulis jawaban lengkap pada soal campuran bahan; penerapan Kadar pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal campuran bahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kadar</h3></summary>
@@ -2178,7 +2100,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2229,7 +2151,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2280,7 +2202,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2333,7 +2255,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2445,7 +2367,7 @@
 <details>
 <summary><h2>Bab 9: Soal kecepatan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jarak dan waktu; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kecepatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jarak dan waktu; Contoh pada soal kecepatan; Mencoba kasus kecil pada soal kecepatan; Membandingkan strategi pada soal kecepatan; Menulis jawaban lengkap pada soal kecepatan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kecepatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jarak dan waktu</h3></summary>
@@ -2467,15 +2389,15 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: perjalanan 160 km dalam 2 jam berkecepatan 80 km/jam. Pengerjaan: kecepatan adalah jarak dibagi waktu, 160 dibagi 2. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada jarak dan waktu; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada jarak dan waktu; pokok "Contoh pada soal kecepatan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab jarak dan waktu: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh pada soal kecepatan". Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab jarak dan waktu: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2516,7 +2438,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2559,12 +2481,12 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membandingkan strategi dengan tepat, sebagai bagian dari penguasaan soal kecepatan.</p>
+  <p>Di akhir subbab membandingkan strategi pada soal kecepatan pada soal kecepatan, pembaca mampu menangani pokok membandingkan strategi pada soal kecepatan secara mandiri, dibuktikan dengan menuntaskan latihan "120 km dalam 2 jam" sampai memperoleh kunci 60 km/jam.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti soal kecepatan yang menjadi perhatian di sini ialah membandingkan strategi</li>
@@ -2572,15 +2494,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membandingkan strategi, pengertian pokok soal kecepatan perlu ditegaskan lebih dulu. Soal kecepatan memakai hubungan jarak, kecepatan, dan waktu; soal susul-menyusul memakai selisih kecepatan dua benda yang searah. Ilustrasinya, pada pokok soal olimpiade dasar aturan utamanya diterapkan pada satu contoh kecil yang dapat diperiksa langsung.</p>
+  <p>Pada soal kecepatan, membandingkan strategi pada soal kecepatan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: perjalanan 140 km dalam 2 jam berkecepatan 70 km/jam. Pengerjaan: cara ini dibandingkan dengan jalan kedua yang berbeda untuk memastikan hasilnya sama; kecepatan adalah jar</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada membandingkan strategi dapat dibaca dari contoh: pertama cara ini dibandingkan dengan jalan kedua yang berbeda untuk memastikan hasilnya sama; berikutnya kecepatan adalah jarak dibagi waktu, 140 dibagi 2; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: perjalanan 140 km dalam 2 jam berkecepatan 70 km/jam. Pengerjaan: cara ini dibandingkan dengan jalan kedua yang berbeda untuk memastikan hasilnya sama; kecepatan adalah jarak dibagi waktu, 140 dibagi 2. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membandingkan strategi; pokok "Menulis jawaban lengkap" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Cakupan subbab ini berhenti pada membandingkan strategi pada soal kecepatan dalam soal kecepatan; pokok menulis jawaban lengkap pada soal kecepatan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mencoba kasus kecil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis jawaban lengkap". Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung mencoba kasus kecil pada soal kecepatan yang sudah dikuasai pembaca, lalu mengarah pada menulis jawaban lengkap pada soal kecepatan. Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab membandingkan strategi pada soal kecepatan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab membandingkan strategi adalah melompat ke jawaban hubungan jarak dan waktu tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 140 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2588,7 +2510,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2633,7 +2555,7 @@
 <details>
 <summary><h2>Bab 10: Soal menghitung banyak cara</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan perkalian; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap; penerapan Aturan perkalian pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Aturan perkalian — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal menghitung banyak cara sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan perkalian; Contoh pada soal menghitung banyak cara; Mencoba kasus kecil pada soal menghitung banyak cara; Membandingkan strategi pada soal menghitung banyak cara; Menulis jawaban lengkap pada soal menghitung banyak cara; penerapan Aturan perkalian pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Aturan perkalian — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal menghitung banyak cara sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan perkalian</h3></summary>
@@ -2687,7 +2609,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2736,7 +2658,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2788,7 +2710,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2838,7 +2760,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2991,7 +2913,7 @@
 <details>
 <summary><h2>Bab 11: Soal kandang merpati</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Prinsip dasar; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kandang merpati sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Prinsip dasar; Contoh pada soal kandang merpati; Mencoba kasus kecil pada soal kandang merpati; Membandingkan strategi pada soal kandang merpati; Menulis jawaban lengkap pada soal kandang merpati — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kandang merpati sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Prinsip dasar</h3></summary>
@@ -3045,7 +2967,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3097,7 +3019,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3148,7 +3070,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3200,7 +3122,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3258,7 +3180,7 @@
 <details>
 <summary><h2>Bab 12: Soal pola dan barisan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Mengenali pola; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap; penerapan Mengenali pola pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal pola dan barisan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Mengenali pola; Contoh pada soal pola dan barisan; Mencoba kasus kecil pada soal pola dan barisan; Membandingkan strategi pada soal pola dan barisan; Menulis jawaban lengkap pada soal pola dan barisan; penerapan Mengenali pola pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal pola dan barisan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengenali pola</h3></summary>
@@ -3303,7 +3225,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3342,7 +3264,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3379,7 +3301,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3423,7 +3345,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3506,7 +3428,7 @@
 <details>
 <summary><h2>Bab 13: Soal uang dan kembalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun kemungkinan; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal uang dan kembalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun kemungkinan; Contoh pada soal uang dan kembalian; Mencoba kasus kecil pada soal uang dan kembalian; Membandingkan strategi pada soal uang dan kembalian; Menulis jawaban lengkap pada soal uang dan kembalian — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal uang dan kembalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun kemungkinan</h3></summary>
@@ -3560,7 +3482,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3614,7 +3536,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3665,7 +3587,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3719,7 +3641,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3774,7 +3696,7 @@
 <details>
 <summary><h2>Bab 14: Soal luas dan keliling</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca gambar; Contoh; Mencoba kasus kecil; Membandingkan strategi; Menulis jawaban lengkap; penerapan Membaca gambar pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Membaca gambar — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal luas dan keliling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca gambar; Contoh pada soal luas dan keliling; Mencoba kasus kecil pada soal luas dan keliling; Membandingkan strategi pada soal luas dan keliling; Menulis jawaban lengkap pada soal luas dan keliling; penerapan Membaca gambar pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Membaca gambar — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal luas dan keliling sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca gambar</h3></summary>
@@ -3828,7 +3750,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3878,7 +3800,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3929,60 +3851,20 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membandingkan strategi secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan membandingkan strategi pada soal luas dan keliling diharapkan sanggup bekerja sendiri pada soal luas dan keliling: ia menyelesaikan "latihan pada subbab ini" dan mencocokkannya dengan kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Berbeda dari mencoba kasus kecil yang mendahuluinya, subbab ini menekankan membandingkan strategi; sesudahnya barulah menulis jawaban lengkap dikerjakan.</li>
-    <li>Keterampilan menuntaskan "12 kali 7 luas dan keliling." dalam konteks soal luas dan keliling sampai memperoleh kunci 84 cm persegi; 38 cm</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — ukuran bidang dan kelilingnya tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah membandingkan strategi pada soal luas dan keliling pada soal luas dan keliling, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menuntaskan "12 kali 7 luas dan keliling." dalam konteks soal luas dan keliling sampai memperoleh kunci 84 cm persegi; 38 cm</li>\n    <li>Ketelitian membedakan contoh dan latihan pada membandingkan strategi pada soal luas dan keliling: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut hitungan baru berkunci kunci yang tertulis.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perhatikan pengertian ini sebelum mengerjakan membandingkan strategi. Membandingkan strategi berarti mengerjakan soal yang sama dengan dua jalan berbeda lalu mencocokkan hasilnya; dua jalan yang bertemu pada jawaban sama membuat jawaban itu kokoh. Dalam soal luas dan keliling hal itu bertumpu pada pengertian: soal luas dan keliling pada olimpiade sering menyembunyikan bangun gabungan yang harus dipecah menjadi persegi dan persegi panjang. Bila pengertian itu kabur, pekerjaan mudah tergelincir menjadi melompat ke jawaban ukuran bidang dan kelilingnya tanpa memeriksa langkah dan syarat soalnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya: pahami persoalan soal luas dan keliling, tiru alur contoh yang berawal pada luas panjang kali lebar, keliling dua kali jumlah keduanya, lalu buktikan lewat latihan "lanjutannya berbunyi 12 kali 7 luas dan keliling" — jawabannya 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menulis jawaban lengkap.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud membandingkan strategi pada soal luas dan keliling di sini ialah pokok yang tampak pada contoh subbab ini — Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26  — dan pengertian itu tidak dicampur dengan pokok menulis jawaban lengkap pada soal luas dan keliling maupun mencoba kasus kecil pada soal luas dan keliling.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok membandingkan strategi pada soal luas dan keliling ialah membaca contohnya sampai tuntas (Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi), mengulangi langkah yang sama pada "latihan pada subbab ini", dan memeriksa jawaban akhir terhadap kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26 cm.” Jawabnya ditulis runtut: luas panjang kali lebar, keliling dua kali jumlah keduanya. Pertanyaan penutupnya: lanjutannya berbunyi 12 kali 7 luas dan keliling Kunci: 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menulis jawaban lengkap.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan membandingkan strategi saja. Begitu pembahasan menyentuh menulis jawaban lengkap, wilayahnya sudah berpindah ke subbab berikutnya dalam soal luas dan keliling. Penanda batasnya pada soal luas dan keliling ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan strategi ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah mencoba kasus kecil, urutan soal luas dan keliling berlanjut ke membandingkan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan strategi karena melompat ke jawaban ukuran bidang dan kelilingnya tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 84 cm persegi; 38 cm terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup membandingkan strategi pada soal luas dan keliling pada soal luas dan keliling dibatasi sampai latihan berkunci kunci yang tertulis; bahasan menulis jawaban lengkap pada soal luas dan keliling dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil membandingkan strategi pada soal luas dan keliling dipakai lagi pada menulis jawaban lengkap pada soal luas dan keliling dan berdiri di atas bekal mencoba kasus kecil pada soal luas dan keliling. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab membandingkan strategi pada soal luas dan keliling: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas membandingkan strategi pada soal luas dan keliling adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci kunci yang tertulis.</p>\n  </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4140,7 +4022,7 @@
 <details>
 <summary><h2>Bab 15: Menulis jawaban olimpiade</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menuliskan langkah; Memberi alasan tiap langkah; Menulis jawaban lengkap; Membandingkan strategi; Memeriksa langkah; penerapan Menuliskan langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis jawaban olimpiade sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menuliskan langkah; Memberi alasan tiap langkah; Menulis jawaban lengkap pada menulis jawaban olimpiade; Membandingkan strategi pada menulis jawaban olimpiade; Memeriksa langkah pada menulis jawaban olimpiade; penerapan Menuliskan langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis jawaban olimpiade sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menuliskan langkah</h3></summary>
@@ -4249,7 +4131,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>C. Menulis jawaban lengkap pada menulis jawaban olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4296,7 +4178,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada menulis jawaban olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4349,7 +4231,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada menulis jawaban olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4458,7 +4340,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim di olimpiade</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah membaca soal; Menghitung ganda; Mencoba kasus kecil; Membandingkan strategi; Memeriksa langkah — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim di olimpiade sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah membaca soal; Menghitung ganda; Mencoba kasus kecil pada kesalahan lazim di olimpiade; Membandingkan strategi pada kesalahan lazim di olimpiade; Memeriksa langkah pada kesalahan lazim di olimpiade — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim di olimpiade sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah membaca soal</h3></summary>
@@ -4501,34 +4383,22 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa menghitung ganda ditempatkan pada rangkaian kesalahan lazim di olimpiade dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "barisan 8, 12, … suku ke-4" dalam konteks kesalahan lazim di olimpiade sampai memperoleh kunci 20</li>
+    <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 11, 16, … ialah 31" dalam konteks kesalahan lazim di olimpiade sampai memperoleh kunci klaim salah; suku ke-6 ialah 36; suku ke-6 ialah 36</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menghitung ganda wajib dihindari — pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum menghitung ganda dikerjakan, pengertian kesalahan lazim di olimpiade berikut perlu dipegang: Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Bila pengertian itu diterapkan, muncullah keadaan seperti kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu; di situlah letak khas menghitung ganda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menghitung ganda dikerjakan dengan membaca soal kesalahan lazim di olimpiade, meniru alur contoh dari langkah suku berikutnya 20, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Periksa klaim pada menghitung ganda dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 8, 12, … ialah 24, bukan 20.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas merapikan catatan pelajaran di taman dekat rumah dan memperoleh soal barisan 8, 12, 16, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 20. Latihan penutup untuknya: barisan 8, 12, … suku ke-4. Kunci: 20.</p>
+  <p>Contoh klaim yang keliru: barisan 8, 12, … disebut bersuku ke-5 sebesar 20; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 4, sehingga suku ke-5 ialah 8 + 4×4 = 24. Latihan: periksa klaim suku ke-6 barisan 11, 16, … ialah 31. Kunci: klaim salah; suku ke-6 ialah 36, sebab 11 + 5×5 = 36.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menghitung ganda saja. Begitu pembahasan menyentuh mencoba kasus kecil, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim di olimpiade. Penanda batasnya pada kesalahan lazim di olimpiade ialah besaran, satuan, dan alat yang menjadi ciri subbab menghitung ganda ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah salah membaca soal, urutan kesalahan lazim di olimpiade berlanjut ke menghitung ganda; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok kesalahan lazim di olimpiade pada subbab menghitung ganda: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menghitung ganda karena melompat ke jawaban pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 20 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <p>Kekeliruan khas pada menghitung ganda ialah berhenti satu suku terlalu dini, seperti menyebut 20 sebagai suku ke-5 barisan 8, 12, …; obatnya, kalikan beda dengan (n−1), bukan dengan n−2, sebelum menambah suku pertama.</p>
+  </details>\n\n  <details>\n  <summary><h3>C. Mencoba kasus kecil pada kesalahan lazim di olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4563,7 +4433,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada kesalahan lazim di olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4598,49 +4468,24 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada kesalahan lazim di olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa langkah dengan tepat, sebagai bagian dari penguasaan kesalahan lazim di olimpiade.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memeriksa langkah pada kesalahan lazim di olimpiade pada kesalahan lazim di olimpiade, pembaca mampu menangani pokok memeriksa langkah pada kesalahan lazim di olimpiade secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada memeriksa langkah: pengertian pokoknya dalam kesalahan lazim di olimpiade</li>
-    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." dalam konteks kesalahan lazim di olimpiade sampai memperoleh kunci 11</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa langkah wajib dihindari — pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Pokok yang dibahas di sini ialah memeriksa langkah pada kesalahan lazim di olimpiade sebagaimana dipakai dalam kesalahan lazim di olimpiade, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." dalam konteks kesalahan lazim di olimpiade sampai memperoleh kunci 11</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa langkah pada kesalahan lazim di olimpiade — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, memeriksa langkah dibedakan oleh tekanannya sendiri di dalam kesalahan lazim di olimpiade. Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan penandanya: kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa langkah pada rangkaian kesalahan lazim di olimpiade bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 5, 7, … suku ke-4.", dan diakhiri pencocokan dengan kunci 11 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada kesalahan lazim di olimpiade, memeriksa langkah pada kesalahan lazim di olimpiade dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Bayangkan Eko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangg</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memeriksa langkah pada kesalahan lazim di olimpiade mengikuti alur contoh subbab ini: Contoh: Bayangkan Eko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaianny Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bayangkan Eko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 11. Pada memeriksa langkah, pekerjaan kesalahan lazim di olimpiade diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Soal sejajar untuk latihan ialah barisan 5, 7, … suku ke-4. Kunci: 11.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan memeriksa langkah saja. Begitu pembahasan menyentuh menyiapkan soal, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim di olimpiade. Penanda batasnya pada kesalahan lazim di olimpiade ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa langkah ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membandingkan strategi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa langkah sebagai tekanan baru pada kesalahan lazim di olimpiade. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas memeriksa langkah adalah melompat ke jawaban pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 7, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 11 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memeriksa langkah pada kesalahan lazim di olimpiade dalam kesalahan lazim di olimpiade; pokok menyiapkan soal sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung membandingkan strategi pada kesalahan lazim di olimpiade yang sudah dikuasai pembaca, lalu mengarah pada menyiapkan soal. Sumber belajar yang sejalan untuk pokok kesalahan lazim di olimpiade pada subbab memeriksa langkah pada kesalahan lazim di olimpiade: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada memeriksa langkah pada kesalahan lazim di olimpiade ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syaratnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Simulasi olimpiade kelas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyiapkan soal; Mengatur waktu; Membahas bersama; Menulis jawaban lengkap; Memeriksa langkah; penerapan Menyiapkan soal pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan simulasi olimpiade kelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyiapkan soal; Mengatur waktu; Membahas bersama; Menulis jawaban lengkap pada simulasi olimpiade kelas; Memeriksa langkah pada simulasi olimpiade kelas; penerapan Menyiapkan soal pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan simulasi olimpiade kelas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyiapkan soal</h3></summary>
@@ -4798,7 +4643,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>D. Menulis jawaban lengkap pada simulasi olimpiade kelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4849,7 +4694,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada simulasi olimpiade kelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4959,7 +4804,7 @@
 <details>
 <summary><h2>Bab 18: Menguji olimpiade dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Membandingkan strategi; Memeriksa langkah; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji olimpiade dasar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Membandingkan strategi pada menguji olimpiade dasar; Memeriksa langkah pada menguji olimpiade dasar; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji olimpiade dasar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -5003,27 +4848,22 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti menguji olimpiade dasar yang menjadi perhatian di sini ialah soal campuran</li>
-    <li>Keterampilan menyelesaikan soal "barisan 8, 10, … suku ke-4" sampai memperoleh kunci 14</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 11, 14, …" sampai memperoleh kunci 85</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami soal campuran, pengertian pokok menguji olimpiade dasar perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok ujian41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal campuran berjalan runtut: diawali suku berikutnya 14; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Hadapi soal campuran pada soal campuran dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 18 sedangkan jumlah 4 suku pertama 44.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 14. Latihan: barisan 8, 10, … suku ke-4. Kunci: 14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh ujian pada soal campuran: (1) suku ke-6 barisan 8, 10, … ialah 8 + 5×2 = 18; (2) jumlah 4 suku pertamanya 44; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 11, 14, …. Kunci: 85, sebab 5×11 + 10×3 = 85.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal campuran; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab soal campuran: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat soal campuran ialah melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya. Karena itu hasil pengerjaan 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal cerita</h3></summary>
+  <p>Kekeliruan khas pada soal campuran ialah tertukar antara rumus suku dan rumus jumlah, misalnya menjawab suku ke-6 dengan jumlah 4 suku; obatnya, baca kembali yang ditanya — satu suku atau jumlah beberapa suku — sebelum memilih cara.</p>
+  </details>\n\n  <details>\n  <summary><h3>C. Soal cerita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -5032,15 +4872,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan soal cerita terhadap subbab sebelum dan sesudahnya dalam menguji olimpiade dasar</li>
-    <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
+    <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal cerita wajib dihindari — pokok ujian41 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada soal cerita ialah ini: Pokok ini ditegaskan lagi dari sisi pokok ujian41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai. Karena itu pembahasan soal cerita tidak dapat ditukar dengan subbab lain dalam menguji olimpiade dasar, apalagi bila sampai melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal cerita bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 7, 9, … suku ke-4", dan diakhiri pencocokan dengan kunci 13 serta pengerjaan balik khas menguji olimpiade dasar.</p>
+  <p>Hadapi soal campuran pada soal cerita dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 17 sedangkan jumlah 4 suku pertama 40.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Dedi beraktivitas menyusun data untuk mading di balai warga dan memperoleh soal barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 13. Latihan penutup untuknya: barisan 7, 9, … suku ke-4. Kunci: 13.</p>
+  <p>Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 13, …. Kunci: 80, sebab 5×10 + 10×3 = 80.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup soal cerita pada menguji olimpiade dasar berhenti sebelum pokok membandingkan strategi; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -5056,7 +4896,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada menguji olimpiade dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -5089,71 +4929,41 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada menguji olimpiade dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memeriksa langkah dengan tepat, sebagai bagian dari penguasaan menguji olimpiade dasar.</p>
+  <p>Di akhir subbab memeriksa langkah pada menguji olimpiade dasar pada menguji olimpiade dasar, pembaca mampu menangani pokok memeriksa langkah pada menguji olimpiade dasar secara mandiri, dibuktikan dengan menuntaskan latihan "jumlah 5 suku pertama barisan 8, 11, …" sampai memperoleh kunci 70, sebab 5×8 + 10×3 = 70.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak memeriksa langkah di antara subbab-subbab menguji olimpiade dasar beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4" sampai memperoleh kunci 11</li>
+    <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 8, 11, …" sampai memperoleh kunci 70</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa langkah wajib dihindari — pokok ujian41 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada memeriksa langkah ialah ini: Ujian soal olimpiade dasar mencampur soal cepat, yang di dalam subbab memeriksa langkah ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan soal olimpiade dasar mana yang sudah mantap. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai. Karena itu pembahasan memeriksa langkah tidak dapat ditukar dengan subbab lain dalam menguji olimpiade dasar, apalagi bila sampai melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pada menguji olimpiade dasar, memeriksa langkah pada menguji olimpiade dasar dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh ujian pada memeriksa langkah pada menguji olimpiade dasar: (1) suku ke-6 barisan 5, 7, … ialah 5 + 5×2 = 15; (2) jumlah 4 suku pertamanya 32; (3) bedanya 2. Pengerjaan: keti</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa langkah, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 5, 7, … suku ke-4." yang jawabannya 11. Pemeriksaan balik menutup rangkaian memeriksa langkah ini.</p>
+  <p>Hadapi soal campuran pada memeriksa langkah pada menguji olimpiade dasar dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 15 sedangkan jumlah 4 suku pertama 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas mengatur jadwal piket di lapangan kampung dan memperoleh soal barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 11. Latihan penutup untuknya: barisan 5, 7, … suku ke-4. Kunci: 11.</p>
+  <p>Contoh ujian pada memeriksa langkah pada menguji olimpiade dasar: (1) suku ke-6 barisan 5, 7, … ialah 5 + 5×2 = 15; (2) jumlah 4 suku pertamanya 32; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 8, 11, …. Kunci: 70, sebab 5×8 + 10×3 = 70.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup memeriksa langkah pada menguji olimpiade dasar berhenti sebelum pokok penerapan Soal cepat pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
+  <p>Cakupan subbab ini berhenti pada memeriksa langkah pada menguji olimpiade dasar dalam menguji olimpiade dasar; pokok penerapan soal cepat pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah membandingkan strategi, urutan menguji olimpiade dasar berlanjut ke memeriksa langkah; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab memeriksa langkah: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung membandingkan strategi pada menguji olimpiade dasar yang sudah dikuasai pembaca, lalu mengarah pada penerapan soal cepat pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab memeriksa langkah pada menguji olimpiade dasar: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah ialah melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 11 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+  <p>Kekeliruan khas pada memeriksa langkah pada menguji olimpiade dasar ialah tertukar antara rumus suku dan rumus jumlah, misalnya menjawab suku ke-6 dengan jumlah 4 suku; obatnya, baca kembali yang ditanya — satu suku atau jumlah beberapa suku — sebelum memilih cara.</p>
+  </details>\n\n  <details>\n  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Soal cepat pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan soal cepat pada soal sehari-hari pada menguji olimpiade dasar, pembaca mampu menangani pokok penerapan soal cepat pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "jumlah 5 suku pertama barisan 8, 12, …" sampai memperoleh kunci 80.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti menguji olimpiade dasar yang menjadi perhatian di sini ialah penerapan Soal cepat pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "barisan 5, 8, … suku ke-4" sampai memperoleh kunci 14</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan soal cepat pada soal sehari-hari sebagaimana dipakai dalam menguji olimpiade dasar, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 8, 12, …" sampai memperoleh kunci 80</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan soal cepat pada soal sehari-hari — latihan "jumlah 5 suku pertama barisan 8, 12, …" wajib dihitung sendiri sebelum dicocokkan dengan kunci 80.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Soal cepat pada soal sehari-hari, pengertian pokok menguji olimpiade dasar perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok ujian41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Soal cepat pada soal sehari-hari, langkah yang dilatih ialah: suku berikutnya 14; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 8, 11, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 14. Latihan: barisan 5, 8, … suku ke-4. Kunci: 14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 3, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Soal cepat pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Soal cepat" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa langkah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab penerapan soal cepat pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada menguji olimpiade dasar, penerapan soal cepat pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 5, 8, … ialah 5 + 5×3 = 20; (2) jumlah 4 suku pertamanya 38; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yan</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan soal cepat pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 5, 8, … ialah 5 + 5×3 = 20; (2) jumlah 4 suku pertamanya 38; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku  Sesudah langkah itu dikuasai, uji diri pada latihan "jumlah 5 suku pertama barisan 8, 12, …" dan berhenti hanya bila kunci 80 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 5, 8, … ialah 5 + 5×3 = 20; (2) jumlah 4 suku pertamanya 38; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 8, 12, …. Kunci: 80, sebab 5×8 + 10×4 = 80.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan soal cepat pada soal sehari-hari dalam menguji olimpiade dasar; pokok pemeriksaan hasil pekerjaan tentang soal cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memeriksa langkah pada menguji olimpiade dasar yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang soal cepat. Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab penerapan soal cepat pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan soal cepat pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "jumlah 5 suku pertama barisan 8, 12, …" dari syaratnya, lalu cocokkan dengan kunci 80.</p>\n  </details>\n\n  <details>\n  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -5162,15 +4972,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti menguji olimpiade dasar yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 10, … suku ke-4" sampai memperoleh kunci 16</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 10, 14, …" sampai memperoleh kunci 90</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ujian soal olimpiade dasar mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan soal olimpiade dasar mana yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula suku berikutnya 16; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Hadapi soal campuran pada pemeriksaan hasil pekerjaan tentang soal cepat dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 22 sedangkan jumlah 4 suku pertama 46.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 16. Latihan: barisan 7, 10, … suku ke-4. Kunci: 16. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh ujian pada pemeriksaan hasil pekerjaan tentang soal cepat: (1) suku ke-6 barisan 7, 10, … ialah 7 + 5×3 = 22; (2) jumlah 4 suku pertamanya 46; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 14, …. Kunci: 90, sebab 5×10 + 10×4 = 90.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>

@@ -4,10 +4,10 @@
 
 <p><strong>Batas Cakupan:</strong> Buku "Teka-teki Aritmatika" menguraikan 18 bab berikut: Bab 1 Bilangan yang hilang; Bab 2 Teka-teki umur; Bab 3 Teka-teki timbangan; Bab 4 Teka-teki koin; Bab 5 Teka-teki kandang hewan; Bab 6 Teka-teki jadwal bertemu; Bab 7 Teka-teki perjalanan; Bab 8 Teka-teki kerja bersama; Bab 9 Teka-teki campuran bahan; Bab 10 Teka-teki logika angka; Bab 11 Teka-teki urutan tempat; Bab 12 Teka-teki dadu; Bab 13 Teka-teki potongan; Bab 14 Teka-teki lilin dan waktu; Bab 15 Strategi memecahkan teka-teki; Bab 16 Kesalahan lazim memecahkan teka-teki; Bab 17 Proyek teka-teki kelas; Bab 18 Menguji teka-teki — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika yang sama — Buku 38 ("Pola Bilangan dan Barisan"); Buku 40 ("Strategi Menghitung Cepat") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
-<details>
+
 <summary><h2>Bab 1: Bilangan yang hilang</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca petunjuk; Menyusun calon jawaban; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Membaca petunjuk pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan yang hilang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca petunjuk; Menyusun calon jawaban; Menguji tebakan pada bilangan yang hilang; Menyingkirkan kemungkinan pada bilangan yang hilang; Memeriksa semua petunjuk pada bilangan yang hilang; penerapan Membaca petunjuk pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan yang hilang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca petunjuk</h3></summary>
@@ -85,7 +85,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada bilangan yang hilang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -131,7 +131,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada bilangan yang hilang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -180,7 +180,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada bilangan yang hilang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -201,7 +201,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa semua petunjuk; kelanjutannya pada "penerapan Membaca petunjuk pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyingkirkan kemungkinan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca petunjuk pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari "Menyingkirkan kemungkinan pada bilangan yang hilang" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca petunjuk pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa semua petunjuk ialah menerapkan operasi yang sama, bukan kebalikannya, untuk menemukan bilangan yang hilang. Karena itu hasil pengerjaan 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -262,7 +262,7 @@
 <details>
 <summary><h2>Bab 2: Teka-teki umur</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Usia sekarang; Selisih usia tetap; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki umur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Usia sekarang; Selisih usia tetap; Menguji tebakan pada teka-teki umur; Menyingkirkan kemungkinan pada teka-teki umur; Memeriksa semua petunjuk pada teka-teki umur — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki umur sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Usia sekarang</h3></summary>
@@ -355,7 +355,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki umur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -403,7 +403,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki umur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -454,7 +454,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki umur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -503,7 +503,7 @@
 <details>
 <summary><h2>Bab 3: Teka-teki timbangan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Dua anak timbangan; Menyeimbangkan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Dua anak timbangan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Dua anak timbangan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki timbangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Dua anak timbangan; Menyeimbangkan; Menguji tebakan pada teka-teki timbangan; Menyingkirkan kemungkinan pada teka-teki timbangan; Memeriksa semua petunjuk pada teka-teki timbangan; penerapan Dua anak timbangan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Dua anak timbangan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki timbangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dua anak timbangan</h3></summary>
@@ -599,7 +599,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki timbangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -651,7 +651,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki timbangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -700,7 +700,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki timbangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -843,7 +843,7 @@
 <details>
 <summary><h2>Bab 4: Teka-teki koin</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah dan nilai koin; Kombinasi; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki koin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah dan nilai koin; Kombinasi; Menguji tebakan pada teka-teki koin; Menyingkirkan kemungkinan pada teka-teki koin; Memeriksa semua petunjuk pada teka-teki koin — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki koin sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah dan nilai koin</h3></summary>
@@ -946,7 +946,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki koin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -996,7 +996,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki koin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1045,7 +1045,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki koin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1096,7 +1096,7 @@
 <details>
 <summary><h2>Bab 5: Teka-teki kandang hewan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah hewan dan kaki; Menyusun kemungkinan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Jumlah hewan dan kaki pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kandang hewan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah hewan dan kaki; Menyusun kemungkinan; Menguji tebakan pada teka-teki kandang hewan; Menyingkirkan kemungkinan pada teka-teki kandang hewan; Memeriksa semua petunjuk pada teka-teki kandang hewan; penerapan Jumlah hewan dan kaki pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kandang hewan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah hewan dan kaki</h3></summary>
@@ -1160,7 +1160,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki kandang hewan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1193,7 +1193,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki kandang hewan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1226,7 +1226,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki kandang hewan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1278,7 +1278,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Jumlah hewan dan kaki pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Teka-teki jadwal bertemu".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa semua petunjuk", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Teka-teki jadwal bertemu". Sumber belajar yang sejalan untuk pokok teka-teki kandang hewan pada subbab penerapan jumlah hewan dan kaki pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah "Memeriksa semua petunjuk pada teka-teki kandang hewan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Teka-teki jadwal bertemu". Sumber belajar yang sejalan untuk pokok teka-teki kandang hewan pada subbab penerapan jumlah hewan dan kaki pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab penerapan Jumlah hewan dan kaki pada soal sehari-hari adalah mengira semua hewan berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 11 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1290,7 +1290,7 @@
 <details>
 <summary><h2>Bab 6: Teka-teki jadwal bertemu</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Periode dua kegiatan; Waktu bertemu; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki jadwal bertemu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Periode dua kegiatan; Waktu bertemu; Menguji tebakan pada teka-teki jadwal bertemu; Menyingkirkan kemungkinan pada teka-teki jadwal bertemu; Memeriksa semua petunjuk pada teka-teki jadwal bertemu — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki jadwal bertemu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Periode dua kegiatan</h3></summary>
@@ -1387,7 +1387,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki jadwal bertemu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1438,7 +1438,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki jadwal bertemu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1488,7 +1488,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki jadwal bertemu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1541,7 +1541,7 @@
 <details>
 <summary><h2>Bab 7: Teka-teki perjalanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jarak dan waktu; Kecepatan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Jarak dan waktu pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Jarak dan waktu — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki perjalanan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jarak dan waktu; Kecepatan; Menguji tebakan pada teka-teki perjalanan; Menyingkirkan kemungkinan pada teka-teki perjalanan; Memeriksa semua petunjuk pada teka-teki perjalanan; penerapan Jarak dan waktu pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Jarak dan waktu — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki perjalanan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jarak dan waktu</h3></summary>
@@ -1646,7 +1646,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki perjalanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1700,7 +1700,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki perjalanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1747,7 +1747,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki perjalanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1874,7 +1874,7 @@
 <details>
 <summary><h2>Bab 8: Teka-teki kerja bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Laju kerja; Waktu bersama; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Laju kerja pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kerja bersama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Laju kerja; Waktu bersama; Menguji tebakan pada teka-teki kerja bersama; Menyingkirkan kemungkinan pada teka-teki kerja bersama; Memeriksa semua petunjuk pada teka-teki kerja bersama; penerapan Laju kerja pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kerja bersama sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Laju kerja</h3></summary>
@@ -1979,7 +1979,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2032,7 +2032,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2084,7 +2084,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2194,7 +2194,7 @@
 <details>
 <summary><h2>Bab 9: Teka-teki campuran bahan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Kadar campuran; Komposisi; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki campuran bahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Kadar campuran; Komposisi; Menguji tebakan pada teka-teki campuran bahan; Menyingkirkan kemungkinan pada teka-teki campuran bahan; Memeriksa semua petunjuk pada teka-teki campuran bahan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki campuran bahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kadar campuran</h3></summary>
@@ -2302,7 +2302,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2355,7 +2355,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2406,7 +2406,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2464,7 +2464,7 @@
 <details>
 <summary><h2>Bab 10: Teka-teki logika angka</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pernyataan benar dan salah; Tabel kemungkinan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Pernyataan benar dan salah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Pernyataan benar dan salah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki logika angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pernyataan benar dan salah; Tabel kemungkinan; Menguji tebakan pada teka-teki logika angka; Menyingkirkan kemungkinan pada teka-teki logika angka; Memeriksa semua petunjuk pada teka-teki logika angka; penerapan Pernyataan benar dan salah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Pernyataan benar dan salah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki logika angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pernyataan benar dan salah</h3></summary>
@@ -2569,7 +2569,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki logika angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2622,7 +2622,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki logika angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2673,7 +2673,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki logika angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2832,7 +2832,7 @@
 <details>
 <summary><h2>Bab 11: Teka-teki urutan tempat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Petunjuk posisi; Menyusun urutan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki urutan tempat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Petunjuk posisi; Menyusun urutan; Menguji tebakan pada teka-teki urutan tempat; Menyingkirkan kemungkinan pada teka-teki urutan tempat; Memeriksa semua petunjuk pada teka-teki urutan tempat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki urutan tempat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Petunjuk posisi</h3></summary>
@@ -2934,7 +2934,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki urutan tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2987,7 +2987,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki urutan tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3039,7 +3039,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki urutan tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3094,7 +3094,7 @@
 <details>
 <summary><h2>Bab 12: Teka-teki dadu</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah sisi berlawanan; Contoh; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Jumlah sisi berlawanan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki dadu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah sisi berlawanan; Contoh pada teka-teki dadu; Menguji tebakan pada teka-teki dadu; Menyingkirkan kemungkinan pada teka-teki dadu; Memeriksa semua petunjuk pada teka-teki dadu; penerapan Jumlah sisi berlawanan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki dadu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah sisi berlawanan</h3></summary>
@@ -3149,7 +3149,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada teka-teki dadu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3197,7 +3197,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki dadu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3250,7 +3250,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki dadu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3299,7 +3299,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki dadu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3397,7 +3397,7 @@
 <details>
 <summary><h2>Bab 13: Teka-teki potongan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Banyak potongan; Contoh; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki potongan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Banyak potongan; Contoh pada teka-teki potongan; Menguji tebakan pada teka-teki potongan; Menyingkirkan kemungkinan pada teka-teki potongan; Memeriksa semua petunjuk pada teka-teki potongan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki potongan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Banyak potongan</h3></summary>
@@ -3449,7 +3449,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada teka-teki potongan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3496,7 +3496,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki potongan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3546,7 +3546,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki potongan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3595,7 +3595,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki potongan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3647,7 +3647,7 @@
 <details>
 <summary><h2>Bab 14: Teka-teki lilin dan waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Lama menyala; Habis bersamaan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Lama menyala pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Lama menyala — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki lilin dan waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Lama menyala; Habis bersamaan; Menguji tebakan pada teka-teki lilin dan waktu; Menyingkirkan kemungkinan pada teka-teki lilin dan waktu; Memeriksa semua petunjuk pada teka-teki lilin dan waktu; penerapan Lama menyala pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Lama menyala — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki lilin dan waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Lama menyala</h3></summary>
@@ -3752,7 +3752,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  <summary><h3>C. Menguji tebakan pada teka-teki lilin dan waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3805,7 +3805,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki lilin dan waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3856,7 +3856,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada teka-teki lilin dan waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4019,7 +4019,7 @@
 <details>
 <summary><h2>Bab 15: Strategi memecahkan teka-teki</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menulis yang diketahui; Mencoba kasus kecil; Menyingkirkan kemungkinan; Menguji tebakan; Memeriksa semua petunjuk; penerapan Menulis yang diketahui pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan strategi memecahkan teka-teki sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menulis yang diketahui; Mencoba kasus kecil; Menyingkirkan kemungkinan pada strategi memecahkan teka-teki; Menguji tebakan pada strategi memecahkan teka-teki; Memeriksa semua petunjuk pada strategi memecahkan teka-teki; penerapan Menulis yang diketahui pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan strategi memecahkan teka-teki sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis yang diketahui</h3></summary>
@@ -4124,7 +4124,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>C. Menyingkirkan kemungkinan pada strategi memecahkan teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4177,7 +4177,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji tebakan</h3></summary>
+  <summary><h3>D. Menguji tebakan pada strategi memecahkan teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4229,7 +4229,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada strategi memecahkan teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4339,7 +4339,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim memecahkan teka-teki</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah menafsirkan petunjuk; Melupakan satu syarat; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim memecahkan teka-teki sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah menafsirkan petunjuk; Melupakan satu syarat; Menguji tebakan pada kesalahan lazim memecahkan teka-teki; Menyingkirkan kemungkinan pada kesalahan lazim memecahkan teka-teki; Memeriksa semua petunjuk pada kesalahan lazim memecahkan teka-teki — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim memecahkan teka-teki sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menafsirkan petunjuk</h3></summary>
@@ -4351,15 +4351,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti kesalahan lazim memecahkan teka-teki yang menjadi perhatian di sini ialah salah menafsirkan petunjuk</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 10, … suku ke-4" sampai memperoleh kunci 16</li>
+    <li>Keterampilan menyelesaikan soal "periksa klaim suku ke-6 barisan 10, 14, … ialah 26" sampai memperoleh kunci klaim salah; suku ke-6 ialah 30; suku ke-6 ialah 30</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi pokok kesalahan39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada salah menafsirkan petunjuk: Ilustrasinya, kesalahan pada teka-teki bilangan dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah menafsirkan petunjuk, langkah yang dilatih ialah: suku berikutnya 16; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Periksa klaim pada salah menafsirkan petunjuk dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 7, 10, … ialah 19, bukan 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 16. Latihan: barisan 7, 10, … suku ke-4. Kunci: 16. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh klaim yang keliru: barisan 7, 10, … disebut bersuku ke-5 sebesar 16; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 3, sehingga suku ke-5 ialah 7 + 4×3 = 19. Latihan: periksa klaim suku ke-6 barisan 10, 14, … ialah 26. Kunci: klaim salah; suku ke-6 ialah 30, sebab 10 + 5×4 = 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya salah menafsirkan petunjuk. Materi "Melupakan satu syarat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -4378,20 +4378,20 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok kesalahan lazim memecahkan teka-teki ditinjau khusus lewat melupakan satu syarat</li>
-    <li>Keterampilan menyelesaikan soal "barisan 5, 8, … suku ke-4" sampai memperoleh kunci 14</li>
+    <li>Keterampilan menyelesaikan soal "periksa klaim suku ke-6 barisan 8, 12, … ialah 24" sampai memperoleh kunci klaim salah; suku ke-6 ialah 28; suku ke-6 ialah 28</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kesalahan lazim memecahkan teka-teki, melupakan satu syarat dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: barisan 5, 8, 11, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 14. Latihan: barisan 5, 8, …</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk melupakan satu syarat, langkah yang dilatih ialah: suku berikutnya 14; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Periksa klaim pada melupakan satu syarat dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 5, 8, … ialah 17, bukan 14.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 8, 11, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 14. Latihan: barisan 5, 8, … suku ke-4. Kunci: 14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh klaim yang keliru: barisan 5, 8, … disebut bersuku ke-5 sebesar 14; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 3, sehingga suku ke-5 ialah 5 + 4×3 = 17. Latihan: periksa klaim suku ke-6 barisan 8, 12, … ialah 24. Kunci: klaim salah; suku ke-6 ialah 28, sebab 8 + 5×4 = 28.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada melupakan satu syarat dalam kesalahan lazim memecahkan teka-teki; pokok menguji tebakan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung salah menafsirkan petunjuk yang sudah dikuasai pembaca, lalu mengarah pada menguji tebakan. Sumber belajar yang sejalan untuk pokok kesalahan lazim memecahkan teka-teki pada subbab melupakan satu syarat: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <summary><h3>C. Menguji tebakan</h3></summary>
+  </details>\n\n  <details>\n  <summary><h3>C. Menguji tebakan pada kesalahan lazim memecahkan teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4425,7 +4425,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyingkirkan kemungkinan</h3></summary>
+  <summary><h3>D. Menyingkirkan kemungkinan pada kesalahan lazim memecahkan teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4453,7 +4453,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada kesalahan lazim memecahkan teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4462,15 +4462,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian kesalahan lazim memecahkan teka-teki sebagaimana dipakai khusus oleh memeriksa semua petunjuk</li>
-    <li>Keterampilan menuntaskan "barisan 6, 8, … suku ke-4" dalam konteks kesalahan lazim memecahkan teka-teki sampai memperoleh kunci 12</li>
+    <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 9, 12, … ialah 21" dalam konteks kesalahan lazim memecahkan teka-teki sampai memperoleh kunci klaim salah; suku ke-6 ialah 24; suku ke-6 ialah 24</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — pokok kesalahan39 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, memeriksa semua petunjuk dibedakan oleh tekanannya sendiri di dalam kesalahan lazim memecahkan teka-teki. Pokok ini ditegaskan lagi dari sisi pokok kesalahan39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: kesalahan pada teka-teki bilangan dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah memeriksa semua petunjuk dapat ditulis bernomor: (1) baca persoalan kesalahan lazim memecahkan teka-teki dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu suku berikutnya 12; (3) uji pada latihan "barisan 6, 8, … suku ke-4"; (4) cocokkan dengan kunci 12.</p>
+  <p>Periksa klaim pada memeriksa semua petunjuk pada kesalahan lazim memecahkan teka-teki dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 6, 8, … ialah 14, bukan 12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas menyiapkan laporan kelompok di kelas seusai pelajaran dan memperoleh soal barisan 6, 8, 10, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 12. Pemeriksaan pada memeriksa semua petunjuk mencocokkan tiap baris pekerjaan kesalahan lazim memecahkan teka-teki dengan tuntutan soalnya satu per satu. Latihan penutup untuknya: barisan 6, 8, … suku ke-4. Kunci: 12.</p>
+  <p>Contoh klaim yang keliru: barisan 6, 8, … disebut bersuku ke-5 sebesar 12; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 6 + 4×2 = 14. Latihan: periksa klaim suku ke-6 barisan 9, 12, … ialah 21. Kunci: klaim salah; suku ke-6 ialah 24, sebab 9 + 5×3 = 24.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memeriksa semua petunjuk pada kesalahan lazim memecahkan teka-teki berhenti sebelum pokok membuat teka-teki serupa; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada kesalahan lazim memecahkan teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
@@ -4487,7 +4487,7 @@
 <details>
 <summary><h2>Bab 17: Proyek teka-teki kelas</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membuat teka-teki serupa; Menguji pada teman; Menyajikan hasil; Menguji tebakan; Memeriksa semua petunjuk; penerapan Membuat teka-teki serupa pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek teka-teki kelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membuat teka-teki serupa; Menguji pada teman; Menyajikan hasil; Menguji tebakan pada proyek teka-teki kelas; Memeriksa semua petunjuk pada proyek teka-teki kelas; penerapan Membuat teka-teki serupa pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek teka-teki kelas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membuat teka-teki serupa</h3></summary>
@@ -4499,15 +4499,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti proyek teka-teki kelas yang menjadi perhatian di sini ialah membuat teka-teki serupa</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
+    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 10 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 58</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok proyek39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada membuat teka-teki serupa: Ilustrasinya, hasil proyek teka-teki bilangan diumumkan bersama tabel hitungannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada membuat teka-teki serupa dapat dibaca dari contoh: pertama suku berikutnya 13; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Kerjakan proyek pada membuat teka-teki serupa dengan mencatat suku pertama dan pertambahan tetapnya, menuliskan catatan tiap pekan, lalu menjumlahkannya; pada contoh, jumlah 4 pekan pertama ialah 40 dari deret 7, 9, 11, 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh proyek: kelompok mencatat kelereng dalam kantong yang bertambah 2 tiap pekan dari 7 pada pekan pertama; sesudah 4 pekan tercatat 7, 9, 11, 13 dengan jumlah 40. Pengerjaan: tiap pekan ditambah 2 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 10 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 58.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membuat teka-teki serupa; pokok "Menguji pada teman" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -4521,62 +4521,35 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menguji pada teman dengan tepat, sebagai bagian dari penguasaan proyek teka-teki kelas.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menguji pada teman pada proyek teka-teki kelas, pembaca mampu menangani pokok menguji pada teman secara mandiri, dibuktikan dengan menuntaskan latihan "rancangan serupa mulai 8 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 56.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama proyek teka-teki kelas dibedah dari sisi menguji pada teman</li>
-    <li>Keterampilan menyelesaikan soal "barisan 5, 8, … suku ke-4" sampai memperoleh kunci 14</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menguji pada teman sebagaimana dipakai dalam proyek teka-teki kelas, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menyelesaikan soal "rancangan serupa mulai 8 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 56</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menguji pada teman — latihan "rancangan serupa mulai 8 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 56.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menguji pada teman, pengertian pokok proyek teka-teki kelas perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok proyek39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, hasil proyek teka-teki bilangan diumumkan bersama tabel hitungannya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menguji pada teman dapat dibaca dari contoh: pertama suku berikutnya 14; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 8, 11, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 14. Latihan: barisan 5, 8, … suku ke-4. Kunci: 14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menguji pada teman. Materi "Menyajikan hasil" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membuat teka-teki serupa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan hasil". Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab menguji pada teman: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji pada teman ialah melompat ke jawaban pokok proyek39 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada proyek teka-teki kelas, menguji pada teman dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh proyek: kelompok mencatat kelereng dalam kantong yang bertambah 3 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 8, 11, 14 dengan jumlah 38. Pengerjaan: tiap pekan ditambah 3</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menguji pada teman mengikuti alur contoh subbab ini: Contoh proyek: kelompok mencatat kelereng dalam kantong yang bertambah 3 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 8, 11, 14 dengan jumlah 38. Pengerjaan: tiap pekan ditambah 3 dari pekan sebelumn Sesudah langkah itu dikuasai, uji diri pada latihan "rancangan serupa mulai 8 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dan berhenti hanya bila kunci 56 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh proyek: kelompok mencatat kelereng dalam kantong yang bertambah 3 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 8, 11, 14 dengan jumlah 38. Pengerjaan: tiap pekan ditambah 3 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 8 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 56.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menguji pada teman dalam proyek teka-teki kelas; pokok menyajikan hasil sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung membuat teka-teki serupa yang sudah dikuasai pembaca, lalu mengarah pada menyajikan hasil. Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab menguji pada teman: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada menguji pada teman ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "rancangan serupa mulai 8 dan bertambah 4 tiap pekan; berapa jumlah catatan 4 pekan pertama?" dari syaratnya, lalu cocokkan dengan kunci 56.</p>\n  </details>\n\n  <details>\n  <summary><h3>C. Menyajikan hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyajikan hasil dengan tepat, sebagai bagian dari penguasaan proyek teka-teki kelas.</p>
+  <p>Di akhir subbab menyajikan hasil pada proyek teka-teki kelas, pembaca mampu menangani pokok menyajikan hasil secara mandiri, dibuktikan dengan menuntaskan latihan "rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 50.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian proyek teka-teki kelas sebagaimana dipakai khusus oleh menyajikan hasil</li>
-    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4" sampai memperoleh kunci 11</li>
+    <li>Keterampilan menuntaskan "rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama?" sampai memperoleh kunci 50</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyajikan hasil wajib dihindari — pokok proyek39 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menyajikan hasil ialah ini: Pokok ini ditegaskan lagi dari sisi pokok proyek39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah hasil proyek teka-teki bilangan diumumkan bersama tabel hitungannya. Karena itu pembahasan menyajikan hasil tidak dapat ditukar dengan subbab lain dalam proyek teka-teki kelas, apalagi bila sampai melompat ke jawaban pokok proyek39 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pada proyek teka-teki kelas, menyajikan hasil dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh proyek: kelompok mencatat kelereng dalam kantong yang bertambah 2 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 7, 9, 11 dengan jumlah 32. Pengerjaan: ti</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja menyajikan hasil dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 11 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 7, … suku ke-4." menjadi bukti penguasaan karena kuncinya 11.</p>
+  <p>Kerjakan proyek pada menyajikan hasil dengan mencatat suku pertama dan pertambahan tetapnya, menuliskan catatan tiap pekan, lalu menjumlahkannya; pada contoh, jumlah 4 pekan pertama ialah 32 dari deret 5, 7, 9, 11.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Rina beraktivitas menyusun data untuk mading di kios fotokopi dan memperoleh soal barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 11. Latihan penutup untuknya: barisan 5, 7, … suku ke-4. Kunci: 11.</p>
+  <p>Contoh proyek: kelompok mencatat kelereng dalam kantong yang bertambah 2 tiap pekan dari 5 pada pekan pertama; sesudah 4 pekan tercatat 5, 7, 9, 11 dengan jumlah 32. Pengerjaan: tiap pekan ditambah 2 dari pekan sebelumnya, lalu keempat catatan dijumlahkan berpasangan. Latihan: rancangan serupa mulai 8 dan bertambah 3 tiap pekan; berapa jumlah catatan 4 pekan pertama? Kunci: 50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menyajikan hasil saja. Begitu pembahasan menyentuh menguji tebakan, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek teka-teki kelas.</p>
+  <p>Cakupan subbab ini berhenti pada menyajikan hasil dalam proyek teka-teki kelas; pokok menguji tebakan pada proyek teka-teki kelas sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji pada teman, urutan proyek teka-teki kelas berlanjut ke menyajikan hasil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab menyajikan hasil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menguji tebakan</h3></summary>
+  <p>Subbab ini menyambung menguji pada teman yang sudah dikuasai pembaca, lalu mengarah pada menguji tebakan pada proyek teka-teki kelas. Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab menyajikan hasil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <summary><h3>D. Menguji tebakan pada proyek teka-teki kelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4610,36 +4583,17 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa semua petunjuk</h3></summary>
+  <summary><h3>E. Memeriksa semua petunjuk pada proyek teka-teki kelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa semua petunjuk sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memeriksa semua petunjuk pada proyek teka-teki kelas pada proyek teka-teki kelas, pembaca mampu menangani pokok memeriksa semua petunjuk pada proyek teka-teki kelas secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian proyek teka-teki kelas sebagaimana dipakai khusus oleh memeriksa semua petunjuk</li>
-    <li>Keterampilan menuntaskan "barisan 7, 11, … suku ke-4." sampai memperoleh kunci 19</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — pokok proyek39 tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memeriksa semua petunjuk pada proyek teka-teki kelas sebagaimana dipakai dalam proyek teka-teki kelas, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "barisan 7, 11, … suku ke-4." sampai memperoleh kunci 19</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa semua petunjuk pada proyek teka-teki kelas — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok proyek39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab memeriksa semua petunjuk menerapkan pengertian proyek teka-teki kelas itu pada keadaan khasnya sendiri: hasil proyek teka-teki bilangan diumumkan bersama tabel hitungannya. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok proyek39 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa semua petunjuk bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 7, 11, … suku ke-4.", dan diakhiri pencocokan dengan kunci 19 serta pengerjaan balik khas proyek teka-teki kelas.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada proyek teka-teki kelas, memeriksa semua petunjuk pada proyek teka-teki kelas dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Bayangkan Bima di perpustakaan kecil selagi menyusun data untuk mading menghadapi barisan 7, 11, 15, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetang</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memeriksa semua petunjuk pada proyek teka-teki kelas mengikuti alur contoh subbab ini: Contoh: Bayangkan Bima di perpustakaan kecil selagi menyusun data untuk mading menghadapi barisan 7, 11, 15, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiann Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bayangkan Bima di perpustakaan kecil selagi menyusun data untuk mading menghadapi barisan 7, 11, 15, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 19. Soal sejajar untuk latihan ialah barisan 7, 11, … suku ke-4. Kunci: 19.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah memeriksa semua petunjuk dalam bingkai proyek teka-teki kelas; kelanjutan berupa penerapan Membuat teka-teki serupa pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah menguji tebakan, urutan proyek teka-teki kelas berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memeriksa semua petunjuk pada proyek teka-teki kelas dalam proyek teka-teki kelas; pokok penerapan membuat teka-teki serupa pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menguji tebakan pada proyek teka-teki kelas yang sudah dikuasai pembaca, lalu mengarah pada penerapan membuat teka-teki serupa pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab memeriksa semua petunjuk pada proyek teka-teki kelas: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Membuat teka-teki serupa pada soal sehari-hari</h3></summary>
@@ -4681,7 +4635,7 @@
 <details>
 <summary><h2>Bab 18: Menguji teka-teki</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Teka-teki cepat; Teka-teki campuran; Teka-teki cerita; Menguji tebakan; Menyingkirkan kemungkinan; penerapan Teka-teki cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Teka-teki cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji teka-teki sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Teka-teki cepat; Teka-teki campuran; Teka-teki cerita; Menguji tebakan pada menguji teka-teki; Menyingkirkan kemungkinan pada menguji teka-teki; penerapan Teka-teki cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Teka-teki cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji teka-teki sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Teka-teki cepat</h3></summary>
@@ -4730,15 +4684,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok menguji teka-teki ditinjau khusus lewat teka-teki campuran</li>
-    <li>Keterampilan menyelesaikan soal "barisan 6, 10, … suku ke-4" sampai memperoleh kunci 18</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 9, 14, …" sampai memperoleh kunci 95</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok ujian39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada teka-teki campuran: Ilustrasinya, soal ujian dikerjakan dari hitungan teka-teki bilangan yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan teka-teki campuran berjalan runtut: diawali suku berikutnya 18; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Hadapi soal campuran pada teka-teki campuran dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 26 sedangkan jumlah 4 suku pertama 48.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 18. Latihan: barisan 6, 10, … suku ke-4. Kunci: 18. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh ujian pada teka-teki campuran: (1) suku ke-6 barisan 6, 10, … ialah 6 + 5×4 = 26; (2) jumlah 4 suku pertamanya 48; (3) bedanya 4. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 9, 14, …. Kunci: 95, sebab 5×9 + 10×5 = 95.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas teka-teki campuran; kelanjutannya pada "Teka-teki cerita" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -4782,7 +4736,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menguji tebakan</h3></summary>
+  <summary><h3>D. Menguji tebakan pada menguji teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4791,37 +4745,22 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian menguji teka-teki sebagaimana dipakai khusus oleh menguji tebakan</li>
-    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4" dalam konteks menguji teka-teki sampai memperoleh kunci 17</li>
+    <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 8, 13, …" dalam konteks menguji teka-teki sampai memperoleh kunci 90</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok ujian39 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok ujian39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menguji tebakan menerapkan pengertian menguji teka-teki itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari hitungan teka-teki bilangan yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok ujian39 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah menguji tebakan dapat ditulis bernomor: (1) baca persoalan menguji teka-teki dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu suku berikutnya 17; (3) uji pada latihan "barisan 5, 9, … suku ke-4"; (4) cocokkan dengan kunci 17.</p>
+  <p>Hadapi soal campuran pada menguji tebakan pada menguji teka-teki dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 25 sedangkan jumlah 4 suku pertama 44.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Rina beraktivitas menimbang bahan prakarya di perpustakaan kecil dan memperoleh soal barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 17. Latihan penutup untuknya: barisan 5, 9, … suku ke-4. Kunci: 17.</p>
+  <p>Contoh ujian pada menguji tebakan pada menguji teka-teki: (1) suku ke-6 barisan 5, 9, … ialah 5 + 5×4 = 25; (2) jumlah 4 suku pertamanya 44; (3) bedanya 4. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 8, 13, …. Kunci: 90, sebab 5×8 + 10×5 = 90.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji tebakan pada menguji teka-teki berhenti sebelum pokok menyingkirkan kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menguji teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung teka-teki cerita yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian menguji teka-teki. Sumber belajar yang sejalan untuk pokok menguji teka-teki pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji tebakan ialah melompat ke jawaban pokok ujian39 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 17 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyingkirkan kemungkinan</h3></summary>
+  <p>Kekeliruan khas pada menguji tebakan pada menguji teka-teki ialah tertukar antara rumus suku dan rumus jumlah, misalnya menjawab suku ke-6 dengan jumlah 4 suku; obatnya, baca kembali yang ditanya — satu suku atau jumlah beberapa suku — sebelum memilih cara.</p>
+  </details>\n\n  <details>\n  <summary><h3>E. Menyingkirkan kemungkinan pada menguji teka-teki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -4897,23 +4836,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti menguji teka-teki yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Teka-teki cepat</li>
-    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ujian teka-teki bilangan mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan teka-teki bilangan mana yang sudah mantap. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Teka-teki cepat: Ilustrasinya, soal ujian dikerjakan dari hitungan teka-teki bilangan yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang Teka-teki cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula suku berikutnya 13; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Hadapi soal campuran pada pemeriksaan hasil pekerjaan tentang teka-teki cepat dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 17 sedangkan jumlah 4 suku pertama 40.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh ujian pada pemeriksaan hasil pekerjaan tentang teka-teki cepat: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 13, …. Kunci: 80, sebab 5×10 + 10×3 = 80.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Teka-teki cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "penerapan Teka-teki cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan untuk pokok menguji teka-teki pada subbab pemeriksaan hasil pekerjaan tentang teka-teki cepat: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab pemeriksaan hasil pekerjaan tentang Teka-teki cepat adalah melompat ke jawaban pokok ujian39 tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
-
-</details>
+  <p>Kekeliruan khas pada pemeriksaan hasil pekerjaan tentang teka-teki cepat ialah tertukar antara rumus suku dan rumus jumlah, misalnya menjawab suku ke-6 dengan jumlah 4 suku; obatnya, baca kembali yang ditanya — satu suku atau jumlah beberapa suku — sebelum memilih cara.</p>
+  </details>\n  </details>\n\n  <details>\n  
