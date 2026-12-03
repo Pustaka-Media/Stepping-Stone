@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Pernyataan dan nilai kebenaran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menentukan benar atau salah; Contoh; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan dan nilai kebenaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menentukan benar atau salah; Contoh; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan dan nilai kebenaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menentukan benar atau salah</h3></summary>
@@ -15,43 +15,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan benar atau salah secara tepat dalam rangkaian pernyataan dan nilai kebenaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menentukan benar atau salah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menentukan benar atau salah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan benar atau salah dalam pernyataan dan nilai kebenaran</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pernyataan dan nilai kebenaran ditinjau khusus lewat menentukan benar atau salah</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menentukan benar atau salah sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menentukan benar atau salah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pernyataan dan nilai kebenaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menentukan benar atau salah: Ilustrasinya, kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menentukan benar atau salah diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menentukan benar atau salah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menentukan benar atau salah berjalan runtut: diawali baca soal dengan teliti; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menentukan benar atau salah dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menentukan benar atau salah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menentukan benar atau salah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menentukan benar atau salah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pernyataan “8 adalah kelipatan 3” salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Latihan: Apakah “15 adalah kelipatan 3” benar? Kunci: benar, 15=3×5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pernyataan dan nilai kebenaran. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menentukan benar atau salah; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menentukan benar atau salah meletakkan bekal bagi seluruh rangkaian pernyataan dan nilai kebenaran. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menentukan benar atau salah sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menentukan benar atau salah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pernyataan dan nilai kebenaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menentukan benar atau salah ialah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -61,40 +44,44 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian pernyataan dan nilai kebenaran. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pernyataan dan nilai kebenaran.</p>
-
+  <p>Sesudah mempelajari Contoh pada Pernyataan dan nilai kebenaran, pembaca sanggup menyelesaikan latihan "benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh." dan membuktikan sendiri bahwa kunci benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam pernyataan dan nilai kebenaran</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti subbab ini dirumuskan begini: Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
+    <li>Latihan pengujinya berbunyi "benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh." dengan kunci benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh..</li>
+    <li>Kedudukannya menjembatani Menentukan benar atau salah menuju Menguji dengan contoh di dalam Pernyataan dan nilai kebenaran.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pernyataan dan nilai kebenaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab contoh menerapkan pengertian pernyataan dan nilai kebenaran itu pada keadaan khasnya sendiri: kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar. Penerapan tersebut dijaga dari kekeliruan menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Berbeda dari menentukan benar atau salah yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah menguji dengan contoh dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja contoh pada pernyataan dan nilai kebenaran dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah contoh pada subbab ini dipilih sebagai wakil paling jelas dari pernyataan dan nilai kebenaran sebelum kegiatan lain dikerjakan dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pernyataan dan nilai kebenaran yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di lapangan kampung, Nina yang tengah membantu pekerjaan rumah diminta menuntaskan pernyataan "8 adalah kelipatan 3" salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Cara menyelesaikannya:  Contoh pada subbab ini dipilih sebagai wakil paling jelas dari pernyataan dan nilai kebenaran sebelum kegiatan lain dikerjakan. Latihan lanjutannya berbunyi apakah "15 adalah kelipatan 3" benar? Kunci: benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menguji dengan contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pernyataan dan nilai kebenaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan benar atau salah") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkupnya berhenti pada Contoh dalam Pernyataan dan nilai kebenaran. Pokok Menguji dengan contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Menentukan benar atau salah tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan benar atau salah" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari Menentukan benar atau salah dibawa masuk, lalu diarahkan khusus menuju Contoh; dari sini jalan belajar berlanjut ke Menguji dengan contoh dalam Pernyataan dan nilai kebenaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -104,43 +91,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian pernyataan dan nilai kebenaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji dengan contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menguji dengan contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam pernyataan dan nilai kebenaran</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Di antara contoh dan memeriksa celah bukti, hanya subbab inilah yang menuntaskan menguji dengan contoh dalam rangkaian pernyataan dan nilai kebenaran.</li>
+    <li>Keterampilan menuntaskan "Apakah "15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci benar, 15=3×5</li>
+    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada menguji dengan contoh wajib dihindari — sebagai pernyataan yang bernilai benar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji dengan contoh, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada pernyataan dan nilai kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menalar adalah berpindah dari yang diketahui menuju yang belum diketahui dengan langkah yang dapat dipertanggungjawabkan. Tiap langkah penalaran harus bisa ditunjuk alasannya; dugaan tanpa alasan bukan penalaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji dengan contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji dengan contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis yang diketahui, tuliskan satu langkah beserta alasannya, dan lanjutkan sampai kesimpulan dicapai tanpa langkah yang tidak beralasan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pernyataan dan nilai kebenaran yang memuat menguji dengan contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menguji dengan contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji dengan contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji dengan contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: diketahui 36 = 6×6; langkah beralasan: karena 36 adalah 6 kali bilangan bulat 6, disimpulkan 36 habis dibagi 6. Pengerjaan: alasan disebut pada langkahnya. Latihan: langkah beralasan untuk 81 dan 9. Kunci: 81 = 9×9, jadi habis dibagi 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pernyataan dan nilai kebenaran. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai pernyataan dan nilai kebenaran; kelanjutan berupa memeriksa celah bukti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah contoh, urutan pernyataan dan nilai kebenaran berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji dengan contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas menguji dengan contoh adalah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Karena itu latihan "Apakah "15 adalah kelipatan 3" benar?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci benar, 15=3×5 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -150,40 +142,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian pernyataan dan nilai kebenaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa celah bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam pernyataan dan nilai kebenaran</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa memeriksa celah bukti ditempatkan pada rangkaian pernyataan dan nilai kebenaran dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "Apakah "15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci benar, 15=3×5</li>
+    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada memeriksa celah bukti wajib dihindari — sebagai pernyataan yang bernilai benar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa celah bukti dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada pernyataan dan nilai kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Apa yang dimaksud memeriksa celah bukti pada pernyataan dan nilai kebenaran? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi nilai benar atau salah kalimat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar, dan dari keadaan itulah pembaca melihat beda memeriksa celah bukti dari subbab tetangganya. Di antara menguji dengan contoh dan menyusun argumen, hanya subbab inilah yang menuntaskan memeriksa celah bukti dalam rangkaian pernyataan dan nilai kebenaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa celah bukti bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa celah bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja memeriksa celah bukti pada pernyataan dan nilai kebenaran dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan pernyataan dan nilai kebenaran dengan tuntutan soalnya satu per satu dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pernyataan dan nilai kebenaran diambil kasus yang memuat memeriksa celah bukti, lalu memeriksa celah bukti dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa celah bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa celah bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam percakapan: guru bertanya kepada Eko di taman dekat rumah tentang pernyataan "8 adalah kelipatan 3" salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Eko menjawab sambil menulis:  Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan pernyataan dan nilai kebenaran dengan tuntutan soalnya satu per satu. Guru menutup dengan latihan apakah "15 adalah kelipatan 3" benar? Kunci: benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki menyusun argumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pernyataan dan nilai kebenaran. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menyusun argumen, wilayahnya sudah berpindah ke subbab berikutnya dalam pernyataan dan nilai kebenaran. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pernyataan dan nilai kebenaran dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah menguji dengan contoh, urutan pernyataan dan nilai kebenaran berlanjut ke memeriksa celah bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -193,43 +188,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian pernyataan dan nilai kebenaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun argumen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun argumen sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam pernyataan dan nilai kebenaran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Menentukan benar atau salah pada soal sehari-hari, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "Apakah "15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci benar, 15=3×5</li>
+    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada menyusun argumen wajib dihindari — sebagai pernyataan yang bernilai benar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun argumen dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menyusun argumen) diurai lebih dulu, sebab kekeliruan pada pernyataan dan nilai kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, menyusun argumen dibedakan oleh tekanannya sendiri di dalam pernyataan dan nilai kebenaran. Pernyataan adalah kalimat yang dapat ditentukan benar atau salahnya, yang di dalam subbab menyusun argumen ditekankan secara khusus, tidak keduanya sekaligus; kalimat perintah dan pertanyaan bukan pernyataan. Keadaan penandanya: kalimat "Jakarta ibu kota Indonesia" adalah pernyataan benar. Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Menentukan benar atau salah pada soal sehari-hari, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun argumen bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun argumen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pada pernyataan dan nilai kebenaran, pengerjaan menyusun argumen mengikuti alur contohnya sendiri: ; sesudah itu latihan "Apakah "15 adalah kelipatan 3" benar?" dikerjakan dan dicocokkan dengan kunci benar, 15=3×5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pernyataan dan nilai kebenaran diambil kasus yang memuat menyusun argumen, lalu menyusun argumen dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun argumen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun argumen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Joko di balai warga selagi menimbang bahan prakarya menghadapi pernyataan "8 adalah kelipatan 3" salah: 8=3×2+2, bukan 3k untuk bilangan bulat k. Penyelesaiannya berjalan sebagai berikut:  Soal sejajar untuk latihan ialah apakah "15 adalah kelipatan 3" benar? Kunci: benar, 15=3×5. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki penerapan Menentukan benar atau salah pada soal sehari-hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pernyataan dan nilai kebenaran. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Menentukan benar atau salah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menyusun argumen pada pernyataan dan nilai kebenaran berhenti sebelum pokok penerapan Menentukan benar atau salah pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menentukan benar atau salah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pernyataan dan nilai kebenaran dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah memeriksa celah bukti, urutan pernyataan dan nilai kebenaran berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun argumen, kekeliruan khas pembaca adalah tertukar antara menyusun argumen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menyusun argumen karena menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci benar, 15=3×5 terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -239,43 +241,46 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menentukan benar atau salah pada soal sehari-hari secara tepat dalam rangkaian pernyataan dan nilai kebenaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Menentukan benar atau salah pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Menentukan benar atau salah pada soal sehari-hari sebagai bekal menguasai pernyataan dan nilai kebenaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menentukan benar atau salah pada soal sehari-hari dalam pernyataan dan nilai kebenaran</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian yang menjadi tumpuan penerapan Menentukan benar atau salah pada soal sehari-hari dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "Apakah "15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci benar, 15=3×5</li>
+    <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada penerapan Menentukan benar atau salah pada soal sehari-hari wajib dihindari — sebagai pernyataan yang bernilai benar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menentukan benar atau salah pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (penerapan Menentukan benar atau salah pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada pernyataan dan nilai kebenaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Argumen adalah rangkaian pernyataan yang disusun untuk menopang satu kesimpulan. Argumen dinilai dari kaitan antar pernyataannya, bukan dari benarnya kesimpulan saja; kesimpulan benar dapat lahir dari argumen yang rusak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menentukan benar atau salah pada soal sehari-hari diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menentukan benar atau salah pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pisahkan pernyataan-pernyataan argumen, periksa kaitan tiap pernyataan dengan kesimpulan, dan tandai pernyataan yang tidak menopang kesimpulan sama sekali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menentukan benar atau salah pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada penerapan Menentukan benar atau salah pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menentukan benar atau salah pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menentukan benar atau salah pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: "48 habis dibagi 8; 8 genap; jadi 48 genap" — pernyataan "8 genap" benar tetapi tidak menopang kesimpulan dengan jalan yang sah, walaupun kesimpulan akhirnya benar secara kebetulan. Latihan: apakah "9 ganjil" menopang "27 habis dibagi 9"? Kunci: tidak secara langsung; yang menopang 27 = 9×3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pernyataan dan nilai kebenaran. Ruang subbab sebelumnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah penerapan Menentukan benar atau salah pada soal sehari-hari dalam bingkai pernyataan dan nilai kebenaran; kelanjutan berupa contoh pendukung dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menentukan benar atau salah pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun argumen" sebagai bekal masuk; tanpa bekal itu, penerapan Menentukan benar atau salah pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pernyataan dan nilai kebenaran untuk dipakai pada bab berikutnya, "Contoh dan contoh penyangkal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menentukan benar atau salah pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Menentukan benar atau salah pada soal sehari-hari dalam rangkaian pernyataan dan nilai kebenaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menentukan benar atau salah pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pernyataan dan nilai kebenaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas penerapan Menentukan benar atau salah pada soal sehari-hari adalah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Karena itu latihan "Apakah "15 adalah kelipatan 3" benar?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci benar, 15=3×5 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -284,7 +289,7 @@
 <details>
 <summary><h2>Bab 2: Contoh dan contoh penyangkal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui contoh pendukung; Contoh penyangkal; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh dan contoh penyangkal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui contoh pendukung; Contoh penyangkal; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh dan contoh penyangkal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Contoh pendukung</h3></summary>
@@ -292,43 +297,46 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pendukung secara tepat dalam rangkaian contoh dan contoh penyangkal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pendukung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh pendukung sebagai bekal menguasai contoh dan contoh penyangkal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pendukung dalam contoh dan contoh penyangkal</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Letak contoh pendukung di antara subbab-subbab contoh dan contoh penyangkal beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "sangkal "semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci 12 kelipatan 4 tetapi tidak habis dibagi 8</li>
+    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada contoh pendukung wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pendukung sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — contoh pendukung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh dan contoh penyangkal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Induksi informal adalah penarikan dugaan dari beberapa kasus yang teramati, misalnya menduga selisih kuadrat selalu ganjil dari 3, 5, 7. Dugaan induktif belum menjadi bukti sampai dikunci secara deduktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pendukung diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pendukung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung sedikitnya tiga kasus berurutan, tulis dugaan yang muncul dari ketiganya, dan tandai dugaan itu sebagai belum terbukti sampai ada argumen deduktifnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pendukung dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada contoh pendukung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pendukung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pendukung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: selisih kuadrat 3, 5, 7, 9 memunculkan dugaan "selalu ganjil berurutan" — dugaan dari empat kasus, belum bukti. Pengerjaan: status dugaan dicatat jujur sebagai induksi. Latihan: dugaan dari 2, 4, 8, 16. Kunci: dugaan kali dua, belum terbukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh dan contoh penyangkal. Ruang subbab berikutnya ("Contoh penyangkal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh pendukung saja. Begitu pembahasan menyentuh contoh penyangkal, wilayahnya sudah berpindah ke subbab berikutnya dalam contoh dan contoh penyangkal. Penanda batasnya pada contoh dan contoh penyangkal ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh pendukung ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pendukung meletakkan bekal bagi seluruh rangkaian contoh dan contoh penyangkal. Ke depan, hasilnya diteruskan ke "Contoh penyangkal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pendukung sebagai bahan mentahnya.</p>
-
+  <p>Sesudah penerapan Menentukan benar atau salah pada soal sehari-hari, urutan contoh dan contoh penyangkal berlanjut ke contoh pendukung; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pendukung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh dan contoh penyangkal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat contoh pendukung karena mengira satu contoh pendukung sudah membuktikan klaim untuk semua. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 12 kelipatan 4 tetapi tidak habis dibagi 8 terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -338,40 +346,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh penyangkal secara tepat dalam rangkaian contoh dan contoh penyangkal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh penyangkal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh penyangkal tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh penyangkal dalam contoh dan contoh penyangkal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengapa contoh penyangkal ditempatkan pada rangkaian contoh dan contoh penyangkal dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "sangkal "semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci 12 kelipatan 4 tetapi tidak habis dibagi 8</li>
+    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada contoh penyangkal wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh penyangkal sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (contoh penyangkal) diurai lebih dulu, sebab kekeliruan pada contoh dan contoh penyangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penalaran deduktif menurunkan kesimpulan yang pasti dari premis yang diterima, misalnya dari "semua kelipatan 6 adalah genap" dan "42 kelipatan 6" menuju "42 genap". Kesimpulan deduktif tidak menyisakan kemungkinan lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh penyangkal diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh penyangkal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis premis umum, tuliskan premis khusus yang memenuhi syarat premis umum itu, dan tarik kesimpulannya sebagai satu-satunya akibat yang mungkin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh penyangkal dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada contoh penyangkal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh penyangkal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh penyangkal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: semua kelipatan 4 adalah genap; 28 adalah kelipatan 4; jadi 28 genap. Pengerjaan: premis khusus memenuhi syarat premis umum tanpa pengecualian. Latihan: semua kelipatan 10 berakhir 0; 70? Kunci: berakhir 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh dan contoh penyangkal. Ruang subbab sebelumnya ("Contoh pendukung") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah contoh penyangkal dalam bingkai contoh dan contoh penyangkal; kelanjutan berupa menguji dengan contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada contoh dan contoh penyangkal ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh penyangkal ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pendukung" sebagai bekal masuk; tanpa bekal itu, contoh penyangkal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh penyangkal sebagai bahan mentahnya.</p>
+  <p>Sesudah contoh pendukung, urutan contoh dan contoh penyangkal berlanjut ke contoh penyangkal; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -381,43 +397,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian contoh dan contoh penyangkal. Pada akhir subbab, pembaca sanggup membedakan menguji dengan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh dan contoh penyangkal.</p>
-
+  <p>Di akhir subbab, pembaca mampu menguji dengan contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam contoh dan contoh penyangkal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama contoh dan contoh penyangkal dibedah dari sisi menguji dengan contoh</li>
+    <li>Keterampilan menyelesaikan soal "sangkal "semua kelipatan 4 habis dibagi 8"" sampai memperoleh kunci 12 kelipatan 4 tetapi tidak habis dibagi 8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji dengan contoh, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — menguji dengan contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh dan contoh penyangkal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menguji dengan contoh, pengertian pokok contoh dan contoh penyangkal perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok penyangkal agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, bilangan 2 menyangkal klaim semua bilangan prima ganjil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji dengan contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji dengan contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutannya: baca persoalan Contoh dan contoh penyangkal, tiru alur contoh yang diberikan, dan tutup dengan latihan "sangkal "semua kelipatan 4 habis dibagi 8""; berhenti hanya bila kunci 12 kelipatan 4 tetapi tidak habis dibagi 8 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh dan contoh penyangkal yang memuat menguji dengan contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menguji dengan contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji dengan contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji dengan contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Perhatikan persoalan berikut: Contoh: Contoh penyangkal: klaim "semua bilangan prima ganjil" disangkal oleh 2 yang prima tetapi genap. Kerjakan dengan pengertian Menguji dengan contoh langkah demi langkah, lalu lanjutkan ke latihan sangkal "semua kelipatan 4 habis dibagi 8" Kunci: 12 kelipatan 4 tetapi tidak habis dibagi 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh dan contoh penyangkal. Ruang subbab sebelumnya ("Contoh penyangkal") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menguji dengan contoh; pokok "Memeriksa celah bukti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh penyangkal" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Contoh penyangkal" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa celah bukti". Materi ini sejalan dengan Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji dengan contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena mengira satu contoh pendukung sudah membuktikan klaim untuk semua. Pada pengerjaan 2 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -427,40 +426,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian contoh dan contoh penyangkal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa celah bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai contoh dan contoh penyangkal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam contoh dan contoh penyangkal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian contoh dan contoh penyangkal sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
+    <li>Keterampilan menuntaskan "sangkal "semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci 12 kelipatan 4 tetapi tidak habis dibagi 8</li>
+    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada contoh dan contoh penyangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa celah pada contoh penyangkal berarti dua hal diperiksa: contoh itu benar-benar memenuhi syarat pernyataan, dan kesimpulannya benar-benar gagal. Penyangkal 9 untuk "semua ganjil adalah prima" lolos keduanya karena 9 ganjil dan 9 = 3 x 3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji calon penyangkal pada syarat pernyataan, uji calon yang sama pada kesimpulan pernyataan, dan terima sebagai penyangkal hanya bila syarat lolos dan kesimpulan gagal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh pemeriksaan: 15 untuk "semua kelipatan 5 adalah genap" memenuhi kelipatan 5 tetapi bukan genap, jadi penyangkal sah. Latihan: periksa 21 untuk "semua kelipatan 7 adalah ganjil". Kunci: bukan penyangkal, 21 memang ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh dan contoh penyangkal. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memeriksa celah bukti pada contoh dan contoh penyangkal berhenti sebelum pokok menyusun argumen; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada contoh dan contoh penyangkal ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung menguji dengan contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian contoh dan contoh penyangkal. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -470,43 +477,45 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian contoh dan contoh penyangkal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun argumen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyusun argumen secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam contoh dan contoh penyangkal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Di antara memeriksa celah bukti dan premis dan kesimpulan, hanya subbab inilah yang menuntaskan menyusun argumen dalam rangkaian contoh dan contoh penyangkal.</li>
+    <li>Keterampilan menuntaskan "sangkal "semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci 12 kelipatan 4 tetapi tidak habis dibagi 8</li>
+    <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada menyusun argumen wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun argumen, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menyusun argumen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh dan contoh penyangkal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menyusun argumen tentang penyangkal menuntut pernyataan asal dikutip utuh sebelum contoh diajukan. Argumennya berbunyi: pernyataan mengklaim semua; contoh ini memenuhi syarat namun melanggar kesimpulan; jadi klaim semua itu runtuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun argumen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun argumen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kutip pernyataan asal, ajukan satu contoh yang memenuhi syarat, tunjukkan kesimpulan gagal padanya, dan tutup dengan pernyataan asal dinyatakan salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh dan contoh penyangkal yang memuat menyusun argumen: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menyusun argumen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun argumen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun argumen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: terhadap "semua bilangan prima adalah ganjil", diajukan 2 yang prima tetapi genap; klaim runtuh. Latihan: contoh penyangkal untuk "semua kelipatan 4 adalah kelipatan 8". Kunci: 12 atau 20.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh dan contoh penyangkal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menyusun argumen pada contoh dan contoh penyangkal berhenti sebelum pokok premis dan kesimpulan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada contoh dan contoh penyangkal ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh dan contoh penyangkal untuk dipakai pada bab berikutnya, "Penalaran deduktif". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun argumen dalam rangkaian contoh dan contoh penyangkal. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menyusun argumen karena mengira satu contoh pendukung sudah membuktikan klaim untuk semua. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 12 kelipatan 4 tetapi tidak habis dibagi 8 terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -515,7 +524,7 @@
 <details>
 <summary><h2>Bab 3: Penalaran deduktif</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui premis dan kesimpulan; Contoh; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran deduktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui premis dan kesimpulan; Contoh; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran deduktif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Premis dan kesimpulan</h3></summary>
@@ -523,41 +532,47 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan premis dan kesimpulan secara tepat dalam rangkaian penalaran deduktif. Pada akhir subbab, pembaca sanggup membedakan premis dari kesimpulan dan memilih pendekatan yang tepat untuk masing-masing di dalam penalaran deduktif.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat premis dan kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok premis dalam penalaran deduktif</li>
-    <li>Pokok kesimpulan pada subbab ini</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian yang menjadi tumpuan premis dan kesimpulan dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti premis dan kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (premis; kesimpulan) diurai lebih dulu, sebab kekeliruan pada penalaran deduktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud premis dan kesimpulan ialah sebagai berikut. Penalaran deduktif menarik kesimpulan yang pasti dari premis-premis yang diterima benar; kesimpulannya tidak boleh melampaui isi premis Pada penalaran deduktif, pengertian itu dipakai khusus untuk premis dan kesimpulan dan tidak ditukar dengan subbab tetangganya. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur premis dan kesimpulan diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi premis dan kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk Premis dan kesimpulan, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" sampai hasilnya cocok dengan kunci 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus premis dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada premis dan kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data premis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang premis dan kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penalaran deduktif. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan premis dan kesimpulan saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran deduktif. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab premis dan kesimpulan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, premis dan kesimpulan meletakkan bekal bagi seluruh rangkaian penalaran deduktif. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil premis dan kesimpulan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke premis dan kesimpulan dalam rangkaian penalaran deduktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -567,43 +582,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian penalaran deduktif. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penalaran deduktif.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam penalaran deduktif</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di antara premis dan kesimpulan dan menguji dengan contoh, hanya subbab inilah yang menuntaskan contoh dalam rangkaian penalaran deduktif.</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada penalaran deduktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam penalaran deduktif. Pokok ini ditegaskan lagi dari sisi pokok deduktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas contoh di dalam rangkaian penalaran deduktif yang tidak dibahas subbab lain. Di antara premis dan kesimpulan dan menguji dengan contoh, hanya subbab inilah yang menuntaskan contoh dalam rangkaian penalaran deduktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh dalam penalaran deduktif, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 42=6×7 dan 42=3×14, kesimpulan mengikuti premis — kemudian menguji diri pada "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" yang jawabannya 64 genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Lala sedang membantu pekerjaan rumah di teras rumah tetangga ketika menjumpai persoalan contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Ia menanganinya begini: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari penalaran deduktif sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menguji dengan contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penalaran deduktif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Premis dan kesimpulan") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada penalaran deduktif berhenti sebelum pokok menguji dengan contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Premis dan kesimpulan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari premis dan kesimpulan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada penalaran deduktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penalaran deduktif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada contoh ialah melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 64 genap dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -613,43 +635,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian penalaran deduktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menguji dengan contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menguji dengan contoh dengan tepat, sebagai bagian dari penguasaan penalaran deduktif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam penalaran deduktif</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan menguji dengan contoh; sesudahnya barulah memeriksa celah bukti dikerjakan.</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menguji dengan contoh dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada penalaran deduktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menguji penalaran deduktif dengan contoh berarti menjalankan premis pada satu kasus nyata dan memeriksa kesimpulan yang ditarik benar-benar mengikuti. Contoh yang cocok tidak membuktikan premis, tetapi contoh yang gagal membatalkan penarikan itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menguji dengan contoh bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menguji dengan contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ambil satu bilangan yang memenuhi premis, jalankan aturan premis padanya, dan periksa kesimpulan yang diperoleh sesuai dengan yang diramalkan argumen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penalaran deduktif diambil kasus yang memuat menguji dengan contoh, lalu menguji dengan contoh dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menguji dengan contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menguji dengan contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: premis "semua kelipatan 10 berakhir nol" diuji pada 70: 70 kelipatan 10 dan berakhir nol, kesimpulan cocok. Pengerjaan: 70 = 10×7 dan angka terakhirnya 0. Latihan: uji premis yang sama pada 45. Kunci: 45 bukan kelipatan 10, premis tidak berlaku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penalaran deduktif. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menguji dengan contoh pada penalaran deduktif berhenti sebelum pokok memeriksa celah bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penalaran deduktif dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji dengan contoh sebagai tekanan baru pada penalaran deduktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menguji dengan contoh, kekeliruan khas pembaca adalah tertukar antara menguji dengan contoh dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jebakan khas menguji dengan contoh adalah melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 64 genap melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -659,40 +688,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian penalaran deduktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa celah bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa celah bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam penalaran deduktif</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di antara menguji dengan contoh dan menyusun argumen, hanya subbab inilah yang menuntaskan memeriksa celah bukti dalam rangkaian penalaran deduktif.</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada penalaran deduktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Contoh penyangkal adalah satu contoh yang memenuhi syarat pernyataan tetapi melanggar kesimpulannya, misalnya 9 yang ganjil padahal habis dibagi 3. Satu contoh penyangkal membatalkan pernyataan "semua", tidak peduli berapa contoh yang cocok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Baca pernyataan "semua", cari satu objek yang memenuhi syaratnya, dan tunjukkan kesimpulan pernyataan itu gagal pada objek tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh penyangkal: "semua bilangan ganjil adalah prima" disangkal 9 (ganjil, tetapi 9 = 3×3). Pengerjaan: satu objek ini memenuhi syarat dan melanggar kesimpulan. Latihan: sangkal "semua kelipatan 3 adalah ganjil". Kunci: 6 genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penalaran deduktif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memeriksa celah bukti pada penalaran deduktif berhenti sebelum pokok menyusun argumen; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
+  <p>Bekal dari menguji dengan contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada penalaran deduktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -702,43 +739,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian penalaran deduktif. Pada akhir subbab, pembaca sanggup membedakan menyusun argumen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penalaran deduktif.</p>
-
+  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan penalaran deduktif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam penalaran deduktif</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukan menyusun argumen terhadap subbab sebelum dan sesudahnya dalam penalaran deduktif</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun argumen sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menyusun argumen) diurai lebih dulu, sebab kekeliruan pada penalaran deduktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menyusun argumen deduktif berarti premis umum diletakkan sebelum premis khusus. Susunan "28 genap; semua kelipatan 4 genap; 28 kelipatan 4" yang teracak harus dirapikan menjadi umum, khusus, lalu kesimpulan supaya arahnya terbaca.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun argumen diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun argumen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis premis umum pada baris pertama, premis khusus yang memenuhi syaratnya pada baris kedua, dan kesimpulan pada baris ketiga tanpa menukar urutan itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun argumen dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada menyusun argumen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun argumen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun argumen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh susunan: semua kelipatan 5 berakhir 0 atau 5; 85 kelipatan 5; jadi 85 berakhir 0 atau 5 (yaitu 5). Latihan: susun untuk kelipatan 10 dan bilangan 130. Kunci: 130 berakhir 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penalaran deduktif. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Premis dan kesimpulan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menyusun argumen dalam bingkai penalaran deduktif; kelanjutan berupa penerapan Premis dan kesimpulan pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Premis dan kesimpulan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun argumen sebagai bahan mentahnya.</p>
-
+  <p>Sesudah memeriksa celah bukti, urutan penalaran deduktif berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun argumen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penalaran deduktif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas menyusun argumen adalah melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 64 genap melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -748,44 +792,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Premis dan kesimpulan pada soal sehari-hari secara tepat dalam rangkaian penalaran deduktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Premis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Premis dan kesimpulan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Premis dalam penalaran deduktif</li>
-    <li>Pokok kesimpulan pada soal sehari-hari pada subbab ini</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menyusun argumen dan sebelum pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan, dan tekanan penerapan Premis dan kesimpulan pada soal sehari-hari tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Premis dan kesimpulan pada soal sehari-hari wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Premis dan kesimpulan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (penerapan Premis; kesimpulan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada penalaran deduktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Premis dan kesimpulan di pasar tampak pada aturan "semua pembeli yang membawa kantong sendiri mendapat potongan". Pembeli dengan kantong sendiri memenuhi premis, jadi kesimpulannya potongan berlaku untuk pembeli itu, bukan untuk semua pembeli.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Premis dan kesimpulan pada soal sehari-hari diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Premis dan kesimpulan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis aturan umum tempat itu sebagai premis, tunjuk orang atau keadaan yang memenuhi syaratnya, dan batasi kesimpulan hanya pada yang memenuhi syarat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Premis dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada penerapan Premis dan kesimpulan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Premis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Premis dan kesimpulan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: aturan kantong berlaku pada Dedi yang membawa kantong, tidak pada pembeli tanpa kantong. Latihan: siapa yang berhak bila aturan mensyaratkan kartu anggota? Kunci: hanya pembawa kartu anggota.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penalaran deduktif. Ruang subbab sebelumnya ("Menyusun argumen") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan Premis dan kesimpulan pada soal sehari-hari pada penalaran deduktif berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Premis dan kesimpulan pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun argumen" sebagai bekal masuk; tanpa bekal itu, penerapan Premis dan kesimpulan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Premis dan kesimpulan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah menyusun argumen, urutan penalaran deduktif berlanjut ke penerapan Premis dan kesimpulan pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Premis dan kesimpulan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penalaran deduktif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Premis dan kesimpulan pada soal sehari-hari karena melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 64 genap terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -795,41 +845,47 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan secara tepat dalam rangkaian penalaran deduktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Premis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dengan tepat, sebagai bagian dari penguasaan penalaran deduktif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Premis dalam penalaran deduktif</li>
-    <li>Pokok kesimpulan pada subbab ini</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Premis dan kesimpulan pada soal sehari-hari dan sebelum pola menuju generalisasi, dan tekanan pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Premis; kesimpulan) diurai lebih dulu, sebab kekeliruan pada penalaran deduktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi pokok deduktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan menerapkan pengertian penalaran deduktif itu pada keadaan khasnya sendiri: keadaan khas pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan di dalam rangkaian penalaran deduktif yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah penerapan Premis dan kesimpulan pada soal sehari-hari dan sebelum pola menuju generalisasi, dan tekanan pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan: mulai dari kunci 64 genap, telusuri kembali langkah contoh pada penalaran deduktif, dan pastikan latihan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penalaran deduktif diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Premis, lalu pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Premis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di pasar pagi tentang contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Tuti menjawab sambil menulis: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Pemeriksaan pada pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dilakukan dengan mengerjakan balik soal penalaran deduktif dari kunci menuju soal, bukan sekadar membaca ulang jawaban. Guru menutup dengan latihan semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki pola menuju generalisasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penalaran deduktif. Ruang subbab sebelumnya ("penerapan Premis dan kesimpulan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan saja. Begitu pembahasan menyentuh pola menuju generalisasi, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran deduktif. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Premis dan kesimpulan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penalaran deduktif untuk dipakai pada bab berikutnya, "Penalaran induktif". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penalaran deduktif dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah penerapan Premis dan kesimpulan pada soal sehari-hari, urutan penalaran deduktif berlanjut ke pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -838,7 +894,7 @@
 <details>
 <summary><h2>Bab 4: Penalaran induktif</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui pola menuju generalisasi; Contoh; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran induktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui pola menuju generalisasi; Contoh; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penalaran induktif sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pola menuju generalisasi</h3></summary>
@@ -846,40 +902,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola menuju generalisasi secara tepat dalam rangkaian penalaran induktif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pola menuju generalisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pola menuju generalisasi dengan tepat, sebagai bagian dari penguasaan penalaran induktif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola menuju generalisasi dalam penalaran induktif</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dan sebelum contoh, dan tekanan pola menuju generalisasi tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "dugaan suku berikutnya 5, 10, 15." dalam konteks penalaran induktif sampai memperoleh kunci 20 sebagai dugaan, bukan bukti</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pola menuju generalisasi wajib dihindari — pokok induktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pola menuju generalisasi dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (pola menuju generalisasi) diurai lebih dulu, sebab kekeliruan pada penalaran induktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pola luas persegi 1, 4, 9, 16 menuju generalisasi "persegi bersisi n luasnya n x n". Generalisasi bukanlah suku berikutnya saja; ia adalah kalimat yang berlaku untuk sisi sembarang yang belum digambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pola menuju generalisasi bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pola menuju generalisasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung luas untuk sisi 1 sampai 4, nyatakan hubungan sisi dan luas dalam satu kalimat bersisi n, dan bedakan kalimat itu dari sekadar menebak luas berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penalaran induktif diambil kasus yang memuat pola menuju generalisasi, lalu pola menuju generalisasi dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pola menuju generalisasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pola menuju generalisasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dari 1, 4, 9, 16 digeneralisasikan persegi bersisi n luasnya n kuadrat; luas bersisi 7 adalah 49. Latihan: luas persegi bersisi 11 menurut generalisasi itu. Kunci: 121.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penalaran induktif dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan pola menuju generalisasi saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran induktif. Penanda batasnya pada penalaran induktif ialah besaran, satuan, dan alat yang menjadi ciri subbab pola menuju generalisasi ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pola menuju generalisasi meletakkan bekal bagi seluruh rangkaian penalaran induktif. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penalaran induktif dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pola menuju generalisasi sebagai tekanan baru pada penalaran induktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -889,40 +953,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian penalaran induktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sesudah mempelajari Contoh pada Penalaran induktif, pembaca sanggup menyelesaikan latihan "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dan membuktikan sendiri bahwa kunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menguji dengan contoh. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam penalaran induktif</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti subbab ini dirumuskan begini: Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi pokok induktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
+    <li>Latihan pengujinya berbunyi "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dengan kunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menguji dengan contoh..</li>
+    <li>Kedudukannya menjembatani Pola menuju generalisasi menuju Menguji dengan contoh di dalam Penalaran induktif.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penalaran induktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi pokok induktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas contoh di dalam rangkaian penalaran induktif yang tidak dibahas subbab lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam penalaran induktif, apalagi bila sampai melompat ke jawaban pokok induktif tanpa memeriksa langkah dan syarat soalnya. Kedudukannya khas: subbab ini berdiri sesudah pola menuju generalisasi dan sebelum menguji dengan contoh, dan tekanan contoh tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal penalaran induktif, meniru alur contoh dari langkah pola dari contoh menimbulkan dugaan yang perlu diuji, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penalaran induktif diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Penyelesaiannya berjalan sebagai berikut: pola dari contoh menimbulkan dugaan yang perlu diuji. Kedudukan contoh di sini ialah jembatan: sesudah contoh penalaran induktif ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Soal sejajar untuk latihan ialah dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menguji dengan contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penalaran induktif. Ruang subbab sebelumnya ("Pola menuju generalisasi") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkupnya berhenti pada Contoh dalam Penalaran induktif. Pokok Menguji dengan contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Pola menuju generalisasi tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola menuju generalisasi" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penalaran induktif dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari Pola menuju generalisasi dibawa masuk, lalu diarahkan khusus menuju Contoh; dari sini jalan belajar berlanjut ke Menguji dengan contoh dalam Penalaran induktif. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -932,43 +1005,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian penalaran induktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menguji dengan contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menguji dengan contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam penalaran induktif</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian yang menjadi tumpuan menguji dengan contoh dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "dugaan suku berikutnya 5, 10, 15." dalam konteks penalaran induktif sampai memperoleh kunci 20 sebagai dugaan, bukan bukti</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok induktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji dengan contoh sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada penalaran induktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menguji generalisasi luas persegi dengan contoh berarti mengambil sisi yang belum dipakai, misalnya 6, dan membandingkan 36 dari generalisasi dengan 36 dari menghitung petak. Contoh menguji, tetapi tidak menggantikan alasan generalisasi itu sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji dengan contoh diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji dengan contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pilih sisi baru di luar daftar penemuan, hitung dengan aturan umum, hitung dengan cara langsung berupa petak atau perkalian sisi, dan nyatakan keduanya cocok atau tidak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji dengan contoh dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menguji dengan contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji dengan contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji dengan contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh uji: sisi 6 memberi 6 x 6 = 36 menurut aturan dan 36 petak menurut hitungan langsung. Latihan: uji sisi 9. Kunci: 81 dan 81.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penalaran induktif. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menguji dengan contoh saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran induktif. Penanda batasnya pada penalaran induktif ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji dengan contoh sebagai bahan mentahnya.</p>
-
+  <p>Sesudah contoh, urutan penalaran induktif berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji dengan contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penalaran induktif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas menguji dengan contoh adalah melompat ke jawaban pokok induktif tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "dugaan suku berikutnya 5, 10, 15." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 20 sebagai dugaan, bukan bukti melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -978,43 +1058,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian penalaran induktif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diarahkan menguasai Memeriksa celah bukti dalam lingkungan Penalaran induktif: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "dugaan suku berikutnya 5, 10, 15." sampai cocok dengan kunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menyusun argumen..</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam penalaran induktif</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Berbeda dari Menguji dengan contoh, tekanan di sini terletak sepenuhnya pada Memeriksa celah bukti.</li>
+    <li>Pengertian yang dipakai: Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal.</li>
+    <li>Ukurannya ialah latihan "dugaan suku berikutnya 5, 10, 15." yang berkunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menyusun argumen..</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada penalaran induktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal. Contoh keadaannya ialah keadaan khas memeriksa celah bukti di dalam rangkaian penalaran induktif yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda memeriksa celah bukti dari subbab tetangganya. Di antara menguji dengan contoh dan menyusun argumen, hanya subbab inilah yang menuntaskan memeriksa celah bukti dalam rangkaian penalaran induktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja memeriksa celah bukti pada penalaran induktif dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pola dari contoh menimbulkan dugaan yang perlu diuji dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Maya beraktivitas membantu pekerjaan rumah di teras rumah tetangga dan memperoleh soal contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Ia menulis langkahnya dengan teliti: pola dari contoh menimbulkan dugaan yang perlu diuji. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan penalaran induktif dengan tuntutan soalnya satu per satu. Latihan penutup untuknya: dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menyusun argumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penalaran induktif. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di sini hanya Memeriksa celah bukti yang diuraikan. Begitu pembahasan menyentuh Menyusun argumen, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
-
+  <p>Sesudah Menguji dengan contoh dikuasai, Memeriksa celah bukti menjadi tekanan berikutnya; penguasaan subbab ini menjadi modal memasuki Menyusun argumen. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa celah bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penalaran induktif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pada Memeriksa celah bukti, pembaca kerap melompat dari pengertian menuju jawaban. Obatnya ialah kembali ke rumusan "Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal." lalu mengerjakan latihan "dugaan suku berikutnya 5, 10, 15." langkah demi langkah.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1024,43 +1112,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian penalaran induktif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun argumen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun argumen sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam penalaran induktif</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian penalaran induktif sebagaimana dipakai khusus oleh menyusun argumen</li>
+    <li>Keterampilan menuntaskan "dugaan suku berikutnya 5, 10, 15." dalam konteks penalaran induktif sampai memperoleh kunci 20 sebagai dugaan, bukan bukti</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — pokok induktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun argumen, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menyusun argumen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penalaran induktif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang dimaksud menyusun argumen ialah sebagai berikut. Menyusun argumen berarti merangkai pernyataan-pernyataan beralasan dari yang diketahui menuju kesimpulan tanpa lompatan. Dalam penalaran induktif hal itu bertumpu pada pengertian: penalaran induktif menduga pola umum dari beberapa contoh yang diamati; dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban pokok induktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun argumen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun argumen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutannya: baca persoalan Penalaran induktif, tiru alur contoh yang diberikan, dan tutup dengan latihan "ialah dugaan suku berikutnya 5, 10, 15"; berhenti hanya bila kunci 20 sebagai dugaan, bukan bukti tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penalaran induktif yang memuat menyusun argumen: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menyusun argumen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun argumen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun argumen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Perhatikan persoalan berikut: contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Penyelesaiannya berjalan sebagai berikut: pola dari contoh menimbulkan dugaan yang perlu diuji. Kerjakan dengan pengertian Menyusun argumen langkah demi langkah, lalu lanjutkan ke latihan ialah dugaan suku berikutnya 5, 10, 15 Kunci: 20 sebagai dugaan, bukan bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penalaran induktif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menyusun argumen saja. Begitu pembahasan menyentuh menyusun langkah, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran induktif. Penanda batasnya pada penalaran induktif ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penalaran induktif untuk dipakai pada bab berikutnya, "Bukti langsung". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah memeriksa celah bukti, urutan penalaran induktif berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke jawaban pokok induktif tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 20 sebagai dugaan, bukan bukti dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1069,7 +1164,7 @@
 <details>
 <summary><h2>Bab 5: Bukti langsung</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun langkah; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti langsung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun langkah; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti langsung sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun langkah</h3></summary>
@@ -1077,43 +1172,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian bukti langsung. Pada akhir subbab, pembaca sanggup membedakan menyusun langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti langsung.</p>
-
+  <p>Pembaca diharapkan bisa menyusun langkah dengan tepat, sebagai bagian dari penguasaan bukti langsung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam bukti langsung</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Langkah pertama bukti langsung selalu menulis bentuk bilangan dari hipotesisnya.</li>
+    <li>n genap ditulis n = 2m sebelum operasi apa pun dilakukan.</li>
+    <li>Setiap baris berikutnya hanya memakai bentuk yang sudah ditulis sebelumnya.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menyusun langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti langsung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menyusun langkah bukti langsung dimulai dengan menulis bentuk yang diketahui paling awal: n genap berarti n = 2m. Langkah pertama ini menentukan seluruh jalan bukti; memilih bentuk yang salah membuat langkah berikutnya tidak bergerak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun langkah bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis definisi bilangan pada hipotesis sebagai persamaan lambang, kerjakan operasi yang diminta soal pada lambang itu, dan susun hasilnya menuju bentuk kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti langsung diambil kasus yang memuat menyusun langkah, lalu menyusun langkah dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: n genap ditulis n = 2m; n + 4 = 2m + 4 = 2(m + 2), jadi genap. Latihan: n genap, tunjukkan n + 6 genap. Kunci: 2(m + 3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti langsung dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batasnya menyusun langkah maju dari hipotesis menuju kesimpulan. Mengandaikan kesimpulan salah adalah jalan bukti tak langsung pada bab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun langkah meletakkan bekal bagi seluruh rangkaian bukti langsung. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti langsung dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Argumen runtut memperoleh isi pertamanya di sini: bentuk 2m adalah mata rantai pertama yang menghubungkan hipotesis dengan semua langkah berikutnya. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun langkah, kekeliruan khas pembaca adalah tertukar antara menyusun langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khasnya ialah mulai dari contoh n = 6 lalu mengaku membuktikan semua bilangan genap. Bukti harus tetap pada n = 2m sampai kesimpulan 2(m+2) tercapai.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1123,43 +1226,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian bukti langsung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam bukti langsung</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam bukti langsung</li>
+    <li>Keterampilan menuntaskan "buktikan 6+10 genap dengan bentuk 2m." dalam konteks bukti langsung sampai memperoleh kunci 16=2×8</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti langsung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam bukti langsung. Pokok ini ditegaskan lagi dari sisi langkah yang menopang kesimpulan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas contoh di dalam rangkaian bukti langsung yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah menyusun langkah dan sebelum menulis bukti, dan tekanan contoh tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah contoh dapat ditulis bernomor: (1) baca persoalan bukti langsung dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat; (3) uji pada latihan "buktikan 6+10 genap dengan bentuk 2m."; (4) cocokkan dengan kunci 16=2×8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Sinta beraktivitas merapikan catatan pelajaran di pos ronda dan memperoleh soal contoh bukti langsung: 12 genap ditambah 12 genap sama dengan 24 = 2×12, jadi jumlahnya genap. Ia menulis langkahnya dengan teliti: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti langsung ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki menulis bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti langsung. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti langsung. Penanda batasnya pada bukti langsung ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
-
+  <p>Sesudah menyusun langkah, urutan bukti langsung berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti langsung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas contoh adalah melompat ke jawaban langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "buktikan 6+10 genap dengan bentuk 2m." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 16=2×8 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1169,40 +1278,47 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian bukti langsung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam bukti langsung</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa menulis bukti ditempatkan pada rangkaian bukti langsung dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "buktikan 6+10 genap dengan bentuk 2m." dalam konteks bukti langsung sampai memperoleh kunci 16=2×8</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bukti sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menulis bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti langsung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menulis bukti langsung berarti berangkat dari bentuk yang diketahui dan melangkah maju: genap ditulis 2m, ganjil ditulis 2n+1, lalu jumlahnya disusun menjadi bentuk kesimpulan. Setiap baris hanya memakai baris sebelumnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bukti diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis kedua bilangan dalam bentuk 2m dan 2n+1, jumlahkan, kelompokkan menjadi dua kali bilangan bulat ditambah satu, dan simpulkan paritasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bukti dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menulis bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 6 + 7 ditulis 2×3 + (2×3+1) = 2×6+1 = 13, jadi jumlah genap dan ganjil adalah ganjil. Pengerjaan: bentuk 2(m+n)+1 menunjukkan ganjil. Latihan: buktikan 8 + 5 ganjil dengan cara itu. Kunci: 13 = 2×6+1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti langsung. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti langsung. Penanda batasnya pada bukti langsung ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bukti sebagai bahan mentahnya.</p>
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis bukti sebagai tekanan baru pada bukti langsung. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1212,40 +1328,46 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian bukti langsung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam bukti langsung</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis bukti dan sebelum menguji dengan contoh, dan tekanan memeriksa celah bukti tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "buktikan 6+10 genap dengan bentuk 2m." dalam konteks bukti langsung sampai memperoleh kunci 16=2×8</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — memeriksa celah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti langsung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Celah pada bukti langsung yang hanya memberi satu contoh ialah lompatan dari "berlaku pada contoh ini" menuju "berlaku untuk semua". Bukti langsung yang sah bekerja pada bentuk umum 2m, bukan pada satu pasang bilangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Baca bukti langkah demi langkah, tandai langkah yang mengganti bilangan umum dengan contoh tertentu, dan nyatakan perbaikan berupa bentuk umum yang seharusnya dipakai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh celah: "4 + 6 = 10 genap, jadi jumlah dua bilangan genap selalu genap" — celahnya ialah satu contoh dijadikan bukti untuk semua; perbaikan: (2m) + (2n) = 2(m+n). Latihan: apa celah "6+10 = 16, jadi semua jumlah genap adalah 16"? Kunci: kesimpulan melampaui contohnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti langsung. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menguji dengan contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti langsung. Penanda batasnya pada bukti langsung ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
+  <p>Sesudah menulis bukti, urutan bukti langsung berlanjut ke memeriksa celah bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1255,43 +1377,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian bukti langsung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menguji dengan contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menguji dengan contoh sebagai bekal menguasai bukti langsung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam bukti langsung</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Berbeda dari memeriksa celah bukti yang mendahuluinya, subbab ini menekankan menguji dengan contoh; sesudahnya barulah penerapan Menyusun langkah pada soal sehari-hari dikerjakan.</li>
+    <li>Keterampilan menuntaskan "buktikan 6+10 genap dengan bentuk 2m." dalam konteks bukti langsung sampai memperoleh kunci 16=2×8</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji dengan contoh sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada bukti langsung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengertian yang bekerja pada menguji dengan contoh ialah ini: Pokok ini ditegaskan lagi dari sisi langkah yang menopang kesimpulan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas menguji dengan contoh di dalam rangkaian bukti langsung yang tidak dibahas subbab lain. Karena itu pembahasan menguji dengan contoh tidak dapat ditukar dengan subbab lain dalam bukti langsung, apalagi bila sampai melompat ke jawaban langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya. Berbeda dari memeriksa celah bukti yang mendahuluinya, subbab ini menekankan menguji dengan contoh; sesudahnya barulah penerapan Menyusun langkah pada soal sehari-hari dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji dengan contoh diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji dengan contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Singkatnya, menguji dengan contoh dikerjakan dengan membaca soal bukti langsung, meniru alur contoh dari langkah bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji dengan contoh dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menguji dengan contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji dengan contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji dengan contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Rina sedang memeriksa ukuran peralatan di teras rumah tetangga ketika menjumpai persoalan contoh bukti langsung: 10 genap ditambah 8 genap sama dengan 18 = 2×9, jadi jumlahnya genap. Ia menanganinya begini: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Sesudah itu ia berlatih dengan buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki penerapan Menyusun langkah pada soal sehari-hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti langsung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Menyusun langkah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai bukti langsung; kelanjutan berupa penerapan Menyusun langkah pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti langsung ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun langkah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji dengan contoh sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian bukti langsung. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji dengan contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti langsung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menguji dengan contoh ialah melompat ke jawaban langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 16=2×8 dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1301,43 +1423,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun langkah pada soal sehari-hari secara tepat dalam rangkaian bukti langsung. Pada akhir subbab, pembaca sanggup membedakan penerapan Menyusun langkah pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti langsung.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Menyusun langkah pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun langkah pada soal sehari-hari dalam bukti langsung</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Harga jajan dalam ribu dinyatakan sebagai bilangan genap 2a dan 2b.</li>
+    <li>Faktor dua dikeluarkan sesudah kedua harga dijumlahkan.</li>
+    <li>Kesimpulan harian berbunyi jumlah dua harga genap ribu tetap genap ribu.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menyusun langkah pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (penerapan Menyusun langkah pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada bukti langsung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Di kantin, bukti langsung sederhana tampak ketika dua harga genap ribu dijumlahkan: 4 ribu + 6 ribu selalu berjumlah ribuan genap. Bentuk umumnya 2a + 2b = 2(a + b) menjelaskan mengapa hasil jajan berapa pun tetap genap ribu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menyusun langkah pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menyusun langkah pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Nyatakan harga dalam ribu sebagai bilangan genap 2a dan 2b, jumlahkan, faktorkan dua yang sama, dan simpulkan jumlahnya tetap kelipatan dua ribu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti langsung yang memuat penerapan Menyusun langkah pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada penerapan Menyusun langkah pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menyusun langkah pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menyusun langkah pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 8 ribu + 10 ribu ditulis 2 x 4 + 2 x 5 = 2 x 9 = 18 ribu. Latihan: jumlah 6 ribu dan 14 ribu dalam bentuk itu. Kunci: 2 x 10 = 20 ribu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti langsung. Ruang subbab sebelumnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penerapannya terbatas pada harga kelipatan dua ribu di kantin. Harga ganjil ribu dan kembalian campuran tidak dipaksakan ke bentuk 2a + 2b ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun langkah pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti langsung untuk dipakai pada bab berikutnya, "Bukti dengan kontradiksi". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguji dengan contoh memberi angka 8 ribu dan 10 ribu; penerapan ini menaikkan angka itu menjadi bentuk umum yang berlaku untuk harga genap ribu mana pun. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menyusun langkah pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khasnya ialah menyimpulkan dari satu kali jajan saja. Dua harga 8 dan 10 ribu berjumlah 18 ribu adalah contoh; buktinya adalah 2 x 4 + 2 x 5 = 2 x 9 untuk sembarang harga genap.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1346,7 +1474,7 @@
 <details>
 <summary><h2>Bab 6: Bukti dengan kontradiksi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui mengandaikan ingkaran; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontradiksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui mengandaikan ingkaran; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontradiksi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengandaikan ingkaran</h3></summary>
@@ -1354,40 +1482,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengandaikan ingkaran secara tepat dalam rangkaian bukti dengan kontradiksi. Pada akhir subbab, pembaca sanggup membedakan mengandaikan ingkaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dengan kontradiksi.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengandaikan ingkaran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengandaikan ingkaran dalam bukti dengan kontradiksi</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Menyusun langkah pada soal sehari-hari dan sebelum contoh, dan tekanan mengandaikan ingkaran tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "andaikan 9 genap, apa yang terjadi?" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci tidak ada k bulat dengan 2k = 9</li>
+    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada mengandaikan ingkaran wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengandaikan ingkaran, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — mengandaikan ingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan kontradiksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penalaran modular mencocokkan sisa pembagian: dua bilangan setara bila bersisa sama pada pembagi yang sama. 17 dan 23 setara modulo 6 sebab keduanya bersisa 5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengandaikan ingkaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengandaikan ingkaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bagi kedua bilangan dengan modulusnya, tuliskan sisanya masing-masing, dan nyatakan setara hanya bila kedua sisa itu sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dengan kontradiksi yang memuat mengandaikan ingkaran: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada mengandaikan ingkaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengandaikan ingkaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengandaikan ingkaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 17 mod 6 bersisa 5 dan 23 mod 6 bersisa 5, jadi keduanya setara modulo 6. Pengerjaan: 17 = 6×2+5 dan 23 = 6×3+5. Latihan: setarakah 14 dan 20 modulo 6? Kunci: ya, sama-sama sisa 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan kontradiksi. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mengandaikan ingkaran pada bukti dengan kontradiksi berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab mengandaikan ingkaran ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengandaikan ingkaran meletakkan bekal bagi seluruh rangkaian bukti dengan kontradiksi. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung penerapan Menyusun langkah pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengandaikan ingkaran dalam rangkaian bukti dengan kontradiksi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1397,43 +1533,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian bukti dengan kontradiksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Bukti dengan kontradiksi, diuji oleh latihan "Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk ", dan dinyatakan tuntas bila kunci tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti. terjangkau tanpa bantuan contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam bukti dengan kontradiksi</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Yang pertama ditangkap pembaca ialah pengertian Contoh: Pokok contoh dalam bukti dengan kontradiksi berdiri di atas pengertian berikut.</li>
+    <li>Sesudah pengertian itu, latihan "Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk " dikerjakan sampai kunci tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti..</li>
+    <li>Bagian ini tidak mengulang Mengandaikan ingkaran; ia melangkah khusus ke pekerjaan Contoh.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan kontradiksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok contoh dalam bukti dengan kontradiksi berdiri di atas pengertian berikut. Bukti dengan kontradiksi mengandaikan lawan kesimpulan benar, lalu menunjukkan pengandaian itu menimbulkan kemustahilan, sehingga kesimpulan semula pasti benar Pada bukti dengan kontradiksi, pengertian itu dipakai khusus untuk contoh dan tidak ditukar dengan subbab tetangganya. Karena itu mengandaikan kesimpulan benar, bukan lawannya, pada bukti kontradiksi diperlakukan sebagai kekeliruan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa pekerjaan dengan urutan terbalik: mulai dari kunci tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti, telusuri kembali langkah contoh pada contoh, dan pastikan latihan "lanjutannya berbunyi andaikan 9 genap, apa yang terjadi?" memang menuntut langkah yang sama pada bukti dengan kontradiksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk mading diminta menuntaskan contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Ia menjawab tantangan itu langkah demi langkah: Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti dengan kontradiksi ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: lanjutannya berbunyi andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dengan kontradiksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengandaikan ingkaran") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batasnya tegas: pengertian dan latihan Contoh masuk, sedangkan Menulis bukti dan pengulangan Mengandaikan ingkaran berada di luar uraian subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengandaikan ingkaran" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
-
+  <p>Hubungannya dua arah: ia menerima bekal Mengandaikan ingkaran dan menyiapkan pembaca menghadapi Menulis bukti, dengan Contoh sebagai mata rantai tengahnya. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dengan kontradiksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas subbab ini ialah mencampur pekerjaan Contoh dengan Mengandaikan ingkaran. Keduanya berdekatan dalam Bukti dengan kontradiksi, tetapi latihan "Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk " hanya menuntut pekerjaan subbab ini.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1443,40 +1587,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian bukti dengan kontradiksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam bukti dengan kontradiksi</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Letak menulis bukti di antara subbab-subbab bukti dengan kontradiksi beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "andaikan 9 genap, apa yang terjadi?" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci tidak ada k bulat dengan 2k = 9</li>
+    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada menulis bukti wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis bukti dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menulis bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dengan kontradiksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kasus kecil modular memulai dari jam dinding: sesudah 12 kembali ke 1. Dari jam itulah sisa pembagian oleh 12 menjadi gambaran pertama penalaran modular setiap orang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis bukti bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung waktu pada jam 12-an dengan menjumlahkan lalu mengurangkan 12 bila melebihi, dan catat hasilnya sebagai sisa modulo 12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dengan kontradiksi diambil kasus yang memuat menulis bukti, lalu menulis bukti dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pukul 9 ditambah 5 jam adalah pukul 2 sebab 14−12 = 2. Pengerjaan: kelebihan 12 dibuang sebagai satu putaran penuh. Latihan: pukul 10 ditambah 4 jam. Kunci: pukul 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dengan kontradiksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menulis bukti pada bukti dengan kontradiksi berhenti sebelum pokok memeriksa celah bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti dengan kontradiksi dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah contoh, urutan bukti dengan kontradiksi berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1486,40 +1638,45 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian bukti dengan kontradiksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa celah bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam bukti dengan kontradiksi</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian bukti dengan kontradiksi sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
+    <li>Keterampilan menuntaskan "andaikan 9 genap, apa yang terjadi?" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci tidak ada k bulat dengan 2k = 9</li>
+    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada memeriksa celah bukti wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — memeriksa celah bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan kontradiksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada memeriksa celah bukti ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kontradiksi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas memeriksa celah bukti di dalam rangkaian bukti dengan kontradiksi yang tidak dibahas subbab lain. Karena itu pembahasan memeriksa celah bukti tidak dapat ditukar dengan subbab lain dalam bukti dengan kontradiksi, apalagi bila sampai mengandaikan kesimpulan benar, bukan lawannya, pada bukti kontradiksi. Berbeda dari menulis bukti yang mendahuluinya, subbab ini menekankan memeriksa celah bukti; sesudahnya barulah menguji dengan contoh dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur memeriksa celah bukti pada rangkaian bukti dengan kontradiksi bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "andaikan 9 genap, apa yang terjadi?", dan diakhiri pencocokan dengan kunci tidak ada k bulat dengan 2k = 9 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di halaman sekolah tentang contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Tuti menjawab sambil menulis:  Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan bukti dengan kontradiksi dengan tuntutan soalnya satu per satu. Guru menutup dengan latihan andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki menguji dengan contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan kontradiksi. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memeriksa celah bukti pada bukti dengan kontradiksi berhenti sebelum pokok menguji dengan contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
+  <p>Sesudah menulis bukti, urutan bukti dengan kontradiksi berlanjut ke memeriksa celah bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1529,43 +1686,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian bukti dengan kontradiksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji dengan contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menguji dengan contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam bukti dengan kontradiksi</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengapa menguji dengan contoh ditempatkan pada rangkaian bukti dengan kontradiksi dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "andaikan 9 genap, apa yang terjadi?" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci tidak ada k bulat dengan 2k = 9</li>
+    <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada menguji dengan contoh wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menguji dengan contoh dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menguji dengan contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dengan kontradiksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, menguji dengan contoh dibedakan oleh tekanannya sendiri di dalam bukti dengan kontradiksi. Pokok ini ditegaskan lagi dari sisi pokok kontradiksi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas menguji dengan contoh di dalam rangkaian bukti dengan kontradiksi yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum membalik pernyataan, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menguji dengan contoh bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menguji dengan contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menguji dengan contoh dalam bukti dengan kontradiksi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari  — kemudian menguji diri pada "andaikan 9 genap, apa yang terjadi?" yang jawabannya tidak ada k bulat dengan 2k = 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dengan kontradiksi diambil kasus yang memuat menguji dengan contoh, lalu menguji dengan contoh dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menguji dengan contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menguji dengan contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di balai warga, Sinta menerima tantangan contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki membalik pernyataan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan kontradiksi. Ruang subbab sebelumnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai bukti dengan kontradiksi; kelanjutan berupa membalik pernyataan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dengan kontradiksi untuk dipakai pada bab berikutnya, "Bukti dengan kontraposisi". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti dengan kontradiksi dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari memeriksa celah bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji dengan contoh sebagai tekanan baru pada bukti dengan kontradiksi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menguji dengan contoh, kekeliruan khas pembaca adalah tertukar antara menguji dengan contoh dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jebakan khas menguji dengan contoh adalah mengandaikan kesimpulan benar, bukan lawannya, pada bukti kontradiksi. Karena itu latihan "andaikan 9 genap, apa yang terjadi?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci tidak ada k bulat dengan 2k = 9 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1574,7 +1738,7 @@
 <details>
 <summary><h2>Bab 7: Bukti dengan kontraposisi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membalik pernyataan; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontraposisi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membalik pernyataan; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan kontraposisi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membalik pernyataan</h3></summary>
@@ -1582,43 +1746,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membalik pernyataan secara tepat dalam rangkaian bukti dengan kontraposisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membalik pernyataan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membalik pernyataan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membalik pernyataan dalam bukti dengan kontraposisi</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Di antara menguji dengan contoh dan contoh, hanya subbab inilah yang menuntaskan membalik pernyataan dalam rangkaian bukti dengan kontraposisi.</li>
+    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
+    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada membalik pernyataan wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membalik pernyataan, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — membalik pernyataan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan kontraposisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bukti tak langsung atau pembuktian dengan kontradiksi berangkat dari pengandaian lawan kesimpulan. Yang dicari bukan kesimpulan langsung, melainkan pertentangan dengan yang diketahui benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membalik pernyataan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membalik pernyataan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Andaikan kesimpulan salah, tarik akibat pengandaian itu langkah demi langkah, dan berhenti ketika akibatnya bertentangan dengan fakta yang diberikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dengan kontraposisi yang memuat membalik pernyataan: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada membalik pernyataan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membalik pernyataan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membalik pernyataan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: andaikan jumlah dua bilangan genap adalah ganjil; jumlahnya 2m+2n = 2(m+n) yang genap — bertentangan dengan pengandaian, jadi jumlahnya genap. Latihan: andaikan 9 ganjil dikurangi genap hasilnya genap; apa akibatnya? Kunci: 9−genap tetap ganjil, kontradiksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dengan kontraposisi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membalik pernyataan dalam bingkai bukti dengan kontraposisi; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab membalik pernyataan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membalik pernyataan meletakkan bekal bagi seluruh rangkaian bukti dengan kontraposisi. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari menguji dengan contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membalik pernyataan sebagai tekanan baru pada bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membalik pernyataan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada membalik pernyataan ialah membalik implikasi tanpa menegasikan kedua bagiannya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil jika n tidak genap (ganjil) maka n bukan kelipatan 4 dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1628,40 +1799,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian bukti dengan kontraposisi. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dengan kontraposisi.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai bukti dengan kontraposisi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam bukti dengan kontraposisi</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa contoh ditempatkan pada rangkaian bukti dengan kontraposisi dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
+    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada contoh wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan kontraposisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam bukti dengan kontraposisi. Pokok ini ditegaskan lagi dari sisi pokok kontraposisi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas contoh di dalam rangkaian bukti dengan kontraposisi yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah membalik pernyataan dan sebelum menulis bukti, dan tekanan contoh tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal bukti dengan kontraposisi, meniru alur contoh dari langkah contoh pada subbab ini dipilih sebagai wakil paling jelas dari bukti dengan kontraposisi sebelum kegiatan lain dikerjakan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dengan kontraposisi diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu menimbang bahan prakarya di pasar pagi, Rina menerima tantangan contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Ia menjawab tantangan itu langkah demi langkah:  Contoh pada subbab ini dipilih sebagai wakil paling jelas dari bukti dengan kontraposisi sebelum kegiatan lain dikerjakan. Tantangan penutupnya: kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki menulis bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dengan kontraposisi. Ruang subbab sebelumnya ("Membalik pernyataan") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti dengan kontraposisi. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membalik pernyataan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti dengan kontraposisi dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung membalik pernyataan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1671,43 +1850,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian bukti dengan kontraposisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam bukti dengan kontraposisi</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengapa menulis bukti ditempatkan pada rangkaian bukti dengan kontraposisi dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
+    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada menulis bukti wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis bukti dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan kontraposisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menulis bukti kontraposisi berarti membuktikan bentuk yang dibalik dan dinegasikan, bukan implikasi aslinya secara langsung. Untuk "jika n kuadrat genap maka n genap", yang dibuktikan adalah "jika n ganjil maka n kuadrat ganjil".</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis bukti bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis kontraposisi implikasi, ambil bentuk bilangan pada syaratnya (ganjil = 2m+1), kuadratkan, dan tunjukkan hasilnya memenuhi kesimpulan kontraposisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dengan kontraposisi diambil kasus yang memuat menulis bukti, lalu menulis bukti dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: n ganjil ditulis 2m+1; kuadratnya 4m²+4m+1 = 2(2m²+2m)+1, berbentuk ganjil; untuk m = 2 diperoleh 25 yang ganjil. Latihan: kuadrat 7 menurut bentuk itu. Kunci: 49, ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan kontraposisi. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menulis bukti pada bukti dengan kontraposisi berhenti sebelum pokok memeriksa celah bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti dengan kontraposisi dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis bukti dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis bukti, kekeliruan khas pembaca adalah tertukar antara menulis bukti dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jebakan khas menulis bukti adalah membalik implikasi tanpa menegasikan kedua bagiannya. Karena itu latihan "kontraposisi "jika n kelipatan 4 maka n genap"." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1717,40 +1903,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian bukti dengan kontraposisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa celah bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam bukti dengan kontraposisi</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Berbeda dari menulis bukti yang mendahuluinya, subbab ini menekankan memeriksa celah bukti; sesudahnya barulah menguji dengan contoh dikerjakan.</li>
+    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
+    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada memeriksa celah bukti wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada bukti dengan kontraposisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kontradiksi diturunkan dengan mengambil lawan kesimpulan sebagai premis sementara dan menghitung akibatnya sampai menabrak fakta soal. Tabrakan itu harus berupa pernyataan yang jelas-jelas berlawanan, misalnya 5 yang sekaligus genap dan ganjil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis lawan kesimpulan, hitung akibatnya dengan aturan yang diketahui, dan nyatakan kalimat penabraknya secara eksplisit sebelum bukti ditutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: andaikan 7 genap, yaitu 7 = 2k; maka 7 ganjil menurut bentuknya dan genap menurut pengandaian — penabrak eksplisit ini menutup bukti. Latihan: penabrak untuk pengandaian "10 ganjil". Kunci: 10 = 2×5 berbentuk genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan kontraposisi. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memeriksa celah bukti pada bukti dengan kontraposisi berhenti sebelum pokok menguji dengan contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
+  <p>Bekal dari menulis bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1760,43 +1954,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian bukti dengan kontraposisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji dengan contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menguji dengan contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam bukti dengan kontraposisi</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Membalik pernyataan pada soal sehari-hari, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
+    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada menguji dengan contoh wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji dengan contoh sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada bukti dengan kontraposisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa bukti tak langsung berarti setiap langkah dari pengandaian menuju kontradiksi ditelusuri keabsahannya. Bukti yang kontradiksinya datang dari kesalahan hitung, bukan dari pengandaiannya, adalah bukti yang gugur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji dengan contoh diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji dengan contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Baca bukti dari pengandaian, periksa satu per satu langkahnya, tandai langkah yang tidak mengikuti, dan nyatakan kontradiksi sah hanya bila semua langkah sebelumnya sah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji dengan contoh dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menguji dengan contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji dengan contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji dengan contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh pemeriksaan: pengandaian "√2 rasional" dilanjutkan pecahan paling sederhana; langkah yang diperiksa adalah kedua pembilang-penyebut ternyata genap — bertentangan dengan "paling sederhana". Latihan: apa yang bertentangan bila 6 dikatakan ganjil tetapi 6 = 2×3? Kunci: bentuk 2×3 itu genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan kontraposisi. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Membalik pernyataan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai bukti dengan kontraposisi; kelanjutan berupa penerapan Membalik pernyataan pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membalik pernyataan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji dengan contoh sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji dengan contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dengan kontraposisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena membalik implikasi tanpa menegasikan kedua bagiannya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4 terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1806,43 +2007,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membalik pernyataan pada soal sehari-hari secara tepat dalam rangkaian bukti dengan kontraposisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Membalik pernyataan pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Membalik pernyataan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membalik pernyataan pada soal sehari-hari dalam bukti dengan kontraposisi</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kedudukan penerapan Membalik pernyataan pada soal sehari-hari terhadap subbab sebelum dan sesudahnya dalam bukti dengan kontraposisi</li>
+    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
+    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada penerapan Membalik pernyataan pada soal sehari-hari wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Membalik pernyataan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Membalik pernyataan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan kontraposisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sebelum penerapan Membalik pernyataan pada soal sehari-hari dikerjakan, pengertian bukti dengan kontraposisi berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi pokok kontraposisi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas penerapan Membalik pernyataan pada soal sehari-hari di dalam rangkaian bukti dengan kontraposisi yang tidak dibahas subbab lain; di situlah letak khas penerapan Membalik pernyataan pada soal sehari-hari. Di antara menguji dengan contoh dan pemeriksaan hasil pekerjaan tentang Membalik pernyataan, hanya subbab inilah yang menuntaskan penerapan Membalik pernyataan pada soal sehari-hari dalam rangkaian bukti dengan kontraposisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Membalik pernyataan pada soal sehari-hari diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Membalik pernyataan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penerapan Membalik pernyataan pada soal sehari-hari dalam bukti dengan kontraposisi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari pada penerapan membalik pernyataan pada soal sehari-hari, hitungan bukti dengan kontraposisi dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu — kemudian menguji diri pada "kontraposisi "jika n kelipatan 4 maka n genap"." yang jawabannya jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Membalik pernyataan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Membalik pernyataan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Membalik pernyataan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Membalik pernyataan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sinta di kelas seusai pelajaran selagi mengukur keperluan lomba kelas menghadapi contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Penyelesaiannya berjalan sebagai berikut:  Pada penerapan Membalik pernyataan pada soal sehari-hari, hitungan bukti dengan kontraposisi dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Soal sejajar untuk latihan ialah kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki pemeriksaan hasil pekerjaan tentang Membalik pernyataan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan kontraposisi. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Membalik pernyataan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan Membalik pernyataan pada soal sehari-hari pada bukti dengan kontraposisi berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Membalik pernyataan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Membalik pernyataan pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, penerapan Membalik pernyataan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Membalik pernyataan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Membalik pernyataan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung menguji dengan contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Membalik pernyataan pada soal sehari-hari dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Membalik pernyataan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dengan kontraposisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas penerapan Membalik pernyataan pada soal sehari-hari adalah membalik implikasi tanpa menegasikan kedua bagiannya. Karena itu latihan "kontraposisi "jika n kelipatan 4 maka n genap"." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1852,40 +2060,47 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Membalik pernyataan secara tepat dalam rangkaian bukti dengan kontraposisi. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Membalik pernyataan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dengan kontraposisi.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Membalik pernyataan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Membalik pernyataan dalam bukti dengan kontraposisi</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Letak pemeriksaan hasil pekerjaan tentang Membalik pernyataan di antara subbab-subbab bukti dengan kontraposisi beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "kontraposisi "jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4</li>
+    <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Membalik pernyataan wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Membalik pernyataan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Membalik pernyataan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dengan kontraposisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Perhatikan pengertian ini sebelum mengerjakan pemeriksaan hasil pekerjaan tentang Membalik pernyataan. Membalik pernyataan pada kontraposisi berarti menukar tempat syarat dan kesimpulan sekaligus menegasikan keduanya. Dalam bukti dengan kontraposisi hal itu bertumpu pada pengertian: kontraposisi suatu implikasi membalik dan menegasikan kedua bagiannya; implikasi dan kontraposisinya selalu mempunyai nilai kebenaran yang sama. Bila pengertian itu kabur, pekerjaan mudah tergelincir menjadi membalik implikasi tanpa menegasikan kedua bagiannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Membalik pernyataan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Membalik pernyataan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan pemeriksaan hasil pekerjaan tentang Membalik pernyataan dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap"" berkunci jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Membalik pernyataan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada pemeriksaan hasil pekerjaan tentang Membalik pernyataan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Membalik pernyataan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Membalik pernyataan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh pengerjaan: kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Cara menyelesaikannya:  Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Membalik pernyataan ialah kesesuaian satuan dan kewajaran hasil bukti dengan kontraposisi; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Latihan penutupnya: lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap" Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dengan kontraposisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Membalik pernyataan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Membalik pernyataan pada bukti dengan kontraposisi berhenti sebelum pokok membagi menjadi kasus; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Membalik pernyataan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Membalik pernyataan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Membalik pernyataan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dengan kontraposisi untuk dipakai pada bab berikutnya, "Bukti dengan membagi kasus". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Membalik pernyataan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung penerapan Membalik pernyataan pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Membalik pernyataan dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1894,7 +2109,7 @@
 <details>
 <summary><h2>Bab 8: Bukti dengan membagi kasus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membagi menjadi kasus; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan membagi kasus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membagi menjadi kasus; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan membagi kasus sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi menjadi kasus</h3></summary>
@@ -1902,43 +2117,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi menjadi kasus secara tepat dalam rangkaian bukti dengan membagi kasus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membagi menjadi kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di penghujung Membagi menjadi kasus, pembaca diharapkan dapat menjelaskan kembali pengertian subbab ini dengan kata-katanya sendiri lalu menuntaskan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi di warung i" berkunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8..</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi menjadi kasus dalam bukti dengan membagi kasus</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Membagi menjadi kasus dipelajari sebagai pekerjaan khas Bukti dengan membagi kasus, dengan pengertian: Pokok membagi menjadi kasus dalam bukti dengan membagi kasus berdiri di atas pengertian berikut.</li>
+    <li>Pekerjaan itu diuji pada "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi di warung i"; kunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. adalah tanda berhenti yang sah.</li>
+    <li>Sesudah subbab ini pembaca bergerak menuju Contoh.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membagi menjadi kasus dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (membagi menjadi kasus) diurai lebih dulu, sebab kekeliruan pada bukti dengan membagi kasus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pokok membagi menjadi kasus dalam bukti dengan membagi kasus berdiri di atas pengertian berikut. Membagi menjadi kasus berarti memecah seluruh kemungkinan menjadi kelompok-kelompok yang tidak tumpang tindih dan bersama-sama menutupi semuanya. Dalam bukti dengan membagi kasus hal itu bertumpu pada pengertian: bukti dengan membagi kasus memeriksa semua kemungkinan yang saling lepas dan bersama-sama menutupi seluruh keadaan, lalu membuktikan kesimpulan pada tiap kasus. Karena itu melompat ke jawaban pembagian kemungkinan tanpa memeriksa langkah dan syarat soalnya diperlakukan sebagai kekeliruan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membagi menjadi kasus bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membagi menjadi kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutannya: baca persoalan Bukti dengan membagi kasus, tiru alur contoh yang diberikan, dan tutup dengan latihan "paritas hasil kali 7×8"; berhenti hanya bila kunci genap sebab ada faktor 8 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dengan membagi kasus diambil kasus yang memuat membagi menjadi kasus, lalu membagi menjadi kasus dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membagi menjadi kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membagi menjadi kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Perhatikan persoalan berikut: Contoh dalam percakapan: guru bertanya kepada Rudi di warung ibu tentang contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Kerjakan dengan pengertian Membagi menjadi kasus langkah demi langkah, lalu lanjutkan ke latihan paritas hasil kali 7×8 Kunci: genap sebab ada faktor 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dengan membagi kasus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan tidak melebar ke Contoh; ia selesai begitu latihan Membagi menjadi kasus tuntas dan kunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diperiksa.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membagi menjadi kasus meletakkan bekal bagi seluruh rangkaian bukti dengan membagi kasus. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti dengan membagi kasus dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Urutan belajar pada Bukti dengan membagi kasus menempatkan Membagi menjadi kasus sesudah pemeriksaan hasil pekerjaan tentang Membalik pernyataan; kedudukan itu menentukan bekal yang boleh dianggap sudah dikuasai pembaca. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membagi menjadi kasus, kekeliruan khas pembaca adalah tertukar antara membagi menjadi kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan yang dijaga ialah kunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diterima tanpa pengerjaan. Setiap klaim selesai pada Membagi menjadi kasus harus dapat menunjukkan jalan menuju kunci latihan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi di warung i".</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1948,43 +2171,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian bukti dengan membagi kasus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diarahkan menguasai Contoh dalam lingkungan Bukti dengan membagi kasus: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "penutup untuknya: paritas hasil kali 7×8" sampai cocok dengan kunci genap sebab ada faktor 8..</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam bukti dengan membagi kasus</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Berbeda dari Membagi menjadi kasus, tekanan di sini terletak sepenuhnya pada Contoh.</li>
+    <li>Pengertian yang dipakai: Yang dimaksud contoh ialah sebagai berikut.</li>
+    <li>Ukurannya ialah latihan "penutup untuknya: paritas hasil kali 7×8" yang berkunci genap sebab ada faktor 8..</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada bukti dengan membagi kasus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud contoh ialah sebagai berikut. Bukti dengan membagi kasus memeriksa semua kemungkinan yang saling lepas dan bersama-sama menutupi seluruh keadaan, lalu membuktikan kesimpulan pada tiap kasus Pada bukti dengan membagi kasus, pengertian itu dipakai khusus untuk contoh dan tidak ditukar dengan subbab tetangganya. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban pembagian kemungkinan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan Contoh dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "penutup untuknya: paritas hasil kali 7×8" berkunci genap sebab ada faktor 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dengan membagi kasus yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh pengerjaan: contoh membagi kasus: untuk 2 dan 3 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 6 genap. Ia menulis langkahnya dengan teliti: kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap. Latihan penutupnya: penutup untuknya: paritas hasil kali 7×8 Kunci: genap sebab ada faktor 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dengan membagi kasus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membagi menjadi kasus") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di sini hanya Contoh yang diuraikan. Begitu pembahasan menyentuh Menulis bukti, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi menjadi kasus" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah Membagi menjadi kasus dikuasai, Contoh menjadi tekanan berikutnya; penguasaan subbab ini menjadi modal memasuki Menulis bukti. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pada Contoh, pembaca kerap melompat dari pengertian menuju jawaban. Obatnya ialah kembali ke rumusan "Yang dimaksud contoh ialah sebagai berikut." lalu mengerjakan latihan "penutup untuknya: paritas hasil kali 7×8" langkah demi langkah.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1994,40 +2224,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian bukti dengan membagi kasus. Pada akhir subbab, pembaca sanggup membedakan menulis bukti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dengan membagi kasus.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam bukti dengan membagi kasus</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "paritas hasil kali 7×8." dalam konteks bukti dengan membagi kasus sampai memperoleh kunci genap sebab ada faktor 8</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — pembagian kemungkinan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis bukti dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menulis bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dengan membagi kasus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Apa yang dimaksud menulis bukti pada bukti dengan membagi kasus? Jawabannya bertumpu pada pengertian ini: Bukti dengan membagi kasus memeriksa semua kemungkinan yang saling lepas dan bersama-sama menutupi seluruh keadaan, yang di dalam subbab menulis bukti ditekankan secara khusus, lalu membuktikan kesimpulan pada tiap kasus. Contoh keadaannya ialah keadaan khas menulis bukti di dalam rangkaian bukti dengan membagi kasus yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda menulis bukti dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis bukti bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menulis bukti dalam bukti dengan membagi kasus, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap — kemudian menguji diri pada "paritas hasil kali 7×8." yang jawabannya genap sebab ada faktor 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dengan membagi kasus diambil kasus yang memuat menulis bukti, lalu menulis bukti dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Joko sedang merapikan catatan pelajaran di gudang kecil sekolah ketika menjumpai persoalan contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Ia menanganinya begini: kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap. Sesudah itu ia berlatih dengan paritas hasil kali 7×8. Kunci: genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki memeriksa celah bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dengan membagi kasus. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti dengan membagi kasus. Penanda batasnya pada bukti dengan membagi kasus ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti dengan membagi kasus dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah contoh, urutan bukti dengan membagi kasus berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2037,40 +2275,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian bukti dengan membagi kasus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai bukti dengan membagi kasus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam bukti dengan membagi kasus</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian bukti dengan membagi kasus sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
+    <li>Keterampilan menuntaskan "paritas hasil kali 7×8." dalam konteks bukti dengan membagi kasus sampai memperoleh kunci genap sebab ada faktor 8</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pembagian kemungkinan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa celah bukti dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — memeriksa celah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dengan membagi kasus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membaca bukti berarti mengikuti argumen dari hipotesisnya, bukan dari kesimpulannya pulang pergi. Pembaca yang bolak-balik kehilangan tempat asumsi dipakai dalam rangkaian langkah itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa celah bukti bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa celah bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca bukti dari baris pertama, tandai tempat hipotesis pertama kali dipakai, dan lanjutkan ke kesimpulan tanpa kembali ke belakang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dengan membagi kasus diambil kasus yang memuat memeriksa celah bukti, lalu memeriksa celah bukti dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa celah bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa celah bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh bacaan: hipotesis "n genap" dipakai pada baris n = 2m; dari sana n² = 4m² dibaca maju sampai kesimpulan. Pengerjaan: asumsi bertanda pada baris pemakaiannya. Latihan: pada baris mana "m bulat" dipakai? Kunci: baris 2m yang menuntut m bulat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dengan membagi kasus. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai bukti dengan membagi kasus; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan membagi kasus ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bukti dengan membagi kasus dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian bukti dengan membagi kasus. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2080,43 +2326,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian bukti dengan membagi kasus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun argumen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan bukti dengan membagi kasus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam bukti dengan membagi kasus</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kesimpulan tiap kasus ditulis terpisah sebelum keduanya digabungkan.</li>
+    <li>Kalimat penutup menyebut semua kasus yang mungkin sudah habis dibahas.</li>
+    <li>Alasan pada kasus genap tidak dicampur dengan alasan pada kasus ganjil.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun argumen sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menyusun argumen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dengan membagi kasus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menyusun argumen bagi kasus berarti kesimpulan tiap kasus ditulis terpisah sebelum digabungkan. Argumen berbunyi: pada kasus genap begini, pada kasus ganjil begitu, dan karena hanya dua kasus itu yang ada, kesimpulan berlaku untuk semua.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun argumen diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun argumen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis kesimpulan untuk kasus pertama, tulis kesimpulan untuk kasus kedua dengan alasan masing-masing, lalu gabungkan dengan kalimat penutup yang menyebut kedua kasus sudah habis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun argumen dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menyusun argumen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun argumen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun argumen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: kelipatan 3 dibuktikan bersisa 0 pada kasus 3k, sedangkan bukan kelipatan ditangani kasus 3k+1 dan 3k+2 secara terpisah. Latihan: dua kasus paritas n untuk n kuadrat. Kunci: genap menghasilkan genap, ganjil menghasilkan ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dengan membagi kasus. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Membagi menjadi kasus pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkupnya menyusun argumen dari kasus-kasus yang sudah dibagi. Menemukan cara membagi kasus yang tepat menjadi pokok subbab sebelumnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membagi menjadi kasus pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun argumen sebagai bahan mentahnya.</p>
-
+  <p>Bukti langsung berjalan satu jalan lurus; argumen kasus bercabang dua lalu bertemu lagi pada kesimpulan yang digabungkan di akhir. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun argumen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dengan membagi kasus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khasnya ialah menggabungkan kesimpulan sebelum kasus kedua selesai dibuktikan. Paritas n kuadrat belum terbukti bila kasus ganjil belum menunjukkan bentuk 2k+1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2126,43 +2380,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membagi menjadi kasus pada soal sehari-hari secara tepat dalam rangkaian bukti dengan membagi kasus. Pada akhir subbab, pembaca sanggup membedakan penerapan Membagi menjadi kasus pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dengan membagi kasus.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Membagi menjadi kasus pada soal sehari-hari sebagai bekal menguasai bukti dengan membagi kasus.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membagi menjadi kasus pada soal sehari-hari dalam bukti dengan membagi kasus</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Setiap keadaan cuaca pada rencana perjalanan harus mempunyai tindakan sendiri.</li>
+    <li>Keadaan tanpa tindakan menandakan rencana kasus yang belum lengkap.</li>
+    <li>Daftar keadaan diperiksa satu per satu sama seperti daftar kasus dalam bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membagi menjadi kasus pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (penerapan Membagi menjadi kasus pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada bukti dengan membagi kasus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membagi kasus di jalan pulang sekolah berarti memilih rute menurut cuaca: hujan memilih rute beratap, cerah memilih rute taman. Seperti bukti kasus, setiap keadaan cuaca harus mempunyai rute; keadaan tanpa rute membuat rencana tidak lengkap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membagi menjadi kasus pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membagi menjadi kasus pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Daftarkan keadaan yang mungkin terjadi, tentukan tindakan untuk tiap keadaan, dan periksa tidak ada keadaan yang tertinggal tanpa tindakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dengan membagi kasus yang memuat penerapan Membagi menjadi kasus pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada penerapan Membagi menjadi kasus pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membagi menjadi kasus pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membagi menjadi kasus pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cuaca hujan memakai payung dan cuaca cerah memakai topi; dua keadaan utama tertangani. Latihan: keadaan ketiga yang harus ditambah pada rencana bersepeda. Kunci: misalnya ban kempis membawa pompa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dengan membagi kasus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penerapan berhenti pada rencana harian dengan keadaan yang dapat didaftarkan, seperti hujan dan cerah. Membuktikan pernyataan bilangan tetap memakai pembagian kasus pada subbab argumen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun argumen" sebagai bekal masuk; tanpa bekal itu, penerapan Membagi menjadi kasus pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dengan membagi kasus untuk dipakai pada bab berikutnya, "Paritas dalam pembuktian". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Soal cerita penalaran meminjam struktur bukti kasus: kelengkapan keadaan pada rencana pulang sekolah sama pentingnya dengan kelengkapan kasus pada bukti. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membagi menjadi kasus pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khasnya ialah menyiapkan payung untuk hujan tetapi tidak menyiapkan tindakan untuk cerah atau ban kempis. Rencana itu gugur pada keadaan pertama yang tidak tertangani.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2171,7 +2433,7 @@
 <details>
 <summary><h2>Bab 9: Paritas dalam pembuktian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui genap dan ganjil; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan paritas dalam pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui genap dan ganjil; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan paritas dalam pembuktian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Genap dan ganjil</h3></summary>
@@ -2179,41 +2441,37 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan genap dan ganjil secara tepat dalam rangkaian paritas dalam pembuktian. Pada akhir subbab, pembaca sanggup membedakan genap dari ganjil dan memilih pendekatan yang tepat untuk masing-masing di dalam paritas dalam pembuktian.</p>
-
+  <p>Di akhir subbab, pembaca mampu genap dan ganjil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok genap dalam paritas dalam pembuktian</li>
-    <li>Pokok ganjil pada subbab ini</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Membagi menjadi kasus pada soal sehari-hari dan sebelum contoh, dan tekanan genap dan ganjil tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada genap dan ganjil wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah genap dan ganjil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (genap; ganjil) diurai lebih dulu, sebab kekeliruan pada paritas dalam pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam paritas dalam pembuktian, kedudukan genap dan ganjil bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi sifat genap dan ganjil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika keadaan khas genap dan ganjil di dalam rangkaian paritas dalam pembuktian yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama genap dan ganjil. Kedudukannya khas: subbab ini berdiri sesudah penerapan Membagi menjadi kasus pada soal sehari-hari dan sebelum contoh, dan tekanan genap dan ganjil tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks genap dan ganjil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada genap dan ganjil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa genap dan ganjil: mulai dari kunci genap, telusuri kembali langkah contoh pada paritas dalam pembuktian, dan pastikan latihan "paritas 14×7." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang paritas dalam pembuktian yang memuat genap: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada genap dan ganjil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada genap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada genap dan ganjil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu menimbang bahan prakarya di taman dekat rumah, Rudi menerima tantangan contoh paritas: bilangan genap 4 dikali 3 menghasilkan 12 = 2×6, tetap genap untuk bilangan bulat apa pun pasangannya. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: paritas 14×7. Kunci: genap. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam paritas dalam pembuktian. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah genap dan ganjil dalam bingkai paritas dalam pembuktian; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada paritas dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab genap dan ganjil ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, genap dan ganjil meletakkan bekal bagi seluruh rangkaian paritas dalam pembuktian. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah penerapan Membagi menjadi kasus pada soal sehari-hari, urutan paritas dalam pembuktian berlanjut ke genap dan ganjil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2223,40 +2481,41 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian paritas dalam pembuktian. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam paritas dalam pembuktian.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai paritas dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam paritas dalam pembuktian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Di antara genap dan ganjil dan menulis bukti, hanya subbab inilah yang menuntaskan contoh dalam rangkaian paritas dalam pembuktian.</li>
+    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paritas dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apa yang dimaksud contoh pada paritas dalam pembuktian? Jawabannya bertumpu pada pengertian ini: Paritas dalam pembuktian memakai sifat genap dan ganjil: genap berbentuk 2m dan ganjil berbentuk 2m tambah satu untuk bilangan bulat m. Contoh keadaannya ialah keadaan khas contoh di dalam rangkaian paritas dalam pembuktian yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda contoh dari subbab tetangganya. Di antara genap dan ganjil dan menulis bukti, hanya subbab inilah yang menuntaskan contoh dalam rangkaian paritas dalam pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal paritas dalam pembuktian, meniru alur contoh dari langkah kedudukan contoh di sini ialah jembatan: sesudah contoh paritas dalam pembuktian ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi paritas dalam pembuktian diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di pos ronda, Bima yang tengah memeriksa ukuran peralatan diminta menuntaskan contoh paritas: bilangan genap 4 dikali 2 menghasilkan 8 = 2×4, tetap genap untuk bilangan bulat apa pun pasangannya. Cara menyelesaikannya:  Kedudukan contoh di sini ialah jembatan: sesudah contoh paritas dalam pembuktian ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan lanjutannya berbunyi paritas 14×7. Kunci: genap. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki menulis bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam paritas dalam pembuktian. Ruang subbab sebelumnya ("Genap dan ganjil") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam paritas dalam pembuktian. Penanda batasnya pada paritas dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Genap dan ganjil" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan paritas dalam pembuktian dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung genap dan ganjil yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian paritas dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2266,43 +2525,40 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian paritas dalam pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam paritas dalam pembuktian</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian paritas dalam pembuktian sebagaimana dipakai khusus oleh menulis bukti</li>
+    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bukti sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menulis bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paritas dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi sifat genap dan ganjil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menulis bukti menerapkan pengertian paritas dalam pembuktian itu pada keadaan khasnya sendiri: dalam menulis bukti, besaran pada paritas dalam pembuktian dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bukti diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk Menulis bukti, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "paritas 14×7" sampai hasilnya cocok dengan kunci genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bukti dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menulis bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh terhitung: contoh paritas: bilangan genap 8 dikali 4 menghasilkan 32 = 2×16, tetap genap untuk bilangan bulat apa pun pasangannya. Sesudah contoh itu, kerjakan paritas 14×7 Kunci: genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini paritas dalam pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam paritas dalam pembuktian. Penanda batasnya pada paritas dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bukti sebagai bahan mentahnya.</p>
-
+  <p>Sesudah contoh, urutan paritas dalam pembuktian berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam paritas dalam pembuktian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas menulis bukti adalah melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "paritas 14×7." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci genap melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2312,40 +2568,44 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian paritas dalam pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai paritas dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam paritas dalam pembuktian</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukan memeriksa celah bukti terhadap subbab sebelum dan sesudahnya dalam paritas dalam pembuktian</li>
+    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa celah bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam paritas dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Paritas dalam pembuktian memakai sifat genap dan ganjil: genap berbentuk 2m dan ganjil berbentuk 2m tambah satu untuk bilangan bulat m. Subbab memeriksa celah bukti menerapkan pengertian paritas dalam pembuktian itu pada keadaan khasnya sendiri: keadaan khas memeriksa celah bukti di dalam rangkaian paritas dalam pembuktian yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menulis bukti dan sebelum menguji dengan contoh, dan tekanan memeriksa celah bukti tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa memeriksa celah bukti: mulai dari kunci genap, telusuri kembali langkah contoh pada paritas dalam pembuktian, dan pastikan latihan "paritas 14×7." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Tulisannya berbunyi:  Pada memeriksa celah bukti, pekerjaan paritas dalam pembuktian diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Di bawah catatan itu ia menambahkan latihan paritas 14×7. Kunci: genap. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menguji dengan contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam paritas dalam pembuktian. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menguji dengan contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam paritas dalam pembuktian. Penanda batasnya pada paritas dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian paritas dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2355,43 +2615,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian paritas dalam pembuktian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji dengan contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menguji dengan contoh dengan tepat, sebagai bagian dari penguasaan paritas dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam paritas dalam pembuktian</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti paritas dalam pembuktian yang menjadi perhatian di sini ialah menguji dengan contoh</li>
+    <li>Keterampilan menyelesaikan soal "paritas 14×7" sampai memperoleh kunci genap</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji dengan contoh, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — menguji dengan contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di paritas dalam pembuktian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi sifat genap dan ganjil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menguji dengan contoh: Ilustrasinya, pada pokok penalaran dan pembuktian aturan utamanya diterapkan pada satu contoh kecil yang dapat diperiksa langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji dengan contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji dengan contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menguji dengan contoh berjalan runtut: diawali aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang paritas dalam pembuktian yang memuat menguji dengan contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menguji dengan contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji dengan contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji dengan contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Contoh paritas: bilangan genap 6 dikali 3 menghasilkan 18 = 2×9, tetap genap untuk bilangan bulat apa pun pasangannya. Pengerjaan: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku;  Latihan: paritas 14×7. Kunci: genap. Latihan memakai bilangan lain, antara lain 5 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini paritas dalam pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menguji dengan contoh; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian dalam pembuktian".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal paritas dalam pembuktian untuk dipakai pada bab berikutnya, "Keterbagian dalam pembuktian". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Memeriksa celah bukti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Keterbagian dalam pembuktian". Materi ini sejalan dengan Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji dengan contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban sifat genap dan ganjil tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2400,7 +2643,7 @@
 <details>
 <summary><h2>Bab 10: Keterbagian dalam pembuktian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui aturan keterbagian; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian dalam pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui aturan keterbagian; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterbagian dalam pembuktian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan keterbagian</h3></summary>
@@ -2408,40 +2651,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan keterbagian secara tepat dalam rangkaian keterbagian dalam pembuktian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aturan keterbagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup aturan keterbagian sebagai bekal menguasai keterbagian dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan keterbagian dalam keterbagian dalam pembuktian</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Di antara menguji dengan contoh dan contoh, hanya subbab inilah yang menuntaskan aturan keterbagian dalam rangkaian keterbagian dalam pembuktian.</li>
+    <li>Keterampilan menuntaskan "apakah 42 kelipatan 6, 2, dan 3?" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci ya semua</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada aturan keterbagian wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aturan keterbagian dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (aturan keterbagian) diurai lebih dulu, sebab kekeliruan pada keterbagian dalam pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Aturan keterbagian oleh 3 membaca jumlah digit: 4.215 habis dibagi 3 karena 4 + 2 + 1 + 5 = 12 yang habis dibagi 3. Aturan oleh 9 memakai jumlah digit yang sama tetapi menuntut kelipatan 9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aturan keterbagian bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aturan keterbagian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jumlahkan digit bilangan, periksa jumlah itu terhadap pembagi 3 atau 9, dan nyatakan bilangan awal mengikuti hasil pemeriksaan jumlah digitnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterbagian dalam pembuktian diambil kasus yang memuat aturan keterbagian, lalu aturan keterbagian dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aturan keterbagian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aturan keterbagian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 7.314 berjumlah digit 15, jadi habis dibagi 3 tetapi tidak habis dibagi 9. Latihan: periksa 5.229 terhadap 9. Kunci: jumlah digit 18, habis dibagi 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterbagian dalam pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah aturan keterbagian dalam bingkai keterbagian dalam pembuktian; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab aturan keterbagian ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan keterbagian meletakkan bekal bagi seluruh rangkaian keterbagian dalam pembuktian. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan keterbagian dalam pembuktian dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah menguji dengan contoh, urutan keterbagian dalam pembuktian berlanjut ke aturan keterbagian; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2451,40 +2702,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian keterbagian dalam pembuktian. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterbagian dalam pembuktian.</p>
-
+  <p>Kemampuan yang dibentuk ialah Contoh sebagai bagian dari Keterbagian dalam pembuktian. Ukuran keberhasilannya sederhana: latihan "tunjukkan 132 habis dibagi 11." selesai dan hasilnya bertahan ketika diperiksa terhadap kunci 132 = 11 x 12..</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam keterbagian dalam pembuktian</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tiga hal dibedakan sejak awal: pengertian Contoh, cara mengerjakannya pada Keterbagian dalam pembuktian, dan latihan penutup "tunjukkan 132 habis dibagi 11.".</li>
+    <li>Pengertiannya: Bilangan 144 habis dibagi 12 karena 144 = 12 x 12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal.</li>
+    <li>Kunci 132 = 11 x 12. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada keterbagian dalam pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan 144 habis dibagi 12 karena 144 = 12 x 12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal. Contoh berantai: habis dibagi 12 berarti habis dibagi 3 dan 4 sekaligus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis bilangan sebagai pembagi dikali bilangan bulat lain, atau periksa dua pembagi kecilnya yang saling bebas, dan simpulkan dari bentuk perkalian itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 96 = 8 x 12 memperlihatkan 96 habis dibagi 8; juga 96 habis dibagi 3 (32) dan 4 (24). Latihan: tunjukkan 132 habis dibagi 11. Kunci: 132 = 11 x 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterbagian dalam pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Aturan keterbagian") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya pekerjaan Contoh yang menjadi isi. Soal yang menuntut Menulis bukti dijawab pada subbab berikutnya, bukan dipaksakan masuk ke sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan keterbagian" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Tanpa Aturan keterbagian, pekerjaan Contoh kehilangan pijakan; tanpa Contoh, langkah menuju Menulis bukti kehilangan penghubungnya pada Keterbagian dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2494,40 +2754,46 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian keterbagian dalam pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis bukti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam keterbagian dalam pembuktian</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "apakah 42 kelipatan 6, 2, dan 3?" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci ya semua</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis bukti, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menulis bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterbagian dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menguji bilangan misteri pada penalaran berarti kandidat dimasukkan kembali ke semua syarat teka-tekinya. Syarat yang mudah dilupakan, seperti "bilangan itu prima", adalah yang paling sering mengugurkan kandidat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Daftar semua syarat teka-teki, masukkan kandidat ke tiap syarat, dan tandai syarat pertama yang tidak terpenuhi sebelum kandidat dinyatakan jawaban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterbagian dalam pembuktian yang memuat menulis bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menulis bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: kandidat 21 diperiksa "ganjil" (lolos), "kelipatan 7" (lolos), "prima" (gugur sebab 21 = 3×7). Pengerjaan: syarat ketiga yang menjatuhkannya. Latihan: kandidat 14 dengan syarat genap, kelipatan 7, prima. Kunci: gugur di prima.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterbagian dalam pembuktian. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menulis bukti pada keterbagian dalam pembuktian berhenti sebelum pokok memeriksa celah bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah contoh, urutan keterbagian dalam pembuktian berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2537,40 +2803,46 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian keterbagian dalam pembuktian. Pada akhir subbab, pembaca sanggup membedakan memeriksa celah bukti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterbagian dalam pembuktian.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa celah bukti dengan tepat, sebagai bagian dari penguasaan keterbagian dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam keterbagian dalam pembuktian</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Berbeda dari menulis bukti yang mendahuluinya, subbab ini menekankan memeriksa celah bukti; sesudahnya barulah menyusun argumen dikerjakan.</li>
+    <li>Keterampilan menuntaskan "apakah 42 kelipatan 6, 2, dan 3?" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci ya semua</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada keterbagian dalam pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membandingkan jawaban teka logika berarti dua kandidat yang tersisa diperhadapkan pada petunjuk yang paling tajam. Petunjuk tajam adalah yang hanya dipenuhi satu dari kedua kandidat itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis dua kandidat yang tersisa, cari petunjuk yang membedakan keduanya, dan terapkan petunjuk itu untuk menyisakan satu jawaban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: kandidat 14 dan 21 dipisahkan petunjuk "genap": hanya 14 yang genap, jadi 14 dipertahankan. Pengerjaan: petunjuk pemisah diterapkan terakhir sesudah penyaringan kasar. Latihan: pisahkan 15 dan 20 dengan petunjuk ganjil. Kunci: 15 bertahan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterbagian dalam pembuktian. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai keterbagian dalam pembuktian; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian keterbagian dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2580,43 +2852,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian keterbagian dalam pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun argumen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan keterbagian dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam keterbagian dalam pembuktian</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Berbeda dari memeriksa celah bukti yang mendahuluinya, subbab ini menekankan menyusun argumen; sesudahnya barulah penerapan Aturan keterbagian pada soal sehari-hari dikerjakan.</li>
+    <li>Keterampilan menuntaskan "apakah 42 kelipatan 6, 2, dan 3?" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci ya semua</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun argumen, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menyusun argumen) diurai lebih dulu, sebab kekeliruan pada keterbagian dalam pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menyusun argumen perlu dibaca dari pengertiannya, bukan dari judulnya saja. Menyusun argumen berarti merangkai pernyataan-pernyataan beralasan dari yang diketahui menuju kesimpulan tanpa lompatan. Dalam keterbagian dalam pembuktian hal itu bertumpu pada pengertian: keterbagian dalam pembuktian memakai bentuk kelipatan: a habis dibagi b berarti a sama dengan b kali suatu bilangan bulat. Satu hal yang dijaga sejak awal: jangan sampai melompat ke jawaban langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun argumen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun argumen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mulailah dari pengertian Menyusun argumen, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci ya semua       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya untuk latihan "apakah 42 kelipatan 6, 2, dan 3?".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterbagian dalam pembuktian yang memuat menyusun argumen: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada menyusun argumen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun argumen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun argumen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu berlatih Menyusun argumen, seorang siswa menghadapi persoalan ini: contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menulis langkahnya dengan teliti: 42 = 2×21 = 3×14. Ia menutup latihan dengan apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterbagian dalam pembuktian. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Aturan keterbagian pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menyusun argumen pada keterbagian dalam pembuktian berhenti sebelum pokok penerapan Aturan keterbagian pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Aturan keterbagian pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah memeriksa celah bukti, urutan keterbagian dalam pembuktian berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke jawaban langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil ya semua dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2626,43 +2905,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Aturan keterbagian pada soal sehari-hari secara tepat dalam rangkaian keterbagian dalam pembuktian. Pada akhir subbab, pembaca sanggup membedakan penerapan Aturan keterbagian pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterbagian dalam pembuktian.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Aturan keterbagian pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Aturan keterbagian pada soal sehari-hari dalam keterbagian dalam pembuktian</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menyusun argumen dan sebelum pemeriksaan hasil pekerjaan tentang Aturan keterbagian, dan tekanan penerapan Aturan keterbagian pada soal sehari-hari tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "apakah 42 kelipatan 6, 2, dan 3?" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci ya semua</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Aturan keterbagian pada soal sehari-hari wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Aturan keterbagian pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — penerapan Aturan keterbagian pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterbagian dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apa yang dimaksud penerapan Aturan keterbagian pada soal sehari-hari pada keterbagian dalam pembuktian? Jawabannya bertumpu pada pengertian ini: Keterbagian dalam pembuktian memakai bentuk kelipatan: a habis dibagi b berarti a sama dengan b kali suatu bilangan bulat. Contoh keadaannya ialah keadaan khas penerapan Aturan keterbagian pada soal sehari-hari di dalam rangkaian keterbagian dalam pembuktian yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda penerapan Aturan keterbagian pada soal sehari-hari dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menyusun argumen dan sebelum pemeriksaan hasil pekerjaan tentang Aturan keterbagian, dan tekanan penerapan Aturan keterbagian pada soal sehari-hari tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Aturan keterbagian pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Aturan keterbagian pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja penerapan Aturan keterbagian pada soal sehari-hari pada keterbagian dalam pembuktian dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 42 = 2×21 = 3×14 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterbagian dalam pembuktian yang memuat penerapan Aturan keterbagian pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada penerapan Aturan keterbagian pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Aturan keterbagian pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Aturan keterbagian pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu menyiapkan laporan kelompok di bengkel sepeda, Rina menerima tantangan contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menjawab tantangan itu langkah demi langkah: 42 = 2×21 = 3×14. Pada penerapan Aturan keterbagian pada soal sehari-hari, hitungan keterbagian dalam pembuktian dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki pemeriksaan hasil pekerjaan tentang Aturan keterbagian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterbagian dalam pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun argumen") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Aturan keterbagian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan penerapan Aturan keterbagian pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Aturan keterbagian, wilayahnya sudah berpindah ke subbab berikutnya dalam keterbagian dalam pembuktian. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Aturan keterbagian pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun argumen" sebagai bekal masuk; tanpa bekal itu, penerapan Aturan keterbagian pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Aturan keterbagian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari menyusun argumen dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Aturan keterbagian pada soal sehari-hari sebagai tekanan baru pada keterbagian dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Aturan keterbagian pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Aturan keterbagian pada soal sehari-hari karena melompat ke jawaban langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci ya semua terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2672,40 +2956,45 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Aturan keterbagian secara tepat dalam rangkaian keterbagian dalam pembuktian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Aturan keterbagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Aturan keterbagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Aturan keterbagian dalam keterbagian dalam pembuktian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedudukan pemeriksaan hasil pekerjaan tentang Aturan keterbagian terhadap subbab sebelum dan sesudahnya dalam keterbagian dalam pembuktian</li>
+    <li>Keterampilan menuntaskan "apakah 42 kelipatan 6, 2, dan 3?" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci ya semua</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Aturan keterbagian, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Aturan keterbagian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterbagian dalam pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam keterbagian dalam pembuktian, kedudukan pemeriksaan hasil pekerjaan tentang Aturan keterbagian bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi langkah yang menopang kesimpulan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika keadaan khas pemeriksaan hasil pekerjaan tentang Aturan keterbagian di dalam rangkaian keterbagian dalam pembuktian yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama pemeriksaan hasil pekerjaan tentang Aturan keterbagian. Di antara penerapan Aturan keterbagian pada soal sehari-hari dan membandingkan ruas, hanya subbab inilah yang menuntaskan pemeriksaan hasil pekerjaan tentang Aturan keterbagian dalam rangkaian keterbagian dalam pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Aturan keterbagian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Aturan keterbagian: mulai dari kunci ya semua, telusuri kembali langkah contoh pada keterbagian dalam pembuktian, dan pastikan latihan "apakah 42 kelipatan 6, 2, dan 3?" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterbagian dalam pembuktian yang memuat pemeriksaan hasil pekerjaan tentang Aturan keterbagian: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam percakapan: guru bertanya kepada Andi di gudang kecil sekolah tentang contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Andi menjawab sambil menulis: 42 = 2×21 = 3×14. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian ialah kesesuaian satuan dan kewajaran hasil keterbagian dalam pembuktian; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Guru menutup dengan latihan apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua. Hasil pengerjaan itu menjadi bekal Andi sebelum memasuki membandingkan ruas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterbagian dalam pembuktian. Ruang subbab sebelumnya ("penerapan Aturan keterbagian pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan pemeriksaan hasil pekerjaan tentang Aturan keterbagian saja. Begitu pembahasan menyentuh membandingkan ruas, wilayahnya sudah berpindah ke subbab berikutnya dalam keterbagian dalam pembuktian. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Aturan keterbagian ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Aturan keterbagian pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Aturan keterbagian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterbagian dalam pembuktian untuk dipakai pada bab berikutnya, "Ketaksamaan sederhana". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung penerapan Aturan keterbagian pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Aturan keterbagian dalam rangkaian keterbagian dalam pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2714,7 +3003,7 @@
 <details>
 <summary><h2>Bab 11: Ketaksamaan sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membandingkan ruas; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketaksamaan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membandingkan ruas; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketaksamaan sederhana sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membandingkan ruas</h3></summary>
@@ -2722,43 +3011,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan ruas secara tepat dalam rangkaian ketaksamaan sederhana. Pada akhir subbab, pembaca sanggup membedakan membandingkan ruas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketaksamaan sederhana.</p>
-
+  <p>Pembaca diharapkan bisa membandingkan ruas dengan tepat, sebagai bagian dari penguasaan ketaksamaan sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan ruas dalam ketaksamaan sederhana</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah pemeriksaan hasil pekerjaan tentang Aturan keterbagian dan sebelum contoh, dan tekanan membandingkan ruas tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "9 > 5 dan 5 > 2, simpulkan." dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 > 2</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan ruas wajib dihindari — pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan ruas sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — membandingkan ruas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketaksamaan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, membandingkan ruas dibedakan oleh tekanannya sendiri di dalam ketaksamaan sederhana. Ketaksamaan sederhana dibuktikan dengan membandingkan kedua ruas, yang di dalam subbab membandingkan ruas ditekankan secara khusus, sering dengan menunjukkan selisihnya positif atau suatu kuadrat tidak negatif. Keadaan penandanya: keadaan khas membandingkan ruas di dalam rangkaian ketaksamaan sederhana yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah pemeriksaan hasil pekerjaan tentang Aturan keterbagian dan sebelum contoh, dan tekanan membandingkan ruas tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan ruas diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan ruas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa membandingkan ruas: mulai dari kunci 9 &gt; 2, telusuri kembali langkah contoh pada ketaksamaan sederhana, dan pastikan latihan "9 &gt; 5 dan 5 &gt; 2, simpulkan." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan ruas dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada membandingkan ruas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan ruas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan ruas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu membantu pekerjaan rumah di teras rumah tetangga, Nina menerima tantangan contoh ketaksamaan: 9 &gt; 2 dan 2 &gt; 4 maka 9 &gt; 4 karena urutan membesar bersifat menular (transitif). Ia menjawab tantangan itu langkah demi langkah: kedua perbandingan dirantai pada bilangan tengah yang sama. Tantangan penutupnya: 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ketaksamaan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membandingkan ruas dalam bingkai ketaksamaan sederhana; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan ruas ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan ruas meletakkan bekal bagi seluruh rangkaian ketaksamaan sederhana. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan ruas sebagai bahan mentahnya.</p>
-
+  <p>Sesudah pemeriksaan hasil pekerjaan tentang Aturan keterbagian, urutan ketaksamaan sederhana berlanjut ke membandingkan ruas; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan ruas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketaksamaan sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas membandingkan ruas adalah melompat ke jawaban pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "9 > 5 dan 5 > 2, simpulkan." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 9 > 2 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2768,40 +3057,44 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian ketaksamaan sederhana. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketaksamaan sederhana.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam ketaksamaan sederhana</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari membandingkan ruas yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah menulis bukti dikerjakan.</li>
+    <li>Keterampilan menuntaskan "9 > 5 dan 5 > 2, simpulkan." dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 > 2</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada ketaksamaan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kesalahan umum pada bukti adalah melompat dari bentuk umum kembali ke satu contoh di tengah jalan. Bukti yang dimulai 2m harus tetap pada 2m; menggantinya dengan 6 di tengah menghentikan keumuman bukti itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca bukti dan tandai baris pertama yang mengganti lambang umum dengan bilangan tertentu, lalu nyatakan perbaikan berupa mempertahankan lambang sampai kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketaksamaan sederhana yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kesalahan: "2m + 2n; ambil m = 2, hasilnya 4 + 2n" — keumuman berhenti pada pengambilan m = 2; perbaikan: tetap 2(m+n). Latihan: kesalahan "ambil n = 5" sesudah 2n+1? Kunci: sama, melompat ke contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketaksamaan sederhana. Ruang subbab sebelumnya ("Membandingkan ruas") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam ketaksamaan sederhana. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan ruas" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah membandingkan ruas, urutan ketaksamaan sederhana berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2811,40 +3104,44 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian ketaksamaan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis bukti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam ketaksamaan sederhana</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "9 > 5 dan 5 > 2, simpulkan." dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 > 2</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bukti sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menulis bukti) diurai lebih dulu, sebab kekeliruan pada ketaksamaan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam ketaksamaan sederhana, kedudukan menulis bukti bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok ketaksamaan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika keadaan khas menulis bukti di dalam rangkaian ketaksamaan sederhana yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama menulis bukti. Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bukti diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah menulis bukti dapat ditulis bernomor: (1) baca persoalan ketaksamaan sederhana dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu kedua perbandingan dirantai pada bilangan tengah yang sama; (3) uji pada latihan "9 &gt; 5 dan 5 &gt; 2, simpulkan."; (4) cocokkan dengan kunci 9 &gt; 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bukti dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam percakapan: guru bertanya kepada Putri di perpustakaan kecil tentang contoh ketaksamaan: 11 &gt; 2 dan 2 &gt; 5 maka 11 &gt; 5 karena urutan membesar bersifat menular (transitif). Putri menjawab sambil menulis: kedua perbandingan dirantai pada bilangan tengah yang sama. Guru menutup dengan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki memeriksa celah bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketaksamaan sederhana. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam ketaksamaan sederhana. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bukti sebagai bahan mentahnya.</p>
+  <p>Sesudah contoh, urutan ketaksamaan sederhana berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2854,40 +3151,42 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian ketaksamaan sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa celah bukti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketaksamaan sederhana.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa celah bukti dengan tepat, sebagai bagian dari penguasaan ketaksamaan sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam ketaksamaan sederhana</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengapa memeriksa celah bukti ditempatkan pada rangkaian ketaksamaan sederhana dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "9 > 5 dan 5 > 2, simpulkan." dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 > 2</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa celah bukti, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — memeriksa celah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketaksamaan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ketaksamaan sederhana dibuktikan dengan membandingkan kedua ruas, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, sering dengan menunjukkan selisihnya positif atau suatu kuadrat tidak negatif. Subbab memeriksa celah bukti menerapkan pengertian ketaksamaan sederhana itu pada keadaan khasnya sendiri: keadaan khas memeriksa celah bukti di dalam rangkaian ketaksamaan sederhana yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Berbeda dari menulis bukti yang mendahuluinya, subbab ini menekankan memeriksa celah bukti; sesudahnya barulah menguji dengan contoh dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa celah bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa celah bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa celah bukti dalam ketaksamaan sederhana, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kedua perbandingan dirantai pada bilangan tengah yang sama — kemudian menguji diri pada "9 &gt; 5 dan 5 &gt; 2, simpulkan." yang jawabannya 9 &gt; 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketaksamaan sederhana yang memuat memeriksa celah bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada memeriksa celah bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa celah bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa celah bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Catatan kerja Sinta di serambi masjid selagi mengukur keperluan lomba kelas: persoalannya ialah contoh ketaksamaan: 5 &gt; 2 dan 2 &gt; 3 maka 5 &gt; 3 karena urutan membesar bersifat menular (transitif). Tulisannya berbunyi: kedua perbandingan dirantai pada bilangan tengah yang sama. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan ketaksamaan sederhana dengan tuntutan soalnya satu per satu. Di bawah catatan itu ia menambahkan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki menguji dengan contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketaksamaan sederhana. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memeriksa celah bukti pada ketaksamaan sederhana berhenti sebelum pokok menguji dengan contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian ketaksamaan sederhana. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2897,43 +3196,41 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian ketaksamaan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji dengan contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menguji dengan contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam ketaksamaan sederhana</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum arti invarian, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "9 > 5 dan 5 > 2, simpulkan." dalam konteks ketaksamaan sederhana sampai memperoleh kunci 9 > 2</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji dengan contoh, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada ketaksamaan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa kesalahan bukti berarti mencari baris tempat kesalahan itu pertama kali masuk, bukan menunjuk kesimpulan akhirnya. Kesalahan yang masuk awal menyebar ke semua baris sesudahnya; memperbaikinya harus pada baris masuknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji dengan contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji dengan contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca bukti dari atas, periksa tiap baris dengan baris sebelumnya, dan berhenti pada baris pertama yang hasilnya tidak mengikuti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketaksamaan sederhana yang memuat menguji dengan contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada menguji dengan contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji dengan contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji dengan contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: baris "2m + 2(2n+1) = 2m + 4n + 2" benar; baris berikutnya "= 2(m + 2n + 2)" keliru sebab seharusnya +1 di dalam kurung — di situlah letak masuknya kesalahan. Latihan: periksa 2(3k+1) = 6k+1. Kunci: keliru, seharusnya 6k+2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketaksamaan sederhana. Ruang subbab sebelumnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menguji dengan contoh saja. Begitu pembahasan menyentuh arti invarian, wilayahnya sudah berpindah ke subbab berikutnya dalam ketaksamaan sederhana. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketaksamaan sederhana untuk dipakai pada bab berikutnya, "Invarian dan kemonotonan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah memeriksa celah bukti, urutan ketaksamaan sederhana berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji dengan contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas menguji dengan contoh adalah melompat ke jawaban pokok ketaksamaan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "9 > 5 dan 5 > 2, simpulkan." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 9 > 2 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2942,7 +3239,7 @@
 <details>
 <summary><h2>Bab 12: Invarian dan kemonotonan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui arti invarian; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan invarian dan kemonotonan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui arti invarian; Contoh; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan invarian dan kemonotonan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti invarian</h3></summary>
@@ -2950,40 +3247,45 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti invarian secara tepat dalam rangkaian invarian dan kemonotonan. Pada akhir subbab, pembaca sanggup membedakan arti invarian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam invarian dan kemonotonan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil arti invarian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti invarian dalam invarian dan kemonotonan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari menguji dengan contoh yang mendahuluinya, subbab ini menekankan arti invarian; sesudahnya barulah contoh dikerjakan.</li>
+    <li>Keterampilan menuntaskan "jumlah 4+9+4 sesudah ditukar urutan." dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada arti invarian wajib dihindari — pokok invarian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arti invarian, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — arti invarian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam invarian dan kemonotonan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Invarian adalah besaran yang tidak berubah selama operasi dilakukan, misalnya jumlah dua bilangan yang tetap ketika satu ditambah dan yang lain dikurangi dengan besar yang sama. Menemukan invarian sering menjadi kunci bukti keadaan akhir.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arti invarian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arti invarian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung besaran sebelum operasi, lakukan operasi satu kali, hitung lagi, dan nyatakan besaran yang sama pada kedua hitungan itu sebagai invarian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang invarian dan kemonotonan yang memuat arti invarian: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada arti invarian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arti invarian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arti invarian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 12 + 8 = 20; sesudah yang pertama ditambah 3 dan kedua dikurangi 3 menjadi 15 + 5 = 20 — jumlahnya invarian, tetap 20. Latihan: 9 + 11 sesudah +2 dan −2. Kunci: tetap 20 (11 + 9).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini invarian dan kemonotonan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup arti invarian pada invarian dan kemonotonan berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada invarian dan kemonotonan ialah besaran, satuan, dan alat yang menjadi ciri subbab arti invarian ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arti invarian meletakkan bekal bagi seluruh rangkaian invarian dan kemonotonan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari menguji dengan contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju arti invarian sebagai tekanan baru pada invarian dan kemonotonan. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2993,40 +3295,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian invarian dan kemonotonan. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam invarian dan kemonotonan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam invarian dan kemonotonan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari arti invarian yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah menulis bukti dikerjakan.</li>
+    <li>Keterampilan menuntaskan "jumlah 4+9+3 sesudah ditukar urutan." dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 16</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok invarian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di invarian dan kemonotonan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi pokok invarian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas contoh di dalam rangkaian invarian dan kemonotonan yang tidak dibahas subbab lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam invarian dan kemonotonan, apalagi bila sampai melompat ke jawaban pokok invarian tanpa memeriksa langkah dan syarat soalnya. Berbeda dari arti invarian yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah menulis bukti dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh dalam invarian dan kemonotonan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kedudukan contoh di sini ialah jembatan: sesudah contoh invarian dan kemonotonan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh — kemudian menguji diri pada "jumlah 4+9+3 sesudah ditukar urutan." yang jawabannya tetap 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bagas sedang memeriksa ukuran peralatan di pos ronda ketika menjumpai persoalan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menanganinya begini:  Kedudukan contoh di sini ialah jembatan: sesudah contoh invarian dan kemonotonan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan jumlah 4+9+3 sesudah ditukar urutan. Kunci: tetap 16. Hasil pengerjaan itu menjadi bekal Bagas sebelum memasuki menulis bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam invarian dan kemonotonan. Ruang subbab sebelumnya ("Arti invarian") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam invarian dan kemonotonan. Penanda batasnya pada invarian dan kemonotonan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti invarian" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Sesudah arti invarian, urutan invarian dan kemonotonan berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3036,43 +3346,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian invarian dan kemonotonan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bukti sebagai bekal menguasai invarian dan kemonotonan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam invarian dan kemonotonan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hal pertama yang ditegaskan pada menulis bukti: pengertian pokoknya dalam invarian dan kemonotonan</li>
+    <li>Keterampilan menuntaskan "jumlah 4+9+4 sesudah ditukar urutan." dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — pokok invarian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis bukti, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menulis bukti) diurai lebih dulu, sebab kekeliruan pada invarian dan kemonotonan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menulis bukti invarian menuntut besaran yang tetap disebut pada kalimat pertama, ditunjukkan tidak berubah oleh satu langkah operasi, dan dipakai menyimpulkan keadaan akhir. Bukti tanpa menyebut besarannya sejak awal tidak dapat diikuti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sebutkan besaran invarian, hitung sebelum operasi, hitung sesudah satu operasi, nyatakan keduanya sama, dan gunakan kesamaan itu untuk menyimpulkan keadaan akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang invarian dan kemonotonan yang memuat menulis bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menulis bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jumlah dua bilangan 15 + 5 = 20 tetap 20 sesudah ditukar menjadi 5 + 15; invarian jumlah dipakai menyimpulkan total akhir tetap 20. Latihan: selisih 15 dan 5 sesudah keduanya ditambah 3. Kunci: tetap 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini invarian dan kemonotonan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menulis bukti pada invarian dan kemonotonan berhenti sebelum pokok memeriksa celah bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada invarian dan kemonotonan ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis bukti dalam rangkaian invarian dan kemonotonan. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis bukti ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menulis bukti karena melompat ke jawaban pokok invarian tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci tetap 17 terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3082,43 +3398,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian invarian dan kemonotonan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Bila subbab ini selesai, pembaca tidak lagi menebak ketika menghadapi Memeriksa celah bukti; ia mengerjakan latihan "jumlah 4+9+4 sesudah ditukar urutan." secara runtut dan berhenti hanya sesudah kunci tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen. terkonfirmasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam invarian dan kemonotonan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembaca memasuki Memeriksa celah bukti dari arah Menulis bukti: bekal sebelumnya dipakai, tekanannya berganti.</li>
+    <li>Pengertian pegangannya ialah: Bandingkan dengan subbab tetangganya, memeriksa celah bukti dibedakan oleh tekanannya sendiri di dalam invarian dan kemonotonan.</li>
+    <li>Latihan "jumlah 4+9+4 sesudah ditukar urutan." berkunci tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen. menutup pembahasan subbab ini.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — memeriksa celah bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam invarian dan kemonotonan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, memeriksa celah bukti dibedakan oleh tekanannya sendiri di dalam invarian dan kemonotonan. Pokok ini ditegaskan lagi dari sisi pokok invarian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas memeriksa celah bukti di dalam rangkaian invarian dan kemonotonan yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah menulis bukti dan sebelum menyusun argumen, dan tekanan memeriksa celah bukti tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada invarian dan kemonotonan, pengerjaan memeriksa celah bukti mengikuti alur contohnya sendiri: Pada memeriksa celah bukti, pekerjaan invarian dan kemonotonan diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya; sesudah itu latihan "jumlah 4+9+4 sesudah ditukar urutan." dikerjakan dan dicocokkan dengan kunci tetap 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Dedi beraktivitas mengukur keperluan lomba kelas di perpustakaan kecil dan memperoleh soal contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menulis langkahnya dengan teliti:  Pada memeriksa celah bukti, pekerjaan invarian dan kemonotonan diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Latihan penutup untuknya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam invarian dan kemonotonan. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas: Memeriksa celah bukti beserta latihan "jumlah 4+9+4 sesudah ditukar urutan.". Yang ditunda: seluruh pokok Menyusun argumen dan pendalaman Menulis bukti.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
-
+  <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Menulis bukti, berfokus pada Memeriksa celah bukti, dan menyerahkan pembaca kepada Menyusun argumen. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa celah bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam invarian dan kemonotonan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pada Memeriksa celah bukti kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen. menuju langkah pertamanya.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3128,43 +3444,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian invarian dan kemonotonan. Pada akhir subbab, pembaca sanggup membedakan menyusun argumen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam invarian dan kemonotonan.</p>
-
+  <p>Pembaca diharapkan bisa menyusun argumen dengan tepat, sebagai bagian dari penguasaan invarian dan kemonotonan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam invarian dan kemonotonan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedudukan menyusun argumen terhadap subbab sebelum dan sesudahnya dalam invarian dan kemonotonan</li>
+    <li>Keterampilan menuntaskan "jumlah 4+9+4 sesudah ditukar urutan." dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — pokok invarian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun argumen dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menyusun argumen) diurai lebih dulu, sebab kekeliruan pada invarian dan kemonotonan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menyusun argumen invarian berarti urutannya: keadaan awal, operasi, keadaan akhir, dan besaran yang sama pada ketiganya. Argumen yang melompat ke keadaan akhir tanpa memperlihatkan operasi di tengah kehilangan alasan tetapnya besaran itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun argumen bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun argumen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis keadaan awal beserta besarannya, tuliskan operasi yang dilakukan, tulis keadaan akhir beserta besarannya, dan tutup dengan kalimat bahwa besaran itu tidak berubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi invarian dan kemonotonan diambil kasus yang memuat menyusun argumen, lalu menyusun argumen dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun argumen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun argumen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh argumen: awal 12 + 8 = 20; operasi memindah 3 dari bilangan kedua ke pertama; akhir 15 + 5 = 20; jumlah tetap. Latihan: akhir dari 9 + 11 sesudah memindah 2. Kunci: 11 + 9, tetap 20.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam invarian dan kemonotonan. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Arti invarian pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menyusun argumen pada invarian dan kemonotonan berhenti sebelum pokok penerapan Arti invarian pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada invarian dan kemonotonan ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Arti invarian pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan invarian dan kemonotonan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari memeriksa celah bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyusun argumen sebagai tekanan baru pada invarian dan kemonotonan. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun argumen, kekeliruan khas pembaca adalah tertukar antara menyusun argumen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke jawaban pokok invarian tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil tetap 17 dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3174,43 +3495,47 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Arti invarian pada soal sehari-hari secara tepat dalam rangkaian invarian dan kemonotonan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Arti invarian pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Arti invarian pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Arti invarian pada soal sehari-hari dalam invarian dan kemonotonan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Letak penerapan Arti invarian pada soal sehari-hari di antara subbab-subbab invarian dan kemonotonan beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "jumlah 4+9+4 sesudah ditukar urutan." dalam konteks invarian dan kemonotonan sampai memperoleh kunci tetap 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Arti invarian pada soal sehari-hari wajib dihindari — pokok invarian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Arti invarian pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — penerapan Arti invarian pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam invarian dan kemonotonan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sebelum penerapan Arti invarian pada soal sehari-hari dikerjakan, pengertian invarian dan kemonotonan berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi pokok invarian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas penerapan Arti invarian pada soal sehari-hari di dalam rangkaian invarian dan kemonotonan yang tidak dibahas subbab lain; di situlah letak khas penerapan Arti invarian pada soal sehari-hari. Di antara menyusun argumen dan struktur argumen, hanya subbab inilah yang menuntaskan penerapan Arti invarian pada soal sehari-hari dalam rangkaian invarian dan kemonotonan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Arti invarian pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Arti invarian pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja penerapan Arti invarian pada soal sehari-hari pada invarian dan kemonotonan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pada penerapan arti invarian pada soal sehari-hari, hitungan invarian dan kemonotonan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang invarian dan kemonotonan yang memuat penerapan Arti invarian pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada penerapan Arti invarian pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Arti invarian pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Arti invarian pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Maya menerima tantangan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menjawab tantangan itu langkah demi langkah:  Pada penerapan Arti invarian pada soal sehari-hari, hitungan invarian dan kemonotonan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki struktur argumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam invarian dan kemonotonan. Ruang subbab sebelumnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan Arti invarian pada soal sehari-hari pada invarian dan kemonotonan berhenti sebelum pokok struktur argumen; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada invarian dan kemonotonan ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Arti invarian pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun argumen" sebagai bekal masuk; tanpa bekal itu, penerapan Arti invarian pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal invarian dan kemonotonan untuk dipakai pada bab berikutnya, "Menulis argumen runtut". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah menyusun argumen, urutan invarian dan kemonotonan berlanjut ke penerapan Arti invarian pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Arti invarian pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas penerapan Arti invarian pada soal sehari-hari adalah melompat ke jawaban pokok invarian tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "jumlah 4+9+4 sesudah ditukar urutan." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci tetap 17 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3219,7 +3544,7 @@
 <details>
 <summary><h2>Bab 13: Menulis argumen runtut</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui struktur argumen; Kata penghubung; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis argumen runtut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui struktur argumen; Kata penghubung; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis argumen runtut sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Struktur argumen</h3></summary>
@@ -3227,43 +3552,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur argumen secara tepat dalam rangkaian menulis argumen runtut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok struktur argumen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Fokus belajar tertuju pada Struktur argumen di dalam Menulis argumen runtut. Pembaca berlatih lewat "susun argumen 63 habis dibagi 9.", membandingkan hasilnya dengan kunci karena 63 = 9×7., dan mengulang hanya pada langkah yang menyimpang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok struktur argumen dalam menulis argumen runtut</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Struktur argumen pada Menulis argumen runtut.</li>
+    <li>Dasarnya dirumuskan: Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit.</li>
+    <li>Pembuktian penguasaan diserahkan kepada latihan "susun argumen 63 habis dibagi 9." dengan kunci karena 63 = 9×7..</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur argumen dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — struktur argumen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menulis argumen runtut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit. Argumen tanpa alasan di tengahnya hanyalah dua pernyataan yang berdampingan, bukan pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur argumen bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur argumen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis klaim, beri alasan yang mendukungnya dengan kata karena, dan tarik kesimpulan dengan kata jadi yang merujuk kembali ke alasan itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis argumen runtut diambil kasus yang memuat struktur argumen, lalu struktur argumen dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur argumen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur argumen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 48 habis dibagi 8 karena 48 = 8×6, jadi ada bilangan bulat 6 yang mengalikan 8 menjadi 48. Pengerjaan: alasan 8×6 = 48 menopang klaim secara langsung. Latihan: susun argumen 63 habis dibagi 9. Kunci: karena 63 = 9×7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menulis argumen runtut. Ruang subbab berikutnya ("Kata penghubung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menutup diri pada Struktur argumen. Ia tidak merangkum seluruh Menulis argumen runtut dan tidak memulai Kata penghubung walaupun keduanya berdekatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, struktur argumen meletakkan bekal bagi seluruh rangkaian menulis argumen runtut. Ke depan, hasilnya diteruskan ke "Kata penghubung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis argumen runtut dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pada peta Menulis argumen runtut, Struktur argumen bukan pokok lepas; ia menyambung penerapan Arti invarian pada soal sehari-hari dengan pokok berikutnya melalui pengertian yang sama-sama dipakai. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada struktur argumen, kekeliruan khas pembaca adalah tertukar antara struktur argumen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Yang membuat Struktur argumen gagal biasanya bukan hitungan besar, melainkan satu langkah kecil yang dilompati. Latihan "susun argumen 63 habis dibagi 9." diperiksa ulang pada langkah pertamanya sebelum hasilnya diterima.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3273,43 +3606,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kata penghubung secara tepat dalam rangkaian menulis argumen runtut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kata penghubung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa kata penghubung dengan tepat, sebagai bagian dari penguasaan menulis argumen runtut.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kata penghubung dalam menulis argumen runtut</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Di antara struktur argumen dan menulis bukti, hanya subbab inilah yang menuntaskan kata penghubung dalam rangkaian menulis argumen runtut.</li>
+    <li>Keterampilan menuntaskan "susun argumen 45 habis dibagi 5." dalam konteks menulis argumen runtut sampai memperoleh kunci 45 = 5×9</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada kata penghubung wajib dihindari — rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kata penghubung sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — kata penghubung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menulis argumen runtut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kata penghubung argumen — karena, sebab, sehingga, jadi, dengan demikian — menandai hubungan alasan dan kesimpulan. Penghubung yang salah tempat dapat membalik arah alasan dalam sebuah bukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kata penghubung diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kata penghubung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Letakkan karena sebelum alasan, jadi atau sehingga sebelum kesimpulan, dan periksa arah bacanya dari alasan menuju kesimpulan tanpa terbalik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kata penghubung dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada kata penghubung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kata penghubung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kata penghubung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 36 habis dibagi 4 karena 36 = 4×9; dengan demikian setiap kelipatan 36 yang berbentuk 4 kali bilangan bulat terbukti habis dibagi 4. Pengerjaan: penghubung karena mendahului alasan 4×9. Latihan: lengkapi "... 55 = 5×11, ... 55 habis dibagi 5". Kunci: karena; jadi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menulis argumen runtut. Ruang subbab sebelumnya ("Struktur argumen") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan kata penghubung saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam menulis argumen runtut. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab kata penghubung ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Struktur argumen" sebagai bekal masuk; tanpa bekal itu, kata penghubung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kata penghubung sebagai bahan mentahnya.</p>
-
+  <p>Sesudah struktur argumen, urutan menulis argumen runtut berlanjut ke kata penghubung; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kata penghubung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menulis argumen runtut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas kata penghubung adalah melompat ke jawaban rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "susun argumen 45 habis dibagi 5." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 45 = 5×9 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3319,40 +3659,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian menulis argumen runtut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bukti sebagai bekal menguasai menulis argumen runtut.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam menulis argumen runtut</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah kata penghubung dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "susun argumen 45 habis dibagi 5." dalam konteks menulis argumen runtut sampai memperoleh kunci 45 = 5×9</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bukti sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menulis argumen runtut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menulis bukti pada argumen runtut diawali kalimat yang menunjukkan yang diketahui, dilanjutkan alasan tiap langkah, dan ditutup kata jadi. Bentuknya bukan daftar hitungan lepas; antarbaris dihubungkan kata karena dan sehingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bukti diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis baris diketahui, tulis baris alasan yang menghubungkan ke langkah berikut, dan akhiri dengan kesimpulan yang memakai kata jadi sebelum bukti ditutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bukti dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menulis bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: diketahui 54 = 9 x 6; karena 54 adalah 9 kali bilangan bulat, jadi 54 habis dibagi 9. Latihan: bukti 72 habis dibagi 8. Kunci: 72 = 8 x 9, jadi habis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menulis argumen runtut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kata penghubung") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam menulis argumen runtut. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kata penghubung" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bukti sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung kata penghubung yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis bukti dalam rangkaian menulis argumen runtut. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3362,40 +3710,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian menulis argumen runtut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa celah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam menulis argumen runtut</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kedudukan memeriksa celah bukti terhadap subbab sebelum dan sesudahnya dalam menulis argumen runtut</li>
+    <li>Keterampilan menuntaskan "susun argumen 45 habis dibagi 5." dalam konteks menulis argumen runtut sampai memperoleh kunci 45 = 5×9</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa celah bukti dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — memeriksa celah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menulis argumen runtut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Celah bukti yang sering lolos adalah kata "jelas" yang menggantikan alasan. Bukti yang menulis "jelas genap" tanpa menunjukkan bentuk 2 kali sesuatu menyimpan celah tepat pada kata itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa celah bukti bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa celah bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lingkari setiap kata jelas, tentunya, atau pasti tanpa alasan, minta bentuk atau perhitungan yang menopangnya, dan tandai bukti belum runtut sampai alasan itu ditulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis argumen runtut diambil kasus yang memuat memeriksa celah bukti, lalu memeriksa celah bukti dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa celah bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa celah bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh celah: "2m + 2n jelas genap" diperbaiki menjadi "2m + 2n = 2(m + n), jadi genap". Latihan: perbaiki "3 ganjil, jelas 3 x 5 ganjil". Kunci: 3 x 5 = 15 = 2 x 7 + 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menulis argumen runtut. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menyusun argumen, wilayahnya sudah berpindah ke subbab berikutnya dalam menulis argumen runtut. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis argumen runtut dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian menulis argumen runtut. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3405,43 +3761,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian menulis argumen runtut. Pada akhir subbab, pembaca sanggup membedakan menyusun argumen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menulis argumen runtut.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun argumen sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam menulis argumen runtut</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum contoh argumen cacat, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "susun argumen 45 habis dibagi 5." dalam konteks menulis argumen runtut sampai memperoleh kunci 45 = 5×9</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun argumen dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menyusun argumen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menulis argumen runtut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apa yang dimaksud menyusun argumen pada menulis argumen runtut? Jawabannya bertumpu pada pengertian ini: Argumen runtut adalah rangkaian pernyataan yang tiap langkahnya mengikuti langkah sebelumnya dengan alasan yang disebutkan, yang di dalam subbab menyusun argumen ditekankan secara khusus, diakhiri kesimpulan. Contoh keadaannya ialah keadaan khas menyusun argumen di dalam rangkaian menulis argumen runtut yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda menyusun argumen dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum contoh argumen cacat, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun argumen bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun argumen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Singkatnya, menyusun argumen dikerjakan dengan membaca soal menulis argumen runtut, meniru alur contoh dari langkah , lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis argumen runtut diambil kasus yang memuat menyusun argumen, lalu menyusun argumen dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun argumen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun argumen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Joko sedang mengatur jadwal piket di lapangan kampung ketika menjumpai persoalan contoh argumen: 36 habis dibagi 4 sebab 36 = 4×9; karena ada bilangan bulat 9 yang mengali 4 menjadi 36, kesimpulan mengikuti definisi keterbagian. Ia menanganinya begini:  Sesudah itu ia berlatih dengan susun argumen 45 habis dibagi 5. Kunci: 45 = 5×9. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki contoh argumen cacat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menulis argumen runtut. Ruang subbab sebelumnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menyusun argumen pada menulis argumen runtut berhenti sebelum pokok contoh argumen cacat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menulis argumen runtut untuk dipakai pada bab berikutnya, "Memeriksa celah argumen". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis argumen runtut dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah memeriksa celah bukti, urutan menulis argumen runtut berlanjut ke menyusun argumen; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun argumen, kekeliruan khas pembaca adalah tertukar antara menyusun argumen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Jebakan khas menyusun argumen adalah melompat ke jawaban rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "susun argumen 45 habis dibagi 5." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 45 = 5×9 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3450,7 +3813,7 @@
 <details>
 <summary><h2>Bab 14: Memeriksa celah argumen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui contoh argumen cacat; Menemukan celah; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa celah argumen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui contoh argumen cacat; Menemukan celah; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa celah argumen sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Contoh argumen cacat</h3></summary>
@@ -3458,40 +3821,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh argumen cacat secara tepat dalam rangkaian memeriksa celah argumen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh argumen cacat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh argumen cacat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh argumen cacat dalam memeriksa celah argumen</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengapa contoh argumen cacat ditempatkan pada rangkaian memeriksa celah argumen dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh argumen cacat wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh argumen cacat dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — contoh argumen cacat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa celah argumen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Prinsip soal gabungan adalah menggabungkan dua topik dalam satu soal yang solusinya membutuhkan keduanya secara berurutan. Topik kedua tidak dapat dimulai sebelum hasil topik pertama diperoleh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh argumen cacat bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh argumen cacat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selesaikan topik pertama sampai hasil antaranya tertulis, gunakan hasil antara itu sebagai masukan topik kedua, dan periksa jawaban akhir pada kedua topik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa celah argumen diambil kasus yang memuat contoh argumen cacat, lalu contoh argumen cacat dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh argumen cacat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh argumen cacat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: KPK(6, 8) = 24 menjadi masukan "bertemu tiap 24 menit"; pertanyaan kedua memakai 24 itu, bukan mengulang dari awal. Pengerjaan: hasil antara 24 adalah jembatan kedua topik. Latihan: hasil antara FPB(12, 18). Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa celah argumen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menemukan celah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh argumen cacat saja. Begitu pembahasan menyentuh menemukan celah, wilayahnya sudah berpindah ke subbab berikutnya dalam memeriksa celah argumen. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh argumen cacat ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh argumen cacat meletakkan bekal bagi seluruh rangkaian memeriksa celah argumen. Ke depan, hasilnya diteruskan ke "Menemukan celah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memeriksa celah argumen dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh argumen cacat dalam rangkaian memeriksa celah argumen. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3501,40 +3872,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menemukan celah secara tepat dalam rangkaian memeriksa celah argumen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menemukan celah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguasai Menemukan celah berarti sanggup berpindah dari contoh menuju latihan "dugaan selisih untuk kubus awal 1, 8 adalah?" tanpa mengganti cara di tengah jalan; kunci 7, pola berselisih tidak tetap. menjadi penanda penguasaan itu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menemukan celah dalam memeriksa celah argumen</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Dari pengertian menuju penerapan, urutan subbab ini ialah: pahami Menemukan celah lewat rumusan "Soal gabungan pada penalaran meminta induksi untuk dugaan pola dan deduksi untuk memeriksanya."</li>
+    <li>Terapkan rumusan itu pada latihan "dugaan selisih untuk kubus awal 1, 8 adalah?".</li>
+    <li>Nyatakan selesai hanya bila kunci 7, pola berselisih tidak tetap. diperoleh dan dapat dijelaskan kembali.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menemukan celah dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menemukan celah) diurai lebih dulu, sebab kekeliruan pada memeriksa celah argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Soal gabungan pada penalaran meminta induksi untuk dugaan pola dan deduksi untuk memeriksanya. Kedua penalaran itu berurutan: pola ditemukan secara induktif, lalu kebenarannya dikunci secara deduktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menemukan celah bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menemukan celah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kumpulkan beberapa kasus pola, nyatakan dugaannya, dan kunci dugaan itu dengan argumen deduktif yang memakai definisi, bukan dengan menambah contoh lagi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa celah argumen diambil kasus yang memuat menemukan celah, lalu menemukan celah dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menemukan celah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menemukan celah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pola selisih kuadrat 3, 5, 7 didugakan ganjil berurutan; deduksinya (n+1)² − n² = 2n+1 yang selalu ganjil. Pengerjaan: dugaan diinduksi, kunci diberikan deduksi. Latihan: dugaan selisih untuk kubus awal 1, 8 adalah? Kunci: 7, pola berselisih tidak tetap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa celah argumen. Ruang subbab sebelumnya ("Contoh argumen cacat") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas akhirnya ialah kunci 7, pola berselisih tidak tetap. pada latihan Menemukan celah; melampaui itu berarti memasuki Menulis bukti yang bukan urusan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh argumen cacat" sebagai bekal masuk; tanpa bekal itu, menemukan celah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan memeriksa celah argumen dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pembaca yang selesai dari Contoh argumen cacat memakai bekal itu di sini, dan hasil Menemukan celah yang tuntas menjadi bekal memasuki Menulis bukti. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3544,43 +3924,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian memeriksa celah argumen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bukti sebagai bekal menguasai memeriksa celah argumen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam memeriksa celah argumen</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian yang menjadi tumpuan menulis bukti dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bukti sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (menulis bukti) diurai lebih dulu, sebab kekeliruan pada memeriksa celah argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Apa yang dimaksud menulis bukti pada memeriksa celah argumen? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi pokok celah agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah keadaan khas menulis bukti di dalam rangkaian memeriksa celah argumen yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda menulis bukti dari subbab tetangganya. Berbeda dari menemukan celah yang mendahuluinya, subbab ini menekankan menulis bukti; sesudahnya barulah memeriksa celah bukti dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bukti diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja menulis bukti pada memeriksa celah argumen dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah celahnya adalah kesimpulan yang tidak mengikuti contohnya dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bukti dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam percakapan: guru bertanya kepada Joko di kios fotokopi tentang contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Joko menjawab sambil menulis: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Guru menutup dengan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki memeriksa celah bukti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa celah argumen. Ruang subbab sebelumnya ("Menemukan celah") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menulis bukti dalam bingkai memeriksa celah argumen; kelanjutan berupa memeriksa celah bukti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menemukan celah" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bukti sebagai bahan mentahnya.</p>
-
+  <p>Sesudah menemukan celah, urutan memeriksa celah argumen berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memeriksa celah argumen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menulis bukti ialah melompat ke jawaban pokok celah tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 6 tidak habis dibagi 4 — klaim umumnya salah dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3590,43 +3977,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian memeriksa celah argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa celah bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa celah bukti sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam memeriksa celah argumen</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian memeriksa celah argumen sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
+    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada memeriksa celah argumen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membandingkan strategi soal gabungan berarti jalan dua topik itu ditempuh dengan urutan berbeda dan jawabannya diperbandingkan. Urutan yang menukar topik menghasilkan jawaban sama bila kedua topik memang bebas ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selesaikan soal dengan urutan topik A lalu B, selesaikan lagi dengan urutan B lalu A, dan cocokkan jawaban akhir kedua urutan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: menambah 20% lalu memotong 20% pada 100 menghasilkan 96, sedangkan memotong dulu lalu menambah juga 96 — sama. Pengerjaan: 100→120→96 dan 100→80→96. Latihan: +10% lalu −10% pada 200. Kunci: 198 kedua urutan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa celah argumen. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai memeriksa celah argumen; kelanjutan berupa menguji dengan contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari menulis bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada memeriksa celah argumen. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa celah bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memeriksa celah argumen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa celah bukti karena melompat ke jawaban pokok celah tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 6 tidak habis dibagi 4 — klaim umumnya salah terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3636,43 +4030,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian memeriksa celah argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menguji dengan contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menguji dengan contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam memeriksa celah argumen</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Contoh argumen cacat pada soal sehari-hari, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji dengan contoh sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menguji dengan contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa celah argumen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menguji jawaban gabungan berarti memeriksanya pada syarat kedua topik sekaligus. Jawaban yang memenuhi topik pertama tetapi melanggar syarat topik kedua ditolak sebagai jawaban soal gabungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji dengan contoh diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji dengan contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis syarat topik pertama dan kedua, masukkan jawaban ke keduanya secara berurutan, dan nyatakan jawaban ditolak pada syarat pertama yang dilanggarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji dengan contoh dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menguji dengan contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji dengan contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji dengan contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh uji: jawaban 24 untuk "kelipatan 6 dan 8 yang bersisa 1 bila dibagi 5" — 24 kelipatan keduanya tetapi 24 dibagi 5 bersisa 4, jadi ditolak; yang benar 49 tidak kelipatan. Latihan: uji 48 pada sisa 3 dibagi 5. Kunci: bersisa 3, lolos syarat kedua.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa celah argumen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Contoh argumen cacat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menguji dengan contoh pada memeriksa celah argumen berhenti sebelum pokok penerapan Contoh argumen cacat pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Contoh argumen cacat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji dengan contoh sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian memeriksa celah argumen. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji dengan contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memeriksa celah argumen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban pokok celah tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 6 tidak habis dibagi 4 — klaim umumnya salah terbukti kembali.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3682,43 +4083,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Contoh argumen cacat pada soal sehari-hari secara tepat dalam rangkaian memeriksa celah argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Contoh argumen cacat pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Contoh argumen cacat pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan memeriksa celah argumen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Contoh argumen cacat pada soal sehari-hari dalam memeriksa celah argumen</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hal pertama yang ditegaskan pada penerapan Contoh argumen cacat pada soal sehari-hari: pengertian pokoknya dalam memeriksa celah argumen</li>
+    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Contoh argumen cacat pada soal sehari-hari wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Contoh argumen cacat pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Contoh argumen cacat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa celah argumen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada penerapan Contoh argumen cacat pada soal sehari-hari ialah ini: Celah argumen adalah langkah yang tidak didukung alasan sah, yang di dalam subbab penerapan Contoh argumen cacat pada soal sehari-hari ditekankan secara khusus, misalnya melompat dari beberapa contoh menuju kesimpulan untuk semua. Keadaan yang memperlihatkannya ialah keadaan khas penerapan Contoh argumen cacat pada soal sehari-hari di dalam rangkaian memeriksa celah argumen yang tidak dibahas subbab lain. Karena itu pembahasan penerapan Contoh argumen cacat pada soal sehari-hari tidak dapat ditukar dengan subbab lain dalam memeriksa celah argumen, apalagi bila sampai melompat ke jawaban pokok celah tanpa memeriksa langkah dan syarat soalnya. Di antara menguji dengan contoh dan pemeriksaan hasil pekerjaan tentang Contoh argumen cacat, hanya subbab inilah yang menuntaskan penerapan Contoh argumen cacat pada soal sehari-hari dalam rangkaian memeriksa celah argumen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Contoh argumen cacat pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Contoh argumen cacat pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada memeriksa celah argumen, pengerjaan penerapan Contoh argumen cacat pada soal sehari-hari mengikuti alur contohnya sendiri: celahnya adalah kesimpulan yang tidak mengikuti contohnya; sesudah itu latihan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dikerjakan dan dicocokkan dengan kunci 6 tidak habis dibagi 4 — klaim umumnya salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa celah argumen yang memuat penerapan Contoh argumen cacat pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Contoh argumen cacat pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Contoh argumen cacat pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Contoh argumen cacat pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Catatan kerja Dedi di teras rumah tetangga selagi merapikan catatan pelajaran: persoalannya ialah contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Tulisannya berbunyi: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Pada penerapan Contoh argumen cacat pada soal sehari-hari, hitungan memeriksa celah argumen dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Di bawah catatan itu ia menambahkan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki pemeriksaan hasil pekerjaan tentang Contoh argumen cacat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa celah argumen. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Contoh argumen cacat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan Contoh argumen cacat pada soal sehari-hari pada memeriksa celah argumen berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Contoh argumen cacat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Contoh argumen cacat pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, penerapan Contoh argumen cacat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Contoh argumen cacat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah menguji dengan contoh, urutan memeriksa celah argumen berlanjut ke penerapan Contoh argumen cacat pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Contoh argumen cacat pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas penerapan Contoh argumen cacat pada soal sehari-hari adalah melompat ke jawaban pokok celah tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 6 tidak habis dibagi 4 — klaim umumnya salah melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3728,40 +4136,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Contoh argumen cacat secara tepat dalam rangkaian memeriksa celah argumen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Contoh argumen cacat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Contoh argumen cacat sebagai bekal menguasai memeriksa celah argumen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Contoh argumen cacat dalam memeriksa celah argumen</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedudukan pemeriksaan hasil pekerjaan tentang Contoh argumen cacat terhadap subbab sebelum dan sesudahnya dalam memeriksa celah argumen</li>
+    <li>Keterampilan menuntaskan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6 tidak habis dibagi 4 — klaim umumnya salah</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Contoh argumen cacat wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Contoh argumen cacat, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Contoh argumen cacat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa celah argumen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Urutan peringkat peringkat jawaban adalah: premis, langkah beralasan, kesimpulan. Jawaban yang melompat dari premis langsung ke kesimpulan tanpa peringkat tengah ditolak pada soal gabungan sebab langkah beralasannya tidak terlihat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Contoh argumen cacat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Contoh argumen cacat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis premis, tuliskan langkah beralasan dengan kata karena, dan tuliskan kesimpulan dengan kata jadi; periksa tak satu peringkat pun terlewat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa celah argumen yang memuat pemeriksaan hasil pekerjaan tentang Contoh argumen cacat: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada pemeriksaan hasil pekerjaan tentang Contoh argumen cacat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Contoh argumen cacat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Contoh argumen cacat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: premis 48 = 8×6; langkah: karena 48 adalah 8 kali bilangan bulat; kesimpulan: jadi 48 habis dibagi 8. Pengerjaan: tiga peringkat itu berurutan tanpa lompatan. Latihan: peringkat untuk 45 habis dibagi 9. Kunci: 45 = 9×5, jadi habis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa celah argumen. Ruang subbab sebelumnya ("penerapan Contoh argumen cacat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Contoh argumen cacat pada memeriksa celah argumen berhenti sebelum pokok generalisasi terlalu dini; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Contoh argumen cacat ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Contoh argumen cacat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Contoh argumen cacat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memeriksa celah argumen untuk dipakai pada bab berikutnya, "Kesalahan lazim penalaran". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah penerapan Contoh argumen cacat pada soal sehari-hari, urutan memeriksa celah argumen berlanjut ke pemeriksaan hasil pekerjaan tentang Contoh argumen cacat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3770,7 +4186,7 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim penalaran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui generalisasi terlalu dini; Salah kontraposisi; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui generalisasi terlalu dini; Salah kontraposisi; Menguji dengan contoh; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim penalaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Generalisasi terlalu dini</h3></summary>
@@ -3778,40 +4194,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generalisasi terlalu dini secara tepat dalam rangkaian kesalahan lazim penalaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok generalisasi terlalu dini tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa generalisasi terlalu dini dengan tepat, sebagai bagian dari penguasaan kesalahan lazim penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok generalisasi terlalu dini dalam kesalahan lazim penalaran</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedudukan generalisasi terlalu dini terhadap subbab sebelum dan sesudahnya dalam kesalahan lazim penalaran</li>
+    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada generalisasi terlalu dini wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generalisasi terlalu dini dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — generalisasi terlalu dini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim penalaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengertian yang bekerja pada generalisasi terlalu dini ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan generalisasi terlalu dini tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generalisasi terlalu dini bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generalisasi terlalu dini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja generalisasi terlalu dini dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 11 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 7, … suku ke-4." menjadi bukti penguasaan karena kuncinya 11.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim penalaran diambil kasus yang memuat generalisasi terlalu dini, lalu generalisasi terlalu dini dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generalisasi terlalu dini dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generalisasi terlalu dini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Eko di halaman sekolah selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 11. Soal sejajar untuk latihan ialah barisan 5, 7, … suku ke-4. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim penalaran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah kontraposisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah generalisasi terlalu dini dalam bingkai kesalahan lazim penalaran; kelanjutan berupa salah kontraposisi dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, generalisasi terlalu dini meletakkan bekal bagi seluruh rangkaian kesalahan lazim penalaran. Ke depan, hasilnya diteruskan ke "Salah kontraposisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim penalaran dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Contoh argumen cacat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju generalisasi terlalu dini sebagai tekanan baru pada kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
 
   </details>
 
@@ -3821,40 +4222,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah kontraposisi secara tepat dalam rangkaian kesalahan lazim penalaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah kontraposisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil salah kontraposisi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah kontraposisi dalam kesalahan lazim penalaran</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti kesalahan lazim penalaran yang menjadi perhatian di sini ialah salah kontraposisi</li>
+    <li>Keterampilan menyelesaikan soal "barisan 8, 11, … suku ke-4" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah kontraposisi, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — salah kontraposisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim penalaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bab kesalahan lazim penalaran dan pembuktian mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Pada subbab ini tekanan diberikan pada salah kontraposisi: Ilustrasinya, kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah kontraposisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah kontraposisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk salah kontraposisi, langkah yang dilatih ialah: suku berikutnya 17; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim penalaran yang memuat salah kontraposisi: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada salah kontraposisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah kontraposisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah kontraposisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 8, 11, 14, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 17. Latihan: barisan 8, 11, … suku ke-4. Kunci: 17. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim penalaran. Ruang subbab sebelumnya ("Generalisasi terlalu dini") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya salah kontraposisi. Materi "Menguji dengan contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Generalisasi terlalu dini" sebagai bekal masuk; tanpa bekal itu, salah kontraposisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Generalisasi terlalu dini", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji dengan contoh". Rujukan pendamping: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
 
   </details>
 
@@ -3864,43 +4249,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian kesalahan lazim penalaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji dengan contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menguji dengan contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam kesalahan lazim penalaran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hal pertama yang ditegaskan pada menguji dengan contoh: pengertian pokoknya dalam kesalahan lazim penalaran</li>
+    <li>Keterampilan menuntaskan "barisan 8, 10, … suku ke-4." sampai memperoleh kunci 14</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji dengan contoh sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam kesalahan lazim penalaran, kedudukan menguji dengan contoh bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok kesalahan42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama menguji dengan contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji dengan contoh diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji dengan contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menguji dengan contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 8, 10, … suku ke-4." yang jawabannya 14. Pemeriksaan balik menutup rangkaian menguji dengan contoh ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji dengan contoh dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada menguji dengan contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji dengan contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji dengan contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Fajar sedang menimbang bahan prakarya di kios fotokopi ketika menjumpai persoalan barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 14. Sesudah itu ia berlatih dengan barisan 8, 10, … suku ke-4. Kunci: 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim penalaran. Ruang subbab sebelumnya ("Salah kontraposisi") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menguji dengan contoh saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim penalaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah kontraposisi" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji dengan contoh sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung salah kontraposisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji dengan contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim penalaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 14 terbukti kembali.</p>
+  
+  
+  
 
   </details>
 
@@ -3910,43 +4280,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian kesalahan lazim penalaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa celah bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa celah bukti sebagai bekal menguasai kesalahan lazim penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam kesalahan lazim penalaran</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian yang menjadi tumpuan memeriksa celah bukti dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "barisan 8, 11, … suku ke-4." sampai memperoleh kunci 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa celah bukti sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (memeriksa celah bukti) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengertian yang bekerja pada memeriksa celah bukti ialah ini: Bab kesalahan lazim penalaran dan pembuktian mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan memeriksa celah bukti tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa celah bukti diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa celah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pada memeriksa celah bukti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 8, 11, … suku ke-4.", dan diakhiri pencocokan dengan kunci 17 serta pengerjaan balik khas kesalahan lazim penalaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa celah bukti dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada memeriksa celah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa celah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa celah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bagas sedang mengatur jadwal piket di gudang kecil sekolah ketika menjumpai persoalan barisan 8, 11, 14, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 17. Sesudah itu ia berlatih dengan barisan 8, 11, … suku ke-4. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim penalaran. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai kesalahan lazim penalaran; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa celah bukti sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung menguji dengan contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa celah bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim penalaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa celah bukti ialah melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 17 dengan pengerjaan balik.</p>
+  
+  
+  
 
   </details>
 
@@ -3956,43 +4311,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian kesalahan lazim penalaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun argumen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun argumen sebagai bekal menguasai kesalahan lazim penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam kesalahan lazim penalaran</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian kesalahan lazim penalaran sebagaimana dipakai khusus oleh menyusun argumen</li>
+    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun argumen, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menyusun argumen) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengertian yang bekerja pada menyusun argumen ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan menyusun argumen tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun argumen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun argumen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menyusun argumen, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 5, 9, … suku ke-4." yang jawabannya 17. Pemeriksaan balik menutup rangkaian menyusun argumen ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim penalaran yang memuat menyusun argumen: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menyusun argumen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun argumen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun argumen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di warung ibu, Rudi yang tengah memeriksa ukuran peralatan diminta menuntaskan barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Cara menyelesaikannya: suku berikutnya 17. Latihan lanjutannya berbunyi barisan 5, 9, … suku ke-4. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim penalaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Generalisasi terlalu dini pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menyusun argumen saja. Begitu pembahasan menyentuh penerapan Generalisasi terlalu dini pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam kesalahan lazim penalaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Generalisasi terlalu dini pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun argumen dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas menyusun argumen adalah melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 9, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 17 melalui cara kedua.</p>
+  
+  
 
   </details>
 
@@ -4002,43 +4341,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Generalisasi terlalu dini pada soal sehari-hari secara tepat dalam rangkaian kesalahan lazim penalaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Generalisasi terlalu dini pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Generalisasi terlalu dini pada soal sehari-hari sebagai bekal menguasai kesalahan lazim penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Generalisasi terlalu dini pada soal sehari-hari dalam kesalahan lazim penalaran</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok kesalahan lazim penalaran ditinjau khusus lewat penerapan Generalisasi terlalu dini pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "barisan 5, 9, … suku ke-4" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Generalisasi terlalu dini pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — penerapan Generalisasi terlalu dini pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim penalaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Generalisasi terlalu dini di dapur berbunyi "semua masakan ibu memakai cabai" hanya dari dua masakan pedas yang dicicipi. Dua contoh yang sama-sama pedas tidak menutup kemungkinan masakan ketiga yang tidak pedas pada hari lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Generalisasi terlalu dini pada soal sehari-hari bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Generalisasi terlalu dini pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis banyak contoh yang diamati, sebutkan kesimpulan umum yang ditarik, dan tunjukkan keadaan lain yang belum diamati tetapi dapat membatalkan kesimpulan itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim penalaran diambil kasus yang memuat penerapan Generalisasi terlalu dini pada soal sehari-hari, lalu penerapan Generalisasi terlalu dini pada soal sehari-hari dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Generalisasi terlalu dini pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Generalisasi terlalu dini pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dua hari hujan berturut-turut tidak membuktikan seluruh bulan akan hujan; hari ketiga yang cerah adalah kemungkinan yang belum tertutup. Latihan: generalisasi dari dua soal mudah menjadi semua soal mudah. Kunci: soal ketiga yang sulit belum diamati.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim penalaran. Ruang subbab sebelumnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Generalisasi terlalu dini pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita penalaran".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun argumen" sebagai bekal masuk; tanpa bekal itu, penerapan Generalisasi terlalu dini pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim penalaran untuk dipakai pada bab berikutnya, "Soal cerita penalaran". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim penalaran dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menyusun argumen" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita penalaran". Materi ini sejalan dengan Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Generalisasi terlalu dini pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Generalisasi terlalu dini pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Generalisasi terlalu dini pada soal sehari-hari karena melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4047,7 +4369,7 @@
 <details>
 <summary><h2>Bab 16: Soal cerita penalaran</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun langkah; Memberi alasan; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun langkah; Memberi alasan; Menulis bukti; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penalaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun langkah</h3></summary>
@@ -4055,43 +4377,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian soal cerita penalaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menyusun langkah dengan tepat, sebagai bagian dari penguasaan soal cerita penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam soal cerita penalaran</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "barisan 6, 10, … suku ke-4" sampai memperoleh kunci 18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun langkah, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menyusun langkah) diurai lebih dulu, sebab kekeliruan pada soal cerita penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Soal cerita penalaran dan pembuktian menuntut soal keseharian diterjemahkan menjadi hitungan penalaran dan pembuktian, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Tekanan subbab ini ada pada menyusun langkah: Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menyusun langkah berjalan runtut: diawali suku berikutnya 18; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penalaran yang memuat menyusun langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menyusun langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 18. Latihan: barisan 6, 10, … suku ke-4. Kunci: 18. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita penalaran. Ruang subbab berikutnya ("Memberi alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memberi alasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun langkah meletakkan bekal bagi seluruh rangkaian soal cerita penalaran. Ke depan, hasilnya diteruskan ke "Memberi alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Memberi alasan". Rujukan pendamping: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menyusun langkah adalah melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4101,43 +4406,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memberi alasan secara tepat dalam rangkaian soal cerita penalaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memberi alasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memberi alasan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memberi alasan dalam soal cerita penalaran</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat memberi alasan</li>
+    <li>Keterampilan menyelesaikan soal "barisan 6, 8, … suku ke-4" sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memberi alasan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (memberi alasan) diurai lebih dulu, sebab kekeliruan pada soal cerita penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memberi alasan pada soal cerita berarti jawaban angka didampingi kalimat yang menyebut operasi dan makna satuannya. "Jadi 24 buku" diberi alasan "karena 4 rak kali 6 buku", dan alasan itu yang dinilai, bukan angkanya semata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memberi alasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memberi alasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis jawaban dengan satuannya, tambahkan kata karena diikuti operasi yang menghasilkan jawaban itu, dan periksa satuan pada alasan sama dengan satuan jawaban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penalaran yang memuat memberi alasan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memberi alasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memberi alasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memberi alasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 36 permen untuk 6 anak adalah 6 permen per anak karena 36 dibagi 6 sama dengan 6. Latihan: alasan untuk 5 kotak kali 8 pensil. Kunci: karena 5 x 8 = 40 pensil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penalaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memberi alasan; pokok "Menulis bukti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, memberi alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis bukti". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memberi alasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat memberi alasan karena melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4147,40 +4435,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bukti secara tepat dalam rangkaian soal cerita penalaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bukti sebagai bekal menguasai soal cerita penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bukti dalam soal cerita penalaran</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat menulis bukti</li>
+    <li>Keterampilan menyelesaikan soal "barisan 5, 9, … suku ke-4" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bukti sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menulis bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penalaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Soal cerita penalaran dan pembuktian menuntut soal keseharian diterjemahkan menjadi hitungan penalaran dan pembuktian, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Pada subbab ini tekanan diberikan pada menulis bukti: Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bukti diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis bukti mengikuti alur pengerjaan contohnya sendiri: mula-mula bukti ditulis sebagai rangkaian langkah yang tiap langkahnya mempunyai alasan; sesudah itu suku berikutnya 17; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bukti dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: bukti ditulis sebagai rangkaian langkah yang tiap langkahnya mempunyai alasan; suku berikutnya 17. Latihan: barisan 5, 9, … suku ke-4. Kunci: 17. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita penalaran. Ruang subbab sebelumnya ("Memberi alasan") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis bukti; kelanjutannya pada "Memeriksa celah bukti" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memberi alasan" sebagai bekal masuk; tanpa bekal itu, menulis bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bukti sebagai bahan mentahnya.</p>
+  <p>Sesudah "Memberi alasan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa celah bukti". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
 
   </details>
 
@@ -4190,40 +4462,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian soal cerita penalaran. Pada akhir subbab, pembaca sanggup membedakan memeriksa celah bukti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penalaran.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam soal cerita penalaran</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Letak memeriksa celah bukti di antara subbab-subbab soal cerita penalaran beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "barisan 8, 10, … suku ke-4." sampai memperoleh kunci 14</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok cerita42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa celah bukti, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — memeriksa celah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita penalaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Soal cerita penalaran dan pembuktian menuntut soal keseharian diterjemahkan menjadi hitungan penalaran dan pembuktian, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Subbab memeriksa celah bukti menerapkan pengertian soal cerita penalaran itu pada keadaan khasnya sendiri: cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa celah bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa celah bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pada memeriksa celah bukti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 8, 10, … suku ke-4.", dan diakhiri pencocokan dengan kunci 14 serta pengerjaan balik khas soal cerita penalaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penalaran yang memuat memeriksa celah bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memeriksa celah bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa celah bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa celah bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Bagas di gudang kecil sekolah selagi menimbang bahan prakarya menghadapi barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 14. Soal sejajar untuk latihan ialah barisan 8, 10, … suku ke-4. Kunci: 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penalaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis bukti") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai soal cerita penalaran; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bukti" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari menulis bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada soal cerita penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
 
   </details>
 
@@ -4233,43 +4490,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian soal cerita penalaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun argumen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun argumen tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam soal cerita penalaran</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama soal cerita penalaran dibedah dari sisi menyusun argumen</li>
+    <li>Keterampilan menyelesaikan soal "barisan 8, 10, … suku ke-4" sampai memperoleh kunci 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun argumen, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — menyusun argumen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penalaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi pokok cerita42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menyusun argumen: Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun argumen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun argumen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menyusun argumen berjalan runtut: diawali alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; diteruskan suku berikutnya 14; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penalaran yang memuat menyusun argumen: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menyusun argumen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun argumen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun argumen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 8, 10, 12, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; suku berikutnya 14. Latihan: barisan 8, 10, … suku ke-4. Kunci: 14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penalaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun argumen; sambungan materinya diteruskan pada bab berikutnya, "Proyek poster pembuktian".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita penalaran untuk dipakai pada bab berikutnya, "Proyek poster pembuktian". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Memeriksa celah bukti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek poster pembuktian". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4278,7 +4518,7 @@
 <details>
 <summary><h2>Bab 17: Proyek poster pembuktian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui memilih pernyataan; Menyusun bukti; Menyajikan hasil; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek poster pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui memilih pernyataan; Menyusun bukti; Menyajikan hasil; Memeriksa celah bukti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek poster pembuktian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih pernyataan</h3></summary>
@@ -4286,43 +4526,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih pernyataan secara tepat dalam rangkaian proyek poster pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih pernyataan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memilih pernyataan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih pernyataan dalam proyek poster pembuktian</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hal pertama yang ditegaskan pada memilih pernyataan: pengertian pokoknya dalam proyek poster pembuktian</li>
+    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih pernyataan wajib dihindari — pokok proyek42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih pernyataan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — memilih pernyataan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek poster pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam proyek poster pembuktian, kedudukan memilih pernyataan bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok proyek42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama memilih pernyataan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih pernyataan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih pernyataan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja memilih pernyataan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 11 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 7, … suku ke-4." menjadi bukti penguasaan karena kuncinya 11.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek poster pembuktian yang memuat memilih pernyataan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memilih pernyataan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih pernyataan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih pernyataan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di bengkel sepeda, Maya yang tengah menimbang bahan prakarya diminta menuntaskan barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Cara menyelesaikannya: suku berikutnya 11. Latihan lanjutannya berbunyi barisan 5, 7, … suku ke-4. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek poster pembuktian. Ruang subbab berikutnya ("Menyusun bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memilih pernyataan pada proyek poster pembuktian berhenti sebelum pokok menyusun bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih pernyataan meletakkan bekal bagi seluruh rangkaian proyek poster pembuktian. Ke depan, hasilnya diteruskan ke "Menyusun bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memilih pernyataan dalam rangkaian proyek poster pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih pernyataan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas memilih pernyataan adalah melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 7, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 11 melalui cara kedua.</p>
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4332,43 +4559,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun bukti secara tepat dalam rangkaian proyek poster pembuktian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun bukti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun bukti dalam proyek poster pembuktian</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok proyek poster pembuktian ditinjau khusus lewat menyusun bukti</li>
+    <li>Keterampilan menyelesaikan soal "barisan 6, 10, … suku ke-4" sampai memperoleh kunci 18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun bukti dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menyusun bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek poster pembuktian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Dalam subbab ini pengertian tersebut difokuskan pada menyusun bukti: Ilustrasinya, hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun bukti bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menyusun bukti, langkah yang dilatih ialah: suku berikutnya 18; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek poster pembuktian diambil kasus yang memuat menyusun bukti, lalu menyusun bukti dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 18. Latihan: barisan 6, 10, … suku ke-4. Kunci: 18. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek poster pembuktian. Ruang subbab sebelumnya ("Memilih pernyataan") dan subbab berikutnya ("Menyajikan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun bukti; kelanjutannya pada "Menyajikan hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih pernyataan" sebagai bekal masuk; tanpa bekal itu, menyusun bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek poster pembuktian dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Memilih pernyataan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menyajikan hasil". Rujukan pendamping: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun bukti, kekeliruan khas pembaca adalah tertukar antara menyusun bukti dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun bukti ialah melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4378,40 +4588,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan hasil secara tepat dalam rangkaian proyek poster pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyajikan hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyajikan hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan hasil dalam proyek poster pembuktian</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian yang menjadi tumpuan menyajikan hasil dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4." sampai memperoleh kunci 13</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyajikan hasil wajib dihindari — pokok proyek42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyajikan hasil dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menyajikan hasil) diurai lebih dulu, sebab kekeliruan pada proyek poster pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, yang di dalam subbab menyajikan hasil ditekankan secara khusus, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Subbab menyajikan hasil menerapkan pengertian proyek poster pembuktian itu pada keadaan khasnya sendiri: hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyajikan hasil bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyajikan hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja menyajikan hasil dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 13 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 7, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek poster pembuktian diambil kasus yang memuat menyajikan hasil, lalu menyajikan hasil dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyajikan hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyajikan hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Rudi sedang mengatur jadwal piket di pos ronda ketika menjumpai persoalan barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 13. Sesudah itu ia berlatih dengan barisan 7, 9, … suku ke-4. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek poster pembuktian. Ruang subbab sebelumnya ("Menyusun bukti") dan subbab berikutnya ("Memeriksa celah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menyajikan hasil dalam bingkai proyek poster pembuktian; kelanjutan berupa memeriksa celah bukti dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun bukti" sebagai bekal masuk; tanpa bekal itu, menyajikan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa celah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek poster pembuktian dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung menyusun bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyajikan hasil dalam rangkaian proyek poster pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
 
   </details>
 
@@ -4421,40 +4618,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa celah bukti secara tepat dalam rangkaian proyek poster pembuktian. Pada akhir subbab, pembaca sanggup membedakan memeriksa celah bukti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek poster pembuktian.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa celah bukti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa celah bukti dalam proyek poster pembuktian</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian yang menjadi tumpuan memeriksa celah bukti dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok proyek42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa celah bukti dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — memeriksa celah bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek poster pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Memeriksa celah pada poster pembuktian berarti membaca poster dari kejauhan: judul klaim, langkah terbesar, dan kesimpulan harus terbaca tanpa mendekat. Poster yang langkah kuncinya tertulis kecil di sudut menyimpan celah penyajian, bukan hanya celah logika.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa celah bukti bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa celah bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca poster dari jarak dua langkah, tandai bagian klaim dan kesimpulan yang tidak terbaca, lalu periksa tiap panah antar langkah apakah alasannya tertulis di sampingnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek poster pembuktian diambil kasus yang memuat memeriksa celah bukti, lalu memeriksa celah bukti dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa celah bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa celah bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: poster bukti paritas yang menulis "2m + 2n" tanpa panah alasan diperbaiki dengan panah berlabel "faktorkan 2". Latihan: label panah dari 2(m+n) menuju genap. Kunci: bentuk 2 kali bilangan bulat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek poster pembuktian. Ruang subbab sebelumnya ("Menyajikan hasil") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menguji dengan contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek poster pembuktian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa celah bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek poster pembuktian dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari menyajikan hasil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada proyek poster pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4464,43 +4650,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian proyek poster pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menguji dengan contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menguji dengan contoh dengan tepat, sebagai bagian dari penguasaan proyek poster pembuktian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam proyek poster pembuktian</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok proyek poster pembuktian ditinjau khusus lewat menguji dengan contoh</li>
+    <li>Keterampilan menyelesaikan soal "barisan 8, 11, … suku ke-4" sampai memperoleh kunci 17</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji dengan contoh sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (menguji dengan contoh) diurai lebih dulu, sebab kekeliruan pada proyek poster pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi pokok proyek42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada menguji dengan contoh: Ilustrasinya, hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji dengan contoh diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji dengan contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menguji dengan contoh, langkah yang dilatih ialah: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku; dilanjutkan suku berikutnya 17; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji dengan contoh dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menguji dengan contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji dengan contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji dengan contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: barisan 8, 11, 14, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku; suku berikutnya 17. Latihan: barisan 8, 11, … suku ke-4. Kunci: 17. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek poster pembuktian. Ruang subbab sebelumnya ("Memeriksa celah bukti") dan subbab berikutnya ("penerapan Memilih pernyataan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menguji dengan contoh. Materi "penerapan Memilih pernyataan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa celah bukti" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Memilih pernyataan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji dengan contoh sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Memeriksa celah bukti" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Memilih pernyataan pada soal sehari-hari". Materi ini sejalan dengan Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji dengan contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek poster pembuktian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4510,43 +4679,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Memilih pernyataan pada soal sehari-hari secara tepat dalam rangkaian proyek poster pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Memilih pernyataan pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Memilih pernyataan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Memilih pernyataan pada soal sehari-hari dalam proyek poster pembuktian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok proyek poster pembuktian ditinjau khusus lewat penerapan Memilih pernyataan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "barisan 7, 10, … suku ke-4" sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Memilih pernyataan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (penerapan Memilih pernyataan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada proyek poster pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Pada subbab ini tekanan diberikan pada penerapan Memilih pernyataan pada soal sehari-hari: Ilustrasinya, hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Memilih pernyataan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Memilih pernyataan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Memilih pernyataan pada soal sehari-hari dapat dibaca dari contoh: pertama suku berikutnya 16; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek poster pembuktian yang memuat penerapan Memilih pernyataan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada penerapan Memilih pernyataan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Memilih pernyataan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Memilih pernyataan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 16. Latihan: barisan 7, 10, … suku ke-4. Kunci: 16. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek poster pembuktian. Ruang subbab sebelumnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Memilih pernyataan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji penalaran".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, penerapan Memilih pernyataan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyek poster pembuktian untuk dipakai pada bab berikutnya, "Menguji penalaran". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menguji dengan contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji penalaran". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Memilih pernyataan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Memilih pernyataan pada soal sehari-hari ialah melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4555,7 +4707,7 @@
 <details>
 <summary><h2>Bab 18: Menguji penalaran</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Menguji dengan contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penalaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembuktian dan Penalaran" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Menguji dengan contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penalaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4563,40 +4715,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji penalaran. Pada akhir subbab, pembaca sanggup membedakan soal cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji penalaran.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji penalaran</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji penalaran ditinjau khusus lewat soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "barisan 5, 7, … suku ke-4" sampai memperoleh kunci 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — soal cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji penalaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ujian penalaran dan pembuktian mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada soal cepat: Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cepat diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal cepat dapat dibaca dari contoh: pertama suku berikutnya 11; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 11. Latihan: barisan 5, 7, … suku ke-4. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penalaran. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji penalaran. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cepat sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
 
   </details>
 
@@ -4606,43 +4742,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji penalaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal campuran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji penalaran</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian menguji penalaran sebagaimana dipakai khusus oleh soal campuran</li>
+    <li>Keterampilan menuntaskan "barisan 8, 12, … suku ke-4." sampai memperoleh kunci 20</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal campuran wajib dihindari — pokok ujian42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada menguji penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Soal campuran penutup memadukan paritas dan keterbagian: tentukan bilangan genap terkecil yang habis dibagi 3 dan lebih besar daripada 20. Dua syarat itu dipakai bergantian: calon genap diperiksa terhadap pembagi 3 sampai cocok, jawabannya 24.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Daftarkan calon menurut syarat pertama, saring dengan syarat kedua satu per satu, dan berhenti pada calon pertama yang memenuhi kedua syarat soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penalaran yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: genap di atas 20 adalah 22 (tidak habis dibagi 3) lalu 24 (habis dibagi 3), jadi jawabannya 24. Latihan: ganjil terkecil di atas 30 yang habis dibagi 5. Kunci: 35.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penalaran. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup soal campuran pada menguji penalaran berhenti sebelum pokok soal cerita; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari soal cepat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju soal campuran sebagai tekanan baru pada menguji penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Jebakan khas soal campuran adalah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 8, 12, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 20 melalui cara kedua.</p>
+  
+  
+  
 
   </details>
 
@@ -4652,40 +4773,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji penalaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cerita dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan menguji penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji penalaran</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok menguji penalaran ditinjau khusus lewat soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cerita, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — soal cerita — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji penalaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi pokok ujian42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada soal cerita: Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cerita.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cerita, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan soal cerita berjalan runtut: diawali suku berikutnya 13; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penalaran yang memuat soal cerita: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada soal cerita baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cerita diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cerita, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji penalaran. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menguji dengan contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cerita; pokok "Menguji dengan contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguji dengan contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguji dengan contoh". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
+  
 
   </details>
 
@@ -4695,43 +4800,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji dengan contoh secara tepat dalam rangkaian menguji penalaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji dengan contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menguji dengan contoh dengan tepat, sebagai bagian dari penguasaan menguji penalaran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguji dengan contoh dalam menguji penalaran</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian menguji penalaran sebagaimana dipakai khusus oleh menguji dengan contoh</li>
+    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok ujian42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji dengan contoh sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menguji dengan contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji penalaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam menguji penalaran, kedudukan menguji dengan contoh bertumpu pada pengertian berikut. Ujian penalaran dan pembuktian mencampur soal cepat, yang di dalam subbab menguji dengan contoh ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Wujud nyatanya tampak ketika soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama menguji dengan contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji dengan contoh diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji dengan contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja menguji dengan contoh dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 17 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji dengan contoh dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada menguji dengan contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji dengan contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji dengan contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Lala sedang menyusun data untuk mading di warung ibu ketika menjumpai persoalan barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 17. Sesudah itu ia berlatih dengan barisan 5, 9, … suku ke-4. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penalaran. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menyusun argumen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai menguji penalaran; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, menguji dengan contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun argumen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji dengan contoh sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung soal cerita yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian menguji penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji dengan contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji penalaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jebakan khas menguji dengan contoh adalah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 9, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 17 melalui cara kedua.</p>
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4741,43 +4834,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun argumen secara tepat dalam rangkaian menguji penalaran. Pada akhir subbab, pembaca sanggup membedakan menyusun argumen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji penalaran.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun argumen tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun argumen dalam menguji penalaran</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama menguji penalaran dibedah dari sisi menyusun argumen</li>
+    <li>Keterampilan menyelesaikan soal "barisan 7, 9, … suku ke-4" sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun argumen, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menyusun argumen) diurai lebih dulu, sebab kekeliruan pada menguji penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ujian penalaran dan pembuktian mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Pada subbab ini tekanan diberikan pada menyusun argumen: Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun argumen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun argumen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menyusun argumen mengikuti alur pengerjaan contohnya sendiri: mula-mula alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; sesudah itu suku berikutnya 13; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penalaran yang memuat menyusun argumen: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada menyusun argumen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun argumen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun argumen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: alasan-alasan disusun berurutan dari yang diketahui sampai kesimpulan tercapai; suku berikutnya 13. Latihan: barisan 7, 9, … suku ke-4. Kunci: 13. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penalaran. Ruang subbab sebelumnya ("Menguji dengan contoh") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun argumen; pokok "penerapan Soal cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji dengan contoh" sebagai bekal masuk; tanpa bekal itu, menyusun argumen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menguji dengan contoh", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Rujukan pendamping: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun argumen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menyusun argumen ialah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Karena itu hasil pengerjaan 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4787,43 +4863,30 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji penalaran. Pada akhir subbab, pembaca sanggup membedakan penerapan Soal cepat pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji penalaran.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Soal cepat pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji penalaran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Letak penerapan Soal cepat pada soal sehari-hari di antara subbab-subbab menguji penalaran beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4." sampai memperoleh kunci 13</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Soal cepat pada soal sehari-hari wajib dihindari — pokok ujian42 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Soal cepat pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Soal cepat pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji penalaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada penerapan Soal cepat pada soal sehari-hari ialah ini: Pokok ini ditegaskan lagi dari sisi pokok ujian42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai. Karena itu pembahasan penerapan Soal cepat pada soal sehari-hari tidak dapat ditukar dengan subbab lain dalam menguji penalaran, apalagi bila sampai melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Soal cepat pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Soal cepat pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk penerapan Soal cepat pada soal sehari-hari, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 7, 9, … suku ke-4." yang jawabannya 13. Pemeriksaan balik menutup rangkaian penerapan Soal cepat pada soal sehari-hari ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penalaran yang memuat penerapan Soal cepat pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada penerapan Soal cepat pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Soal cepat pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Soal cepat pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Sari beraktivitas menimbang bahan prakarya di taman dekat rumah dan memperoleh soal barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 13. Latihan penutup untuknya: barisan 7, 9, … suku ke-4. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji penalaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun argumen") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan Soal cepat pada soal sehari-hari pada menguji penalaran berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Soal cepat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun argumen" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah menyusun argumen, urutan menguji penalaran berlanjut ke penerapan Soal cepat pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Soal cepat pada soal sehari-hari karena melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 13 terbukti kembali.</p>
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4833,43 +4896,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji penalaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Soal cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Soal cepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji penalaran</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji penalaran ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "barisan 7, 10, … suku ke-4" sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Soal cepat, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Soal cepat) diurai lebih dulu, sebab kekeliruan pada menguji penalaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian pokok menguji penalaran perlu ditegaskan lebih dulu. Ujian penalaran dan pembuktian mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Ilustrasinya, soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Soal cepat berjalan runtut: diawali suku berikutnya 16; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penalaran yang memuat pemeriksaan hasil pekerjaan tentang Soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada pemeriksaan hasil pekerjaan tentang Soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 7, 10, 13, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 16. Latihan: barisan 7, 10, … suku ke-4. Kunci: 16. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penalaran. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Soal cepat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Soal cepat ialah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
