@@ -412,46 +412,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menguji tebakan dan memeriksa semua petunjuk, hanya subbab inilah yang menuntaskan menyingkirkan kemungkinan dalam rangkaian teka-teki umur.</li>
-    <li>Keterampilan menuntaskan "sisa 50 dibagi 7" dalam konteks teka-teki umur sampai memperoleh kunci 1</li>
+    <li>Keterampilan menuntaskan "jumlah 20 tahun dan selisih 6 tahun; periksa kandidat (12, 8)" dalam konteks teka-teki umur sampai memperoleh kunci disingkirkan</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — hubungan usia antar waktu tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sisa pembagian adalah bagian yang tidak habis terbagi: 23 dibagi 5 bersisa 3 karena 5×4 = 20. Kemungkinan sisa selalu lebih kecil daripada pembaginya; sisa yang sama besar dengan pembagi adalah mustahil.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan pembagi dengan hasil bagi terbesar yang tidak melampaui bilangan, kurangkan, dan periksa sisanya lebih kecil daripada pembagi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 38 dibagi 6 adalah 6 sisa 2 sebab 6×6 = 36 dan 38−36 = 2. Pengerjaan: sisa 2 lebih kecil daripada pembagi 6. Latihan: sisa 50 dibagi 7. Kunci: 1, sebab 7×7 = 49.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Susun kandidat pasangan umur dari jumlahnya, uji tiap kandidat pada syarat selisih, dan singkirkan yang gagal satu syarat saja; pada contoh, (10, 8) gugur oleh selisih dan (11, 7) lolos keduanya.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: jumlah umur kakak dan adik 18 tahun dan kakak 4 tahun lebih tua; kandidat (10, 8) disingkirkan karena selisihnya hanya 2, sedangkan (11, 7) diterima karena jumlah dan selisihnya cocok. Latihan: jumlah 20 tahun dan selisih 6 tahun; periksa kandidat (12, 8). Kunci: disingkirkan, sebab selisihnya 4; yang diterima (13, 7).</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyingkirkan kemungkinan dalam bingkai teka-teki umur; kelanjutan berupa memeriksa semua petunjuk dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki umur ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menguji tebakan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyingkirkan kemungkinan dalam rangkaian teka-teki umur. Sumber belajar yang sejalan untuk pokok teka-teki umur pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menyingkirkan kemungkinan adalah melompat ke jawaban hubungan usia antar waktu tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "sisa 50 dibagi 7" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 13 dan 17 tahun melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menyingkirkan kemungkinan ialah membuang kandidat hanya karena tampak besar; obatnya, uji kandidat pada semua syarat tertulis — jumlah dan selisih — sebelum membuangnya.</p>\n  </details>
 
   <details>
   <summary><h3>E. Memeriksa semua petunjuk pada teka-teki umur</h3></summary>
@@ -608,47 +578,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menyeimbangkan yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "jumlah lima tahun lagi" dalam konteks teka-teki timbangan sampai memperoleh kunci 33</li>
+    <li>Keterampilan menuntaskan "susunan untuk 8 gram dari anak timbangan 5, 2, dan 1 gram" dalam konteks teka-teki timbangan sampai memperoleh kunci 5 + 2 + 1 = 8 gram</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok timbangtek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kasus kecil jumlah umur memakai dua bersaudara berselisih kecil supaya hubungan umurnya terlihat. Teka umur umumnya berputar pada selisih umur yang tidak pernah berubah walaupun tahun berganti.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil selisih umur sebagai bilangan tetap, tulis umur keduanya pada tahun yang ditanyakan memakai selisih itu, dan jumlahkan untuk memeriksa petunjuk jumlah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kakak 14 dan adik 9 sekarang (selisih 5); tiga tahun lagi jumlahnya (14+3) + (9+3) = 29. Pengerjaan: masing-masing bertambah 3, jumlah bertambah 6 dari 23. Latihan: jumlah lima tahun lagi. Kunci: 33.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Tebak susunan anak timbangan dari yang terbesar, uji jumlahnya terhadap gram yang diminta, dan ganti tebakan yang meleset; pada contoh, 5 + 2 + 2 + 2 terbukti 11 gram.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: susunan anak timbangan untuk 11 gram ditebak 5 + 2 + 2 + 2, lalu diuji pada timbangan dan terbukti seimbang. Latihan: susunan untuk 8 gram dari anak timbangan 5, 2, dan 1 gram. Kunci: 5 + 2 + 1 = 8 gram.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai teka-teki timbangan; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki timbangan ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menyeimbangkan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki timbangan. Sumber belajar yang sejalan untuk pokok teka-teki timbangan pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok timbangtek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "jumlah lima tahun lagi" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 8 tambah 2 tambah 1 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menguji tebakan pada timbangan ialah berhenti pada tebakan yang jumlahnya dekat, misalnya 10 untuk 11 gram; obatnya, jumlah tebakan harus persis sama dengan yang diminta.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki timbangan</h3></summary>
@@ -2476,16 +2415,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada pernyataan benar dan salah: pengertian pokoknya dalam teka-teki logika angka</li>
-    <li>Keterampilan menuntaskan "harga 60 ribu potong 10%"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci dibayar 54 ribu, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "nilai kebenaran pernyataan "semua kelipatan 3 adalah ganjil""semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci salah, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pernyataan benar dan salah wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Harga sesudah potongan adalah harga awal dikurangi potongannya; potongan 25% dari 80 ribu adalah 20 ribu sehingga yang dibayar 60 ribu. Kata "dipakai" untuk potongan berarti memakai, bukan membayar seluruh persen itu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan harga awal dengan persen potongan untuk potongannya, kurangkan dari harga awal, dan periksa harga bayar lebih kecil daripada harga awal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jaket 120 ribu dipotong 25%: potongannya 30 ribu, dibayar 90 ribu. Pengerjaan: 120 × 25/100 = 30 dan 120−30 = 90. Latihan: harga 60 ribu potong 10%. Kunci: dibayar 54 ribu.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Nilai pernyataan "semua …" diuji dengan mencari satu contoh penyangkal; satu penyangkal saja, seperti 2 untuk prima ganjil, cukup untuk menyatakan pernyataan itu salah.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: pernyataan "semua bilangan prima adalah ganjil" bernilai salah, sebab 2 adalah bilangan prima yang genap. Latihan: nilai kebenaran pernyataan "semua kelipatan 3 adalah ganjil". Kunci: salah, sebab 12 kelipatan 3 yang genap.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup pernyataan benar dan salah pada teka-teki logika angka berhenti sebelum pokok tabel kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab pernyataan benar dan salah ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari memeriksa semua petunjuk dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pernyataan benar dan salah sebagai tekanan baru pada teka-teki logika angka. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab pernyataan benar dan salah: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -2527,16 +2462,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah pernyataan benar dan salah dan sebelum menguji tebakan, dan tekanan tabel kemungkinan tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "100 ribu potong 50% lalu 50%"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci 25 ribu, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "bilangan dua digit dari digit 1 dan 3 yang jumlah digitnya ganjil"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci tidak ada, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada tabel kemungkinan wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Diskon bertingkat diterapkan berurutan pada harga yang sudah terpotong, bukan dijumlahkan persennya. Potongan 20% lalu 10% bukan potongan 30%: harga 100 menjadi 80 lalu 72.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan potongan pertama pada harga awal, terapkan potongan kedua pada harga hasil pertama itu, dan jangan pernah menjumlahkan kedua persen.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 200 ribu dipotong 20% menjadi 160 ribu, lalu dipotong 10% dari 160 menjadi 144 ribu. Pengerjaan: potongan kedua 16 ribu, bukan 20 ribu dari harga awal. Latihan: 100 ribu potong 50% lalu 50%. Kunci: 25 ribu.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Susun tabel semua susunan digit tanpa kecuali, lalu tandai baris yang memenuhi syarat; pada contoh, tabel 11, 12, 21, 22 menyisakan 11 dan 22 untuk jumlah digit genap.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: bilangan dua digit dari digit 1 dan 2 ditabelkan (11, 12, 21, 22); yang jumlah digitnya genap adalah 11 dan 22. Latihan: bilangan dua digit dari digit 1 dan 3 yang jumlah digitnya ganjil. Kunci: tidak ada, sebab ganjil + ganjil selalu genap.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan tabel kemungkinan saja. Begitu pembahasan menyentuh menguji tebakan, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki logika angka. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab tabel kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung pernyataan benar dan salah yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke tabel kemungkinan dalam rangkaian teka-teki logika angka. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab tabel kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -2578,48 +2509,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan menguji tebakan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "harga 80 ribu potong 25%"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci 60 ribu, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "jumlah digit 11 dan selisih 5"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci 83, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membandingkan strategi pembelian berarti menghitung harga efektif sesudah potongan untuk pilihan yang sama isinya. Potongan persen lebih besar pada harga dasar lebih mahal belum tentu menghasilkan harga akhir termurah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Samakan isi kedua pilihan, terapkan potongan masing-masing pada harga dasarnya, dan bandingkan harga akhir yang dibayar, bukan besar persennya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A seharga 100 ribu dipotong 30% menjadi 70 ribu; B seharga 90 ribu dipotong 20% menjadi 72 ribu; A lebih murah 2 ribu walaupun persennya dihitung dari dasar lebih besar. Pengerjaan: 100−30 = 70 dan 90−18 = 72. Latihan: harga 80 ribu potong 25%. Kunci: 60 ribu.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Tebak bilangan dari syarat yang paling membatasi, lalu uji tebakan pada semua syarat; pada contoh, 63 lolos uji jumlah dan selisih digit sekaligus.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: bilangan dua digit yang jumlah digitnya 9 dan selisih digitnya 3 ditebak 63; pengujian memberi 6 + 3 = 9 dan 6 − 3 = 3, jadi tebakan diterima. Latihan: jumlah digit 11 dan selisih 5. Kunci: 83, sebab 8 + 3 = 11 dan 8 − 3 = 5.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji tebakan pada teka-teki logika angka berhenti sebelum pokok menyingkirkan kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung tabel kemungkinan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki logika angka. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji tebakan karena melompat ke jawaban pokok logikaangka tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci salah, 6 kelipatan 3 yang genap terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menguji tebakan ialah menerima tebakan yang lolos satu syarat saja, misalnya 54 untuk jumlah 9 tanpa memeriksa selisihnya; obatnya, uji semua syarat sebelum menerima.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki logika angka</h3></summary>
@@ -2631,16 +2530,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menguji tebakan yang mendahuluinya, subbab ini menekankan menyingkirkan kemungkinan; sesudahnya barulah memeriksa semua petunjuk dikerjakan.</li>
-    <li>Keterampilan menuntaskan "bolehkah harga 100 ribu dipotong 27% menjadi 50 ribu?"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci tidak, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "periksa kandidat 40 dan 45 untuk habis dibagi 5 dan 8"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci 40 diterima, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kemungkinan harga sesudah potongan 27% disingkirkan dengan kisaran: harga akhir harus lebih besar daripada setengah harga awal dan lebih kecil daripada harga awal. Klaim di luar kisaran itu tidak perlu dihitung persisnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan setengah harga awal sebagai batas bawah kasar, harga awal sebagai batas atas, dan coret klaim harga akhir yang keluar dari kedua batas itu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga awal 200 ribu dipotong 27%; klaim akhir 250 ribu gugur sebab harga tidak mungkin naik sesudah dipotong — harga benarnya 146 ribu. Latihan: bolehkah harga 100 ribu dipotong 27% menjadi 50 ribu? Kunci: tidak, yang benar 73 ribu.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Uji tiap kandidat pada kedua syarat keterbagian dan singkirkan yang gagal salah satunya; pada contoh, 36 gugur oleh syarat habis dibagi 8.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: bilangan di bawah 50 yang habis dibagi 6 dan 8 disaring dari kandidat 24, 36, 48: 36 disingkirkan karena tidak habis dibagi 8, sedangkan 24 dan 48 diterima. Latihan: periksa kandidat 40 dan 45 untuk habis dibagi 5 dan 8. Kunci: 40 diterima; 45 disingkirkan karena tidak habis dibagi 8.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyingkirkan kemungkinan pada teka-teki logika angka berhenti sebelum pokok memeriksa semua petunjuk; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah menguji tebakan, urutan teka-teki logika angka berlanjut ke menyingkirkan kemungkinan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -2687,11 +2582,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada memeriksa semua petunjuk ialah ini: Teka-teki logika angka memakai pernyataan tentang bilangan yang dinilai benar atau salah, yang di dalam subbab memeriksa semua petunjuk ditekankan secara khusus, lalu kemungkinan yang bertentangan disingkirkan satu demi satu. Keadaan yang memperlihatkannya ialah keadaan khas memeriksa semua petunjuk di dalam rangkaian teka-teki logika angka yang tidak dibahas subbab lain. Karena itu pembahasan memeriksa semua petunjuk tidak dapat ditukar dengan subbab lain dalam teka-teki logika angka, apalagi bila sampai melompat ke jawaban pokok logikaangka tanpa memeriksa langkah dan syarat soalnya. Kedudukannya khas: subbab ini berdiri sesudah menyingkirkan kemungkinan dan sebelum penerapan Pernyataan benar dan salah pada soal sehari-hari, dan tekanan memeriksa semua petunjuk tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada teka-teki logika angka, pengerjaan memeriksa semua petunjuk mengikuti alur contohnya sendiri: satu contoh penyangkal cukup menggugurkan kata semua; sesudah itu latihan "apakah "semua kelipatan 3 ganjil" benar?" dikerjakan dan dicocokkan dengan kunci salah, 6 kelipatan 3 yang genap.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Rina di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah pernyataan "semua bilangan prima ganjil" salah karena 2 adalah bilangan prima yang genap. Tulisannya berbunyi: satu contoh penyangkal cukup menggugurkan kata semua. Pemeriksaan pada memeriksa semua petunjuk mencocokkan tiap baris pekerjaan teka-teki logika angka dengan tuntutan soalnya satu per satu. Di bawah catatan itu ia menambahkan latihan apakah "semua kelipatan 3 ganjil" benar? Kunci: salah, 6 kelipatan 3 yang genap.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Periksa setiap bilangan calon terhadap semua petunjuk secara tertulis, tandai petunjuk yang menggugurkannya, dan terima hanya yang lolos seluruhnya; pada contoh, 21 dan 27 lolos tiga petunjuk sekaligus.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: bilangan ganjil kelipatan 3 antara 20 dan 30 diperiksa satu per satu: 21 dan 27 lolos semua petunjuk, 24 gugur karena genap, 25 gugur karena bukan kelipatan 3. Latihan: bilangan genap kelipatan 5 antara 31 dan 49. Kunci: 40 saja.</p>\n  <h4>Batas Cakupan</h4>
   <p>Hanya pekerjaan Memeriksa semua petunjuk yang menjadi isi. Soal yang menuntut penerapan Pernyataan benar dan salah pada soal sehari-hari dijawab pada subbab berikutnya, bukan dipaksakan masuk ke sini.</p>
   <h4>Keterkaitan</h4>
   <p>Tanpa Menyingkirkan kemungkinan, pekerjaan Memeriksa semua petunjuk kehilangan pijakan; tanpa Memeriksa semua petunjuk, langkah menuju penerapan Pernyataan benar dan salah pada soal sehari-hari kehilangan penghubungnya pada Teka-teki logika angka. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -2900,38 +2791,11 @@
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Melanjutkan pola pada teka-teki bilangan berarti aturan yang ditemukan pada suku awal dipakai untuk suku berikutnya tanpa ganti aturan di tengah jalan. Pola yang aturannya berganti setiap langkah bukan satu pola.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis aturan dari dua langkah pertama, terapkan aturan yang sama untuk langkah berikutnya, dan periksa suku yang diketahui terakhir tetap dihasilkan aturan itu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pola 4, 9, 14, 19 beraturan +5 dilanjutkan menjadi 24 lalu 29. Pengerjaan: aturan +5 tidak diganti sejak langkah pertama. Latihan: dua suku sesudah 7, 11, 15. Kunci: 19 dan 23.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Susun urutan tempat dengan memasang lebih dahulu anak yang tempatnya pasti (ujung), lalu tempatkan yang berdekatan, dan terakhir sisanya; pada contoh, ujung kiri dan kanan terkunci lebih dahulu.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: empat anak disusun dari petunjuk Rani di ujung kiri, Bimo tepat di kanan Rani, dan Sari di ujung kanan; susunannya Rani, Bimo, Dita, Sari. Latihan: susun A, B, C, D bila B di ujung kanan dan A tepat di kiri B. Kunci: C, D, A, B atau D, C, A, B; A tepat di kiri B dan B di ujung kanan.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang dibahas: Menyusun urutan beserta latihan "dua suku sesudah 7, 11, 15.". Yang ditunda: seluruh pokok Menguji tebakan dan pendalaman Petunjuk posisi.</p>
   <h4>Keterkaitan</h4>
   <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Petunjuk posisi, berfokus pada Menyusun urutan, dan menyerahkan pembaca kepada Menguji tebakan. Sumber belajar yang sejalan untuk pokok teka-teki urutan tempat pada subbab menyusun urutan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pada Menyusun urutan kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci 19 dan 23. menuju langkah pertamanya.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menyusun urutan ialah menempatkan anak berurutan sebelum ujungnya terkunci, sehingga susunan bergeser semua; obatnya, pasang penanda ujung lebih dahulu.</p>\n  </details>
 
   <details>
   <summary><h3>C. Menguji tebakan pada teka-teki urutan tempat</h3></summary>
@@ -2943,48 +2807,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan menguji tebakan terhadap subbab sebelum dan sesudahnya dalam teka-teki urutan tempat</li>
-    <li>Keterampilan menuntaskan "calon untuk hasil 14 dengan aturan sama" dalam konteks teka-teki urutan tempat sampai memperoleh kunci 4, Eko, Dedi</li>
+    <li>Keterampilan menuntaskan "tebak urutan G, H, I dengan petunjuk "H di depan G" dan "I bukan yang pertama"" dalam konteks teka-teki urutan tempat sampai memperoleh kunci H, Eko, Dedi</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok urutantempat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tabel pola pada teka-teki menaruh bilangan misteri dan hasil operasinya berdampingan. Dengan tabel, tebakan bilangan dapat diganti-ganti secara cepat sampai baris yang cocok dengan petunjuk ditemukan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat kolom calon bilangan dan kolom hasil operasi, isi beberapa calon berurutan, dan baca baris yang hasilnya sama dengan petunjuk soal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: petunjuk "dikali 3 lalu ditambah 2 hasilnya 20" ditabelkan: calon 5 memberi 17, calon 6 memberi 20 — yang cocok 6. Latihan: calon untuk hasil 14 dengan aturan sama. Kunci: 4, sebab 4×3+2 = 14.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Tebak satu susunan, uji terhadap tiap petunjuk, dan bila satu petunjuk gagal, tukar hanya posisi yang terlibat; pada contoh, pertukaran Dodi dan Eko membuat kedua petunjuk lolos.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: urutan tiga pelari ditebak Dodi, Eko, Fajar; petunjuk "Eko bukan yang terakhir" dan "Dodi mendahului Eko" menguji tebakan itu dan tebakan gugur karena Dodi tidak mendahului Eko, susunan yang lolos ialah Eko, Dodi, Fajar diperiksa ulang: Eko bukan terakhir dan Dodi sesudah Eko — petunjuk kedua gagal, jadi susunan lolos adalah Dodi, Eko, Fajar dengan Eko di tengah. Latihan: tebak urutan G, H, I dengan petunjuk "H di depan G" dan "I bukan yang pertama". Kunci: H, I, G atau H, G, I diperiksa: I bukan pertama dan H di depan G, keduanya lolos pada H, I, G.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menguji tebakan saja. Begitu pembahasan menyentuh menyingkirkan kemungkinan, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki urutan tempat. Penanda batasnya pada teka-teki urutan tempat ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menyusun urutan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki urutan tempat. Sumber belajar yang sejalan untuk pokok teka-teki urutan tempat pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji tebakan karena melompat ke jawaban pokok urutantempat tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci Fajar, Eko, Dedi terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menguji tebakan urutan ialah mengganti seluruh susunan sesudah satu petunjuk gagal; obatnya, pertahankan posisi yang sudah lolos dan tukar hanya yang melanggar.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki urutan tempat</h3></summary>
@@ -3048,16 +2880,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menyingkirkan kemungkinan dan jumlah sisi berlawanan, hanya subbab inilah yang menuntaskan memeriksa semua petunjuk dalam rangkaian teka-teki urutan tempat.</li>
-    <li>Keterampilan menuntaskan "periksa kandidat 15 terhadap "ganjil dan kelipatan 5"" dalam konteks teka-teki urutan tempat sampai memperoleh kunci lolos keduanya, Eko, Dedi</li>
+    <li>Keterampilan menuntaskan "periksa susunan melingkar A, B, C, D dengan petunjuk "A berhadapan dengan C""ganjil dan kelipatan 5"" dalam konteks teka-teki urutan tempat sampai memperoleh kunci lolos, Eko, Dedi</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — pokok urutantempat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Memeriksa bilangan misteri terhadap semua petunjuk berarti bilangan itu dimasukkan kembali ke setiap syarat soal satu per satu. Satu syarat yang tidak dipenuhi membatalkan kandidat betapa pun banyaknya syarat lain yang cocok.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar semua syarat soal bernomor, masukkan kandidat ke tiap syarat secara berurutan, dan beri tanda pada syarat pertama yang tidak dipenuhinya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kandidat 12 diperiksa terhadap "genap" (cocok), "kelipatan 5" (gugur sebab 12 bukan kelipatan 5) — kandidat ditolak pada syarat kedua. Latihan: periksa kandidat 15 terhadap "ganjil dan kelipatan 5". Kunci: lolos keduanya.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Periksa susunan tempat dengan menguji tiap petunjuk pada gambar lingkaran, bukan pada barisan lurus; berhadapan berarti terpisah satu tempat pada lingkaran empat.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: tempat duduk melingkar empat anak diperiksa dengan semua petunjuk: Rani di samping Bimo, Sari berhadapan dengan Rani, Dita di samping Sari; susunan melingkar Rani, Bimo, Sari, Dita gugur karena Sari tidak berhadapan dengan Rani, sedangkan Rani, Bimo, Sari berhadapan diperbaiki menjadi Rani, Dita, Sari, Bimo memenuhi semua petunjuk. Latihan: periksa susunan melingkar A, B, C, D dengan petunjuk "A berhadapan dengan C". Kunci: lolos, sebab pada lingkaran empat, A dan C berhadapan.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memeriksa semua petunjuk dalam bingkai teka-teki urutan tempat; kelanjutan berupa jumlah sisi berlawanan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki urutan tempat ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menyingkirkan kemungkinan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa semua petunjuk sebagai tekanan baru pada teka-teki urutan tempat. Sumber belajar yang sejalan untuk pokok teka-teki urutan tempat pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -3761,48 +3589,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari habis bersamaan yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "lampu 2 dan 4 detik bersama lagi" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci detik ke-4</li>
+    <li>Keterampilan menuntaskan "lilin 21 cm terbakar 3 cm per jam; tingginya sesudah 4 jam?" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci 9 cm</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok lilintek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kasus kecil siklus lampu memulai dari periode 2 dan 3 yang bergandengan terlihat jelas: kedipan berhimpit setiap 6 detik. Siklus yang lebih besar diramalkan dari pola berhimpit yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa kedipan berhimpit pada periode kecil selama beberapa putaran, catat jarak berhimpitnya, dan terapkan jarak itu sebagai KPK pada periode soal sebenarnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus kecil: lampu 2 detik dan 3 detik berkedip bersama pada detik 0, 6, 12; jarak berhimpitnya 6 = KPK(2, 3). Latihan: lampu 2 dan 4 detik bersama lagi. Kunci: detik ke-4.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Tebak tinggi lilin sesudah waktu tertentu, uji dengan laju bakar dikali jam, dan betulkan tebakan yang meleset; pada contoh, sesudah 3 jam tinggi lilin 14 cm.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: lilin setinggi 20 cm terbakar 2 cm per jam; sesudah 3 jam tingginya 20 − 3×2 = 14 cm, ditebak dulu lalu diuji dengan pengurangan berulang. Latihan: lilin 21 cm terbakar 3 cm per jam; tingginya sesudah 4 jam? Kunci: 9 cm, sebab 21 − 4×3 = 9.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai teka-teki lilin dan waktu; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki lilin dan waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah habis bersamaan, urutan teka-teki lilin dan waktu berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki lilin dan waktu pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok lilintek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "lampu 2 dan 4 detik bersama lagi" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 3 jam melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah mengurangi laju bakar hanya sekali tanpa mengalikannya dengan banyak jam; obatnya, tinggi yang hilang selalu laju dikali waktu.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menyingkirkan kemungkinan pada teka-teki lilin dan waktu</h3></summary>
@@ -4133,48 +3929,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menguji tebakan, dan tekanan menyingkirkan kemungkinan tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "10 − 6÷2" dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 7</li>
+    <li>Keterampilan menuntaskan "bilangan genap di bawah 20, di atas 5, yang dibagi 3 sisa 2" dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 8 dan 14</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — pokok strategitek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan operasi adalah kesepakatan mengerjakan kurung, kali-bagi, lalu tambah-kurang dari kiri ke kanan. Mengabaikan urutan ini adalah kesalahan paling lazim pada soal cerita berbilang langkah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai operasi dalam kurung, kerjakan perkalian dan pembagian dari kiri ke kanan, dan akhiri dengan penjumlahan serta pengurangan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 8 + 4×3 dihitung 4×3 = 12 dulu, hasilnya 20; bukan 36 dari (8+4)×3. Pengerjaan: kali mendahului tambah sesuai urutan operasi. Latihan: 10 − 6÷2. Kunci: 7.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Singkirkan kemungkinan secara berurutan: terapkan syarat yang paling cepat menggugurkan lebih dahulu (paritas), lalu syarat sisa, sampai calon yang tersisa sedikit dan mudah diperiksa satu per satu.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: bilangan di bawah 20 yang dibagi 4 sisa 3 dan ganjil disaring dengan menyingkirkan yang genap dan yang sisanya bukan 3, tersisa 7, 11, 15, 19; contoh memakai 7 dan 19 untuk memeriksa batasnya. Latihan: bilangan genap di bawah 20, di atas 5, yang dibagi 3 sisa 2. Kunci: 8 dan 14.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyingkirkan kemungkinan pada strategi memecahkan teka-teki berhenti sebelum pokok menguji tebakan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada strategi memecahkan teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari mencoba kasus kecil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada strategi memecahkan teka-teki. Sumber belajar yang sejalan untuk pokok strategi memecahkan teka-teki pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyingkirkan kemungkinan ialah melompat ke jawaban pokok strategitek tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 7 dan 4 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menyingkirkan kemungkinan ialah membuang seluruh kelompok tanpa memeriksa anggotanya, misalnya membuang semua bilangan genap padahal syaratnya sisa; obatnya, terapkan satu syarat pada satu waktu.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji tebakan pada strategi memecahkan teka-teki</h3></summary>

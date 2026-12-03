@@ -274,40 +274,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menguji trik pada bilangan lain, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "6×(3+4)." dalam konteks sifat penyebaran untuk hitung cepat sampai memperoleh kunci 42</li>
+    <li>Keterampilan menuntaskan "7×13 dengan dua cara" dalam konteks sifat penyebaran untuk hitung cepat sampai memperoleh kunci 91</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok distributif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud membandingkan dengan cara biasa pada sifat penyebaran untuk hitung cepat? Jawabannya bertumpu pada pengertian ini: Sifat penyebaran menyatakan perkalian terhadap jumlah sama dengan jumlah perkalian terhadap tiap sukunya: a kali (b tambah c) sama dengan a kali b ditambah a kali c. Contoh keadaannya ialah 4 kali jumlah dipecah menjadi 4 kali tiap sukunya, dan dari keadaan itulah pembaca melihat beda membandingkan dengan cara biasa dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menguji trik pada bilangan lain, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan dengan cara biasa pada rangkaian sifat penyebaran untuk hitung cepat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "6×(3+4).", dan diakhiri pencocokan dengan kunci 42 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sari di gudang kecil sekolah selagi mengatur jadwal piket menghadapi 5×(4+4) = 5×4 + 5×4 = 20 + 20 = 40. Soal sejajar untuk latihan ialah 6×(3+4). Kunci: 42.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Hitung perkalian dengan sifat penyebaran (pecah satu faktor menjadi puluhan dan satuan), lalu periksa dengan cara biasa; pada contoh 6×14, penyebaran memberi 60 + 24 = 84 dan cara biasa juga 84.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 6×14 dihitung dengan sifat penyebaran menjadi 6×10 + 6×4 = 60 + 24 = 84, dan dengan cara biasa 14×6 = 84; kedua cara bertemu pada 84. Latihan: 7×13 dengan dua cara. Kunci: 91, sebab 7×10 + 7×3 = 91 dan 13×7 = 91.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membandingkan dengan cara biasa dalam bingkai sifat penyebaran untuk hitung cepat; kelanjutan berupa menguji trik pada bilangan lain dibiarkan untuk subbab sesudahnya. Penanda batasnya pada sifat penyebaran untuk hitung cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membandingkan dengan cara biasa dalam rangkaian sifat penyebaran untuk hitung cepat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dengan cara biasa ialah melompat ke jawaban pokok distributif tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 42 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas membandingkan cara ialah hanya menulis satu jalan lalu menyatakan keduanya sama; obatnya, tulis hasil tiap cara terpisah — 84 dari penyebaran dan 84 dari cara biasa — sebelum menyimpulkan.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada sifat penyebaran untuk hitung cepat</h3></summary>
@@ -744,16 +720,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari pemeriksaan hasil pekerjaan tentang Trik setengah dari sepuluh yang mendahuluinya, subbab ini menekankan trik sembilan; sesudahnya barulah trik sebelas dikerjakan.</li>
-    <li>Keterampilan menuntaskan "23×11 dengan menyisipkan 2+3." dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 253</li>
+    <li>Keterampilan menuntaskan "23×9 dengan trik sembilan" dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 207</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada trik sembilan wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum trik sembilan dikerjakan, pengertian mengalikan dengan sembilan dan sebelas berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi pokok kali911 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas trik sembilan di dalam rangkaian mengalikan dengan sembilan dan sebelas yang tidak dibahas subbab lain; di situlah letak khas trik sembilan. Berbeda dari pemeriksaan hasil pekerjaan tentang Trik setengah dari sepuluh yang mendahuluinya, subbab ini menekankan trik sembilan; sesudahnya barulah trik sebelas dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada mengalikan dengan sembilan dan sebelas, pengerjaan trik sembilan mengikuti alur contohnya sendiri: ; sesudah itu latihan "23×11 dengan menyisipkan 2+3." dikerjakan dan dicocokkan dengan kunci 253.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyiapkan laporan kelompok di gudang kecil sekolah, Eko menerima tantangan 7×9 = 7×10−7 = 70−7 = 63. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: 23×11 dengan menyisipkan 2+3. Kunci: 253.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Kalikan dengan 9 lewat sepuluh kurang satu: kalikan 10 lalu kurangkan bilangan itu sendiri; pada contoh 7×9, hasilnya 70 − 7 = 63, sama dengan trik jari.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 7×9 dengan trik sembilan jari memberi 63 (6 jari tegak sebagai puluhan, 3 sebagai satuan diperiksa dari lipatan jari kesembilan). Latihan: 23×9 dengan trik sembilan. Kunci: 207, sebab 23×10 − 23 = 207.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah trik sembilan dalam bingkai mengalikan dengan sembilan dan sebelas; kelanjutan berupa trik sebelas dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengalikan dengan sembilan dan sebelas ialah besaran, satuan, dan alat yang menjadi ciri subbab trik sembilan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah pemeriksaan hasil pekerjaan tentang Trik setengah dari sepuluh, urutan mengalikan dengan sembilan dan sebelas berlanjut ke trik sembilan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok mengalikan dengan sembilan dan sebelas pada subbab trik sembilan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -790,16 +762,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan trik sebelas dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "23×11 dengan menyisipkan 2+3." dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 253</li>
+    <li>Keterampilan menuntaskan "52×11 dengan trik sebelas" dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 572</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada trik sebelas wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud trik sebelas pada mengalikan dengan sembilan dan sebelas? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi pokok kali911 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah keadaan khas trik sebelas di dalam rangkaian mengalikan dengan sembilan dan sebelas yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda trik sebelas dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah trik sembilan dan sebelum membandingkan dengan cara biasa, dan tekanan trik sebelas tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah trik sebelas dapat ditulis bernomor: (1) baca persoalan mengalikan dengan sembilan dan sebelas dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu ; (3) uji pada latihan "23×11 dengan menyisipkan 2+3."; (4) cocokkan dengan kunci 253.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Nina di pos ronda selagi menimbang bahan prakarya menghadapi 7×9 = 7×10−7 = 70−7 = 63. Soal sejajar untuk latihan ialah 23×11 dengan menyisipkan 2+3. Kunci: 253.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Kalikan dengan 11 dengan menulis digit pertama, menyisipkan jumlah dua digit, lalu digit terakhir; pada contoh 34×11, sisipan 7 memberi 374.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 34×11 dengan trik sebelas memberi 374, sebab digit luar 3 dan 4 dipertahankan dan 3 + 4 = 7 disisipkan di tengah. Latihan: 52×11 dengan trik sebelas. Kunci: 572, sebab 5 + 2 = 7 disisipkan di tengah.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup trik sebelas pada mengalikan dengan sembilan dan sebelas berhenti sebelum pokok membandingkan dengan cara biasa; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengalikan dengan sembilan dan sebelas ialah besaran, satuan, dan alat yang menjadi ciri subbab trik sebelas ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari trik sembilan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju trik sebelas sebagai tekanan baru pada mengalikan dengan sembilan dan sebelas. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -836,11 +804,9 @@
 
   <h4>Tujuan</h4>\n  <p>Di akhir subbab membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas pada mengalikan dengan sembilan dan sebelas, pembaca mampu menangani pokok membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas sebagaimana dipakai dalam mengalikan dengan sembilan dan sebelas, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "23×11 dengan menyisipkan 2+3." dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 253</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas sebagaimana dipakai dalam mengalikan dengan sembilan dan sebelas, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "34×11 dengan dua cara" dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 374</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengalikan dengan sembilan dan sebelas, membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan 4×9 = 4×10−4 = 40−4 = 36. Cara menyelesaikannya: Latihan lanjutannya berbunyi 23×11 dengan menyisip</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas mengikuti alur contoh subbab ini: Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan 4×9 = 4×10−4 = 40−4 = 36. Cara menyelesaikannya: Latihan lanjutannya berbunyi 23×11 dengan menyisipkan 2+3. Kunci: 253. Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan 4×9 = 4×10−4 = 40−4 = 36. Latihan lanjutannya berbunyi 23×11 dengan menyisipkan 2+3. Kunci: 253.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas dalam mengalikan dengan sembilan dan sebelas; pokok menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung trik sebelas yang sudah dikuasai pembaca, lalu mengarah pada menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas. Sumber belajar yang sejalan untuk pokok mengalikan dengan sembilan dan sebelas pada subbab membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syaratnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengalikan dengan sembilan dan sebelas, membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh dalam kisah: di dapur rumah, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan 4×9 = 4×10−4 = 40−4 = 36. Cara menyelesaikannya: Latihan lanjutannya berbunyi 23×11 dengan menyisip</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kalikan dengan sebelas memakai trik menyisipkan jumlah dua digit di tengahnya, lalu periksa dengan perkalian biasa; pada contoh 23×11, sisipan 2+3 = 5 memberi 253, sama dengan cara biasa.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 23×11 dengan trik sebelas memberi 253 (tulis 2, sisipkan 2+3 = 5, tulis 3), dan cara biasa 23×11 = 253. Latihan: 34×11 dengan dua cara. Kunci: 374, sebab trik sebelas menyisipkan 3+4 = 7 dan cara biasa memberi 374.</p>\n  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas dalam mengalikan dengan sembilan dan sebelas; pokok menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung trik sebelas yang sudah dikuasai pembaca, lalu mengarah pada menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas. Sumber belajar yang sejalan untuk pokok mengalikan dengan sembilan dan sebelas pada subbab membandingkan dengan cara biasa pada mengalikan dengan sembilan dan sebelas: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menyisipkan jumlah digit tanpa memeriksa bawaan; bila jumlah dua digit melebihi 9, angka puluhannya ditambahkan ke digit pertama, dan cara biasa dipakai untuk memeriksanya.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada mengalikan dengan sembilan dan sebelas</h3></summary>
@@ -1044,47 +1010,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan membandingkan dengan cara biasa terhadap subbab sebelum dan sesudahnya dalam mengurangkan dari bilangan bulat</li>
-    <li>Keterampilan menuntaskan "6×9 kedua jalan" dalam konteks mengurangkan dari bilangan bulat sampai memperoleh kunci 54 dan 54</li>
+    <li>Keterampilan menuntaskan "1.000−385 dengan dua cara" dalam konteks mengurangkan dari bilangan bulat sampai memperoleh kunci 615</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok kurangbulat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membandingkan dua jalan mengalikan sembilan: dengan jari dan dengan ×10−1. Keduanya memberi hasil sama pada bilangan yang sama; jalan jari terbatas pada perkalian satu digit sedangkan rumus berlaku lebih luas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih satu bilangan, kalikan dengan kedua jalan itu, dan tuliskan hasilnya berdampingan untuk memeriksa kesamaannya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 8×9 dengan jari (7 jari tegak, 2 terlipat: 72) dan dengan 80−8 = 72 — hasil sama. Latihan: 6×9 kedua jalan. Kunci: 54 dan 54.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Kurangkan dari bilangan bulat dengan mengurangi dari 999 atau 9.999 lebih dahulu lalu menambahkan kembali 1 untuk tiap nol yang dilewati; periksa dengan penjumlahan biasa, seperti 353 + 647 = 1.000.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 1.000−647 dihitung dengan cara membulatkan menjadi 999−647 = 352 lalu tambah 1 menjadi 353, dan cara biasa bersusun memberi 353. Latihan: 1.000−385 dengan dua cara. Kunci: 615, sebab 999−385 = 614 lalu tambah 1.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membandingkan dengan cara biasa dalam bingkai mengurangkan dari bilangan bulat; kelanjutan berupa menguji trik pada bilangan lain dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengurangkan dari bilangan bulat ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh, urutan mengurangkan dari bilangan bulat berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok mengurangkan dari bilangan bulat pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan dengan cara biasa karena melompat ke jawaban pokok kurangbulat tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 543 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah lupa menambahkan kembali 1 sesudah mengurangi dari 999; obatnya, periksa hasil dengan menjumlahkan kembali ke bilangan bulatnya.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada mengurangkan dari bilangan bulat</h3></summary>
@@ -1096,48 +1031,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian mengurangkan dari bilangan bulat sebagaimana dipakai khusus oleh menguji trik pada bilangan lain</li>
-    <li>Keterampilan menuntaskan "17×4 diperiksa bagi 4" dalam konteks mengurangkan dari bilangan bulat sampai memperoleh kunci 68 dan 68÷4 = 17</li>
+    <li>Keterampilan menuntaskan "uji trik yang sama pada 3.000−645" dalam konteks mengurangkan dari bilangan bulat sampai memperoleh kunci 2.355</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji trik pada bilangan lain wajib dihindari — pokok kurangbulat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membandingkan strategi dengan memeriksa kebalikan berarti dua cara hitung disebut sama cepatnya hanya bila keduanya benar. Strategi cepat yang salah tidak lebih baik daripada cara lambat yang benar; kebenaran diperiksa dulu lewat operasi balik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung dengan strategi cepat, periksa hasilnya dengan operasi kebalikan, ulangi dengan cara biasa, dan bandingkan keduanya hanya sesudah sama-sama benar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 23×4 lewat menggandakan dua kali adalah 92; pemeriksaan 92÷4 = 23 benar; cara biasa 23×4 = 92 cocok. Latihan: 17×4 diperiksa bagi 4. Kunci: 68 dan 68÷4 = 17.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Uji trik membulatkan pada bilangan bulat lain dengan mengurangi dari bilangan 9 di bawahnya, menambah 1, lalu memeriksa dengan penjumlahan balik; pada contoh 2.000−786, hasilnya 1.214.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: trik membulatkan diuji pada 2.000−786: 1.999−786 = 1.213 lalu tambah 1 menjadi 1.214, dan penjumlahan balik 1.214 + 786 = 2.000 membenarkannya. Latihan: uji trik yang sama pada 3.000−645. Kunci: 2.355, sebab 2.999−645 = 2.354 lalu tambah 1.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji trik pada bilangan lain dalam bingkai mengurangkan dari bilangan bulat; kelanjutan berupa memilih trik yang tepat dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengurangkan dari bilangan bulat ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji trik pada bilangan lain ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah membandingkan dengan cara biasa, urutan mengurangkan dari bilangan bulat berlanjut ke menguji trik pada bilangan lain; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok mengurangkan dari bilangan bulat pada subbab menguji trik pada bilangan lain: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji trik pada bilangan lain ialah melompat ke jawaban pokok kurangbulat tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 543 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menguji trik ialah menyimpulkan trik salah hanya karena satu langkah terlewat; obatnya, telusuri langkah tambah 1 sebelum menilai triknya.</p>\n  </details>
 
   <details>
   <summary><h3>E. Memilih trik yang tepat pada mengurangkan dari bilangan bulat</h3></summary>
@@ -1299,38 +1202,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan membandingkan dengan cara biasa terhadap subbab sebelum dan sesudahnya dalam selisih kuadrat</li>
-    <li>Keterampilan menuntaskan "10²−6²." dalam konteks selisih kuadrat sampai memperoleh kunci 64</li>
+    <li>Keterampilan menuntaskan "15²−5² dengan dua cara" dalam konteks selisih kuadrat sampai memperoleh kunci 200</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok selisihkuadrat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada membandingkan dengan cara biasa ialah ini: Pokok ini ditegaskan lagi dari sisi pokok selisihkuadrat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas membandingkan dengan cara biasa di dalam rangkaian selisih kuadrat yang tidak dibahas subbab lain. Karena itu pembahasan membandingkan dengan cara biasa tidak dapat ditukar dengan subbab lain dalam selisih kuadrat, apalagi bila sampai melompat ke jawaban pokok selisihkuadrat tanpa memeriksa langkah dan syarat soalnya. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan membandingkan dengan cara biasa; sesudahnya barulah menguji trik pada bilangan lain dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan dengan cara biasa pada rangkaian selisih kuadrat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "10²−6².", dan diakhiri pencocokan dengan kunci 64 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bima sedang mengukur keperluan lomba kelas di kelas seusai pelajaran ketika menjumpai persoalan 10²−3² = (10−3)×(10+3) = 7×13 = 91. Sesudah itu ia berlatih dengan 10²−6². Kunci: 64.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Hitung selisih kuadrat dengan rumus (a−b)(a+b), lalu periksa dengan menguadratkan satu per satu; pada contoh 12²−8², rumus memberi 4×20 = 80 dan cara biasa 144−64 = 80.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 12²−8² dengan selisih kuadrat menjadi (12−8)×(12+8) = 4×20 = 80, dan dengan cara biasa 144−64 = 80. Latihan: 15²−5² dengan dua cara. Kunci: 200, sebab (15−5)×(15+5) = 200 dan 225−25 = 200.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membandingkan dengan cara biasa saja. Begitu pembahasan menyentuh menguji trik pada bilangan lain, wilayahnya sudah berpindah ke subbab berikutnya dalam selisih kuadrat. Penanda batasnya pada selisih kuadrat ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membandingkan dengan cara biasa dalam rangkaian selisih kuadrat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas membandingkan dengan cara biasa adalah melompat ke jawaban pokok selisihkuadrat tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "10²−6²." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 64 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menulis 12²−8² sebagai (12−8)² = 16; obatnya, bandingkan dengan cara biasa 144−64 = 80 untuk melihat bahwa jawabannya bukan 16.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada selisih kuadrat</h3></summary>
@@ -1539,42 +1420,11 @@
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok membandingkan dengan cara biasa dalam jumlah bilangan berurutan berdiri di atas pengertian berikut. Membandingkan dengan cara biasa berarti menghitung ulang soal dengan cara panjang lazim untuk memastikan trik cepat memberi jawaban yang sama. Dalam jumlah bilangan berurutan hal itu bertumpu pada pengertian: jumlah bilangan berurutan dari satu sampai n sama dengan n dikali (n tambah satu) dibagi dua, dari pasangan awal-akhir yang jumlahnya sama. Karena itu melompat ke jawaban penjumlahan suku tanpa memeriksa langkah dan syarat soalnya diperlakukan sebagai kekeliruan khas subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan Membandingkan dengan cara biasa dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "penutup untuknya: 1+…+10" berkunci 55.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pengerjaan: 1+2+…+16 = 16×17÷2 = 136. Ia menulis langkahnya dengan teliti: pasangan awal-akhir berjumlah 17 sebanyak 8 pasang. Latihan penutupnya: penutup untuknya: 1+…+10 Kunci: 55.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Jumlahkan bilangan berurutan dengan memasangkan suku awal dan akhir, lalu periksa dengan rumus n(n+1)/2; pada contoh jumlah 1 sampai 20, kedua cara memberi 210.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: jumlah 1 sampai 20 dihitung dengan pasangan awal-akhir menjadi 10 pasang × 21 = 210, dan dengan rumus n(n+1)/2 menjadi 20×21/2 = 210. Latihan: jumlah 1 sampai 30 dengan dua cara. Kunci: 465, sebab 15 pasang × 31 = 465 dan 30×31/2 = 465.</p>\n  <h4>Batas Cakupan</h4>
   <p>Hanya pekerjaan Membandingkan dengan cara biasa yang menjadi isi. Soal yang menuntut Menguji trik pada bilangan lain dijawab pada subbab berikutnya, bukan dipaksakan masuk ke sini.</p>
   <h4>Keterkaitan</h4>
   <p>Tanpa Rumus jumlah, pekerjaan Membandingkan dengan cara biasa kehilangan pijakan; tanpa Membandingkan dengan cara biasa, langkah menuju Menguji trik pada bilangan lain kehilangan penghubungnya pada Jumlah bilangan berurutan. Sumber belajar yang sejalan untuk pokok jumlah bilangan berurutan pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca tergelincir ketika latihan "penutup untuknya: 1+…+10" dikerjakan dengan cara subbab tetangga. Cara yang sah ialah cara Membandingkan dengan cara biasa sebagaimana dirumuskan pada pengertian subbab ini.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menghitung pasangan sebagai 20 pasang untuk 20 bilangan; obatnya, banyak pasangan adalah separuh banyak bilangan, yaitu 10 pasang pada contoh.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada jumlah bilangan berurutan</h3></summary>
@@ -1772,16 +1622,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari pemeriksaan hasil pekerjaan tentang Menjumlah berpasangan yang mendahuluinya, subbab ini menekankan trik bilangan dekat seratus; sesudahnya barulah contoh dikerjakan.</li>
-    <li>Keterampilan menuntaskan "19×21" dalam konteks perkalian dua bilangan berdekatan sampai memperoleh kunci 399</li>
+    <li>Keterampilan menuntaskan "99×96 dengan cara yang sama" dalam konteks perkalian dua bilangan berdekatan sampai memperoleh kunci 9.504</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada trik bilangan dekat seratus wajib dihindari — pokok kalidekat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dua bilangan berdekatan di sekitar bilangan bulat dikalikan lewat selisih kuadrat: (t kurang satu) kali (t tambah satu) sama dengan t kuadrat kurang satu. Subbab trik bilangan dekat seratus menerapkan pengertian perkalian dua bilangan berdekatan itu pada keadaan khasnya sendiri: keadaan khas trik bilangan dekat seratus di dalam rangkaian perkalian dua bilangan berdekatan yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok kalidekat tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Berbeda dari pemeriksaan hasil pekerjaan tentang Menjumlah berpasangan yang mendahuluinya, subbab ini menekankan trik bilangan dekat seratus; sesudahnya barulah contoh dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada perkalian dua bilangan berdekatan, pengerjaan trik bilangan dekat seratus mengikuti alur contohnya sendiri: ; sesudah itu latihan "19×21" dikerjakan dan dicocokkan dengan kunci 399.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas mengatur jadwal piket di kelas seusai pelajaran dan memperoleh soal 3×5 dihitung sebagai 4²−1 = 16−1 = 15. Latihan penutup untuknya: 19×21. Kunci: 399.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Kalikan bilangan dekat seratus dengan mengurangkan silang selisihnya dari 100 untuk bagian depan dan mengalikan kedua selisih untuk bagian belakang dua digit; pada contoh 98×97, hasilnya 9.506.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 98×97 sebagai bilangan dekat seratus dihitung (100−2)(100−3): 98−3 = 95 untuk dua digit depan dan 2×3 = 6 untuk belakang, hasilnya 9.506. Latihan: 99×96 dengan cara yang sama. Kunci: 9.504, sebab 99−4 = 95 dan 1×4 = 4 ditulis 04.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup trik bilangan dekat seratus pada perkalian dua bilangan berdekatan berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada perkalian dua bilangan berdekatan ialah besaran, satuan, dan alat yang menjadi ciri subbab trik bilangan dekat seratus ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Menjumlah berpasangan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke trik bilangan dekat seratus dalam rangkaian perkalian dua bilangan berdekatan. Sumber belajar yang sejalan untuk pokok perkalian dua bilangan berdekatan pada subbab trik bilangan dekat seratus: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -1854,45 +1700,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara contoh dan menguji trik pada bilangan lain, hanya subbab inilah yang menuntaskan membandingkan dengan cara biasa dalam rangkaian perkalian dua bilangan berdekatan.</li>
-    <li>Keterampilan menuntaskan "19×21." dalam konteks perkalian dua bilangan berdekatan sampai memperoleh kunci 399</li>
+    <li>Keterampilan menuntaskan "29×31 dengan dua cara" dalam konteks perkalian dua bilangan berdekatan sampai memperoleh kunci 899</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok kalidekat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok kalidekat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab membandingkan dengan cara biasa menerapkan pengertian perkalian dua bilangan berdekatan itu pada keadaan khasnya sendiri: keadaan khas membandingkan dengan cara biasa di dalam rangkaian perkalian dua bilangan berdekatan yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok kalidekat tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Di antara contoh dan menguji trik pada bilangan lain, hanya subbab inilah yang menuntaskan membandingkan dengan cara biasa dalam rangkaian perkalian dua bilangan berdekatan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membandingkan dengan cara biasa dalam perkalian dua bilangan berdekatan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari langkah pertama contoh kemudian menguji diri pada "19×21." yang jawabannya 399.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu memeriksa ukuran peralatan di pos ronda, Nina menerima tantangan 4×6 dihitung sebagai 5²−1 = 25−1 = 24. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: 19×21. Kunci: 399.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Kalikan dua bilangan berdekatan yang mengapit bilangan bulat dengan selisih kuadrat (a−1)(a+1) = a²−1, lalu periksa dengan cara biasa; pada contoh 19×21, hasilnya 400−1 = 399.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 19×21 ditulis (20−1)(20+1) = 400−1 = 399 dengan selisih kuadrat, dan cara biasa 19×21 = 399. Latihan: 29×31 dengan dua cara. Kunci: 899, sebab 30²−1 = 899 dan cara biasa memberi 899.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membandingkan dengan cara biasa dalam bingkai perkalian dua bilangan berdekatan; kelanjutan berupa menguji trik pada bilangan lain dibiarkan untuk subbab sesudahnya. Penanda batasnya pada perkalian dua bilangan berdekatan ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membandingkan dengan cara biasa sebagai tekanan baru pada perkalian dua bilangan berdekatan. Sumber belajar yang sejalan untuk pokok perkalian dua bilangan berdekatan pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dengan cara biasa ialah melompat ke jawaban pokok kalidekat tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 399 dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah memakai bilangan pengapit yang salah, misalnya 19×21 diapit 25; obatnya, pengapit harus tepat di tengah kedua faktor, yaitu 20.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada perkalian dua bilangan berdekatan</h3></summary>
@@ -1957,16 +1774,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian perkalian dua bilangan berdekatan sebagaimana dipakai khusus oleh memilih trik yang tepat</li>
-    <li>Keterampilan menuntaskan "tertutupkah 84÷6 = 14?" dalam konteks perkalian dua bilangan berdekatan sampai memperoleh kunci ya</li>
+    <li>Keterampilan menuntaskan "pilih trik untuk 25×24 dan hitunglah" dalam konteks perkalian dua bilangan berdekatan sampai memperoleh kunci trik penyebaran atau selisih setengah</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — pokok kalidekat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Menulis ulang hasil bagi supaya tertutup berarti pasangan pembagi dan hasil harus dikalikan kembali dalam bentuk yang sama dengan bilangan awal: 96 dibagi 8 adalah 12 sebab 12×8 = 96. Ketertutupan ini adalah tanda bagi yang habis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan hasil bagi dengan pembagi, bandingkan hasil kalinya dengan bilangan yang dibagi, dan nyatakan pembagian tertutup bila keduanya sama persis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 91÷7 = 13 tertutup sebab 13×7 = 91 persis sama dengan bilangan awal. Pengerjaan: tidak ada sisa yang tertinggal dari perkalian balik itu. Latihan: tertutupkah 84÷6 = 14? Kunci: ya, 14×6 = 84.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Pilih trik dari bentuk bilangannya: dekat seratus memakai selisih dari 100, berakhir 5 memakai trik kuadrat, dan faktor genap berpasangan memakai penyebaran; pada contoh, 102×98 jelas dekat seratus.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: untuk 102×98 dipilih trik bilangan dekat seratus karena kedua faktor mengapit 100: (100+2)(100−2) = 10.000−4 = 9.996. Latihan: pilih trik untuk 25×24 dan hitunglah. Kunci: trik penyebaran atau selisih setengah, 25×24 = 600, sebab 25×20 + 25×4 = 600.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memilih trik yang tepat saja. Begitu pembahasan menyentuh penerapan Trik bilangan dekat seratus pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam perkalian dua bilangan berdekatan. Penanda batasnya pada perkalian dua bilangan berdekatan ialah besaran, satuan, dan alat yang menjadi ciri subbab memilih trik yang tepat ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menguji trik pada bilangan lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memilih trik yang tepat sebagai tekanan baru pada perkalian dua bilangan berdekatan. Sumber belajar yang sejalan untuk pokok perkalian dua bilangan berdekatan pada subbab memilih trik yang tepat: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -2050,34 +1863,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Trik bilangan dekat seratus pada soal sehari-hari dan sebelum contoh, dan tekanan membagi dengan faktor tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "240÷5." dalam konteks pembagian cepat sampai memperoleh kunci 48</li>
+    <li>Keterampilan menuntaskan "84÷14 dengan membagi faktor" dalam konteks pembagian cepat sampai memperoleh kunci 6</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membagi dengan faktor wajib dihindari — pokok bagicepat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam pembagian cepat, kedudukan membagi dengan faktor bertumpu pada pengertian berikut. Membagi lima sama dengan mengalikan dua lalu membagi sepuluh, yang di dalam subbab membagi dengan faktor ditekankan secara khusus, membagi dua puluh lima sama dengan mengalikan empat lalu membagi seratus. Wujud nyatanya tampak ketika keadaan khas membagi dengan faktor di dalam rangkaian pembagian cepat yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok bagicepat tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama membagi dengan faktor. Kedudukannya khas: subbab ini berdiri sesudah penerapan Trik bilangan dekat seratus pada soal sehari-hari dan sebelum contoh, dan tekanan membagi dengan faktor tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membagi dengan faktor pada rangkaian pembagian cepat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "240÷5.", dan diakhiri pencocokan dengan kunci 48 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di taman dekat rumah tentang 40÷5 dihitung 40×2÷10 = 80÷10 = 8. Tuti menjawab sambil menulis:  Guru menutup dengan latihan 240÷5. Kunci: 48.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Bagi dengan menguraikan pembagi menjadi dua faktor kecil dan membagi bertahap; pada contoh 96÷12, pembagi diuraikan 3×4 sehingga diperoleh 8.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 96÷12 dibagi dengan faktor 12 = 3×4: 96÷3 = 32 lalu 32÷4 = 8. Latihan: 84÷14 dengan membagi faktor. Kunci: 6, sebab 84÷2 = 42 lalu 42÷7 = 6.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membagi dengan faktor saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam pembagian cepat. Penanda batasnya pada pembagian cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab membagi dengan faktor ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung penerapan Trik bilangan dekat seratus pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membagi dengan faktor dalam rangkaian pembagian cepat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membagi dengan faktor karena melompat ke jawaban pokok bagicepat tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 48 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menguraikan pembagi menjadi faktor yang hasil kalinya keliru, misalnya 12 = 3×5; obatnya, periksa hasil kali faktor sama dengan pembagi semula.</p>\n  </details>
 
   <details>
   <summary><h3>B. Contoh pada pembagian cepat</h3></summary>
@@ -2127,46 +1922,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan membandingkan dengan cara biasa; sesudahnya barulah menguji trik pada bilangan lain dikerjakan.</li>
-    <li>Keterampilan menuntaskan "240÷5." dalam konteks pembagian cepat sampai memperoleh kunci 48</li>
+    <li>Keterampilan menuntaskan "84÷6 dengan dua cara" dalam konteks pembagian cepat sampai memperoleh kunci 14</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok bagicepat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum membandingkan dengan cara biasa dikerjakan, pengertian pembagian cepat berikut perlu dipegang: Membagi lima sama dengan mengalikan dua lalu membagi sepuluh, yang di dalam subbab membandingkan dengan cara biasa ditekankan secara khusus, membagi dua puluh lima sama dengan mengalikan empat lalu membagi seratus. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas membandingkan dengan cara biasa di dalam rangkaian pembagian cepat yang tidak dibahas subbab lain; di situlah letak khas membandingkan dengan cara biasa. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan membandingkan dengan cara biasa; sesudahnya barulah menguji trik pada bilangan lain dikerjakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, membandingkan dengan cara biasa dikerjakan dengan membaca soal pembagian cepat, meniru alur contoh dari langkah contoh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu merapikan catatan pelajaran di pasar pagi, Tuti menerima tantangan 80÷5 dihitung 80×2÷10 = 160÷10 = 16. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: 240÷5. Kunci: 48.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Bagi dengan menguraikan pembagi menjadi faktor (misalnya 8 = 4×2), bagi bertahap, lalu periksa dengan mengalikan kembali; pada contoh 96÷8, hasilnya 12 dan 8×12 = 96.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 96÷8 dihitung dengan membagi faktornya, 96÷4÷2 = 24÷2 = 12, dan diperiksa dengan perkalian biasa 8×12 = 96. Latihan: 84÷6 dengan dua cara. Kunci: 14, sebab 84÷3÷2 = 14 dan 6×14 = 84.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup membandingkan dengan cara biasa pada pembagian cepat berhenti sebelum pokok menguji trik pada bilangan lain; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pembagian cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh, urutan pembagian cepat berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok pembagian cepat pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan dengan cara biasa karena melompat ke jawaban pokok bagicepat tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 48 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah membagi dengan faktor yang hasil kalinya bukan pembagi semula; obatnya, periksa 4×2 = 8 lebih dahulu sebelum membagi bertahap.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada pembagian cepat</h3></summary>
@@ -2367,11 +2132,9 @@
 
   <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dengan cara biasa pada paritas sebagai jalan pintas dalam rangkaian paritas sebagai jalan pintas tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "paritas 14+27" berkunci ganjil sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah membandingkan dengan cara biasa pada paritas sebagai jalan pintas: pengertian, pengerjaan, dan pemeriksaannya di dalam paritas sebagai jalan pintas.</li>\n    <li>Keterampilan menuntaskan "paritas 14+27" dalam konteks paritas sebagai jalan pintas sampai memperoleh kunci ganjil</li>\n    <li>Kebiasaan memeriksa kembali jawaban membandingkan dengan cara biasa pada paritas sebagai jalan pintas dengan jalan balik, terutama sesudah mengerjakan "paritas 14+27" yang berkunci ganjil.</li>\n  </ul>\n  </ul>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah membandingkan dengan cara biasa pada paritas sebagai jalan pintas: pengertian, pengerjaan, dan pemeriksaannya di dalam paritas sebagai jalan pintas.</li>\n    <li>Keterampilan menuntaskan "paritas 26+39 dengan dua cara" dalam konteks paritas sebagai jalan pintas sampai memperoleh kunci ganjil</li>\n    <li>Kebiasaan memeriksa kembali jawaban membandingkan dengan cara biasa pada paritas sebagai jalan pintas dengan jalan balik, terutama sesudah mengerjakan "paritas 14+27" yang berkunci ganjil.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Membandingkan dengan cara biasa pada paritas sebagai jalan pintas berarti pokok yang dikerjakan pada contoh berikut dalam paritas sebagai jalan pintas: Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di gudang kecil sekolah dan memperoleh soal 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebi Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur membandingkan dengan cara biasa pada paritas sebagai jalan pintas: tiru pengerjaan contohnya (Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di gudang kecil sekolah dan memperoleh soal 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebi), terapkan langkah yang sama pada latihan "paritas 14+27", lalu cocokkan hasilnya dengan kunci ganjil.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di gudang kecil sekolah dan memperoleh soal 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebih dulu. Ia menulis langkahnya dengan teliti: genap tambah ganjil selalu ganjil. Latihan penutup untuknya: paritas 14+27. Kunci: ganjil.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah membandingkan dengan cara biasa pada paritas sebagai jalan pintas saja; begitu pembahasan menyentuh menguji trik pada bilangan lain pada paritas sebagai jalan pintas, wilayahnya berpindah ke subbab berikutnya dalam paritas sebagai jalan pintas.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah contoh pada paritas sebagai jalan pintas, pembahasan bergerak ke membandingkan dengan cara biasa pada paritas sebagai jalan pintas dan hasilnya menjadi modal memasuki menguji trik pada bilangan lain pada paritas sebagai jalan pintas. Sumber belajar yang sejalan untuk pokok paritas sebagai jalan pintas pada subbab membandingkan dengan cara biasa pada paritas sebagai jalan pintas: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada membandingkan dengan cara biasa pada paritas sebagai jalan pintas karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "paritas 14+27" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci ganjil.</p>\n  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Membandingkan dengan cara biasa pada paritas sebagai jalan pintas berarti pokok yang dikerjakan pada contoh berikut dalam paritas sebagai jalan pintas: Contoh berbentuk cerita: Eko beraktivitas menyiapkan laporan kelompok di gudang kecil sekolah dan memperoleh soal 4 genap ditambah 5 ganjil menghasilkan 9 yang ganjil, tanpa perlu menjumlah penuh lebi Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Tentukan paritas jumlah dari paritas kedua suku (ganjil+ganjil = genap, genap+ganjil = ganjil), lalu periksa dengan penjumlahan biasa; pada contoh 37+45, paritasnya genap dan jumlahnya 82.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: paritas 37+45 ditentukan dari ganjil+ganjil = genap tanpa menghitung, dan cara biasa memberi 37+45 = 82 yang genap; kedua cara sepakat. Latihan: paritas 26+39 dengan dua cara. Kunci: ganjil, sebab genap+ganjil = ganjil dan 26+39 = 65.</p>\n  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah membandingkan dengan cara biasa pada paritas sebagai jalan pintas saja; begitu pembahasan menyentuh menguji trik pada bilangan lain pada paritas sebagai jalan pintas, wilayahnya berpindah ke subbab berikutnya dalam paritas sebagai jalan pintas.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah contoh pada paritas sebagai jalan pintas, pembahasan bergerak ke membandingkan dengan cara biasa pada paritas sebagai jalan pintas dan hasilnya menjadi modal memasuki menguji trik pada bilangan lain pada paritas sebagai jalan pintas. Sumber belajar yang sejalan untuk pokok paritas sebagai jalan pintas pada subbab membandingkan dengan cara biasa pada paritas sebagai jalan pintas: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menyimpulkan paritas dari besar bilangan, misalnya menyebut 45 genap karena besar; obatnya, paritas hanya ditentukan oleh sisa bagi dua, bukan oleh besarnya.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada paritas sebagai jalan pintas</h3></summary>
@@ -2646,45 +2409,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak membandingkan dengan cara biasa di antara subbab-subbab keterbagian sebagai jalan pintas beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "apakah 4.215 habis dibagi 3?" dalam konteks keterbagian sebagai jalan pintas sampai memperoleh kunci ya, jumlah angka 12</li>
+    <li>Keterampilan menuntaskan "522 habis dibagi 3? dengan dua cara" dalam konteks keterbagian sebagai jalan pintas sampai memperoleh kunci ya, jumlah angka 12</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok bagipintas tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada membandingkan dengan cara biasa ialah ini: Jalan pintas keterbagian memakai jumlah angka untuk pembagi tiga dan sembilan, yang di dalam subbab membandingkan dengan cara biasa ditekankan secara khusus, serta angka terakhir untuk pembagi dua, lima, dan sepuluh. Keadaan yang memperlihatkannya ialah keadaan khas membandingkan dengan cara biasa di dalam rangkaian keterbagian sebagai jalan pintas yang tidak dibahas subbab lain. Karena itu pembahasan membandingkan dengan cara biasa tidak dapat ditukar dengan subbab lain dalam keterbagian sebagai jalan pintas, apalagi bila sampai melompat ke jawaban pokok bagipintas tanpa memeriksa langkah dan syarat soalnya. Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menguji trik pada bilangan lain, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tata kerja membandingkan dengan cara biasa pada keterbagian sebagai jalan pintas dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah contoh dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Nina sedang mengukur keperluan lomba kelas di teras rumah tetangga ketika menjumpai persoalan 327 habis dibagi 3 sebab jumlah angkanya 12 habis dibagi 3; 327÷3 = 109. Sesudah itu ia berlatih dengan apakah 4.215 habis dibagi 3? Kunci: ya, jumlah angka 12.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Uji keterbagian oleh 3 dengan menjumlahkan digit-digitnya, lalu periksa dengan pembagian biasa; pada contoh 414, jumlah digit 9 menunjukkan habis dibagi 3 dan hasilnya 138.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 414 habis dibagi 3 sebab jumlah digitnya 4+1+4 = 9 habis dibagi 3, dan cara biasa memberi 414÷3 = 138 tanpa sisa. Latihan: 522 habis dibagi 3? dengan dua cara. Kunci: ya, 174, sebab jumlah digitnya 9 dan 3×174 = 522.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membandingkan dengan cara biasa saja. Begitu pembahasan menyentuh menguji trik pada bilangan lain, wilayahnya sudah berpindah ke subbab berikutnya dalam keterbagian sebagai jalan pintas. Penanda batasnya pada keterbagian sebagai jalan pintas ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh, urutan keterbagian sebagai jalan pintas berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan dengan cara biasa karena melompat ke jawaban pokok bagipintas tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci ya, jumlah angka 12 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menguji keterbagian 3 dari digit terakhir seperti uji 2 atau 5; obatnya, untuk 3 dan 9 yang diuji adalah jumlah seluruh digitnya.</p>\n  </details>
 
   <details>
   <summary><h3>D. Menguji trik pada bilangan lain pada keterbagian sebagai jalan pintas</h3></summary>
@@ -2944,48 +2678,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara membandingkan dengan cara biasa dan memilih trik yang tepat, hanya subbab inilah yang menuntaskan menguji trik pada bilangan lain dalam rangkaian taksiran cepat.</li>
-    <li>Keterampilan menuntaskan "81−46 kedua cara" dalam konteks taksiran cepat sampai memperoleh kunci 35 dan 35</li>
+    <li>Keterampilan menuntaskan "taksir 199−98 dengan pembulatan" dalam konteks taksiran cepat sampai memperoleh kunci kira-kira 100</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji trik pada bilangan lain wajib dihindari — pokok taksircepat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membandingkan strategi pengurangan berarti cara meminjam dan cara menambah ke atas diperbandingkan pada soal yang sama. Cara menambah ke atas mengubah 92−37 menjadi "37 + berapa = 92" yang dikerjakan dengan melompat 37→40→92.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan pengurangan dengan kedua cara, tuliskan hasilnya berdampingan, dan periksa keduanya sama sebelum memilih cara yang lebih nyaman.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 92−37 dengan menambah ke atas: 37 ke 40 tiga, 40 ke 92 lima puluh dua, jumlah lompatan 55; cara meminjam pun 55. Latihan: 81−46 kedua cara. Kunci: 35 dan 35.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Taksir pengurangan dengan membulatkan kedua bilangan ke puluhan atau ratusan terdekat, kurangkan, dan sebutkan arah taksiran terhadap nilai sebenarnya; pada contoh, taksiran 50 kurang dari 55.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: taksiran 92−37 dibuat dengan membulatkan 92 menjadi 90 dan 37 menjadi 40, hasilnya kira-kira 50; nilai sebenarnya 55, jadi taksiran kurang 5. Latihan: taksir 199−98 dengan pembulatan. Kunci: kira-kira 100, sebab 200−100 = 100 dan nilai sebenarnya 101.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji trik pada bilangan lain pada taksiran cepat berhenti sebelum pokok memilih trik yang tepat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada taksiran cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji trik pada bilangan lain ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari membandingkan dengan cara biasa dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji trik pada bilangan lain sebagai tekanan baru pada taksiran cepat. Sumber belajar yang sejalan untuk pokok taksiran cepat pada subbab menguji trik pada bilangan lain: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji trik pada bilangan lain ialah melompat ke jawaban pokok taksircepat tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456) dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah membulatkan kedua bilangan ke arah yang sama tanpa menyadari akibatnya pada selisih; obatnya, catat arah bulatan tiap bilangan sebelum mengurangkan.</p>\n  </details>
 
   <details>
   <summary><h3>E. Memilih trik yang tepat pada taksiran cepat</h3></summary>
@@ -3455,40 +3157,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara contoh dan memilih trik yang tepat, hanya subbab inilah yang menuntaskan membandingkan dengan cara biasa dalam rangkaian mengenali bentuk bilangan.</li>
-    <li>Keterampilan menuntaskan "35²" dalam konteks mengenali bentuk bilangan sampai memperoleh kunci 1.225.025</li>
+    <li>Keterampilan menuntaskan "35² dengan dua cara" dalam konteks mengenali bentuk bilangan sampai memperoleh kunci 1.225.225.025</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok bentukbil tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, membandingkan dengan cara biasa dibedakan oleh tekanannya sendiri di dalam mengenali bentuk bilangan. Pokok ini ditegaskan lagi dari sisi pokok bentukbil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas membandingkan dengan cara biasa di dalam rangkaian mengenali bentuk bilangan yang tidak dibahas subbab lain. Di antara contoh dan memilih trik yang tepat, hanya subbab inilah yang menuntaskan membandingkan dengan cara biasa dalam rangkaian mengenali bentuk bilangan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutannya: baca persoalan Mengenali bentuk bilangan, tiru alur contoh yang diberikan, dan tutup dengan latihan "35²"; berhenti hanya bila kunci 1.225 tercapai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: 45² dihitung 4×5 = 20 lalu akhiri 25 menjadi 2025. Kerjakan dengan pengertian Membandingkan dengan cara biasa langkah demi langkah, Latihan: 35². Kunci: 1.225.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Kuadratkan bilangan berakhir 5 dengan trik mengalikan digit puluhannya dengan bilangan sesudahnya lalu mengakhiri 25, dan periksa dengan perkalian biasa; pada contoh 45², kedua cara memberi 2.025.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: 45² dengan trik bilangan berakhir 5 menjadi 4×5 = 20 lalu akhiri 25, hasilnya 2.025, dan cara biasa 45×45 = 2.025. Latihan: 35² dengan dua cara. Kunci: 1.225, sebab 3×4 = 12 diakhiri 25 dan 35×35 = 1.225.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membandingkan dengan cara biasa dalam bingkai mengenali bentuk bilangan; kelanjutan berupa memilih trik yang tepat dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengenali bentuk bilangan ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh, urutan mengenali bentuk bilangan berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok mengenali bentuk bilangan pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas membandingkan dengan cara biasa adalah melompat ke jawaban pokok bentukbil tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "35²" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 2.025 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah memakai trik berakhir 5 pada bilangan yang tidak berakhir 5; obatnya, periksa digit terakhirnya lebih dahulu, dan cara biasa menjadi penentu bila ragu.</p>\n  </details>
 
   <details>
   <summary><h3>D. Memilih trik yang tepat pada mengenali bentuk bilangan</h3></summary>
@@ -3705,22 +3383,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa membandingkan dengan cara biasa ditempatkan pada rangkaian kesalahan lazim hitung cepat dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 11, 14, … ialah 23" dalam konteks kesalahan lazim hitung cepat sampai memperoleh kunci klaim salah; suku ke-6 ialah 26; suku ke-6 ialah 26</li>
+    <li>Keterampilan menuntaskan "periksa klaim 15×16 = 230 dengan dua cara" dalam konteks kesalahan lazim hitung cepat sampai memperoleh kunci klaim salah; suku ke-6 ialah 26; suku ke-6 ialah 26</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kesalahan lazim hitung cepat, membandingkan dengan cara biasa pada kesalahan lazim hitung cepat dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh klaim yang keliru: barisan 8, 10, … disebut bersuku ke-5 sebesar 14; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 8 + 4×2 = 16.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa klaim pada membandingkan dengan cara biasa pada kesalahan lazim hitung cepat dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 8, 10, … ialah 16, bukan 14.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh klaim yang keliru: barisan 8, 10, … disebut bersuku ke-5 sebesar 14; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 2, sehingga suku ke-5 ialah 8 + 4×2 = 16. Latihan: periksa klaim suku ke-6 barisan 11, 14, … ialah 23. Kunci: klaim salah; suku ke-6 ialah 26, sebab 11 + 5×3 = 26.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Periksa klaim hasil kali dengan satu trik yang sesuai dan dengan cara biasa; klaim hanya diterima bila kedua cara bertemu, seperti 25×12 yang ternyata 300, bukan 290.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh dua cara: klaim 25×12 = 290 diperiksa dengan trik 25×4×3 = 300 dan cara biasa 25×12 = 300, jadi klaim itu salah. Latihan: periksa klaim 15×16 = 230 dengan dua cara. Kunci: klaim salah; 15×16 = 240, sebab 15×8×2 = 240 dan cara biasa juga 240.</p>\n  <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada membandingkan dengan cara biasa pada kesalahan lazim hitung cepat dalam kesalahan lazim hitung cepat; pokok menguji trik pada bilangan lain pada kesalahan lazim hitung cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung salah tanda yang sudah dikuasai pembaca, lalu mengarah pada menguji trik pada bilangan lain pada kesalahan lazim hitung cepat. Sumber belajar yang sejalan untuk pokok kesalahan lazim hitung cepat pada subbab membandingkan dengan cara biasa pada kesalahan lazim hitung cepat: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan khas pada membandingkan dengan cara biasa pada kesalahan lazim hitung cepat ialah berhenti satu suku terlalu dini, seperti menyebut 14 sebagai suku ke-5 barisan 8, 10, …; obatnya, kalikan beda dengan (n−1), bukan dengan n−2, sebelum menambah suku pertama.</p>
-  </details>\n\n  <details>\n  <summary><h3>D. Menguji trik pada bilangan lain pada kesalahan lazim hitung cepat</h3></summary>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah membetulkan klaim dengan satu cara yang sama dengan cara pembuat klaim; obatnya, periksa dengan jalan yang berbeda supaya kesalahan yang sama tidak terulang.</p>\n  </details>\n\n  <details>\n  <summary><h3>D. Menguji trik pada bilangan lain pada kesalahan lazim hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3867,37 +3539,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah menentukan batas waktu dan sebelum memilih trik yang tepat, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "12×5. Ia menutup latihan dengan berwaktu: 12×5" dalam konteks latihan berwaktu sampai memperoleh kunci </li>
+    <li>Keterampilan menuntaskan "36×5 dengan dua cara" dalam konteks latihan berwaktu sampai memperoleh kunci </li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok latihanwaktu tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, membandingkan dengan cara biasa dibedakan oleh tekanannya sendiri di dalam latihan berwaktu. Latihan berwaktu melatih hitungan pokok dijawab cepat dan tepat dalam batas detik, yang di dalam subbab membandingkan dengan cara biasa ditekankan secara khusus, dengan kunci diperiksa sesudah satu rangkaian selesai. Keadaan penandanya: keadaan khas membandingkan dengan cara biasa di dalam rangkaian latihan berwaktu yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah menentukan batas waktu dan sebelum memilih trik yang tepat, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mulailah dari pengertian Membandingkan dengan cara biasa, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci 60 untuk latihan "12×5. Ia menutup latihan dengan berwaktu: 12×5".</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Membandingkan dengan cara biasa, seorang siswa menghadapi persoalan ini: contoh berwaktu: 6×6 dijawab 36 dalam batas lima detik dengan kunci diperiksa sesudah rangkaian. Latihan berwaktu: 12×5. Ia menutup latihan dengan berwaktu: 12×5 Kunci: 60.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Pada latihan berwaktu, pakai trik tercepat yang sesuai (misalnya ×5 = ×10÷2) untuk menjawab, lalu luangkan sisa waktu memeriksa dengan cara biasa; pada contoh 48×5, kedua cara memberi 240.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh berwaktu dua cara: 48×5 dikerjakan dengan trik ×10÷2 menjadi 480÷2 = 240 dalam hitungan detik, dan diperiksa dengan cara biasa 48×5 = 240. Latihan: 36×5 dengan dua cara. Kunci: 180, sebab 360÷2 = 180 dan cara biasa memberi 180.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup membandingkan dengan cara biasa pada latihan berwaktu berhenti sebelum pokok memilih trik yang tepat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada latihan berwaktu ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah menentukan batas waktu, urutan latihan berwaktu berlanjut ke membandingkan dengan cara biasa; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok latihan berwaktu pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dengan cara biasa ialah melompat ke jawaban pokok latihanwaktu tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil  dengan pengerjaan balik.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas berwaktu ialah tergesa memakai trik pada soal yang tidak cocok, misalnya ×10÷2 untuk ×6; obatnya, kenali dulu bentuk soalnya sebelum memilih trik.</p>\n  </details>
 
   <details>
   <summary><h3>D. Memilih trik yang tepat pada latihan berwaktu</h3></summary>

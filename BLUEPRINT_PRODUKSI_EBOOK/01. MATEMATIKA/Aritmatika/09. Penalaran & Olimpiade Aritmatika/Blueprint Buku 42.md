@@ -96,46 +96,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara Pernyataan terbuka dan kuantor dan memeriksa celah bukti, hanya subbab inilah yang menuntaskan menguji dengan contoh dalam rangkaian pernyataan dan nilai kebenaran.</li>
-    <li>Keterampilan menuntaskan "langkah beralasan untuk 81 dan 9"15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci 81 = 9×9, 15=3×5</li>
+    <li>Keterampilan menuntaskan "uji pernyataan "semua kelipatan 5 berakhir dengan 5" dengan satu contoh"15 adalah kelipatan 3" benar?" dalam konteks pernyataan dan nilai kebenaran sampai memperoleh kunci salah, 15=3×5</li>
     <li>Kewaspadaan terhadap menyebut kalimat pertanyaan — kekeliruan yang pada menguji dengan contoh wajib dihindari — sebagai pernyataan yang bernilai benar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Menalar adalah berpindah dari yang diketahui menuju yang belum diketahui dengan langkah yang dapat dipertanggungjawabkan. Tiap langkah penalaran harus bisa ditunjuk alasannya; dugaan tanpa alasan bukan penalaran.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis yang diketahui, tuliskan satu langkah beserta alasannya, dan lanjutkan sampai kesimpulan dicapai tanpa langkah yang tidak beralasan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: diketahui 36 = 6×6; langkah beralasan: karena 36 adalah 6 kali bilangan bulat 6, disimpulkan 36 habis dibagi 6. Pengerjaan: alasan disebut pada langkahnya. Latihan: langkah beralasan untuk 81 dan 9. Kunci: 81 = 9×9, jadi habis dibagi 9.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Uji pernyataan umum dengan satu contoh yang memenuhi syarat awalnya; bila contoh itu melanggar kesimpulan, pernyataan gugur, seperti 6 menggugurkan klaim tentang bilangan genap.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: pernyataan "semua bilangan genap habis dibagi 4" diuji dengan contoh 6 — genap tetapi tidak habis dibagi 4 — sehingga pernyataan itu salah. Latihan: uji pernyataan "semua kelipatan 5 berakhir dengan 5" dengan satu contoh. Kunci: salah; 20 kelipatan 5 tetapi berakhir dengan 0.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai pernyataan dan nilai kebenaran; kelanjutan berupa memeriksa celah bukti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pernyataan dan nilai kebenaran ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah Pernyataan terbuka dan kuantor, urutan pernyataan dan nilai kebenaran berlanjut ke menguji dengan contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok pernyataan dan nilai kebenaran pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh adalah menyebut kalimat pertanyaan sebagai pernyataan yang bernilai benar. Karena itu latihan "langkah beralasan untuk 81 dan 9"15 adalah kelipatan 3" benar?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci benar, 15=3×5 melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khas menguji dengan contoh ialah memilih contoh yang tidak memenuhi syarat awal pernyataan; obatnya, contoh penguji harus memenuhi syarat awal persis.</p>\n  </details>
 
   <details>
   <summary><h3>D. Memeriksa celah bukti pada pernyataan dan nilai kebenaran</h3></summary>
@@ -351,16 +321,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa contoh penyangkal ditempatkan pada rangkaian contoh dan contoh penyangkal dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "semua kelipatan 10 berakhir 0; 70?"semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci berakhir 0</li>
+    <li>Keterampilan menuntaskan "sangkal klaim "semua bilangan kuadrat lebih dari 10""semua kelipatan 4 habis dibagi 8"." dalam konteks contoh dan contoh penyangkal sampai memperoleh kunci 9 adalah bilangan kuadrat yang tidak lebih dari 10</li>
     <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada contoh penyangkal wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penalaran deduktif menurunkan kesimpulan yang pasti dari premis yang diterima, misalnya dari "semua kelipatan 6 adalah genap" dan "42 kelipatan 6" menuju "42 genap". Kesimpulan deduktif tidak menyisakan kemungkinan lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis premis umum, tuliskan premis khusus yang memenuhi syarat premis umum itu, dan tarik kesimpulannya sebagai satu-satunya akibat yang mungkin.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: semua kelipatan 4 adalah genap; 28 adalah kelipatan 4; jadi 28 genap. Pengerjaan: premis khusus memenuhi syarat premis umum tanpa pengecualian. Latihan: semua kelipatan 10 berakhir 0; 70? Kunci: berakhir 0.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Sangkal klaim "semua …" dengan satu contoh yang memenuhi syarat awal tetapi melanggar kesimpulan; pada contoh, 2 menyangkal klaim tentang bilangan prima.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh penyangkal: klaim "semua bilangan prima adalah ganjil" disangkal oleh 2, bilangan prima yang genap. Latihan: sangkal klaim "semua bilangan kuadrat lebih dari 10". Kunci: 9 adalah bilangan kuadrat yang tidak lebih dari 10.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah contoh penyangkal dalam bingkai contoh dan contoh penyangkal; kelanjutan berupa menguji dengan contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada contoh dan contoh penyangkal ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh penyangkal ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh pendukung, urutan contoh dan contoh penyangkal berlanjut ke contoh penyangkal; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok contoh dan contoh penyangkal pada subbab contoh penyangkal: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -1487,16 +1453,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Menyusun langkah pada soal sehari-hari dan sebelum contoh, dan tekanan mengandaikan ingkaran tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "setarakah 14 dan 20 modulo 6?" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci ya</li>
+    <li>Keterampilan menuntaskan "tuliskan pengandaian ingkaran untuk membuktikan hasil kali dua bilangan ganjil adalah ganjil" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci andaikan hasil kali dua bilangan ganjil itu genap</li>
     <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada mengandaikan ingkaran wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penalaran modular mencocokkan sisa pembagian: dua bilangan setara bila bersisa sama pada pembagi yang sama. 17 dan 23 setara modulo 6 sebab keduanya bersisa 5.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi kedua bilangan dengan modulusnya, tuliskan sisanya masing-masing, dan nyatakan setara hanya bila kedua sisa itu sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 17 mod 6 bersisa 5 dan 23 mod 6 bersisa 5, jadi keduanya setara modulo 6. Pengerjaan: 17 = 6×2+5 dan 23 = 6×3+5. Latihan: setarakah 14 dan 20 modulo 6? Kunci: ya, sama-sama sisa 2.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Mengandaikan ingkaran berarti menulis lawan kesimpulan yang akan dibuktikan sebagai titik tolak; pada contoh, "andaikan jumlah dua bilangan ganjil itu ganjil" membuka jalan menuju pertentangan.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: untuk membuktikan jumlah dua bilangan ganjil selalu genap, ingkarannya diandaikan lebih dahulu: andaikan jumlah itu ganjil. Latihan: tuliskan pengandaian ingkaran untuk membuktikan hasil kali dua bilangan ganjil adalah ganjil. Kunci: andaikan hasil kali dua bilangan ganjil itu genap.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup mengandaikan ingkaran pada bukti dengan kontradiksi berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab mengandaikan ingkaran ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung penerapan Menyusun langkah pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengandaikan ingkaran dalam rangkaian bukti dengan kontradiksi. Sumber belajar yang sejalan untuk pokok bukti dengan kontradiksi pada subbab mengandaikan ingkaran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -1592,16 +1554,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak menulis bukti di antara subbab-subbab bukti dengan kontradiksi beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "pukul 10 ditambah 4 jam" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci pukul 2</li>
+    <li>Keterampilan menuntaskan "garis besar bukti bahwa bilangan genap tidak mungkin ganjil sekaligus" dalam konteks bukti dengan kontradiksi sampai memperoleh kunci andaikan 2n ganjil</li>
     <li>Kewaspadaan terhadap mengandaikan kesimpulan benar, — kekeliruan yang pada menulis bukti wajib dihindari — bukan lawannya, pada bukti kontradiksi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kasus kecil modular memulai dari jam dinding: sesudah 12 kembali ke 1. Dari jam itulah sisa pembagian oleh 12 menjadi gambaran pertama penalaran modular setiap orang.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung waktu pada jam 12-an dengan menjumlahkan lalu mengurangkan 12 bila melebihi, dan catat hasilnya sebagai sisa modulo 12.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pukul 9 ditambah 5 jam adalah pukul 2 sebab 14−12 = 2. Pengerjaan: kelebihan 12 dibuang sebagai satu putaran penuh. Latihan: pukul 10 ditambah 4 jam. Kunci: pukul 2.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Tulis bukti kontradiksi dalam tiga langkah: andaikan ingkaran, turunkan akibatnya sampai bertentangan, lalu nyatakan kesimpulan terbukti; pada contoh, M+1 menghancurkan pengandaian adanya bilangan terbesar.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh bukti kontradiksi: tidak ada bilangan bulat terbesar — andaikan ada bilangan bulat terbesar M, maka M+1 lebih besar daripada M, bertentangan dengan pengandaian, jadi terbukti. Latihan: garis besar bukti bahwa bilangan genap tidak mungkin ganjil sekaligus. Kunci: andaikan 2n ganjil, maka 2n = 2k+1, sehingga 1 = 2(n−k), mustahil untuk bilangan bulat.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menulis bukti pada bukti dengan kontradiksi berhenti sebelum pokok memeriksa celah bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh, urutan bukti dengan kontradiksi berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok bukti dengan kontradiksi pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -1959,48 +1917,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum penerapan Membalik pernyataan pada soal sehari-hari, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "apa yang bertentangan bila 6 dikatakan ganjil tetapi 6 = 2×3?"jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci bentuk 2×3 itu genap</li>
+    <li>Keterampilan menuntaskan "uji pernyataan "jika n kelipatan 4, maka n genap" dan kontraposisinya dengan satu contoh"jika n kelipatan 4 maka n genap"." dalam konteks bukti dengan kontraposisi sampai memperoleh kunci n = 8 kelipatan 4 dan genap</li>
     <li>Kewaspadaan terhadap membalik implikasi tanpa — kekeliruan yang pada menguji dengan contoh wajib dihindari — menegasikan kedua bagiannya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Memeriksa bukti tak langsung berarti setiap langkah dari pengandaian menuju kontradiksi ditelusuri keabsahannya. Bukti yang kontradiksinya datang dari kesalahan hitung, bukan dari pengandaiannya, adalah bukti yang gugur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca bukti dari pengandaian, periksa satu per satu langkahnya, tandai langkah yang tidak mengikuti, dan nyatakan kontradiksi sah hanya bila semua langkah sebelumnya sah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pemeriksaan: pengandaian "√2 rasional" dilanjutkan pecahan paling sederhana; langkah yang diperiksa adalah kedua pembilang-penyebut ternyata genap — bertentangan dengan "paling sederhana". Latihan: apa yang bertentangan bila 6 dikatakan ganjil tetapi 6 = 2×3? Kunci: bentuk 2×3 itu genap.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Uji pernyataan dan kontraposisinya dengan contoh yang memenuhi syarat masing-masing; contoh mendukung tidak membuktikan, tetapi contoh yang gagal menggugurkan, seperti pengujian n = 3 dan n = 4 pada contoh.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: pernyataan "jika n² ganjil, maka n ganjil" diuji dengan contoh n = 3 (9 ganjil dan 3 ganjil), dan kontraposisinya "jika n genap, maka n² genap" diuji dengan n = 4 (16 genap). Latihan: uji pernyataan "jika n kelipatan 4, maka n genap" dan kontraposisinya dengan satu contoh. Kunci: n = 8 kelipatan 4 dan genap; kontraposisi "n ganjil maka n bukan kelipatan 4" didukung n = 9.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai bukti dengan kontraposisi; kelanjutan berupa penerapan Membalik pernyataan pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian bukti dengan kontraposisi. Sumber belajar yang sejalan untuk pokok bukti dengan kontraposisi pada subbab menguji dengan contoh: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena membalik implikasi tanpa menegasikan kedua bagiannya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci jika n tidak genap (ganjil) maka n bukan kelipatan 4 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menguji kebalikan pernyataan dan menyebutnya kontraposisi; obatnya, kontraposisi membalik sekaligus menegasikan kedua bagian.</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Membalik pernyataan pada soal sehari-hari</h3></summary>
@@ -2280,16 +2206,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian bukti dengan membagi kasus sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
-    <li>Keterampilan menuntaskan "pada baris mana "m bulat" dipakai?" dalam konteks bukti dengan membagi kasus sampai memperoleh kunci baris 2m yang menuntut m bulat</li>
+    <li>Keterampilan menuntaskan "periksa celah pembagian kasus "kelipatan 3" dan "bukan kelipatan 3""m bulat" dipakai?" dalam konteks bukti dengan membagi kasus sampai memperoleh kunci lengkap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pembagian kemungkinan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membaca bukti berarti mengikuti argumen dari hipotesisnya, bukan dari kesimpulannya pulang pergi. Pembaca yang bolak-balik kehilangan tempat asumsi dipakai dalam rangkaian langkah itu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca bukti dari baris pertama, tandai tempat hipotesis pertama kali dipakai, dan lanjutkan kesimpulan tanpa kembali ke belakang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh bacaan: hipotesis "n genap" dipakai pada baris n = 2m; dari sana n² = 4m² dibaca maju sampai kesimpulan. Pengerjaan: asumsi bertanda pada baris pemakaiannya. Latihan: pada baris mana "m bulat" dipakai? Kunci: baris 2m yang menuntut m bulat.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Periksa pembagian kasus dengan menanyakan apakah gabungan kasusnya menutupi semua kemungkinan tanpa kecuali; pada contoh, n = 0 adalah celah yang membuat bukti gugur.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: bukti paritas yang membagi kasus "n positif" dan "n negatif" diperiksa celahnya: kasus n = 0 terlewat, sehingga bukti belum lengkap. Latihan: periksa celah pembagian kasus "kelipatan 3" dan "bukan kelipatan 3". Kunci: lengkap; kedua kasus menutupi semua bilangan bulat tanpa sela.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai bukti dengan membagi kasus; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan membagi kasus ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian bukti dengan membagi kasus. Sumber belajar yang sejalan untuk pokok bukti dengan membagi kasus pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -2725,16 +2647,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "kandidat 14 dengan syarat genap, kelipatan 7, prima" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci gugur di prima</li>
+    <li>Keterampilan menuntaskan "buktikan selisih dua kelipatan 9 adalah kelipatan 9" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci 9a − 9b = 9(a − b)</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Menguji bilangan misteri pada penalaran berarti kandidat dimasukkan kembali ke semua syarat teka-tekinya. Syarat yang mudah dilupakan, seperti "bilangan itu prima", adalah yang paling sering mengugurkan kandidat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar semua syarat teka-teki, masukkan kandidat ke tiap syarat, dan tandai syarat pertama yang tidak terpenuhi sebelum kandidat dinyatakan jawaban.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kandidat 21 diperiksa "ganjil" (lolos), "kelipatan 7" (lolos), "prima" (gugur sebab 21 = 3×7). Pengerjaan: syarat ketiga yang menjatuhkannya. Latihan: kandidat 14 dengan syarat genap, kelipatan 7, prima. Kunci: gugur di prima.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Tulis tiap bilangan habis dibagi dengan faktor pembaginya (6a, 6b), gabungkan, lalu faktorkan pembagi itu keluar; pada contoh, 6(a + b) adalah bukti tuntasnya.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: jumlah dua kelipatan 6 dibuktikan habis dibagi 6 dengan menulis 6a + 6b = 6(a + b); bentuk terakhir memperlihatkan faktor 6 secara eksplisit. Latihan: buktikan selisih dua kelipatan 9 adalah kelipatan 9. Kunci: 9a − 9b = 9(a − b), jadi habis dibagi 9.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menulis bukti pada keterbagian dalam pembuktian berhenti sebelum pokok memeriksa celah bukti; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh, urutan keterbagian dalam pembuktian berlanjut ke menulis bukti; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok keterbagian dalam pembuktian pada subbab menulis bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -2774,16 +2692,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menulis bukti yang mendahuluinya, subbab ini menekankan memeriksa celah bukti; sesudahnya barulah menyusun argumen dikerjakan.</li>
-    <li>Keterampilan menuntaskan "pisahkan 15 dan 20 dengan petunjuk ganjil" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci 15 bertahan</li>
+    <li>Keterampilan menuntaskan "periksa celah bukti "jika 4 membagi a, maka 4 membagi 3a" yang menulis a = 4k lalu langsung menyimpulkan selesai" dalam konteks keterbagian dalam pembuktian sampai memperoleh kunci celahnya ialah tidak menurunkan 3a = 12k = 4(3k)</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — langkah yang menopang kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membandingkan jawaban teka logika berarti dua kandidat yang tersisa diperhadapkan pada petunjuk yang paling tajam. Petunjuk tajam adalah yang hanya dipenuhi satu dari kedua kandidat itu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis dua kandidat yang tersisa, cari petunjuk yang membedakan keduanya, dan terapkan petunjuk itu untuk menyisakan satu jawaban.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kandidat 14 dan 21 dipisahkan petunjuk "genap": hanya 14 yang genap, jadi 14 dipertahankan. Pengerjaan: petunjuk pemisah diterapkan terakhir sesudah penyaringan kasar. Latihan: pisahkan 15 dan 20 dengan petunjuk ganjil. Kunci: 15 bertahan.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Periksa bukti keterbagian dengan menelusuri tiap baris: setiap lambang baru (seperti m) harus diturunkan dari baris sebelumnya; baris pertama yang tidak diturunkan adalah celahnya.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: bukti "jika 3 membagi a dan b, maka 3 membagi a + b" diperiksa celahnya dan ditemukan melompat: sesudah a = 3k langsung ditulis a + b = 3m tanpa menurunkan b = 3l, perbaikan lengkapnya a + b = 3k + 3l = 3(k + l). Latihan: periksa celah bukti "jika 4 membagi a, maka 4 membagi 3a" yang menulis a = 4k lalu langsung menyimpulkan selesai. Kunci: celahnya ialah tidak menurunkan 3a = 12k = 4(3k); sesudah langkah itu bukti lengkap.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai keterbagian dalam pembuktian; kelanjutan berupa menyusun argumen dibiarkan untuk subbab sesudahnya. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menulis bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian keterbagian dalam pembuktian. Sumber belajar yang sejalan untuk pokok keterbagian dalam pembuktian pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -3792,16 +3706,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa contoh argumen cacat ditempatkan pada rangkaian memeriksa celah argumen dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "hasil antara FPB(12, 18)"2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 6</li>
+    <li>Keterampilan menuntaskan "temukan cacat argumen "jika n kelipatan 4 maka n genap; 6 genap; jadi 6 kelipatan 4""2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci cacat yang sama</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh argumen cacat wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Prinsip soal gabungan adalah menggabungkan dua topik dalam satu soal yang solusinya membutuhkan keduanya secara berurutan. Topik kedua tidak dapat dimulai sebelum hasil topik pertama diperoleh.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan topik pertama sampai hasil antaranya tertulis, gunakan hasil antara itu sebagai masukan topik kedua, dan periksa jawaban akhir pada kedua topik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: KPK(6, 8) = 24 menjadi masukan "bertemu tiap 24 menit"; pertanyaan kedua memakai 24 itu, bukan mengulang dari awal. Pengerjaan: hasil antara 24 adalah jembatan kedua topik. Latihan: hasil antara FPB(12, 18). Kunci: 6.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Periksa argumen dengan mencocokkan bentuknya: premis "jika P maka Q" hanya boleh dipakai dari P ke Q; memakai Q untuk menyimpulkan P adalah cacat menegaskan akibat, seperti pada contoh bilangan 9.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh argumen cacat: "jika n prima maka n ganjil; 9 ganjil; jadi 9 prima" — argumen ini cacat karena menegaskan akibatnya; 9 ganjil tetapi bukan prima. Latihan: temukan cacat argumen "jika n kelipatan 4 maka n genap; 6 genap; jadi 6 kelipatan 4". Kunci: cacat yang sama, menegaskan akibat; 6 genap tetapi bukan kelipatan 4.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh argumen cacat saja. Begitu pembahasan menyentuh menemukan celah, wilayahnya sudah berpindah ke subbab berikutnya dalam memeriksa celah argumen. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh argumen cacat ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh argumen cacat dalam rangkaian memeriksa celah argumen. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab contoh argumen cacat: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -3843,16 +3753,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dari pengertian menuju penerapan, urutan subbab ini ialah: pahami Menemukan celah lewat rumusan "Soal gabungan pada penalaran meminta induksi untuk dugaan pola dan deduksi untuk memeriksanya."</li>
-    <li>Terapkan rumusan itu pada latihan "dugaan selisih untuk kubus awal 1, 8 adalah?".</li>
+    <li>Terapkan rumusan itu pada latihan "temukan celah argumen "x² = 4, jadi x = 2"".</li>
     <li>Nyatakan selesai hanya bila kunci 7, pola berselisih tidak tetap. diperoleh dan dapat dijelaskan kembali.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Soal gabungan pada penalaran meminta induksi untuk dugaan pola dan deduksi untuk memeriksanya. Kedua penalaran itu berurutan: pola ditemukan secara induktif, lalu kebenarannya dikunci secara deduktif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kumpulkan beberapa kasus pola, nyatakan dugaannya, dan kunci dugaan itu dengan argumen deduktif yang memakai definisi, bukan dengan menambah contoh lagi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pola selisih kuadrat 3, 5, 7 didugakan ganjil berurutan; deduksinya (n+1)² − n² = 2n+1 yang selalu ganjil. Pengerjaan: dugaan diinduksi, kunci diberikan deduksi. Latihan: dugaan selisih untuk kubus awal 1, 8 adalah? Kunci: 7, pola berselisih tidak tetap.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Cari celah argumen dengan menanyakan bilangan atau keadaan apa lagi yang memenuhi syarat awal tetapi tidak disebut kesimpulan; pada contoh, −1 adalah kemungkinan yang terlewat.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: celah pada argumen "n² = 1, jadi n = 1" ditemukan dengan mencari bilangan lain yang memenuhi syarat: n = −1 juga berkuadrat 1, jadi kesimpulan itu belum terbukti. Latihan: temukan celah argumen "x² = 4, jadi x = 2". Kunci: x = −2 juga memenuhi, jadi argumen melewatkan satu kemungkinan.</p>\n  <h4>Batas Cakupan</h4>
   <p>Batas akhirnya ialah kunci 7, pola berselisih tidak tetap. pada latihan Menemukan celah; melampaui itu berarti memasuki Menulis bukti yang bukan urusan subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Pembaca yang selesai dari Contoh argumen cacat memakai bekal itu di sini, dan hasil Menemukan celah yang tuntas menjadi bekal memasuki Menulis bukti. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab menemukan celah: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -3948,48 +3854,16 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian memeriksa celah argumen sebagaimana dipakai khusus oleh memeriksa celah bukti</li>
-    <li>Keterampilan menuntaskan "+10% lalu −10% pada 200"2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci 198 kedua urutan</li>
+    <li>Keterampilan menuntaskan "periksa celah argumen "setiap kelipatan 3 kuadratnya kelipatan 9, sebab 6 adalah kelipatan 3 dan 36 kelipatan 9""2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dalam konteks memeriksa celah argumen sampai memperoleh kunci celah yang sama</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membandingkan strategi soal gabungan berarti jalan dua topik itu ditempuh dengan urutan berbeda dan jawabannya diperbandingkan. Urutan yang menukar topik menghasilkan jawaban sama bila kedua topik memang bebas ditukar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan soal dengan urutan topik A lalu B, selesaikan lagi dengan urutan B lalu A, dan cocokkan jawaban akhir kedua urutan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menambah 20% lalu memotong 20% pada 100 menghasilkan 96, sedangkan memotong dulu lalu menambah juga 96 — sama. Pengerjaan: 100→120→96 dan 100→80→96. Latihan: +10% lalu −10% pada 200. Kunci: 198 kedua urutan.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Rumus &amp; prosedur</h4>\n  <p>Periksa argumen "untuk semua" dengan menanyakan apakah alasannya contoh tunggal atau lambang umum; contoh tunggal, seperti 6 pada contoh, selalu merupakan celah untuk klaim umum.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: argumen "setiap bilangan genap kuadratnya genap, sebab 6 genap dan 36 genap" diperiksa celahnya: satu contoh tidak membuktikan pernyataan untuk semua bilangan genap; bukti yang benar memakai n = 2k sehingga n² = 4k² = 2(2k²). Latihan: periksa celah argumen "setiap kelipatan 3 kuadratnya kelipatan 9, sebab 6 adalah kelipatan 3 dan 36 kelipatan 9". Kunci: celah yang sama; satu contoh tidak cukup, buktinya (3k)² = 9k².</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memeriksa celah bukti dalam bingkai memeriksa celah argumen; kelanjutan berupa menguji dengan contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menulis bukti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa celah bukti sebagai tekanan baru pada memeriksa celah argumen. Sumber belajar yang sejalan untuk pokok memeriksa celah argumen pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat memeriksa celah bukti karena melompat ke jawaban pokok celah tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 6 tidak habis dibagi 4 — klaim umumnya salah terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Kesalahan umum</h4>\n  <p>Kekeliruan khasnya ialah menganggap beberapa contoh yang cocok sebagai bukti; obatnya, klaim "setiap" hanya terbukti oleh lambang umum, bukan oleh daftar contoh.</p>\n  </details>
 
   <details>
   <summary><h3>E. Menguji dengan contoh pada memeriksa celah argumen</h3></summary>
