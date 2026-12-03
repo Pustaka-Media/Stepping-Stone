@@ -129,7 +129,7 @@ flowchart TD
 <h2>5. PETA REPOSITORI</h2>
 
 <ul>
-<li><strong>Repo utama (blueprint buku):</strong> <code>pusakamediaid-dotcom/Stepping-Stone</code> — <strong>private</strong> (tidak dipublikasikan).</li>
+<li><strong>Repo utama (blueprint buku):</strong> <code>Pustaka-Media/Stepping-Stone</code> — <strong>private</strong> (tidak dipublikasikan).</li>
 <li><strong>Repository sebelah (kode):</strong> berisi kode sumber <strong>Aplikasi &amp; Game</strong> yang dibangun memanfaatkan <strong>Google AI Studio</strong>, sebelum dipublikasikan ke <strong>Google Play Store</strong>, <strong>itch.io</strong>, &amp; <strong>Creative Market</strong>.</li>
 </ul>
 
