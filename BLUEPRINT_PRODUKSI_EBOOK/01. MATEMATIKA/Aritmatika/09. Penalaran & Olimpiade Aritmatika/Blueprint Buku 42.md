@@ -435,7 +435,7 @@
     <li>Kewaspadaan terhadap mengira satu contoh — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pendukung sudah membuktikan klaim untuk semua</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa celah pada contoh penyangkal berarti dua hal diperiksa: contoh itu benar-benar memenuhi syarat pernyataan, dan kesimpulannya benar-benar gagal. Penyangkal 9 untuk "semua ganjil adalah prima" lolos keduanya karena 9 ganjil dan 9 = 3 x 3.</p>
+  <p>Memeriksa celah pada contoh penyangkal berarti dua hal diperiksa: contoh itu benar-benar memenuhi syarat pernyataan, dan kesimpulannya benar-benar gagal. Penyangkal 9 untuk "semua ganjil adalah prima" lolos keduanya karena 9 ganjil dan 9 = 3×3.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji calon penyangkal pada syarat pernyataan, uji calon yang sama pada kesimpulan pernyataan, dan terima sebagai penyangkal hanya bila syarat lolos dan kesimpulan gagal.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -537,15 +537,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan premis dan kesimpulan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud premis dan kesimpulan ialah sebagai berikut. Penalaran deduktif menarik kesimpulan yang pasti dari premis-premis yang diterima benar; kesimpulannya tidak boleh melampaui isi premis Pada penalaran deduktif, pengertian itu dipakai khusus untuk premis dan kesimpulan dan tidak ditukar dengan subbab tetangganya. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk Premis dan kesimpulan, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" sampai hasilnya cocok dengan kunci 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Untuk Premis dan kesimpulan, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" sampai hasilnya cocok dengan kunci 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Contoh terhitung: contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Sesudah contoh itu, kerjakan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan premis dan kesimpulan saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran deduktif. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab premis dan kesimpulan ini.</p>
   <h4>Keterkaitan</h4>
@@ -587,15 +587,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara premis dan kesimpulan dan menguji dengan contoh, hanya subbab inilah yang menuntaskan contoh dalam rangkaian penalaran deduktif.</li>
-    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam penalaran deduktif. Pokok ini ditegaskan lagi dari sisi pokok deduktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas contoh di dalam rangkaian penalaran deduktif yang tidak dibahas subbab lain. Di antara premis dan kesimpulan dan menguji dengan contoh, hanya subbab inilah yang menuntaskan contoh dalam rangkaian penalaran deduktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dalam penalaran deduktif, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 42=6×7 dan 42=3×14, kesimpulan mengikuti premis — kemudian menguji diri pada "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" yang jawabannya 64 genap.</p>
+  <p>Untuk contoh dalam penalaran deduktif, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 42=6×7 dan 42=3×14, kesimpulan mengikuti premis — kemudian menguji diri pada "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" yang jawabannya 64 genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lala sedang membantu pekerjaan rumah di teras rumah tetangga ketika menjumpai persoalan contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Ia menanganinya begini: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari penalaran deduktif sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menguji dengan contoh.</p>
+  <p>Contoh: Lala sedang membantu pekerjaan rumah di teras rumah tetangga ketika menjumpai persoalan contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Ia menanganinya begini: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari penalaran deduktif sebelum kegiatan lain dikerjakan. Sesudah itu ia berlatih dengan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup contoh pada penalaran deduktif berhenti sebelum pokok menguji dengan contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -850,15 +850,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Premis dan kesimpulan pada soal sehari-hari dan sebelum pola menuju generalisasi, dan tekanan pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
+    <li>Keterampilan menuntaskan "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" dalam konteks penalaran deduktif sampai memperoleh kunci 64 genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan wajib dihindari — pokok deduktif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok deduktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan menerapkan pengertian penalaran deduktif itu pada keadaan khasnya sendiri: keadaan khas pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan di dalam rangkaian penalaran deduktif yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok deduktif tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah penerapan Premis dan kesimpulan pada soal sehari-hari dan sebelum pola menuju generalisasi, dan tekanan pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan: mulai dari kunci 64 genap, telusuri kembali langkah contoh pada penalaran deduktif, dan pastikan latihan "semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64?" memang menuntut langkah yang sama.</p>
+  <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan: mulai dari kunci 64 genap, telusuri kembali langkah contoh pada penalaran deduktif, dan pastikan latihan "semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64?" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di pasar pagi tentang contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Tuti menjawab sambil menulis: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Pemeriksaan pada pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dilakukan dengan mengerjakan balik soal penalaran deduktif dari kunci menuju soal, bukan sekadar membaca ulang jawaban. Guru menutup dengan latihan semua kuadrat bilangan genap genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki pola menuju generalisasi.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di pasar pagi tentang contoh deduktif: semua kelipatan 6 adalah kelipatan 3; 42 adalah kelipatan 6; jadi 42 kelipatan 3. Tuti menjawab sambil menulis: 42=6×7 dan 42=3×14, kesimpulan mengikuti premis. Pemeriksaan pada pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan dilakukan dengan mengerjakan balik soal penalaran deduktif dari kunci menuju soal, bukan sekadar membaca ulang jawaban. Guru menutup dengan latihan semua kuadrat bilangan genap; 8 genap — kesimpulan tentang 64? Kunci: 64 genap.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan saja. Begitu pembahasan menyentuh pola menuju generalisasi, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran deduktif. Penanda batasnya pada penalaran deduktif ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Premis dan kesimpulan ini.</p>
   <h4>Keterkaitan</h4>
@@ -954,11 +954,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sesudah mempelajari Contoh pada Penalaran induktif, pembaca sanggup menyelesaikan latihan "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dan membuktikan sendiri bahwa kunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menguji dengan contoh. memang tercapai.</p>
+  <p>Sesudah mempelajari Contoh pada Penalaran induktif, pembaca sanggup menyelesaikan latihan "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dan membuktikan sendiri bahwa kunci 20 sebagai dugaan, bukan bukti. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti subbab ini dirumuskan begini: Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi pokok induktif agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
-    <li>Latihan pengujinya berbunyi "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dengan kunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menguji dengan contoh..</li>
+    <li>Latihan pengujinya berbunyi "Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, " dengan kunci 20 sebagai dugaan, bukan bukti.</li>
     <li>Kedudukannya menjembatani Pola menuju generalisasi menuju Menguji dengan contoh di dalam Penalaran induktif.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -966,7 +966,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, contoh dikerjakan dengan membaca soal penalaran induktif, meniru alur contoh dari langkah pola dari contoh menimbulkan dugaan yang perlu diuji, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Penyelesaiannya berjalan sebagai berikut: pola dari contoh menimbulkan dugaan yang perlu diuji. Kedudukan contoh di sini ialah jembatan: sesudah contoh penalaran induktif ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Soal sejajar untuk latihan ialah dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki menguji dengan contoh.</p>
+  <p>Contoh: Bayangkan Joko di balai warga selagi mengukur keperluan lomba kelas menghadapi contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Penyelesaiannya berjalan sebagai berikut: pola dari contoh menimbulkan dugaan yang perlu diuji. Kedudukan contoh di sini ialah jembatan: sesudah contoh penalaran induktif ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Soal sejajar untuk latihan ialah dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkupnya berhenti pada Contoh dalam Penalaran induktif. Pokok Menguji dengan contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Pola menuju generalisasi tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1018,7 +1018,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih sisi baru di luar daftar penemuan, hitung dengan aturan umum, hitung dengan cara langsung berupa petak atau perkalian sisi, dan nyatakan keduanya cocok atau tidak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh uji: sisi 6 memberi 6 x 6 = 36 menurut aturan dan 36 petak menurut hitungan langsung. Latihan: uji sisi 9. Kunci: 81 dan 81.</p>
+  <p>Contoh uji: sisi 6 memberi 6×6 = 36 menurut aturan dan 36 petak menurut hitungan langsung. Latihan: uji sisi 9. Kunci: 81 dan 81.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menguji dengan contoh saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam penalaran induktif. Penanda batasnya pada penalaran induktif ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -1059,19 +1059,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Memeriksa celah bukti dalam lingkungan Penalaran induktif: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "dugaan suku berikutnya 5, 10, 15." sampai cocok dengan kunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menyusun argumen..</p>
+  <p>Pembaca diarahkan menguasai Memeriksa celah bukti dalam lingkungan Penalaran induktif: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "dugaan suku berikutnya 5, 10, 15." sampai cocok dengan kunci 20 sebagai dugaan, bukan bukti.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Menguji dengan contoh, tekanan di sini terletak sepenuhnya pada Memeriksa celah bukti.</li>
     <li>Pengertian yang dipakai: Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal.</li>
-    <li>Ukurannya ialah latihan "dugaan suku berikutnya 5, 10, 15" yang berkunci 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menyusun argumen..</li>
+    <li>Ukurannya ialah latihan "dugaan suku berikutnya 5, 10, 15" yang berkunci 20 sebagai dugaan, bukan bukti.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud memeriksa celah bukti pada penalaran induktif? Jawabannya bertumpu pada pengertian ini: Penalaran induktif menduga pola umum dari beberapa contoh yang diamati, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dugaannya belum merupakan bukti dan dapat gugur oleh satu contoh penyangkal. Contoh keadaannya ialah keadaan khas memeriksa celah bukti di dalam rangkaian penalaran induktif yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda memeriksa celah bukti dari subbab tetangganya. Di antara menguji dengan contoh dan menyusun argumen, hanya subbab inilah yang menuntaskan memeriksa celah bukti dalam rangkaian penalaran induktif.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja memeriksa celah bukti pada penalaran induktif dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pola dari contoh menimbulkan dugaan yang perlu diuji dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Maya beraktivitas membantu pekerjaan rumah di teras rumah tetangga dan memperoleh soal contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Ia menulis langkahnya dengan teliti: pola dari contoh menimbulkan dugaan yang perlu diuji. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan penalaran induktif dengan tuntutan soalnya satu per satu. Latihan penutup untuknya: dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menyusun argumen.</p>
+  <p>Contoh berbentuk cerita: Maya beraktivitas membantu pekerjaan rumah di teras rumah tetangga dan memperoleh soal contoh induktif: 3, 6, 9, 12 diamati sebagai kelipatan 3 dan diduga suku berikutnya 15; dugaan ini belum bukti untuk semua suku. Ia menulis langkahnya dengan teliti: pola dari contoh menimbulkan dugaan yang perlu diuji. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan penalaran induktif dengan tuntutan soalnya satu per satu. Latihan penutup untuknya: dugaan suku berikutnya 5, 10, 15. Kunci: 20 sebagai dugaan, bukan bukti.</p>
   <h4>Batas Cakupan</h4>
   <p>Di sini hanya Memeriksa celah bukti yang diuraikan. Begitu pembahasan menyentuh Menyusun argumen, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
   <h4>Keterkaitan</h4>
@@ -1239,7 +1239,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah contoh dapat ditulis bernomor: (1) baca persoalan bukti langsung dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat; (3) uji pada latihan "buktikan 6+10 genap dengan bentuk 2m"; (4) cocokkan dengan kunci 16=2×8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Sinta beraktivitas merapikan catatan pelajaran di pos ronda dan memperoleh soal contoh bukti langsung: 12 genap ditambah 12 genap sama dengan 24 = 2×12, jadi jumlahnya genap. Ia menulis langkahnya dengan teliti: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti langsung ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki menulis bukti.</p>
+  <p>Contoh berbentuk cerita: Sinta beraktivitas merapikan catatan pelajaran di pos ronda dan memperoleh soal contoh bukti langsung: 12 genap ditambah 12 genap sama dengan 24 = 2×12, jadi jumlahnya genap. Ia menulis langkahnya dengan teliti: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti langsung ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti langsung. Penanda batasnya pada bukti langsung ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -1390,7 +1390,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, menguji dengan contoh dikerjakan dengan membaca soal bukti langsung, meniru alur contoh dari langkah bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rina sedang memeriksa ukuran peralatan di teras rumah tetangga ketika menjumpai persoalan contoh bukti langsung: 10 genap ditambah 8 genap sama dengan 18 = 2×9, jadi jumlahnya genap. Ia menanganinya begini: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Sesudah itu ia berlatih dengan buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki penerapan Menyusun langkah pada soal sehari-hari.</p>
+  <p>Contoh: Rina sedang memeriksa ukuran peralatan di teras rumah tetangga ketika menjumpai persoalan contoh bukti langsung: 10 genap ditambah 8 genap sama dengan 18 = 2×9, jadi jumlahnya genap. Ia menanganinya begini: bentuk 2m dan 2n dijumlahkan menjadi dua kali bilangan bulat. Sesudah itu ia berlatih dengan buktikan 6+10 genap dengan bentuk 2m. Kunci: 16=2×8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai bukti langsung; kelanjutan berupa penerapan Menyusun langkah pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti langsung ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -1436,13 +1436,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Nyatakan harga dalam ribu sebagai bilangan genap 2a dan 2b, jumlahkan, faktorkan dua yang sama, dan simpulkan jumlahnya tetap kelipatan dua ribu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 8 ribu + 10 ribu ditulis 2 x 4 + 2 x 5 = 2 x 9 = 18 ribu. Latihan: jumlah 6 ribu dan 14 ribu dalam bentuk itu. Kunci: 2 x 10 = 20 ribu.</p>
+  <p>Contoh: 8 ribu + 10 ribu ditulis 2×4 + 2×5 = 2×9 = 18 ribu. Latihan: jumlah 6 ribu dan 14 ribu dalam bentuk itu. Kunci: 2×10 = 20 ribu.</p>
   <h4>Batas Cakupan</h4>
   <p>Penerapannya terbatas pada harga kelipatan dua ribu di kantin. Harga ganjil ribu dan kembalian campuran tidak dipaksakan ke bentuk 2a + 2b ini.</p>
   <h4>Keterkaitan</h4>
   <p>Menguji dengan contoh memberi angka 8 ribu dan 10 ribu; penerapan ini menaikkan angka itu menjadi bentuk umum yang berlaku untuk harga genap ribu mana pun. Sumber belajar yang sejalan untuk pokok bukti langsung pada subbab penerapan menyusun langkah pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khasnya ialah menyimpulkan dari satu kali jajan saja. Dua harga 8 dan 10 ribu berjumlah 18 ribu adalah contoh; buktinya adalah 2 x 4 + 2 x 5 = 2 x 9 untuk sembarang harga genap.</p>
+  <p>Kesalahan khasnya ialah menyimpulkan dari satu kali jajan saja. Dua harga 8 dan 10 ribu berjumlah 18 ribu adalah contoh; buktinya adalah 2×4 + 2×5 = 2×9 untuk sembarang harga genap.</p>
   
   
   
@@ -1534,19 +1534,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Bukti dengan kontradiksi, diuji oleh latihan "Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk ", dan dinyatakan tuntas bila kunci tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti. terjangkau tanpa bantuan contoh.</p>
+  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Bukti dengan kontradiksi, diuji oleh latihan "Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk ", dan dinyatakan tuntas bila kunci tidak ada k bulat dengan 2k = 9. terjangkau tanpa bantuan contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Yang pertama ditangkap pembaca ialah pengertian Contoh: Pokok contoh dalam bukti dengan kontradiksi berdiri di atas pengertian berikut.</li>
-    <li>Sesudah pengertian itu, latihan "lanjutannya berbunyi andaikan 9 genap, apa yang terjadi?" dikerjakan sampai kunci tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti..</li>
+    <li>Sesudah pengertian itu, latihan "lanjutannya berbunyi andaikan 9 genap, apa yang terjadi?" dikerjakan sampai kunci tidak ada k bulat dengan 2k = 9.</li>
     <li>Bagian ini tidak mengulang Mengandaikan ingkaran; ia melangkah khusus ke pekerjaan Contoh.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok contoh dalam bukti dengan kontradiksi berdiri di atas pengertian berikut. Bukti dengan kontradiksi mengandaikan lawan kesimpulan benar, lalu menunjukkan pengandaian itu menimbulkan kemustahilan, sehingga kesimpulan semula pasti benar Pada bukti dengan kontradiksi, pengertian itu dipakai khusus untuk contoh dan tidak ditukar dengan subbab tetangganya. Karena itu mengandaikan kesimpulan benar, bukan lawannya, pada bukti kontradiksi diperlakukan sebagai kekeliruan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pekerjaan dengan urutan terbalik: mulai dari kunci tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti, telusuri kembali langkah contoh pada contoh, dan pastikan latihan "lanjutannya berbunyi andaikan 9 genap, apa yang terjadi?" memang menuntut langkah yang sama pada bukti dengan kontradiksi.</p>
+  <p>Periksa pekerjaan dengan urutan terbalik: mulai dari kunci tidak ada k bulat dengan 2k = 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk mading diminta menuntaskan contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Ia menjawab tantangan itu langkah demi langkah: Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti dengan kontradiksi ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: lanjutannya berbunyi andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menulis bukti.</p>
+  <p>Contoh: Sewaktu berlatih contoh, Putri menerima tantangan di warung ibu, Lala yang tengah menyusun data untuk mading diminta menuntaskan contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Ia menjawab tantangan itu langkah demi langkah: Kedudukan contoh di sini ialah jembatan: sesudah contoh bukti dengan kontradiksi ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: lanjutannya berbunyi andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Batasnya tegas: pengertian dan latihan Contoh masuk, sedangkan Menulis bukti dan pengulangan Mengandaikan ingkaran berada di luar uraian subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1651,7 +1651,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa celah bukti pada rangkaian bukti dengan kontradiksi bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "andaikan 9 genap, apa yang terjadi?", dan diakhiri pencocokan dengan kunci tidak ada k bulat dengan 2k = 9 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di halaman sekolah tentang contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Tuti menjawab sambil menulis:  Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan bukti dengan kontradiksi dengan tuntutan soalnya satu per satu. Guru menutup dengan latihan andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki menguji dengan contoh.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Tuti di halaman sekolah tentang contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Tuti menjawab sambil menulis:  Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan bukti dengan kontradiksi dengan tuntutan soalnya satu per satu. Guru menutup dengan latihan andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memeriksa celah bukti pada bukti dengan kontradiksi berhenti sebelum pokok menguji dengan contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -1697,9 +1697,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, menguji dengan contoh dibedakan oleh tekanannya sendiri di dalam bukti dengan kontradiksi. Pokok ini ditegaskan lagi dari sisi pokok kontradiksi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas menguji dengan contoh di dalam rangkaian bukti dengan kontradiksi yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum membalik pernyataan, dan tekanan menguji dengan contoh tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menguji dengan contoh dalam bukti dengan kontradiksi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari  — kemudian menguji diri pada "andaikan 9 genap, apa yang terjadi?" yang jawabannya tidak ada k bulat dengan 2k = 9.</p>
+  <p>Untuk menguji dengan contoh dalam bukti dengan kontradiksi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari langkah pertama contoh kemudian menguji diri pada "andaikan 9 genap, apa yang terjadi?" yang jawabannya tidak ada k bulat dengan 2k = 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di balai warga, Sinta menerima tantangan contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki membalik pernyataan.</p>
+  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di balai warga, Sinta menerima tantangan contoh kontradiksi: andaikan 7 genap; maka 7 = 2k untuk bilangan bulat k, padahal 2×3 = 6 dan 2×4 = 8, tidak ada k yang cocok — pengandaian gugur, jadi 7 ganjil. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: andaikan 9 genap, apa yang terjadi? Kunci: tidak ada k bulat dengan 2k = 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji dengan contoh dalam bingkai bukti dengan kontradiksi; kelanjutan berupa membalik pernyataan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bukti dengan kontradiksi ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -1812,7 +1812,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, contoh dikerjakan dengan membaca soal bukti dengan kontraposisi, meniru alur contoh dari langkah contoh pada subbab ini dipilih sebagai wakil paling jelas dari bukti dengan kontraposisi sebelum kegiatan lain dikerjakan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menimbang bahan prakarya di pasar pagi, Rina menerima tantangan contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Ia menjawab tantangan itu langkah demi langkah:  Contoh pada subbab ini dipilih sebagai wakil paling jelas dari bukti dengan kontraposisi sebelum kegiatan lain dikerjakan. Tantangan penutupnya: kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki menulis bukti.</p>
+  <p>Contoh: Sewaktu menimbang bahan prakarya di pasar pagi, Rina menerima tantangan contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Ia menjawab tantangan itu langkah demi langkah:  Contoh pada subbab ini dipilih sebagai wakil paling jelas dari bukti dengan kontraposisi sebelum kegiatan lain dikerjakan. Tantangan penutupnya: kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti dengan kontraposisi. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -2020,7 +2020,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Membalik pernyataan pada soal sehari-hari dalam bukti dengan kontraposisi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari pada penerapan membalik pernyataan pada soal sehari-hari, hitungan bukti dengan kontraposisi dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu — kemudian menguji diri pada "kontraposisi "jika n kelipatan 4 maka n genap"." yang jawabannya jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sinta di kelas seusai pelajaran selagi mengukur keperluan lomba kelas menghadapi contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Penyelesaiannya berjalan sebagai berikut:  Pada penerapan Membalik pernyataan pada soal sehari-hari, hitungan bukti dengan kontraposisi dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Soal sejajar untuk latihan ialah kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki pemeriksaan hasil pekerjaan tentang Membalik pernyataan.</p>
+  <p>Contoh: Bayangkan Sinta di kelas seusai pelajaran selagi mengukur keperluan lomba kelas menghadapi contoh kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Pada penerapan Membalik pernyataan pada soal sehari-hari, hitungan bukti dengan kontraposisi dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Soal sejajar untuk latihan ialah kontraposisi "jika n kelipatan 4 maka n genap". Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan Membalik pernyataan pada soal sehari-hari pada bukti dengan kontraposisi berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Membalik pernyataan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Membalik pernyataan pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -2073,7 +2073,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kerjakan pemeriksaan hasil pekerjaan tentang Membalik pernyataan dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap"" berkunci jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pengerjaan: kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Cara menyelesaikannya:  Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Membalik pernyataan ialah kesesuaian satuan dan kewajaran hasil bukti dengan kontraposisi; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Latihan penutupnya: lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap" Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
+  <p>Contoh pengerjaan: kontraposisi: "jika suatu bilangan genap maka kuadratnya genap" setara dengan "jika kuadratnya ganjil maka bilangannya ganjil"; contoh 5 ganjil dan 25 ganjil menghidupkan bentuk kedua. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Membalik pernyataan ialah kesesuaian satuan dan kewajaran hasil bukti dengan kontraposisi; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Latihan penutupnya: lanjutannya berbunyi kontraposisi "jika n kelipatan 4 maka n genap" Kunci: jika n tidak genap (ganjil) maka n bukan kelipatan 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Membalik pernyataan pada bukti dengan kontraposisi berhenti sebelum pokok membagi menjadi kasus; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bukti dengan kontraposisi ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Membalik pernyataan ini.</p>
   <h4>Keterkaitan</h4>
@@ -2118,11 +2118,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di penghujung Membagi menjadi kasus, pembaca diharapkan dapat menjelaskan kembali pengertian subbab ini dengan kata-katanya sendiri lalu menuntaskan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi di warung i" berkunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8..</p>
+  <p>Di penghujung Membagi menjadi kasus, pembaca diharapkan dapat menjelaskan kembali pengertian subbab ini dengan kata-katanya sendiri lalu menuntaskan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi warung i" berkunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Membagi menjadi kasus dipelajari sebagai pekerjaan khas Bukti dengan membagi kasus, dengan pengertian: Pokok membagi menjadi kasus dalam bukti dengan membagi kasus berdiri di atas pengertian berikut.</li>
-    <li>Pekerjaan itu diuji pada "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi di warung i"; kunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. adalah tanda berhenti yang sah.</li>
+    <li>Pekerjaan itu diuji pada "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi warung i"; kunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. adalah tanda berhenti yang sah.</li>
     <li>Sesudah subbab ini pembaca bergerak menuju Contoh.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2130,13 +2130,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutannya: baca persoalan Bukti dengan membagi kasus, tiru alur contoh yang diberikan, dan tutup dengan latihan "paritas hasil kali 7×8"; berhenti hanya bila kunci genap sebab ada faktor 8 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: Contoh dalam percakapan: guru bertanya kepada Rudi di warung ibu tentang contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Kerjakan dengan pengertian Membagi menjadi kasus langkah demi langkah, lalu lanjutkan ke latihan paritas hasil kali 7×8 Kunci: genap sebab ada faktor 8.</p>
+  <p>Contoh: Perhatikan persoalan berikut: Contoh dalam percakapan: guru bertanya kepada Rudi warung ibu tentang contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Kerjakan dengan pengertian Membagi menjadi kasus langkah demi langkah, lalu lanjutkan ke latihan paritas hasil kali 7×8 Kunci: genap sebab ada faktor 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak melebar ke Contoh; ia selesai begitu latihan Membagi menjadi kasus tuntas dan kunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diperiksa.</p>
+  <p>Pembahasan tidak melebar ke Contoh; ia selesai begitu latihan Membagi menjadi kasus tuntas dan kunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diperiksa.</p>
   <h4>Keterkaitan</h4>
   <p>Urutan belajar pada Bukti dengan membagi kasus menempatkan Membagi menjadi kasus sesudah pemeriksaan hasil pekerjaan tentang Membalik pernyataan; kedudukan itu menentukan bekal yang boleh dianggap sudah dikuasai pembaca. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang dijaga ialah kunci genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diterima tanpa pengerjaan. Setiap klaim selesai pada Membagi menjadi kasus harus dapat menunjukkan jalan menuju kunci latihan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi di warung i".</p>
+  <p>Kesalahan yang dijaga ialah kunci genap sebab ada faktor 8. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya:  Kunci: genap sebab ada faktor 8. diterima tanpa pengerjaan. Setiap klaim selesai pada Membagi menjadi kasus harus dapat menunjukkan jalan menuju kunci latihan "Contoh: Sewaktu berlatih membagi menjadi kasus, Sinta menerima tantangan guru bertanya kepada Rudi warung i".</p>
   
   
   
@@ -2172,12 +2172,12 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Contoh dalam lingkungan Bukti dengan membagi kasus: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "penutup untuknya: paritas hasil kali 7×8" sampai cocok dengan kunci genap sebab ada faktor 8..</p>
+  <p>Pembaca diarahkan menguasai Contoh dalam lingkungan Bukti dengan membagi kasus: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "penutup untuknya: paritas hasil kali 7×8" sampai cocok dengan kunci genap sebab ada faktor 8.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Membagi menjadi kasus, tekanan di sini terletak sepenuhnya pada Contoh.</li>
     <li>Pengertian yang dipakai: Yang dimaksud contoh ialah sebagai berikut.</li>
-    <li>Ukurannya ialah latihan "penutup untuknya: paritas hasil kali 7×8" yang berkunci genap sebab ada faktor 8..</li>
+    <li>Ukurannya ialah latihan "penutup untuknya: paritas hasil kali 7×8" yang berkunci genap sebab ada faktor 8.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud contoh ialah sebagai berikut. Bukti dengan membagi kasus memeriksa semua kemungkinan yang saling lepas dan bersama-sama menutupi seluruh keadaan, lalu membuktikan kesimpulan pada tiap kasus Pada bukti dengan membagi kasus, pengertian itu dipakai khusus untuk contoh dan tidak ditukar dengan subbab tetangganya. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban pembagian kemungkinan tanpa memeriksa langkah dan syarat soalnya.</p>
@@ -2237,7 +2237,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menulis bukti dalam bukti dengan membagi kasus, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap — kemudian menguji diri pada "paritas hasil kali 7×8." yang jawabannya genap sebab ada faktor 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang merapikan catatan pelajaran di gudang kecil sekolah ketika menjumpai persoalan contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Ia menanganinya begini: kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap. Sesudah itu ia berlatih dengan paritas hasil kali 7×8. Kunci: genap sebab ada faktor 8. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki memeriksa celah bukti.</p>
+  <p>Contoh: Joko sedang merapikan catatan pelajaran di gudang kecil sekolah ketika menjumpai persoalan contoh membagi kasus: untuk 5 dan 6 yang berurutan, satu genap dan satu ganjil, hasil kali keduanya 30 genap. Ia menanganinya begini: kasus bilangan pertama genap atau ganjil sama-sama memberi faktor genap. Sesudah itu ia berlatih dengan paritas hasil kali 7×8. Kunci: genap sebab ada faktor 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam bukti dengan membagi kasus. Penanda batasnya pada bukti dengan membagi kasus ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -2286,7 +2286,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Membaca bukti berarti mengikuti argumen dari hipotesisnya, bukan dari kesimpulannya pulang pergi. Pembaca yang bolak-balik kehilangan tempat asumsi dipakai dalam rangkaian langkah itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Baca bukti dari baris pertama, tandai tempat hipotesis pertama kali dipakai, dan lanjutkan ke kesimpulan tanpa kembali ke belakang.</p>
+  <p>Baca bukti dari baris pertama, tandai tempat hipotesis pertama kali dipakai, dan lanjutkan kesimpulan tanpa kembali ke belakang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh bacaan: hipotesis "n genap" dipakai pada baris n = 2m; dari sana n² = 4m² dibaca maju sampai kesimpulan. Pengerjaan: asumsi bertanda pada baris pemakaiannya. Latihan: pada baris mana "m bulat" dipakai? Kunci: baris 2m yang menuntut m bulat.</p>
   <h4>Batas Cakupan</h4>
@@ -2454,7 +2454,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa genap dan ganjil: mulai dari kunci genap, telusuri kembali langkah contoh pada paritas dalam pembuktian, dan pastikan latihan "paritas 14×7." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menimbang bahan prakarya di taman dekat rumah, Rudi menerima tantangan contoh paritas: bilangan genap 4 dikali 3 menghasilkan 12 = 2×6, tetap genap untuk bilangan bulat apa pun pasangannya. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: paritas 14×7. Kunci: genap. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh.</p>
+  <p>Contoh: Sewaktu menimbang bahan prakarya di taman dekat rumah, Rudi menerima tantangan contoh paritas: bilangan genap 4 dikali 3 menghasilkan 12 = 2×6, tetap genap untuk bilangan bulat apa pun pasangannya. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: paritas 14×7. Kunci: genap.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah genap dan ganjil dalam bingkai paritas dalam pembuktian; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada paritas dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab genap dan ganjil ini.</p>
   <h4>Keterkaitan</h4>
@@ -2494,7 +2494,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, contoh dikerjakan dengan membaca soal paritas dalam pembuktian, meniru alur contoh dari langkah kedudukan contoh di sini ialah jembatan: sesudah contoh paritas dalam pembuktian ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di pos ronda, Bima yang tengah memeriksa ukuran peralatan diminta menuntaskan contoh paritas: bilangan genap 4 dikali 2 menghasilkan 8 = 2×4, tetap genap untuk bilangan bulat apa pun pasangannya. Cara menyelesaikannya:  Kedudukan contoh di sini ialah jembatan: sesudah contoh paritas dalam pembuktian ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan lanjutannya berbunyi paritas 14×7. Kunci: genap. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki menulis bukti.</p>
+  <p>Contoh dalam kisah: di pos ronda, Bima yang tengah memeriksa ukuran peralatan diminta menuntaskan contoh paritas: bilangan genap 4 dikali 2 menghasilkan 8 = 2×4, tetap genap untuk bilangan bulat apa pun pasangannya. Kedudukan contoh di sini ialah jembatan: sesudah contoh paritas dalam pembuktian ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan lanjutannya berbunyi paritas 14×7. Kunci: genap.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam paritas dalam pembuktian. Penanda batasnya pada paritas dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -2573,7 +2573,7 @@
     <ul>\n    <li>Pokok yang dibahas di sini ialah memeriksa celah bukti pada paritas dalam pembuktian sebagaimana dipakai dalam paritas dalam pembuktian, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "paritas 14×7." dalam konteks paritas dalam pembuktian sampai memperoleh kunci genap</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa celah bukti pada paritas dalam pembuktian — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>\n  <p>Pada paritas dalam pembuktian, memeriksa celah bukti pada paritas dalam pembuktian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pas</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memeriksa celah bukti pada paritas dalam pembuktian mengikuti alur contoh subbab ini: Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Tulisannya Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Tulisannya berbunyi:  Pada memeriksa celah bukti, pekerjaan paritas dalam pembuktian diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Di bawah catatan itu ia menambahkan latihan paritas 14×7. Kunci: genap. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menguji dengan contoh.</p>
+  <p>Catatan kerja Putri di kios fotokopi selagi memeriksa ukuran peralatan: persoalannya ialah contoh paritas: bilangan genap 8 dikali 2 menghasilkan 16 = 2×8, tetap genap untuk bilangan bulat apa pun pasangannya. Pada memeriksa celah bukti, pekerjaan paritas dalam pembuktian diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Di bawah catatan itu ia menambahkan latihan paritas 14×7. Kunci: genap.</p>
   <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memeriksa celah bukti pada paritas dalam pembuktian dalam paritas dalam pembuktian; pokok menguji dengan contoh pada paritas dalam pembuktian sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menulis bukti pada paritas dalam pembuktian yang sudah dikuasai pembaca, lalu mengarah pada menguji dengan contoh pada paritas dalam pembuktian. Sumber belajar yang sejalan untuk pokok paritas dalam pembuktian pada subbab memeriksa celah bukti pada paritas dalam pembuktian: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  </details>
 
   <details>
@@ -2594,7 +2594,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menguji dengan contoh berjalan runtut: diawali aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Contoh paritas: bilangan genap 6 dikali 3 menghasilkan 18 = 2×9, tetap genap untuk bilangan bulat apa pun pasangannya. Pengerjaan: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku;  Latihan: paritas 14×7. Kunci: genap. Latihan memakai bilangan lain, antara lain 5 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: Contoh paritas: bilangan genap 6 dikali 3 menghasilkan 18 = 2×9, tetap genap untuk bilangan bulat apa pun pasangannya. Pengerjaan: aturan yang diduga diuji pada satu contoh bilangan nyata sebelum dinyatakan berlaku;  Latihan: paritas 14×7. Kunci: genap.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menguji dengan contoh; sambungan materinya diteruskan pada bab berikutnya, "Keterbagian dalam pembuktian".</p>
   <h4>Keterkaitan</h4>
@@ -2669,19 +2669,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kemampuan yang dibentuk ialah Contoh sebagai bagian dari Keterbagian dalam pembuktian. Ukuran keberhasilannya sederhana: latihan "tunjukkan 132 habis dibagi 11." selesai dan hasilnya bertahan ketika diperiksa terhadap kunci 132 = 11 x 12..</p>
+  <p>Kemampuan yang dibentuk ialah Contoh sebagai bagian dari Keterbagian dalam pembuktian. Ukuran keberhasilannya sederhana: latihan "tunjukkan 132 habis dibagi 11." selesai dan hasilnya bertahan ketika diperiksa terhadap kunci 132 = 11×12.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga hal dibedakan sejak awal: pengertian Contoh, cara mengerjakannya pada Keterbagian dalam pembuktian, dan latihan penutup "tunjukkan 132 habis dibagi 11.".</li>
-    <li>Pengertiannya: Bilangan 144 habis dibagi 12 karena 144 = 12 x 12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal.</li>
-    <li>Kunci 132 = 11 x 12. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
+    <li>Pengertiannya: Bilangan 144 habis dibagi 12 karena 144 = 12×12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal.</li>
+    <li>Kunci 132 = 11×12. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan 144 habis dibagi 12 karena 144 = 12 x 12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal. Contoh berantai: habis dibagi 12 berarti habis dibagi 3 dan 4 sekaligus.</p>
+  <p>Bilangan 144 habis dibagi 12 karena 144 = 12×12; keterbagian diperlihatkan dengan menulis hasil kalinya, bukan dengan menghafal. Contoh berantai: habis dibagi 12 berarti habis dibagi 3 dan 4 sekaligus.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis bilangan sebagai pembagi dikali bilangan bulat lain, atau periksa dua pembagi kecilnya yang saling bebas, dan simpulkan dari bentuk perkalian itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 96 = 8 x 12 memperlihatkan 96 habis dibagi 8; juga 96 habis dibagi 3 (32) dan 4 (24). Latihan: tunjukkan 132 habis dibagi 11. Kunci: 132 = 11 x 12.</p>
+  <p>Contoh: 96 = 8×12 memperlihatkan 96 habis dibagi 8; juga 96 habis dibagi 3 (32) dan 4 (24). Latihan: tunjukkan 132 habis dibagi 11. Kunci: 132 = 11×12.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya pekerjaan Contoh yang menjadi isi. Soal yang menuntut Menulis bukti dijawab pada subbab berikutnya, bukan dipaksakan masuk ke sini.</p>
   <h4>Keterkaitan</h4>
@@ -2884,7 +2884,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja penerapan Aturan keterbagian pada soal sehari-hari pada keterbagian dalam pembuktian dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 42 = 2×21 = 3×14 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyiapkan laporan kelompok di bengkel sepeda, Rina menerima tantangan contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menjawab tantangan itu langkah demi langkah: 42 = 2×21 = 3×14. Pada penerapan Aturan keterbagian pada soal sehari-hari, hitungan keterbagian dalam pembuktian dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki pemeriksaan hasil pekerjaan tentang Aturan keterbagian.</p>
+  <p>Contoh: Sewaktu menyiapkan laporan kelompok di bengkel sepeda, Rina menerima tantangan contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Ia menjawab tantangan itu langkah demi langkah: 42 = 2×21 = 3×14. Pada penerapan Aturan keterbagian pada soal sehari-hari, hitungan keterbagian dalam pembuktian dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Aturan keterbagian pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Aturan keterbagian, wilayahnya sudah berpindah ke subbab berikutnya dalam keterbagian dalam pembuktian. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Aturan keterbagian pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -2935,7 +2935,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Aturan keterbagian: mulai dari kunci ya semua, telusuri kembali langkah contoh pada keterbagian dalam pembuktian, dan pastikan latihan "apakah 42 kelipatan 6, 2, dan 3?" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Andi di gudang kecil sekolah tentang contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Andi menjawab sambil menulis: 42 = 2×21 = 3×14. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian ialah kesesuaian satuan dan kewajaran hasil keterbagian dalam pembuktian; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Guru menutup dengan latihan apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua. Hasil pengerjaan itu menjadi bekal Andi sebelum memasuki membandingkan ruas.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Andi gudang kecil sekolah tentang contoh keterbagian: 42 adalah kelipatan 6 sebab 42 = 6×7; karena itu ia juga kelipatan 2 dan 3. Andi menjawab sambil menulis: 42 = 2×21 = 3×14. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Aturan keterbagian ialah kesesuaian satuan dan kewajaran hasil keterbagian dalam pembuktian; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Guru menutup dengan latihan apakah 42 kelipatan 6, 2, dan 3? Kunci: ya semua.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan pemeriksaan hasil pekerjaan tentang Aturan keterbagian saja. Begitu pembahasan menyentuh membandingkan ruas, wilayahnya sudah berpindah ke subbab berikutnya dalam keterbagian dalam pembuktian. Penanda batasnya pada keterbagian dalam pembuktian ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Aturan keterbagian ini.</p>
   <h4>Keterkaitan</h4>
@@ -3083,7 +3083,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah menulis bukti dapat ditulis bernomor: (1) baca persoalan ketaksamaan sederhana dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu kedua perbandingan dirantai pada bilangan tengah yang sama; (3) uji pada latihan "9 &gt; 5 dan 5 &gt; 2, simpulkan."; (4) cocokkan dengan kunci 9 &gt; 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Putri di perpustakaan kecil tentang contoh ketaksamaan: 11 &gt; 8 dan 8 &gt; 5 maka 11 &gt; 5 karena urutan membesar bersifat menular (transitif). Putri menjawab sambil menulis: kedua perbandingan dirantai pada bilangan tengah yang sama. Guru menutup dengan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki memeriksa celah bukti.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Putri di perpustakaan kecil tentang contoh ketaksamaan: 11 &gt; 8 dan 8 &gt; 5 maka 11 &gt; 5 karena urutan membesar bersifat menular (transitif). Putri menjawab sambil menulis: kedua perbandingan dirantai pada bilangan tengah yang sama. Guru menutup dengan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam ketaksamaan sederhana. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -3130,7 +3130,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa celah bukti dalam ketaksamaan sederhana, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kedua perbandingan dirantai pada bilangan tengah yang sama — kemudian menguji diri pada "9 &gt; 5 dan 5 &gt; 2, simpulkan." yang jawabannya 9 &gt; 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Sinta di serambi masjid selagi mengukur keperluan lomba kelas: persoalannya ialah contoh ketaksamaan: 5 &gt; 4 dan 4 &gt; 3 maka 5 &gt; 3 karena urutan membesar bersifat menular (transitif). Tulisannya berbunyi: kedua perbandingan dirantai pada bilangan tengah yang sama. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan ketaksamaan sederhana dengan tuntutan soalnya satu per satu. Di bawah catatan itu ia menambahkan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki menguji dengan contoh.</p>
+  <p>Catatan kerja Sinta di serambi masjid selagi mengukur keperluan lomba kelas: persoalannya ialah contoh ketaksamaan: 5 &gt; 4 dan 4 &gt; 3 maka 5 &gt; 3 karena urutan membesar bersifat menular (transitif). Tulisannya berbunyi: kedua perbandingan dirantai pada bilangan tengah yang sama. Pemeriksaan pada memeriksa celah bukti mencocokkan tiap baris pekerjaan ketaksamaan sederhana dengan tuntutan soalnya satu per satu. Di bawah catatan itu ia menambahkan latihan 9 &gt; 5 dan 5 &gt; 2, simpulkan. Kunci: 9 &gt; 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memeriksa celah bukti pada ketaksamaan sederhana berhenti sebelum pokok menguji dengan contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada ketaksamaan sederhana ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -3274,7 +3274,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk contoh dalam invarian dan kemonotonan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kedudukan contoh di sini ialah jembatan: sesudah contoh invarian dan kemonotonan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh — kemudian menguji diri pada "jumlah 4+9+3 sesudah ditukar urutan." yang jawabannya tetap 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bagas sedang memeriksa ukuran peralatan di pos ronda ketika menjumpai persoalan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menanganinya begini:  Kedudukan contoh di sini ialah jembatan: sesudah contoh invarian dan kemonotonan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan jumlah 4+9+3 sesudah ditukar urutan. Kunci: tetap 16. Hasil pengerjaan itu menjadi bekal Bagas sebelum memasuki menulis bukti.</p>
+  <p>Contoh: Bagas sedang memeriksa ukuran peralatan di pos ronda ketika menjumpai persoalan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Kedudukan contoh di sini ialah jembatan: sesudah contoh invarian dan kemonotonan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan jumlah 4+9+3 sesudah ditukar urutan. Kunci: tetap 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam invarian dan kemonotonan. Penanda batasnya pada invarian dan kemonotonan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -3365,25 +3365,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Bila subbab ini selesai, pembaca tidak lagi menebak ketika menghadapi Memeriksa celah bukti; ia mengerjakan latihan "jumlah 4+9+4 sesudah ditukar urutan." secara runtut dan berhenti hanya sesudah kunci tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen. terkonfirmasi.</p>
+  <p>Bila subbab ini selesai, pembaca tidak lagi menebak ketika menghadapi Memeriksa celah bukti; ia mengerjakan latihan "jumlah 4+9+4 sesudah ditukar urutan." secara runtut dan berhenti hanya sesudah kunci tetap 17. terkonfirmasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembaca memasuki Memeriksa celah bukti dari arah Menulis bukti: bekal sebelumnya dipakai, tekanannya berganti.</li>
     <li>Pengertian pegangannya ialah: Bandingkan dengan subbab tetangganya, memeriksa celah bukti dibedakan oleh tekanannya sendiri di dalam invarian dan kemonotonan.</li>
-    <li>Latihan "jumlah 4+9+4 sesudah ditukar urutan." berkunci tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen. menutup pembahasan subbab ini.</li>
+    <li>Latihan "jumlah 4+9+4 sesudah ditukar urutan." berkunci tetap 17. menutup pembahasan subbab ini.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, memeriksa celah bukti dibedakan oleh tekanannya sendiri di dalam invarian dan kemonotonan. Pokok ini ditegaskan lagi dari sisi pokok invarian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas memeriksa celah bukti di dalam rangkaian invarian dan kemonotonan yang tidak dibahas subbab lain. Kedudukannya khas: subbab ini berdiri sesudah menulis bukti dan sebelum menyusun argumen, dan tekanan memeriksa celah bukti tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada invarian dan kemonotonan, pengerjaan memeriksa celah bukti mengikuti alur contohnya sendiri: Pada memeriksa celah bukti, pekerjaan invarian dan kemonotonan diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya; sesudah itu latihan "jumlah 4+9+4 sesudah ditukar urutan" dikerjakan dan dicocokkan dengan kunci tetap 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Dedi beraktivitas mengukur keperluan lomba kelas di perpustakaan kecil dan memperoleh soal contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menulis langkahnya dengan teliti:  Pada memeriksa celah bukti, pekerjaan invarian dan kemonotonan diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Latihan penutup untuknya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen.</p>
+  <p>Contoh berbentuk cerita: Dedi beraktivitas mengukur keperluan lomba kelas di perpustakaan kecil dan memperoleh soal contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Pada memeriksa celah bukti, pekerjaan invarian dan kemonotonan diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Latihan penutup untuknya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas: Memeriksa celah bukti beserta latihan "jumlah 4+9+4 sesudah ditukar urutan.". Yang ditunda: seluruh pokok Menyusun argumen dan pendalaman Menulis bukti.</p>
   <h4>Keterkaitan</h4>
   <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Menulis bukti, berfokus pada Memeriksa celah bukti, dan menyerahkan pembaca kepada Menyusun argumen. Sumber belajar yang sejalan untuk pokok invarian dan kemonotonan pada subbab memeriksa celah bukti: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada Memeriksa celah bukti kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci tetap 17. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menyusun argumen. menuju langkah pertamanya.</p>
+  <p>Pada Memeriksa celah bukti kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci tetap 17. menuju langkah pertamanya.</p>
   
   
   
@@ -3419,7 +3419,7 @@
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — pokok invarian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun argumen invarian berarti urutannya: keadaan awal, operasi, keadaan akhir, dan besaran yang sama pada ketiganya. Argumen yang melompat ke keadaan akhir tanpa memperlihatkan operasi di tengah kehilangan alasan tetapnya besaran itu.</p>
+  <p>Menyusun argumen invarian berarti urutannya: keadaan awal, operasi, keadaan akhir, dan besaran yang sama pada ketiganya. Argumen yang melompat keadaan akhir tanpa memperlihatkan operasi di tengah kehilangan alasan tetapnya besaran itu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis keadaan awal beserta besarannya, tuliskan operasi yang dilakukan, tulis keadaan akhir beserta besarannya, dan tutup dengan kalimat bahwa besaran itu tidak berubah.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3474,7 +3474,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja penerapan Arti invarian pada soal sehari-hari pada invarian dan kemonotonan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pada penerapan arti invarian pada soal sehari-hari, hitungan invarian dan kemonotonan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Maya menerima tantangan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menjawab tantangan itu langkah demi langkah:  Pada penerapan Arti invarian pada soal sehari-hari, hitungan invarian dan kemonotonan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki struktur argumen.</p>
+  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Maya menerima tantangan contoh invarian: jumlah 8+7+5 = 20 tidak berubah bila dua bilangan ditukar tempatnya menjadi 7+8+5 = 20; jumlah adalah invarian terhadap pertukaran urutan. Ia menjawab tantangan itu langkah demi langkah:  Pada penerapan Arti invarian pada soal sehari-hari, hitungan invarian dan kemonotonan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: jumlah 4+9+4 sesudah ditukar urutan. Kunci: tetap 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan Arti invarian pada soal sehari-hari pada invarian dan kemonotonan berhenti sebelum pokok struktur argumen; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada invarian dan kemonotonan ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Arti invarian pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -3524,7 +3524,7 @@
   <ul>
     <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Struktur argumen pada Menulis argumen runtut.</li>
     <li>Dasarnya dirumuskan: Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit.</li>
-    <li>Pembuktian penguasaan diserahkan kepada latihan "susun argumen 63 habis dibagi 9" dengan kunci karena 63 = 9×7..</li>
+    <li>Pembuktian penguasaan diserahkan kepada latihan "susun argumen 63 habis dibagi 9" dengan kunci karena 63 = 9×7.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Struktur argumen runtut terdiri atas klaim, alasan, dan kesimpulan yang dihubungkan secara eksplisit. Argumen tanpa alasan di tengahnya hanyalah dua pernyataan yang berdampingan, bukan pembuktian.</p>
@@ -3577,7 +3577,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara struktur argumen dan menulis bukti, hanya subbab inilah yang menuntaskan kata penghubung dalam rangkaian menulis argumen runtut.</li>
-    <li>Keterampilan menuntaskan "lengkapi "... 55 = 5×11, ... 55 habis dibagi 5"" dalam konteks menulis argumen runtut sampai memperoleh kunci karena; jadi</li>
+    <li>Keterampilan menuntaskan "lengkapi "... 55 = 5×11... 55 habis dibagi 5"" dalam konteks menulis argumen runtut sampai memperoleh kunci karena; jadi</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada kata penghubung wajib dihindari — rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3585,13 +3585,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Letakkan karena sebelum alasan, jadi atau sehingga sebelum kesimpulan, dan periksa arah bacanya dari alasan menuju kesimpulan tanpa terbalik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 36 habis dibagi 4 karena 36 = 4×9; dengan demikian setiap kelipatan 36 yang berbentuk 4 kali bilangan bulat terbukti habis dibagi 4. Pengerjaan: penghubung karena mendahului alasan 4×9. Latihan: lengkapi "... 55 = 5×11, ... 55 habis dibagi 5". Kunci: karena; jadi.</p>
+  <p>Contoh: 36 habis dibagi 4 karena 36 = 4×9; dengan demikian setiap kelipatan 36 yang berbentuk 4 kali bilangan bulat terbukti habis dibagi 4. Pengerjaan: penghubung karena mendahului alasan 4×9. Latihan: lengkapi "... 55 = 5×11... 55 habis dibagi 5". Kunci: karena; jadi.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan kata penghubung saja. Begitu pembahasan menyentuh menulis bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam menulis argumen runtut. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab kata penghubung ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah struktur argumen, urutan menulis argumen runtut berlanjut ke kata penghubung; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok menulis argumen runtut pada subbab kata penghubung: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas kata penghubung adalah melompat ke jawaban rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "lengkapi "... 55 = 5×11, ... 55 habis dibagi 5"" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 45 = 5×9 melalui cara kedua.</p>
+  <p>Jebakan khas kata penghubung adalah melompat ke jawaban rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "lengkapi "... 55 = 5×11... 55 habis dibagi 5"" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 45 = 5×9 melalui cara kedua.</p>
   
   
   
@@ -3630,7 +3630,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah kata penghubung dan sebelum memeriksa celah bukti, dan tekanan menulis bukti tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "bukti 72 habis dibagi 8" dalam konteks menulis argumen runtut sampai memperoleh kunci 72 = 8 x 9</li>
+    <li>Keterampilan menuntaskan "bukti 72 habis dibagi 8" dalam konteks menulis argumen runtut sampai memperoleh kunci 72 = 8×9</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis bukti wajib dihindari — rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3638,7 +3638,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis baris diketahui, tulis baris alasan yang menghubungkan ke langkah berikut, dan akhiri dengan kesimpulan yang memakai kata jadi sebelum bukti ditutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: diketahui 54 = 9 x 6; karena 54 adalah 9 kali bilangan bulat, jadi 54 habis dibagi 9. Latihan: bukti 72 habis dibagi 8. Kunci: 72 = 8 x 9, jadi habis.</p>
+  <p>Contoh: diketahui 54 = 9×6; karena 54 adalah 9 kali bilangan bulat, jadi 54 habis dibagi 9. Latihan: bukti 72 habis dibagi 8. Kunci: 72 = 8×9, jadi habis.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menulis bukti saja. Begitu pembahasan menyentuh memeriksa celah bukti, wilayahnya sudah berpindah ke subbab berikutnya dalam menulis argumen runtut. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -3681,7 +3681,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan memeriksa celah bukti terhadap subbab sebelum dan sesudahnya dalam menulis argumen runtut</li>
-    <li>Keterampilan menuntaskan "perbaiki "3 ganjil, jelas 3 x 5 ganjil"" dalam konteks menulis argumen runtut sampai memperoleh kunci 3 x 5 = 15 = 2 x 7 + 1</li>
+    <li>Keterampilan menuntaskan "perbaiki "3 ganjil, jelas 3×5 ganjil"" dalam konteks menulis argumen runtut sampai memperoleh kunci 3×5 = 15 = 2×7 + 1</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — rangkaian alasan menuju kesimpulan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3689,7 +3689,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lingkari setiap kata jelas, tentunya, atau pasti tanpa alasan, minta bentuk atau perhitungan yang menopangnya, dan tandai bukti belum runtut sampai alasan itu ditulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh celah: "2m + 2n jelas genap" diperbaiki menjadi "2m + 2n = 2(m + n), jadi genap". Latihan: perbaiki "3 ganjil, jelas 3 x 5 ganjil". Kunci: 3 x 5 = 15 = 2 x 7 + 1.</p>
+  <p>Contoh celah: "2m + 2n jelas genap" diperbaiki menjadi "2m + 2n = 2(m + n), jadi genap". Latihan: perbaiki "3 ganjil, jelas 3×5 ganjil". Kunci: 3×5 = 15 = 2×7 + 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memeriksa celah bukti saja. Begitu pembahasan menyentuh menyusun argumen, wilayahnya sudah berpindah ke subbab berikutnya dalam menulis argumen runtut. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa celah bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -3738,9 +3738,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud menyusun argumen pada menulis argumen runtut? Jawabannya bertumpu pada pengertian ini: Argumen runtut adalah rangkaian pernyataan yang tiap langkahnya mengikuti langkah sebelumnya dengan alasan yang disebutkan, yang di dalam subbab menyusun argumen ditekankan secara khusus, diakhiri kesimpulan. Contoh keadaannya ialah keadaan khas menyusun argumen di dalam rangkaian menulis argumen runtut yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda menyusun argumen dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah memeriksa celah bukti dan sebelum contoh argumen cacat, dan tekanan menyusun argumen tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, menyusun argumen dikerjakan dengan membaca soal menulis argumen runtut, meniru alur contoh dari langkah , lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, menyusun argumen dikerjakan dengan membaca soal menulis argumen runtut, meniru alur contoh dari langkah contoh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Joko sedang mengatur jadwal piket di lapangan kampung ketika menjumpai persoalan contoh argumen: 36 habis dibagi 4 sebab 36 = 4×9; karena ada bilangan bulat 9 yang mengali 4 menjadi 36, kesimpulan mengikuti definisi keterbagian. Ia menanganinya begini:  Sesudah itu ia berlatih dengan susun argumen 45 habis dibagi 5. Kunci: 45 = 5×9. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki contoh argumen cacat.</p>
+  <p>Contoh: Joko sedang mengatur jadwal piket di lapangan kampung ketika menjumpai persoalan contoh argumen: 36 habis dibagi 4 sebab 36 = 4×9; karena ada bilangan bulat 9 yang mengali 4 menjadi 36, kesimpulan mengikuti definisi keterbagian. Sesudah itu ia berlatih dengan susun argumen 45 habis dibagi 5. Kunci: 45 = 5×9.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyusun argumen pada menulis argumen runtut berhenti sebelum pokok contoh argumen cacat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menulis argumen runtut ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun argumen ini.</p>
   <h4>Keterkaitan</h4>
@@ -3903,7 +3903,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja menulis bukti pada memeriksa celah argumen dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah celahnya adalah kesimpulan yang tidak mengikuti contohnya dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Joko di kios fotokopi tentang contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Joko menjawab sambil menulis: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Guru menutup dengan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki memeriksa celah bukti.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Joko di kios fotokopi tentang contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Joko menjawab sambil menulis: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Guru menutup dengan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menulis bukti dalam bingkai memeriksa celah argumen; kelanjutan berupa memeriksa celah bukti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis bukti ini.</p>
   <h4>Keterkaitan</h4>
@@ -4007,9 +4007,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menguji jawaban gabungan berarti memeriksanya pada syarat kedua topik sekaligus. Jawaban yang memenuhi topik pertama tetapi melanggar syarat topik kedua ditolak sebagai jawaban soal gabungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis syarat topik pertama dan kedua, masukkan jawaban ke keduanya secara berurutan, dan nyatakan jawaban ditolak pada syarat pertama yang dilanggarnya.</p>
+  <p>Tulis syarat topik pertama dan kedua, masukkan jawaban keduanya secara berurutan, dan nyatakan jawaban ditolak pada syarat pertama yang dilanggarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh uji: jawaban 24 untuk "kelipatan 6 dan 8 yang bersisa 1 bila dibagi 5" — 24 kelipatan keduanya tetapi 24 dibagi 5 bersisa 4, jadi ditolak; yang benar 96, sebab 96 = 4 × 24 dan 96 dibagi 5 bersisa 1. Latihan: uji 48 pada sisa 3 dibagi 5. Kunci: bersisa 3, lolos syarat kedua.</p>
+  <p>Contoh uji: jawaban 24 untuk "kelipatan 6 dan 8 yang bersisa 1 bila dibagi 5" — 24 kelipatan keduanya tetapi 24 dibagi 5 bersisa 4, jaditolak; yang benar 96, sebab 96 = 4 × 24 dan 96 dibagi 5 bersisa 1. Latihan: uji 48 pada sisa 3 dibagi 5. Kunci: bersisa 3, lolos syarat kedua.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji dengan contoh pada memeriksa celah argumen berhenti sebelum pokok penerapan Contoh argumen cacat pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji dengan contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -4062,7 +4062,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada memeriksa celah argumen, pengerjaan penerapan Contoh argumen cacat pada soal sehari-hari mengikuti alur contohnya sendiri: celahnya adalah kesimpulan yang tidak mengikuti contohnya; sesudah itu latihan "apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"?" dikerjakan dan dicocokkan dengan kunci 6 tidak habis dibagi 4 — klaim umumnya salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Dedi di teras rumah tetangga selagi merapikan catatan pelajaran: persoalannya ialah contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Tulisannya berbunyi: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Pada penerapan Contoh argumen cacat pada soal sehari-hari, hitungan memeriksa celah argumen dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Di bawah catatan itu ia menambahkan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki pemeriksaan hasil pekerjaan tentang Contoh argumen cacat.</p>
+  <p>Catatan kerja Dedi teras rumah tetangga selagi merapikan catatan pelajaran: persoalannya ialah contoh celah: argumen "10, 20, 30 habis dibagi 5, jadi semua bilangan berakhir nol habis dibagi 4" melompat tanpa alasan dan salah, sebab 10 tidak habis dibagi 4. Tulisannya berbunyi: celahnya adalah kesimpulan yang tidak mengikuti contohnya. Pada penerapan Contoh argumen cacat pada soal sehari-hari, hitungan memeriksa celah argumen dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Di bawah catatan itu ia menambahkan latihan apa celah "2, 4, 6 genap, jadi semua bilangan genap habis dibagi 4"? Kunci: 6 tidak habis dibagi 4 — klaim umumnya salah.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan Contoh argumen cacat pada soal sehari-hari pada memeriksa celah argumen berhenti sebelum pokok pemeriksaan hasil pekerjaan tentang Contoh argumen cacat; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada memeriksa celah argumen ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Contoh argumen cacat pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -4111,7 +4111,7 @@
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Contoh argumen cacat wajib dihindari — pokok celah tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan peringkat peringkat jawaban adalah: premis, langkah beralasan, kesimpulan. Jawaban yang melompat dari premis langsung ke kesimpulan tanpa peringkat tengah ditolak pada soal gabungan sebab langkah beralasannya tidak terlihat.</p>
+  <p>Urutan peringkat jawaban adalah: premis, langkah beralasan, kesimpulan. Jawaban yang melompat dari premis langsung kesimpulan tanpa peringkat tengah ditolak pada soal gabungan sebab langkah beralasannya tidak terlihat.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis premis, tuliskan langkah beralasan dengan kata karena, dan tuliskan kesimpulan dengan kata jadi; periksa tak satu peringkat pun terlewat.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4166,10 +4166,10 @@
   <ul>
     <li>Kedudukan generalisasi terlalu dini terhadap subbab sebelum dan sesudahnya dalam kesalahan lazim penalaran</li>
     <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada generalisasi terlalu dini wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada generalisasi terlalu dini wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada generalisasi terlalu dini ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan generalisasi terlalu dini tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada generalisasi terlalu dini ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan generalisasi terlalu dini tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja generalisasi terlalu dini dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 11 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 7, … suku ke-4." menjadi bukti penguasaan karena kuncinya 11.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4221,10 +4221,10 @@
   <ul>
     <li>Hal pertama yang ditegaskan pada menguji dengan contoh: pengertian pokoknya dalam kesalahan lazim penalaran</li>
     <li>Keterampilan menuntaskan "barisan 8, 10, … suku ke-4." sampai memperoleh kunci 14</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kesalahan lazim penalaran, kedudukan menguji dengan contoh bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok kesalahan42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama menguji dengan contoh.</p>
+  <p>Dalam kesalahan lazim penalaran, kedudukan menguji dengan contoh bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama menguji dengan contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menguji dengan contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 8, 10, … suku ke-4." yang jawabannya 14. Pemeriksaan balik menutup rangkaian menguji dengan contoh ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4234,7 +4234,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung salah kontraposisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 14 terbukti kembali.</p>
+  <p>Pembaca kerap tergelincir saat menguji dengan contoh karena melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 14 terbukti kembali.</p>
   
   
   
@@ -4252,10 +4252,10 @@
   <ul>
     <li>Pengertian yang menjadi tumpuan memeriksa celah bukti dan bedanya dari pokok tetangga</li>
     <li>Keterampilan menuntaskan "barisan 8, 11, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada memeriksa celah bukti ialah ini: Bab kesalahan lazim penalaran dan pembuktian mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan memeriksa celah bukti tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada memeriksa celah bukti ialah ini: Bab kesalahan lazim penalaran dan pembuktian mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan memeriksa celah bukti tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada memeriksa celah bukti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 8, 11, … suku ke-4.", dan diakhiri pencocokan dengan kunci 17 serta pengerjaan balik khas kesalahan lazim penalaran.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4265,7 +4265,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menguji dengan contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa celah bukti dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa celah bukti ialah melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 17 dengan pengerjaan balik.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa celah bukti ialah melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 17 dengan pengerjaan balik.</p>
   
   
   
@@ -4283,10 +4283,10 @@
   <ul>
     <li>Pengertian kesalahan lazim penalaran sebagaimana dipakai khusus oleh menyusun argumen</li>
     <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyusun argumen wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menyusun argumen ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan menyusun argumen tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada menyusun argumen ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada penalaran dan pembuktian dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan menyusun argumen tidak dapat ditukar dengan subbab lain dalam kesalahan lazim penalaran, apalagi bila sampai melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menyusun argumen, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 5, 9, … suku ke-4." yang jawabannya 17. Pemeriksaan balik menutup rangkaian menyusun argumen ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4296,7 +4296,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung memeriksa celah bukti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun argumen dalam rangkaian kesalahan lazim penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menyusun argumen adalah melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 9, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 17 melalui cara kedua.</p>
+  <p>Jebakan khas menyusun argumen adalah melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 9, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 17 melalui cara kedua.</p>
   
   
 
@@ -4326,7 +4326,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menyusun argumen pada kesalahan lazim penalaran" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita penalaran". Sumber belajar yang sejalan untuk pokok kesalahan lazim penalaran pada subbab penerapan generalisasi terlalu dini pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Generalisasi terlalu dini pada soal sehari-hari karena melompat ke jawaban pokok kesalahan42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Generalisasi terlalu dini pada soal sehari-hari karena melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
@@ -4372,7 +4372,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok soal cerita penalaran ditinjau khusus lewat memberi alasan</li>
-    <li>Keterampilan menyelesaikan soal "alasan untuk 5 kotak kali 8 pensil" sampai memperoleh kunci karena 5 x 8 = 40 pensil</li>
+    <li>Keterampilan menyelesaikan soal "alasan untuk 5 kotak kali 8 pensil" sampai memperoleh kunci karena 5×8 = 40 pensil</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -4380,13 +4380,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis jawaban dengan satuannya, tambahkan kata karena diikuti operasi yang menghasilkan jawaban itu, dan periksa satuan pada alasan sama dengan satuan jawaban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 36 permen untuk 6 anak adalah 6 permen per anak karena 36 dibagi 6 sama dengan 6. Latihan: alasan untuk 5 kotak kali 8 pensil. Kunci: karena 5 x 8 = 40 pensil.</p>
+  <p>Contoh: 36 permen untuk 6 anak adalah 6 permen per anak karena 36 dibagi 6 sama dengan 6. Latihan: alasan untuk 5 kotak kali 8 pensil. Kunci: karena 5×8 = 40 pensil.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memberi alasan; pokok "Menulis bukti pada soal cerita penalaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menyusun langkah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis bukti pada soal cerita penalaran". Sumber belajar yang sejalan untuk pokok soal cerita penalaran pada subbab memberi alasan: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat memberi alasan karena melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat memberi alasan karena melompat ke jawaban pokok cerita tanpa memeriksa langkah dan syarat soalnya. Pada pengerjaan 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
@@ -4424,10 +4424,10 @@
   <ul>
     <li>Letak memeriksa celah bukti di antara subbab-subbab soal cerita penalaran beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "barisan 8, 10, … suku ke-4." sampai memperoleh kunci 14</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok cerita42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok cerita tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita penalaran dan pembuktian menuntut soal keseharian diterjemahkan menjadi hitungan penalaran dan pembuktian, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Subbab memeriksa celah bukti menerapkan pengertian soal cerita penalaran itu pada keadaan khasnya sendiri: cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok cerita42 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Soal cerita penalaran dan pembuktian menuntut soal keseharian diterjemahkan menjadi hitungan penalaran dan pembuktian, yang di dalam subbab memeriksa celah bukti ditekankan secara khusus, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Subbab memeriksa celah bukti menerapkan pengertian soal cerita penalaran itu pada keadaan khasnya sendiri: cerita sehari-hari diterjemahkan menjadi satu hitungan pokok penalaran dan pembuktian. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok cerita tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada memeriksa celah bukti bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 8, 10, … suku ke-4.", dan diakhiri pencocokan dengan kunci 14 serta pengerjaan balik khas soal cerita penalaran.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4467,10 +4467,10 @@
   <ul>
     <li>Hal pertama yang ditegaskan pada memilih pernyataan: pengertian pokoknya dalam proyek poster pembuktian</li>
     <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih pernyataan wajib dihindari — pokok proyek42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih pernyataan wajib dihindari — pokok proyek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam proyek poster pembuktian, kedudukan memilih pernyataan bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok proyek42 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama memilih pernyataan.</p>
+  <p>Dalam proyek poster pembuktian, kedudukan memilih pernyataan bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok proyek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok proyek tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama memilih pernyataan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja memilih pernyataan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 11 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 7, … suku ke-4." menjadi bukti penguasaan karena kuncinya 11.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4480,7 +4480,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menyusun argumen yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memilih pernyataan dalam rangkaian proyek poster pembuktian. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas memilih pernyataan adalah melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 7, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 11 melalui cara kedua.</p>
+  <p>Jebakan khas memilih pernyataan adalah melompat ke jawaban pokok proyek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 7, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 11 melalui cara kedua.</p>
   
   
   
@@ -4524,10 +4524,10 @@
   <ul>
     <li>Pengertian yang menjadi tumpuan menyajikan hasil dan bedanya dari pokok tetangga</li>
     <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4." sampai memperoleh kunci 13</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyajikan hasil wajib dihindari — pokok proyek42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyajikan hasil wajib dihindari — pokok proyek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, yang di dalam subbab menyajikan hasil ditekankan secara khusus, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Subbab menyajikan hasil menerapkan pengertian proyek poster pembuktian itu pada keadaan khasnya sendiri: hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok proyek42 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Proyek penalaran dan pembuktian meminta kelompok mengumpulkan data atau benda nyata, yang di dalam subbab menyajikan hasil ditekankan secara khusus, mengolahnya dengan penalaran dan pembuktian, dan menyajikan hasilnya untuk dinilai ketepatannya. Subbab menyajikan hasil menerapkan pengertian proyek poster pembuktian itu pada keadaan khasnya sendiri: hasil proyek penalaran dan pembuktian diumumkan bersama tabel hitungannya. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok proyek tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja menyajikan hasil dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 13 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 7, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 13.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4554,7 +4554,7 @@
   <ul>
     <li>Pengertian yang menjadi tumpuan memeriksa celah bukti dan bedanya dari pokok tetangga</li>
     <li>Keterampilan menuntaskan "label panah dari 2(m+n) menuju genap" sampai memperoleh kunci bentuk 2 kali bilangan bulat</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok proyek42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa celah bukti wajib dihindari — pokok proyek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Memeriksa celah pada poster pembuktian berarti membaca poster dari kejauhan: judul klaim, langkah terbesar, dan kesimpulan harus terbaca tanpa mendekat. Poster yang langkah kuncinya tertulis kecil di sudut menyimpan celah penyajian, bukan hanya celah logika.</p>
@@ -4638,7 +4638,7 @@
   <ul>
     <li>Pengertian menguji penalaran sebagaimana dipakai khusus oleh soal campuran</li>
     <li>Keterampilan menuntaskan "ganjil terkecil di atas 30 yang habis dibagi 5" sampai memperoleh kunci 35</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal campuran wajib dihindari — pokok ujian42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal campuran wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Soal campuran penutup memadukan paritas dan keterbagian: tentukan bilangan genap terkecil yang habis dibagi 3 dan lebih besar daripada 20. Dua syarat itu dipakai bergantian: calon genap diperiksa terhadap pembagi 3 sampai cocok, jawabannya 24.</p>
@@ -4651,7 +4651,7 @@
   <h4>Keterkaitan</h4>
   <p>Bekal dari soal cepat dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju soal campuran sebagai tekanan baru pada menguji penalaran. Sumber belajar yang sejalan untuk pokok menguji penalaran pada subbab soal campuran: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas soal campuran adalah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "ganjil terkecil di atas 30 yang habis dibagi 5" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 20 melalui cara kedua.</p>
+  <p>Jebakan khas soal campuran adalah melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "ganjil terkecil di atas 30 yang habis dibagi 5" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 20 melalui cara kedua.</p>
   
   
   
@@ -4682,10 +4682,10 @@
   <ul>
     <li>Pengertian menguji penalaran sebagaimana dipakai khusus oleh menguji dengan contoh</li>
     <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok ujian42 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji dengan contoh wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam menguji penalaran, kedudukan menguji dengan contoh bertumpu pada pengertian berikut. Ujian penalaran dan pembuktian mencampur soal cepat, yang di dalam subbab menguji dengan contoh ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Wujud nyatanya tampak ketika soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama menguji dengan contoh.</p>
+  <p>Dalam menguji penalaran, kedudukan menguji dengan contoh bertumpu pada pengertian berikut. Ujian penalaran dan pembuktian mencampur soal cepat, yang di dalam subbab menguji dengan contoh ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan penalaran dan pembuktian mana yang sudah mantap. Wujud nyatanya tampak ketika soal ujian dikerjakan dari hitungan penalaran dan pembuktian yang paling dikuasai; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama menguji dengan contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja menguji dengan contoh dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 17 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 17.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4695,7 +4695,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung soal cerita yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji dengan contoh dalam rangkaian menguji penalaran. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji dengan contoh adalah melompat ke jawaban pokok ujian42 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 9, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 17 melalui cara kedua.</p>
+  <p>Jebakan khas menguji dengan contoh adalah melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 5, 9, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 17 melalui cara kedua.</p>
   
   
   

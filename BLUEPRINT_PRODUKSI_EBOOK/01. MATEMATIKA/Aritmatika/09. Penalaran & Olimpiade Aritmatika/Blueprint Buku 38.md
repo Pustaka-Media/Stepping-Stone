@@ -130,7 +130,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud aturan pembentuk pola pada mengenali pola? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi aturan yang membentuk susunan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah blok ●▲ yang diulang menentukan gambar pada semua posisi ganjil adalah ●, dan dari keadaan itulah pembaca melihat beda aturan pembentuk pola dari subbab tetangganya. Berbeda dari selisih tetap yang mendahuluinya, subbab ini menekankan aturan pembentuk pola; sesudahnya barulah melanjutkan pola dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk aturan pembentuk pola dalam mengenali pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari  — kemudian menguji diri pada "Pola ■, ○, ■, ○, …: apa gambar posisi 6?" yang jawabannya ○, sebab posisi genap pada blok itu ○.</p>
+  <p>Untuk aturan pembentuk pola dalam mengenali pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari langkah pertama contoh kemudian menguji diri pada "Pola ■, ○, ■, ○, …: apa gambar posisi 6?" yang jawabannya ○, sebab posisi genap pada blok itu ○.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: aturan posisi u(n) = 2n+1 untuk n mulai dari 1 memberi u(1) = 3, u(2) = 5, u(3) = 7. Pengerjaan: kedudukan n dikalikan 2 lalu ditambah 1, sehingga suku berikutnya u(4) = 9. Latihan: hitung u(6) dengan aturan yang sama. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
@@ -282,11 +282,11 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menentukan beda, pengertian pokok barisan aritmatika perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok aritmatika38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, barisan 8, 10, 12 berbedasama dua pada setiap langkahnya.</p>
+  <p>Untuk memahami menentukan beda, pengertian pokok barisan aritmatika perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok aritmatika agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, barisan 8, 10, 12 berbedasama dua pada setiap langkahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menentukan beda berjalan runtut: diawali tiap suku ditambah 4 dari suku sebelumnya; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 9, 13, … mempunyai beda 4; suku berikutnya 17. Pengerjaan: tiap suku ditambah 4 dari suku sebelumnya. Latihan: barisan 6, 10, … suku berikutnya? Kunci: 14. Latihan memakai bilangan lain, antara lain 8 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: barisan 5, 9, 13, … mempunyai beda 4; suku berikutnya 17. Pengerjaan: tiap suku ditambah 4 dari suku sebelumnya. Latihan: barisan 6, 10, … suku berikutnya? Kunci: 14.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menentukan beda; kelanjutannya pada "Suku berikutnya" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -311,7 +311,7 @@
     <li>Kewaspadaan terhadap menganggap selisih dua — kekeliruan yang pada suku berikutnya wajib dihindari — suku yang tidak berurutan sebagai beda barisan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok aritmatika38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab suku berikutnya menerapkan pengertian barisan aritmatika itu pada keadaan khasnya sendiri: barisan 6, 8, 10 berbedasama dua pada setiap langkahnya. Penerapan tersebut dijaga dari kekeliruan menganggap selisih dua suku yang tidak berurutan sebagai beda barisan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Pokok ini ditegaskan lagi dari sisi pokok aritmatika agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab suku berikutnya menerapkan pengertian barisan aritmatika itu pada keadaan khasnya sendiri: barisan 6, 8, 10 berbedasama dua pada setiap langkahnya. Penerapan tersebut dijaga dari kekeliruan menganggap selisih dua suku yang tidak berurutan sebagai beda barisan, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk suku berikutnya, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 6, 8, … suku berikutnya?" yang jawabannya 10. Pemeriksaan balik menutup rangkaian suku berikutnya ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -341,7 +341,7 @@
     <li>Kewaspadaan terhadap menganggap selisih dua — kekeliruan yang pada suku ke-n wajib dihindari — suku yang tidak berurutan sebagai beda barisan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada suku ke-n ialah ini: Pokok ini ditegaskan lagi dari sisi pokok aritmatika38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah barisan 3, 5, 7 berbedasama dua pada setiap langkahnya. Karena itu pembahasan suku ke-n tidak dapat ditukar dengan subbab lain dalam barisan aritmatika, apalagi bila sampai menganggap selisih dua suku yang tidak berurutan sebagai beda barisan.</p>
+  <p>Pengertian yang bekerja pada suku ke-n ialah ini: Pokok ini ditegaskan lagi dari sisi pokok aritmatika agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah barisan 3, 5, 7 berbedasama dua pada setiap langkahnya. Karena itu pembahasan suku ke-n tidak dapat ditukar dengan subbab lain dalam barisan aritmatika, apalagi bila sampai menganggap selisih dua suku yang tidak berurutan sebagai beda barisan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada suku ke-n bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 8, 12, … suku berikutnya?", dan diakhiri pencocokan dengan kunci 16 serta pengerjaan balik khas barisan aritmatika.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -371,11 +371,11 @@
     <li>Kewaspadaan terhadap menganggap selisih dua — kekeliruan yang pada membuat tabel pola wajib dihindari — suku yang tidak berurutan sebagai beda barisan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam barisan aritmatika, kedudukan membuat tabel pola bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok aritmatika38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika barisan 6, 8, 10 berbedasama dua pada setiap langkahnya; dari wujud itu pula terlihat mengapa menganggap selisih dua suku yang tidak berurutan sebagai beda barisan harus dicegah sejak langkah pertama membuat tabel pola.</p>
+  <p>Dalam barisan aritmatika, kedudukan membuat tabel pola bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok aritmatika agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika barisan 6, 8, 10 berbedasama dua pada setiap langkahnya; dari wujud itu pula terlihat mengapa menganggap selisih dua suku yang tidak berurutan sebagai beda barisan harus dicegah sejak langkah pertama membuat tabel pola.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membuat tabel pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 5, 8, … suku berikutnya?" yang jawabannya 11. Pemeriksaan balik menutup rangkaian membuat tabel pola ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di perpustakaan kecil selagi mengukur keperluan lomba kelas menghadapi barisan 4, 7, 10, … mempunyai beda 3; suku berikutnya 13. Penyelesaiannya berjalan sebagai berikut: tiap suku ditambah 3 dari suku sebelumnya. Soal sejajar untuk latihan ialah barisan 5, 8, … suku berikutnya? Kunci: 11.</p>
+  <p>Contoh: Bayangkan Rudi perpustakaan kecil selagi mengukur keperluan lomba kelas menghadapi barisan 4, 7, 10, … mempunyai beda 3; suku berikutnya 13. Penyelesaiannya berjalan sebagai berikut: tiap suku ditambah 3 dari suku sebelumnya. Soal sejajar untuk latihan ialah barisan 5, 8, … suku berikutnya? Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membuat tabel pola saja. Begitu pembahasan menyentuh menjelaskan aturan pola, wilayahnya sudah berpindah ke subbab berikutnya dalam barisan aritmatika.</p>
   <h4>Keterkaitan</h4>
@@ -399,11 +399,11 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok aritmatika38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menjelaskan aturan pola: Ilustrasinya, barisan 3, 5, 7 berbedasama dua pada setiap langkahnya.</p>
+  <p>Pokok ini ditegaskan lagi dari sisi pokok aritmatika agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menjelaskan aturan pola: Ilustrasinya, barisan 3, 5, 7 berbedasama dua pada setiap langkahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menjelaskan aturan pola dapat dibaca dari contoh: pertama aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; berikutnya tiap suku ditambah 4 dari suku sebelumnya; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 11, 15, … mempunyai beda 4; suku berikutnya 19. Pengerjaan: aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; tiap suku ditambah 4 dari suku sebelumnya. Latihan: barisan 8, 12, … suku berikutnya? Kunci: 16. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: barisan 7, 11, 15, … mempunyai beda 4; suku berikutnya 19. Pengerjaan: aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; tiap suku ditambah 4 dari suku sebelumnya. Latihan: barisan 8, 12, … suku berikutnya? Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan aturan pola; sambungan materinya diteruskan pada bab berikutnya, "Jumlah suku barisan aritmatika".</p>
   <h4>Keterkaitan</h4>
@@ -437,7 +437,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menjumlahkan berpasangan dapat dibaca dari contoh: pertama pasangkan awal-akhir, jumlahnya 3 pasang kali 20 = 60; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jumlah 6 suku pertama barisan 5, 7, 9, … Pengerjaan: pasangkan awal-akhir, jumlahnya 3 pasang kali 20 = 60. Latihan: jumlah 6 suku pertama mulai 6 beda 2. Kunci: 66. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: jumlah 6 suku pertama barisan 5, 7, 9, … Pengerjaan: pasangkan awal-akhir, jumlahnya 3 pasang kali 20 = 60. Latihan: jumlah 6 suku pertama mulai 6 beda 2. Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjumlahkan berpasangan; pokok "Rumus jumlah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -499,7 +499,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, contoh dikerjakan dengan membaca soal jumlah suku barisan aritmatika, meniru alur contoh dari langkah pasangkan awal-akhir, jumlahnya 3 pasang kali 32 = 96, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Andi di toko kelontong selagi merapikan catatan pelajaran: persoalannya ialah jumlah 6 suku pertama barisan 6, 10, 14, … Tulisannya berbunyi: pasangkan awal-akhir, jumlahnya 3 pasang kali 32 = 96. Kedudukan contoh di sini ialah jembatan: sesudah contoh jumlah suku barisan aritmatika ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Di bawah catatan itu ia menambahkan latihan jumlah 6 suku pertama mulai 7 beda 4. Kunci: 102.</p>
+  <p>Catatan kerja Andi toko kelontong selagi merapikan catatan pelajaran: persoalannya ialah jumlah 6 suku pertama barisan 6, 10, 14, … Tulisannya berbunyi: pasangkan awal-akhir, jumlahnya 3 pasang kali 32 = 96. Kedudukan contoh di sini ialah jembatan: sesudah contoh jumlah suku barisan aritmatika ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Di bawah catatan itu ia menambahkan latihan jumlah 6 suku pertama mulai 7 beda 4. Kunci: 102.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah contoh dalam bingkai jumlah suku barisan aritmatika; kelanjutan berupa melanjutkan pola dibiarkan untuk subbab sesudahnya. Penanda batasnya pada jumlah suku barisan aritmatika ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -607,7 +607,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, penerapan Menjumlahkan berpasangan pada soal sehari-hari dikerjakan dengan membaca soal jumlah suku barisan aritmatika, meniru alur contoh dari langkah pasangkan awal-akhir, jumlahnya 3 pasang kali 22 = 66, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Putri sedang mengukur keperluan lomba kelas di pos ronda ketika menjumpai persoalan jumlah 6 suku pertama barisan 6, 8, 10, … Ia menanganinya begini: pasangkan awal-akhir, jumlahnya 3 pasang kali 22 = 66. penerapan penerapan Menjumlahkan berpasangan pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai jumlah suku barisan aritmatika tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Sesudah itu ia berlatih dengan jumlah 6 suku pertama mulai 7 beda 2. Kunci: 72.</p>
+  <p>Contoh: Putri sedang mengukur keperluan lomba kelas di pos ronda ketika menjumpai persoalan jumlah 6 suku pertama barisan 6, 8, 10, … Ia menanganinya begini: pasangkan awal-akhir, jumlahnya 3 pasang kali 22 = 66. penerapan Menjumlahkan berpasangan pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai jumlah suku barisan aritmatika tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Sesudah itu ia berlatih dengan jumlah 6 suku pertama mulai 7 beda 2. Kunci: 72.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Menjumlahkan berpasangan pada soal sehari-hari dalam bingkai jumlah suku barisan aritmatika; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Menjumlahkan berpasangan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada jumlah suku barisan aritmatika ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menjumlahkan berpasangan pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -797,7 +797,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjelaskan aturan pola berjalan runtut: diawali aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; diteruskan tiap suku dikali 2; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 5, 10, 20, … mempunyai rasio 2; suku berikutnya 40. Pengerjaan: aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; tiap suku dikali 2. Latihan: barisan 6, 18, … dengan rasio 3, suku berikutnya? Kunci: 54. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: barisan 5, 10, 20, … mempunyai rasio 2; suku berikutnya 40. Pengerjaan: aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; tiap suku dikali 2. Latihan: barisan 6, 18, … dengan rasio 3, suku berikutnya? Kunci: 54.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan aturan pola; sambungan materinya diteruskan pada bab berikutnya, "Barisan bertingkat".</p>
   <h4>Keterkaitan</h4>
@@ -1028,7 +1028,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penerapan Selisih tingkat kedua pada soal sehari-hari dapat ditulis bernomor: (1) baca persoalan barisan bertingkat dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu selisihnya 5, 7, lalu 9; (3) uji pada latihan "1, 4, 9, … suku berikutnya?"; (4) cocokkan dengan kunci 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu merapikan catatan pelajaran di taman dekat rumah, Maya menerima tantangan barisan 4, 9, 16, … adalah kuadrat berurutan; suku berikutnya 25. Ia menjawab tantangan itu langkah demi langkah: selisihnya 5, 7, lalu 9. penerapan penerapan Selisih tingkat kedua pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai barisan bertingkat tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Tantangan penutupnya: 1, 4, 9, … suku berikutnya? Kunci: 16.</p>
+  <p>Contoh: Sewaktu merapikan catatan pelajaran di taman dekat rumah, Maya menerima tantangan barisan 4, 9, 16, … adalah kuadrat berurutan; suku berikutnya 25. Ia menjawab tantangan itu langkah demi langkah: selisihnya 5, 7, lalu 9. penerapan Selisih tingkat kedua pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai barisan bertingkat tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Tantangan penutupnya: 1, 4, 9, … suku berikutnya? Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan Selisih tingkat kedua pada soal sehari-hari pada barisan bertingkat berhenti sebelum pokok mengenali dua aturan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada barisan bertingkat ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Selisih tingkat kedua pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -1107,19 +1107,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sesudah mempelajari Contoh pada Pola dua aturan bergantian, pembaca sanggup menyelesaikan latihan "Catatan kerja Dedi: persoalan yang dihadapi ialah putri beraktivitas menimbang bahan prakarya di taman dekat r" dan membuktikan sendiri bahwa kunci 12. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki melanjutkan pola. memang tercapai.</p>
+  <p>Sesudah mempelajari Contoh pada Pola dua aturan bergantian, pembaca sanggup menyelesaikan latihan "Catatan kerja Dedi: persoalan yang dihadapi ialah Putri beraktivitas menimbang bahan prakarya di taman dekat r" dan membuktikan sendiri bahwa kunci 12. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti subbab ini dirumuskan begini: Contoh perlu dibaca dari pengertiannya, bukan dari judulnya saja.</li>
-    <li>Latihan pengujinya berbunyi "pola 2, 5, 7, 10, … suku berikutnya?" dengan kunci 12. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki melanjutkan pola..</li>
+    <li>Latihan pengujinya berbunyi "pola 2, 5, 7, 10, … suku berikutnya?" dengan kunci 12.</li>
     <li>Kedudukannya menjembatani Mengenali dua aturan menuju Melanjutkan pola di dalam Pola dua aturan bergantian.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Contoh perlu dibaca dari pengertiannya, bukan dari judulnya saja. Pola dua aturan bergantian memakai dua aturan yang dipakai berselang-seling, misalnya tambah dua lalu tambah tiga lalu tambah dua lagi Pada pola dua aturan bergantian, pengertian itu dipakai khusus untuk contoh dan tidak ditukar dengan subbab tetangganya. Satu hal yang dijaga sejak awal: jangan sampai melompat ke jawaban pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk Contoh, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "Catatan kerja Dedi: persoalan yang dihadapi ialah putri beraktivitas menimbang bahan prakarya di taman dekat r" sampai hasilnya cocok dengan kunci 12. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki melanjutkan pola..       Kedudukannya menjembatani Mengenali dua aturan menuju Melanjutkan pola di dalam Pola dua aturan bergantian.</p>
+  <p>Untuk Contoh, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "Catatan kerja Dedi: persoalan yang dihadapi ialah Putri beraktivitas menimbang bahan prakarya di taman dekat r" sampai hasilnya cocok dengan kunci 12.       Kedudukannya menjembatani Mengenali dua aturan menuju Melanjutkan pola di dalam Pola dua aturan bergantian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: pola 3, 5, 8, 10, … memakai aturan +2, +3 bergantian; suku berikutnya 13. Ia menulis langkahnya dengan teliti: sesudah +3 kembali +2. Latihan: pola 2, 5, 7, 10, … suku berikutnya? Kunci: 12. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki melanjutkan pola..       Kedudukannya menjembatani Mengenali dua aturan menuju Melanjutkan pola di dalam Pola dua aturan bergantian.</p>
+  <p>Contoh terhitung: pola 3, 5, 8, 10, … memakai aturan +2, +3 bergantian; suku berikutnya 13. Ia menulis langkahnya dengan teliti: sesudah +3 kembali +2. Latihan: pola 2, 5, 7, 10, … suku berikutnya? Kunci: 12.       Kedudukannya menjembatani Mengenali dua aturan menuju Melanjutkan pola di dalam Pola dua aturan bergantian.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkupnya berhenti pada Contoh dalam Pola dua aturan bergantian. Pokok Melanjutkan pola sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Mengenali dua aturan tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1208,7 +1208,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti subbab ini dirumuskan begini: Menjelaskan aturan pola perlu dibaca dari pengertiannya, bukan dari judulnya saja.</li>
-    <li>Latihan pengujinya berbunyi "2, 5, 7, 10, … berikutnya?" dengan kunci 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya..</li>
+    <li>Latihan pengujinya berbunyi "2, 5, 7, 10, … berikutnya?" dengan kunci 12       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok duaaturan tanpa memeriksa langkah dan syarat soalnya.</li>
     <li>Kedudukannya menjembatani Melanjutkan pola menuju Membuat tabel pola di dalam Pola dua aturan bergantian.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1312,15 +1312,15 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Batang korek api dalam lingkungan Pola pada susunan benda: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "suku ke-8 dari aturan 3n+2." sampai cocok dengan kunci 26..</p>
+  <p>Pembaca diarahkan menguasai Batang korek api dalam lingkungan Pola pada susunan benda: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "suku ke-8 dari aturan 3n+2." sampai cocok dengan kunci 26.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Membuat tabel pola, tekanan di sini terletak sepenuhnya pada Batang korek api.</li>
     <li>Pengertian yang dipakai: Suku ke-n pola pada peringkat campuran adalah suku yang ruangnya dihitung dari kedudukannya.</li>
-    <li>Ukurannya ialah latihan "suku ke-8 dari aturan 3n+2" yang berkunci 26..</li>
+    <li>Ukurannya ialah latihan "suku ke-8 dari aturan 3n+2" yang berkunci 26.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Suku ke-n pola pada peringkat campuran adalah suku yang ruangnya dihitung dari kedudukannya. Pada 3, 7, 11, ... suku ke-n adalah 4n−1 karena tiap kedudukan dikalikan selisih lalu disesuaikan dengan suku pertama.</p>
+  <p>Suku ke-n pola pada peringkat campuran adalah suku yang ruangnya dihitung dari kedudukannya. Pada 3, 7, 11... suku ke-n adalah 4n−1 karena tiap kedudukan dikalikan selisih lalu disesuaikan dengan suku pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari selisih tetapnya, kalikan kedudukan dengan selisih itu, sesuaikan tetapan supaya suku pertama cocok, dan uji aturan pada suku kedua.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1376,7 +1376,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja ubin lantai pada pola pada susunan benda dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah segitiga pertama 3 batang, tiap tambahan segitiga menambah 2 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Maya di perpustakaan kecil selagi menimbang bahan prakarya menghadapi segitiga korek api berantai memakai 3, 5, 7 batang; untuk 6 segitiga perlu 13 batang. Penyelesaiannya berjalan sebagai berikut: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. Soal sejajar untuk latihan ialah batang untuk 6 segitiga berantai. Kunci: 13 batang. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki keliling bertingkat.</p>
+  <p>Contoh: Bayangkan Maya di perpustakaan kecil selagi menimbang bahan prakarya menghadapi segitiga korek api berantai memakai 3, 5, 7 batang; untuk 6 segitiga perlu 13 batang. Penyelesaiannya berjalan sebagai berikut: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. Soal sejajar untuk latihan ialah batang untuk 6 segitiga berantai. Kunci: 13 batang.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan ubin lantai saja. Begitu pembahasan menyentuh keliling bertingkat, wilayahnya sudah berpindah ke subbab berikutnya dalam pola pada susunan benda. Penanda batasnya pada pola pada susunan benda ialah besaran, satuan, dan alat yang menjadi ciri subbab ubin lantai ini.</p>
   <h4>Keterkaitan</h4>
@@ -1426,11 +1426,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk keliling bertingkat dalam pola pada susunan benda, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari segitiga pertama 3 batang, tiap tambahan segitiga menambah 2 — kemudian menguji diri pada "batang untuk 6 segitiga berantai." yang jawabannya 13 batang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bima beraktivitas memeriksa ukuran peralatan di serambi masjid dan memperoleh soal segitiga korek api berantai memakai 3, 5, 7 batang; untuk 7 segitiga perlu 15 batang. Ia menulis langkahnya dengan teliti: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. Latihan penutup untuknya: batang untuk 6 segitiga berantai. Kunci: 13 batang. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki melanjutkan pola.</p>
+  <p>Contoh berbentuk cerita: Bima beraktivitas memeriksa ukuran peralatan di serambi masjid dan memperoleh soal segitiga korek api berantai memakai 3, 5, 7 batang; untuk 7 segitiga perlu 15 batang. Ia menulis langkahnya dengan teliti: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. Latihan penutup untuknya: batang untuk 6 segitiga berantai. Kunci: 13 batang.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan keliling bertingkat saja. Begitu pembahasan menyentuh melanjutkan pola, wilayahnya sudah berpindah ke subbab berikutnya dalam pola pada susunan benda. Penanda batasnya pada pola pada susunan benda ialah besaran, satuan, dan alat yang menjadi ciri subbab keliling bertingkat ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah ubin lantai, urutan pola pada susunan benda berlanjut ke keliling bertingkat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok pola pada susunan benda pada subbab keliling bertingkat: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Sesudah ubin lantai, urutan pola pada susunan benda berlanjut keliling bertingkat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok pola pada susunan benda pada subbab keliling bertingkat: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   
   
   
@@ -1529,7 +1529,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa menjelaskan aturan pola: mulai dari kunci 13 batang, telusuri kembali langkah contoh pada pola pada susunan benda, dan pastikan latihan "batang untuk 6 segitiga berantai." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Rina di pos ronda tentang segitiga korek api berantai memakai 3, 5, 7 batang; untuk 7 segitiga perlu 15 batang. Rina menjawab sambil menulis: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. Guru menutup dengan latihan batang untuk 6 segitiga berantai. Kunci: 13 batang. Hasil pengerjaan itu menjadi bekal Rina sebelum memasuki penerapan Batang korek api pada soal sehari-hari.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Rina di pos ronda tentang segitiga korek api berantai memakai 3, 5, 7 batang; untuk 7 segitiga perlu 15 batang. Rina menjawab sambil menulis: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. Guru menutup dengan latihan batang untuk 6 segitiga berantai. Kunci: 13 batang.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menjelaskan aturan pola dalam bingkai pola pada susunan benda; kelanjutan berupa penerapan Batang korek api pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pola pada susunan benda ialah besaran, satuan, dan alat yang menjadi ciri subbab menjelaskan aturan pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -1580,7 +1580,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja penerapan Batang korek api pada soal sehari-hari pada pola pada susunan benda dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah segitiga pertama 3 batang, tiap tambahan segitiga menambah 2 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengatur jadwal piket di gudang kecil sekolah, Joko menerima tantangan segitiga korek api berantai memakai 3, 5, 7 batang; untuk 5 segitiga perlu 11 batang. Ia menjawab tantangan itu langkah demi langkah: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. penerapan penerapan Batang korek api pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai pola pada susunan benda tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Tantangan penutupnya: batang untuk 6 segitiga berantai. Kunci: 13 batang. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki pemeriksaan hasil pekerjaan tentang Batang korek api.</p>
+  <p>Contoh: Sewaktu mengatur jadwal piket di gudang kecil sekolah, Joko menerima tantangan segitiga korek api berantai memakai 3, 5, 7 batang; untuk 5 segitiga perlu 11 batang. Ia menjawab tantangan itu langkah demi langkah: segitiga pertama 3 batang, tiap tambahan segitiga menambah 2. penerapan Batang korek api pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai pola pada susunan benda tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Tantangan penutupnya: batang untuk 6 segitiga berantai. Kunci: 13 batang.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Batang korek api pada soal sehari-hari dalam bingkai pola pada susunan benda; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Batang korek api dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pola pada susunan benda ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Batang korek api pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -1726,7 +1726,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membaca tabel pada rangkaian pola pada tabel bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "tabel tambah 3:  3, 6, … berikutnya?", dan diakhiri pencocokan dengan kunci 9 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Fajar di kios fotokopi selagi menyiapkan laporan kelompok: persoalannya ialah tabel tambah 2 memuat 2, 4, 6, …; sel berikutnya 8. Tulisannya berbunyi: tiap sel bertambah 2 mengikuti barisnya. Di bawah catatan itu ia menambahkan latihan tabel tambah 3:  3, 6, … berikutnya? Kunci: 9. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki memprediksi isi sel.</p>
+  <p>Catatan kerja Fajar di kios fotokopi selagi menyiapkan laporan kelompok: persoalannya ialah tabel tambah 2 memuat 2, 4, 6, …; sel berikutnya 8. Tulisannya berbunyi: tiap sel bertambah 2 mengikuti barisnya. Di bawah catatan itu ia menambahkan latihan tabel tambah 3:  3, 6, … berikutnya? Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membaca tabel dalam bingkai pola pada tabel; kelanjutan berupa memprediksi isi sel dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pola pada tabel ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca tabel ini.</p>
   <h4>Keterkaitan</h4>
@@ -1873,7 +1873,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja penerapan Menyusun tabel pada soal sehari-hari pada pola pada tabel dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah tiap sel bertambah 3 mengikuti barisnya dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Maya di bengkel sepeda selagi mengukur keperluan lomba kelas: persoalannya ialah tabel tambah 3 memuat 3, 6, 9, …; sel berikutnya 12. Tulisannya berbunyi: tiap sel bertambah 3 mengikuti barisnya. penerapan penerapan Menyusun tabel pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai pola pada tabel tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Di bawah catatan itu ia menambahkan latihan tabel tambah 4:  4, 8, … berikutnya? Kunci: 12.</p>
+  <p>Catatan kerja Maya di bengkel sepeda selagi mengukur keperluan lomba kelas: persoalannya ialah tabel tambah 3 memuat 3, 6, 9, …; sel berikutnya 12. Tulisannya berbunyi: tiap sel bertambah 3 mengikuti barisnya. penerapan Menyusun tabel pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai pola pada tabel tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Di bawah catatan itu ia menambahkan latihan tabel tambah 4:  4, 8, … berikutnya? Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan Menyusun tabel pada soal sehari-hari pada pola pada tabel berhenti sebelum pokok menentukan periode; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pola pada tabel ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menyusun tabel pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -1937,7 +1937,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja mengamati selisih pada menebak suku ke-n tanpa rumus dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah dugaan diperiksa pada suku ke-4 yang cocok dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Dedi di halaman sekolah selagi mengatur jadwal piket menghadapi pola 3, 6, 9, 12 diduga bersuku ke-n sama dengan 3 tambah (n kurang 1) kali 3; suku ke-10 adalah 30. Penyelesaiannya berjalan sebagai berikut: dugaan diperiksa pada suku ke-4 yang cocok. Soal sejajar untuk latihan ialah suku ke-10 pola 3, 5, 7, … Kunci: 21. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki mencoba suku kecil.</p>
+  <p>Contoh: Bayangkan Dedi halaman sekolah selagi mengatur jadwal piket menghadapi pola 3, 6, 9, 12 diduga bersuku ke-n sama dengan 3 tambah (n kurang 1) kali 3; suku ke-10 adalah 30. Penyelesaiannya berjalan sebagai berikut: dugaan diperiksa pada suku ke-4 yang cocok. Soal sejajar untuk latihan ialah suku ke-10 pola 3, 5, 7, … Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup mengamati selisih pada menebak suku ke-n tanpa rumus berhenti sebelum pokok mencoba suku kecil; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menebak suku ke-n tanpa rumus ialah besaran, satuan, dan alat yang menjadi ciri subbab mengamati selisih ini.</p>
   <h4>Keterkaitan</h4>
@@ -1987,7 +1987,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur mencoba suku kecil pada rangkaian menebak suku ke-n tanpa rumus bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "suku ke-10 pola 3, 5, 7, …", dan diakhiri pencocokan dengan kunci 21 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Lala menerima tantangan pola 5, 7, 9, 11 diduga bersuku ke-n sama dengan 5 tambah (n kurang 1) kali 2; suku ke-10 adalah 23. Ia menjawab tantangan itu langkah demi langkah: dugaan diperiksa pada suku ke-4 yang cocok. Tantangan penutupnya: suku ke-10 pola 3, 5, 7, … Kunci: 21. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki menjelaskan aturan pola.</p>
+  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Lala menerima tantangan pola 5, 7, 9, 11 diduga bersuku ke-n sama dengan 5 tambah (n kurang 1) kali 2; suku ke-10 adalah 23. Ia menjawab tantangan itu langkah demi langkah: dugaan diperiksa pada suku ke-4 yang cocok. Tantangan penutupnya: suku ke-10 pola 3, 5, 7, … Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah mencoba suku kecil dalam bingkai menebak suku ke-n tanpa rumus; kelanjutan berupa menjelaskan aturan pola dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menebak suku ke-n tanpa rumus ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba suku kecil ini.</p>
   <h4>Keterkaitan</h4>
@@ -2038,7 +2038,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada menebak suku ke-n tanpa rumus, pengerjaan menjelaskan aturan pola mengikuti alur contohnya sendiri: dugaan diperiksa pada suku ke-4 yang cocok; sesudah itu latihan "suku ke-10 pola 3, 5, 7, …" dikerjakan dan dicocokkan dengan kunci 21.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tuti sedang merapikan catatan pelajaran di toko kelontong ketika menjumpai persoalan pola 6, 10, 14, 18 diduga bersuku ke-n sama dengan 6 tambah (n kurang 1) kali 4; suku ke-10 adalah 42. Ia menanganinya begini: dugaan diperiksa pada suku ke-4 yang cocok. Sesudah itu ia berlatih dengan suku ke-10 pola 3, 5, 7, … Kunci: 21. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki melanjutkan pola.</p>
+  <p>Contoh: Tuti sedang merapikan catatan pelajaran di toko kelontong ketika menjumpai persoalan pola 6, 10, 14, 18 diduga bersuku ke-n sama dengan 6 tambah (n kurang 1) kali 4; suku ke-10 adalah 42. Ia menanganinya begini: dugaan diperiksa pada suku ke-4 yang cocok. Sesudah itu ia berlatih dengan suku ke-10 pola 3, 5, 7, … Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menjelaskan aturan pola dalam bingkai menebak suku ke-n tanpa rumus; kelanjutan berupa melanjutkan pola dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menebak suku ke-n tanpa rumus ialah besaran, satuan, dan alat yang menjadi ciri subbab menjelaskan aturan pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -2088,9 +2088,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok melanjutkan pola dalam menebak suku ke-n tanpa rumus berdiri di atas pengertian berikut. Melanjutkan pola berarti meneruskan susunan dua suku atau lebih sesudah aturannya ditetapkan, untuk menunjukkan aturan itu bekerja berulang. Dalam menebak suku ke-n tanpa rumus hal itu bertumpu pada pengertian: menebak suku ke-n berarti menduga rumus umum dari beberapa suku awal yang diamati, lalu memeriksanya pada suku berikutnya sebelum dipakai. Karena itu melompat ke jawaban pokok tebakn tanpa memeriksa langkah dan syarat soalnya diperlakukan sebagai kekeliruan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pekerjaan dengan urutan terbalik: mulai dari kunci 21. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki membuat tabel pola, telusuri kembali langkah contoh pada melanjutkan pola, dan pastikan latihan "penutup untuknya: suku ke-10 pola 3, 5, 7, …" memang menuntut langkah yang sama pada menebak suku ke-n tanpa rumus.</p>
+  <p>Periksa pekerjaan dengan urutan terbalik: mulai dari kunci 21.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih melanjutkan pola, Bagas menerima tantangan maya beraktivitas mengukur keperluan lomba kelas di dapur rumah dan memperoleh soal pola 5, 9, 13, 17 diduga bersuku ke-n sama dengan 5 tambah (n kurang 1) kali 4; suku ke-10 adalah 41. Ia menulis langkahnya dengan teliti: dugaan diperiksa pada suku ke-4 yang cocok. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: penutup untuknya: suku ke-10 pola 3, 5, 7, … Kunci: 21. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki membuat tabel pola.</p>
+  <p>Contoh: Sewaktu berlatih melanjutkan pola, Bagas menerima tantangan Maya beraktivitas mengukur keperluan lomba kelas di dapur rumah dan memperoleh soal pola 5, 9, 13, 17 diduga bersuku ke-n sama dengan 5 tambah (n kurang 1) kali 4; suku ke-10 adalah 41. Ia menulis langkahnya dengan teliti: dugaan diperiksa pada suku ke-4 yang cocok. Ia menjawab tantangan itu langkah demi langkah:  Tantangan penutupnya: penutup untuknya: suku ke-10 pola 3, 5, 7, … Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan melanjutkan pola saja. Begitu pembahasan menyentuh membuat tabel pola, wilayahnya sudah berpindah ke subbab berikutnya dalam menebak suku ke-n tanpa rumus. Penanda batasnya pada menebak suku ke-n tanpa rumus ialah besaran, satuan, dan alat yang menjadi ciri subbab melanjutkan pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -2141,7 +2141,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa membuat tabel pola: mulai dari kunci 21, telusuri kembali langkah contoh pada menebak suku ke-n tanpa rumus, dan pastikan latihan "suku ke-10 pola 3, 5, 7, …" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dedi sedang memeriksa ukuran peralatan di taman dekat rumah ketika menjumpai persoalan pola 3, 6, 9, 12 diduga bersuku ke-n sama dengan 3 tambah (n kurang 1) kali 3; suku ke-10 adalah 30. Ia menanganinya begini: dugaan diperiksa pada suku ke-4 yang cocok. Sesudah itu ia berlatih dengan suku ke-10 pola 3, 5, 7, … Kunci: 21. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki penerapan Mengamati selisih pada soal sehari-hari.</p>
+  <p>Contoh: Dedi sedang memeriksa ukuran peralatan di taman dekat rumah ketika menjumpai persoalan pola 3, 6, 9, 12 diduga bersuku ke-n sama dengan 3 tambah (n kurang 1) kali 3; suku ke-10 adalah 30. Ia menanganinya begini: dugaan diperiksa pada suku ke-4 yang cocok. Sesudah itu ia berlatih dengan suku ke-10 pola 3, 5, 7, … Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membuat tabel pola saja. Begitu pembahasan menyentuh penerapan Mengamati selisih pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam menebak suku ke-n tanpa rumus. Penanda batasnya pada menebak suku ke-n tanpa rumus ialah besaran, satuan, dan alat yang menjadi ciri subbab membuat tabel pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -2191,7 +2191,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, penerapan Mengamati selisih pada soal sehari-hari dikerjakan dengan membaca soal menebak suku ke-n tanpa rumus, meniru alur contoh dari langkah dugaan diperiksa pada suku ke-4 yang cocok, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bima beraktivitas merapikan catatan pelajaran di pasar pagi dan memperoleh soal pola 4, 6, 8, 10 diduga bersuku ke-n sama dengan 4 tambah (n kurang 1) kali 2; suku ke-10 adalah 22. Ia menulis langkahnya dengan teliti: dugaan diperiksa pada suku ke-4 yang cocok. penerapan Mengamati selisih pada soal sehari-hari membuktikan bahwa menebak suku ke-n tanpa rumus bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Latihan penutup untuknya: suku ke-10 pola 3, 5, 7, … Kunci: 21. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki pemeriksaan hasil pekerjaan tentang Mengamati selisih.</p>
+  <p>Contoh berbentuk cerita: Bima beraktivitas merapikan catatan pelajaran di pasar pagi dan memperoleh soal pola 4, 6, 8, 10 diduga bersuku ke-n sama dengan 4 tambah (n kurang 1) kali 2; suku ke-10 adalah 22. Ia menulis langkahnya dengan teliti: dugaan diperiksa pada suku ke-4 yang cocok. penerapan Mengamati selisih pada soal sehari-hari membuktikan bahwa menebak suku ke-n tanpa rumus bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Latihan penutup untuknya: suku ke-10 pola 3, 5, 7, … Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Mengamati selisih pada soal sehari-hari dalam bingkai menebak suku ke-n tanpa rumus; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Mengamati selisih dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menebak suku ke-n tanpa rumus ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Mengamati selisih pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -2241,7 +2241,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Mengamati selisih: mulai dari kunci 21, telusuri kembali langkah contoh pada menebak suku ke-n tanpa rumus, dan pastikan latihan "suku ke-10 pola 3, 5, 7, …" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Lala di kios fotokopi tentang pola 3, 5, 7, 9 diduga bersuku ke-n sama dengan 3 tambah (n kurang 1) kali 2; suku ke-10 adalah 21. Lala menjawab sambil menulis: dugaan diperiksa pada suku ke-4 yang cocok. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Mengamati selisih ialah kesesuaian satuan dan kewajaran hasil menebak suku ke-n tanpa rumus; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Guru menutup dengan latihan suku ke-10 pola 3, 5, 7, … Kunci: 21. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki sisa berulang.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Lala di kios fotokopi tentang pola 3, 5, 7, 9 diduga bersuku ke-n sama dengan 3 tambah (n kurang 1) kali 2; suku ke-10 adalah 21. Lala menjawab sambil menulis: dugaan diperiksa pada suku ke-4 yang cocok. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Mengamati selisih ialah kesesuaian satuan dan kewajaran hasil menebak suku ke-n tanpa rumus; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Guru menutup dengan latihan suku ke-10 pola 3, 5, 7, … Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang Mengamati selisih dalam bingkai menebak suku ke-n tanpa rumus; kelanjutan berupa sisa berulang dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menebak suku ke-n tanpa rumus ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Mengamati selisih ini.</p>
   <h4>Keterkaitan</h4>
@@ -2297,7 +2297,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada pola pada sisa pembagian, pengerjaan sisa berulang mengikuti alur contohnya sendiri: 31 dibagi 5 adalah 6 sisa 1; sesudah itu latihan "bilangan berikutnya pada pola itu dan sisanya dibagi 5" dikerjakan dan dicocokkan dengan kunci 36, sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Nina beraktivitas menyiapkan laporan kelompok di halaman sekolah dan memperoleh soal bilangan 21, 26, 31 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Ia menulis langkahnya dengan teliti: 31 dibagi 5 adalah 6 sisa 1. Latihan penutup untuknya: bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 36, sisa 1. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki contoh.</p>
+  <p>Contoh berbentuk cerita: Nina beraktivitas menyiapkan laporan kelompok di halaman sekolah dan memperoleh soal bilangan 21, 26, 31 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Ia menulis langkahnya dengan teliti: 31 dibagi 5 adalah 6 sisa 1. Latihan penutup untuknya: bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 36, sisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah sisa berulang dalam bingkai pola pada sisa pembagian; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pola pada sisa pembagian ialah besaran, satuan, dan alat yang menjadi ciri subbab sisa berulang ini.</p>
   <h4>Keterkaitan</h4>
@@ -2342,7 +2342,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama 26 dibagi 5 adalah 5 sisa 1; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bilangan 16, 21, 26 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Pengerjaan: 26 dibagi 5 adalah 5 sisa 1. Latihan: bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 31, sisa 1. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bilangan 16, 21, 26 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Pengerjaan: 26 dibagi 5 adalah 5 sisa 1. Latihan: bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 31, sisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa suku berikutnya pada pola pada sisa pembagian" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2371,7 +2371,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa suku berikutnya dalam pola pada sisa pembagian, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari 31 dibagi 5 adalah 6 sisa 1 — kemudian menguji diri pada "bilangan berikutnya pada pola itu dan sisanya dibagi 5." yang jawabannya 36, sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Putri di dapur rumah selagi membantu pekerjaan rumah: persoalannya ialah bilangan 21, 26, 31 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Tulisannya berbunyi: 31 dibagi 5 adalah 6 sisa 1. Pemeriksaan pada memeriksa suku berikutnya mencocokkan tiap baris pekerjaan pola pada sisa pembagian dengan tuntutan soalnya satu per satu. Di bawah catatan itu ia menambahkan latihan bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 36, sisa 1. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki melanjutkan pola.</p>
+  <p>Catatan kerja Putri di dapur rumah selagi membantu pekerjaan rumah: persoalannya ialah bilangan 21, 26, 31 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Tulisannya berbunyi: 31 dibagi 5 adalah 6 sisa 1. Pemeriksaan pada memeriksa suku berikutnya mencocokkan tiap baris pekerjaan pola pada sisa pembagian dengan tuntutan soalnya satu per satu. Di bawah catatan itu ia menambahkan latihan bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 36, sisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memeriksa suku berikutnya saja. Begitu pembahasan menyentuh melanjutkan pola, wilayahnya sudah berpindah ke subbab berikutnya dalam pola pada sisa pembagian. Penanda batasnya pada pola pada sisa pembagian ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa suku berikutnya ini.</p>
   <h4>Keterkaitan</h4>
@@ -2415,7 +2415,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa melanjutkan pola: mulai dari kunci 41, sisa 1, telusuri kembali langkah contoh pada pola pada sisa pembagian, dan pastikan latihan "bilangan berikutnya pada pola itu dan sisanya dibagi 5." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Tuti di balai warga selagi membantu pekerjaan rumah: persoalannya ialah bilangan 26, 31, 36 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Tulisannya berbunyi: 36 dibagi 5 adalah 7 sisa 1. Di bawah catatan itu ia menambahkan latihan bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 41, sisa 1. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki menjelaskan aturan pola.</p>
+  <p>Catatan kerja Tuti di balai warga selagi membantu pekerjaan rumah: persoalannya ialah bilangan 26, 31, 36 semuanya bersisa 1 bila dibagi 5 karena bertambah 5. Tulisannya berbunyi: 36 dibagi 5 adalah 7 sisa 1. Di bawah catatan itu ia menambahkan latihan bilangan berikutnya pada pola itu dan sisanya dibagi 5. Kunci: 41, sisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup melanjutkan pola pada pola pada sisa pembagian berhenti sebelum pokok menjelaskan aturan pola; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pola pada sisa pembagian ialah besaran, satuan, dan alat yang menjadi ciri subbab melanjutkan pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -2499,7 +2499,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Yang pertama ditangkap pembaca ialah pengertian Selisih bilangan kuadrat: Selisih dua bilangan kuadrat berurutan selalu bilangan ganjil, dan selisih itu membesar dua setiap kali: 4−1=3, 9−4=5, 16−9=7.</li>
-    <li>Sesudah pengertian itu, latihan "selisih 81−64" dikerjakan sampai kunci 17..</li>
+    <li>Sesudah pengertian itu, latihan "selisih 81−64" dikerjakan sampai kunci 17.</li>
     <li>Bagian ini tidak mengulang Menjelaskan aturan pola; ia melangkah khusus ke pekerjaan Selisih bilangan kuadrat.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2561,7 +2561,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja contoh pada pola pada bilangan kuadrat dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah selisih kuadrat berurutan adalah ganjil 3, 5, 7, 9 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Joko di pos ronda selagi merapikan catatan pelajaran: persoalannya ialah selisih 4 dan 1 adalah 3, selisih 9 dan 4 adalah 5, selisih 16 dan 9 adalah 7; kuadrat berikutnya 25. Tulisannya berbunyi: selisih kuadrat berurutan adalah ganjil 3, 5, 7, 9. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari pola pada bilangan kuadrat sebelum kegiatan lain dikerjakan. Di bawah catatan itu ia menambahkan latihan selisih 36 dan 25. Kunci: 11. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki melanjutkan pola.</p>
+  <p>Catatan kerja Joko di pos ronda selagi merapikan catatan pelajaran: persoalannya ialah selisih 4 dan 1 adalah 3, selisih 9 dan 4 adalah 5, selisih 16 dan 9 adalah 7; kuadrat berikutnya 25. Tulisannya berbunyi: selisih kuadrat berurutan adalah ganjil 3, 5, 7, 9. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari pola pada bilangan kuadrat sebelum kegiatan lain dikerjakan. Di bawah catatan itu ia menambahkan latihan selisih 36 dan 25. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh melanjutkan pola, wilayahnya sudah berpindah ke subbab berikutnya dalam pola pada bilangan kuadrat. Penanda batasnya pada pola pada bilangan kuadrat ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -2828,7 +2828,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, menyusun baris dikerjakan dengan membaca soal pola pada segitiga bilangan, meniru alur contoh dari langkah tiap bilangan adalah jumlah dua bilangan di atasnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Nina sedang membantu pekerjaan rumah di warung ibu ketika menjumpai persoalan baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Ia menanganinya begini: tiap bilangan adalah jumlah dua bilangan di atasnya. Sesudah itu ia berlatih dengan bilangan tengah baris 1 2 1. Kunci: 2. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki membaca pola.</p>
+  <p>Contoh: Nina sedang membantu pekerjaan rumah di warung ibu ketika menjumpai persoalan baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Ia menanganinya begini: tiap bilangan adalah jumlah dua bilangan di atasnya. Sesudah itu ia berlatih dengan bilangan tengah baris 1 2 1. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyusun baris dalam bingkai pola pada segitiga bilangan; kelanjutan berupa membaca pola dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pola pada segitiga bilangan ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun baris ini.</p>
   <h4>Keterkaitan</h4>
@@ -2919,53 +2919,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil contoh pada pola pada segitiga bilangan dalam rangkaian pola pada segitiga bilangan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah membaca pola dan sebelum melanjutkan pola, dan tekanan contoh tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "bilangan tengah baris 1 2 1." dalam konteks pola pada segitiga bilangan sampai memperoleh kunci 2</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok segitigabil tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <li>Inti bahasan subbab ini adalah contoh pada pola pada segitiga bilangan: pengertian, pengerjaan, dan pemeriksaannya di dalam pola pada segitiga bilangan.</li>\n    <li>Keterampilan menuntaskan "bilangan tengah baris 1 2 1." dalam konteks pola pada segitiga bilangan sampai memperoleh kunci 2</li>\n    <li>Kebiasaan memeriksa kembali jawaban contoh pada pola pada segitiga bilangan dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi pokok segitigabil agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas contoh di dalam rangkaian pola pada segitiga bilangan yang tidak dibahas subbab lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam pola pada segitiga bilangan, apalagi bila sampai melompat ke jawaban pokok segitigabil tanpa memeriksa langkah dan syarat soalnya. Kedudukannya khas: subbab ini berdiri sesudah membaca pola dan sebelum melanjutkan pola, dan tekanan contoh tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal pola pada segitiga bilangan, meniru alur contoh dari langkah tiap bilangan adalah jumlah dua bilangan di atasnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Sari di pasar pagi tentang baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Sari menjawab sambil menulis: tiap bilangan adalah jumlah dua bilangan di atasnya. Kedudukan contoh di sini ialah jembatan: sesudah contoh pola pada segitiga bilangan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Guru menutup dengan latihan bilangan tengah baris 1 2 1. Kunci: 2. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki melanjutkan pola.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh melanjutkan pola, wilayahnya sudah berpindah ke subbab berikutnya dalam pola pada segitiga bilangan. Penanda batasnya pada pola pada segitiga bilangan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca pola dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada pola pada segitiga bilangan. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat contoh karena melompat ke jawaban pokok segitigabil tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Contoh pada pola pada segitiga bilangan berarti pokok yang dikerjakan pada contoh berikut dalam pola pada segitiga bilangan: Contoh dalam percakapan: guru bertanya kepada Sari di pasar pagi tentang baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Sari menjawab sambil menulis: tiap bilangan adalah ju Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur contoh pada pola pada segitiga bilangan: tiru pengerjaan contohnya (Contoh dalam percakapan: guru bertanya kepada Sari di pasar pagi tentang baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Sari menjawab sambil menulis: tiap bilangan adalah ju), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh dalam percakapan: guru bertanya kepada Sari di pasar pagi tentang baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Sari menjawab sambil menulis: tiap bilangan adalah jumlah dua bilangan di atasnya. Kedudukan contoh di sini ialah jembatan: sesudah contoh pola pada segitiga bilangan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Guru menutup dengan latihan bilangan tengah baris 1 2 1. Kunci: 2.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah contoh pada pola pada segitiga bilangan saja; begitu pembahasan menyentuh melanjutkan pola pada pola pada segitiga bilangan, wilayahnya berpindah ke subbab berikutnya dalam pola pada segitiga bilangan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membaca pola, pembahasan bergerak ke contoh pada pola pada segitiga bilangan dan hasilnya menjadi modal memasuki melanjutkan pola pada pola pada segitiga bilangan. Sumber belajar yang sejalan untuk pokok pola pada segitiga bilangan pada subbab contoh pada pola pada segitiga bilangan: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada contoh pada pola pada segitiga bilangan karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
 
   <details>
   <summary><h3>D. Melanjutkan pola pada pola pada segitiga bilangan</h3></summary>
@@ -3036,7 +2996,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menjelaskan aturan pola mengikuti alur pengerjaan contohnya sendiri: mula-mula aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; sesudah itu tiap bilangan adalah jumlah dua bilangan di atasnya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Pengerjaan: aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; tiap bilangan adalah jumlah dua bilangan di atasnya. Latihan: bilangan tengah baris 1 2 1. Kunci: 2. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: baris segitiga Pascal 1; 1 1; 1 2 1; 1 3 3 1; baris berikutnya 1 4 6 4 1. Pengerjaan: aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; tiap bilangan adalah jumlah dua bilangan di atasnya. Latihan: bilangan tengah baris 1 2 1. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan aturan pola; sambungan materinya diteruskan pada bab berikutnya, "Taksiran suku besar".</p>
   <h4>Keterkaitan</h4>
@@ -3072,11 +3032,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan aturan pola dari suku-suku awal, kalikan selisih tetap dengan banyak langkah menuju kedudukan yang ditaksir, tambahkan pada suku pertama, dan nyatakan hasilnya sebagai taksiran sebelum diperiksa dengan cara yang sama pada kedudukan kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pola 5, 8, 11, 14 beraturan tambah 3; suku ke-100 ditaksir dari suku pertama dengan 99 langkah: 5 + 99×3 = 302. Pengerjaan: banyak langkah dari kedudukan pertama ke kedudukan ke-100 adalah 99, dan tiap langkah menambah 3. Latihan: taksir suku ke-50 pola 4, 9, 14 dengan aturan tambah 5. Kunci: 249, dari 4 + 49×5.</p>
+  <p>Contoh: pola 5, 8, 11, 14 beraturan tambah 3; suku ke-100 ditaksir dari suku pertama dengan 99 langkah: 5 + 99×3 = 302. Pengerjaan: banyak langkah dari kedudukan pertama kedudukan ke-100 adalah 99, dan tiap langkah menambah 3. Latihan: taksir suku ke-50 pola 4, 9, 14 dengan aturan tambah 5. Kunci: 249, dari 4 + 49×5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir nilai suku berkedudukan jauh dengan aturan yang sudah pasti. Pola yang aturannya belum ditemukan tidak ditaksir di sini; menemukan aturan itu adalah pekerjaan subbab pola sebelumnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal menjelaskan aturan pola dipakai di sini untuk melompat jauh ke kedudukan besar; hasilnya menjadi modal memasuki contoh taksiran pada subbab berikutnya dalam Taksiran suku besar. Sumber belajar yang sejalan untuk pokok taksiran suku besar pada subbab menaksir nilai: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
+  <p>Bekal menjelaskan aturan pola dipakai di sini untuk melompat jauh kedudukan besar; hasilnya menjadi modal memasuki contoh taksiran pada subbab berikutnya dalam Taksiran suku besar. Sumber belajar yang sejalan untuk pokok taksiran suku besar pada subbab menaksir nilai: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khasnya ialah mengalikan selisih dengan nomor kedudukan itu sendiri, bukan dengan banyak langkah dari suku pertama. Suku ke-100 pola tambah 3 dari 5 adalah 5 + 99×3 = 302, bukan 5 + 100×3 = 305.</p>
   
@@ -3124,7 +3084,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur contoh pada rangkaian taksiran suku besar bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "suku ke-50 pola 2, 5, 8, …", dan diakhiri pencocokan dengan kunci 149 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Eko beraktivitas menimbang bahan prakarya di serambi masjid dan memperoleh soal suku ke-100 barisan 4, 7, 10, … ditaksir dari aturan +3: nilainya 4 tambah 99 kali 3 = 301, ditaksir kira-kira 300. Ia menulis langkahnya dengan teliti: taksiran diperoleh dari rumus dugaan yang sama. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari taksiran suku besar sebelum kegiatan lain dikerjakan. Latihan penutup untuknya: suku ke-50 pola 2, 5, 8, … Kunci: 149. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki memeriksa suku berikutnya.</p>
+  <p>Contoh berbentuk cerita: Eko beraktivitas menimbang bahan prakarya di serambi masjid dan memperoleh soal suku ke-100 barisan 4, 7, 10, … ditaksir dari aturan +3: nilainya 4 tambah 99 kali 3 = 301, ditaksir kira-kira 300. Ia menulis langkahnya dengan teliti: taksiran diperoleh dari rumus dugaan yang sama. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari taksiran suku besar sebelum kegiatan lain dikerjakan. Latihan penutup untuknya: suku ke-50 pola 2, 5, 8, … Kunci: 149.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup contoh pada taksiran suku besar berhenti sebelum pokok memeriksa suku berikutnya; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -3173,7 +3133,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada taksiran suku besar, pengerjaan memeriksa suku berikutnya mengikuti alur contohnya sendiri: taksiran diperoleh dari rumus dugaan yang sama; sesudah itu latihan "suku ke-50 pola 2, 5, 8, …" dikerjakan dan dicocokkan dengan kunci 149.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sari di taman dekat rumah selagi menyiapkan laporan kelompok menghadapi suku ke-100 barisan 3, 6, 9, … ditaksir dari aturan +3: nilainya 3 tambah 99 kali 3 = 300, ditaksir kira-kira 300. Penyelesaiannya berjalan sebagai berikut: taksiran diperoleh dari rumus dugaan yang sama. Pemeriksaan pada memeriksa suku berikutnya mencocokkan tiap baris pekerjaan taksiran suku besar dengan tuntutan soalnya satu per satu. Soal sejajar untuk latihan ialah suku ke-50 pola 2, 5, 8, … Kunci: 149. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki membuat tabel pola.</p>
+  <p>Contoh: Bayangkan Sari di taman dekat rumah selagi menyiapkan laporan kelompok menghadapi suku ke-100 barisan 3, 6, 9, … ditaksir dari aturan +3: nilainya 3 tambah 99 kali 3 = 300, ditaksir kira-kira 300. Penyelesaiannya berjalan sebagai berikut: taksiran diperoleh dari rumus dugaan yang sama. Pemeriksaan pada memeriksa suku berikutnya mencocokkan tiap baris pekerjaan taksiran suku besar dengan tuntutan soalnya satu per satu. Soal sejajar untuk latihan ialah suku ke-50 pola 2, 5, 8, … Kunci: 149.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memeriksa suku berikutnya dalam bingkai taksiran suku besar; kelanjutan berupa membuat tabel pola dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa suku berikutnya ini.</p>
   <h4>Keterkaitan</h4>
@@ -3218,7 +3178,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja membuat tabel pola pada taksiran suku besar dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah taksiran diperoleh dari rumus dugaan yang sama dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu merapikan catatan pelajaran di bengkel sepeda, Nina menerima tantangan suku ke-100 barisan 3, 6, 9, … ditaksir dari aturan +3: nilainya 3 tambah 99 kali 3 = 300, ditaksir kira-kira 300. Ia menjawab tantangan itu langkah demi langkah: taksiran diperoleh dari rumus dugaan yang sama. Tantangan penutupnya: suku ke-50 pola 2, 5, 8, … Kunci: 149. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menjelaskan aturan pola.</p>
+  <p>Contoh: Sewaktu merapikan catatan pelajaran di bengkel sepeda, Nina menerima tantangan suku ke-100 barisan 3, 6, 9, … ditaksir dari aturan +3: nilainya 3 tambah 99 kali 3 = 300, ditaksir kira-kira 300. Ia menjawab tantangan itu langkah demi langkah: taksiran diperoleh dari rumus dugaan yang sama. Tantangan penutupnya: suku ke-50 pola 2, 5, 8, … Kunci: 149.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membuat tabel pola saja. Begitu pembahasan menyentuh menjelaskan aturan pola, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran suku besar. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab membuat tabel pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -3264,7 +3224,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah menjelaskan aturan pola dapat ditulis bernomor: (1) baca persoalan taksiran suku besar dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu taksiran diperoleh dari rumus dugaan yang sama; (3) uji pada latihan "suku ke-50 pola 2, 5, 8, …"; (4) cocokkan dengan kunci 149.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas merapikan catatan pelajaran di kelas seusai pelajaran dan memperoleh soal suku ke-100 barisan 4, 7, 10, … ditaksir dari aturan +3: nilainya 4 tambah 99 kali 3 = 301, ditaksir kira-kira 300. Ia menulis langkahnya dengan teliti: taksiran diperoleh dari rumus dugaan yang sama. Latihan penutup untuknya: suku ke-50 pola 2, 5, 8, … Kunci: 149. Hasil pengerjaan itu menjadi bekal Lala sebelum memasuki penerapan Menaksir nilai pada soal sehari-hari.</p>
+  <p>Contoh berbentuk cerita: Lala beraktivitas merapikan catatan pelajaran di kelas seusai pelajaran dan memperoleh soal suku ke-100 barisan 4, 7, 10, … ditaksir dari aturan +3: nilainya 4 tambah 99 kali 3 = 301, ditaksir kira-kira 300. Ia menulis langkahnya dengan teliti: taksiran diperoleh dari rumus dugaan yang sama. Latihan penutup untuknya: suku ke-50 pola 2, 5, 8, … Kunci: 149.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menjelaskan aturan pola dalam bingkai taksiran suku besar; kelanjutan berupa penerapan Menaksir nilai pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab menjelaskan aturan pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -3311,7 +3271,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, penerapan Menaksir nilai pada soal sehari-hari dikerjakan dengan membaca soal taksiran suku besar, meniru alur contoh dari langkah dengan patokan satu liter air kira-kira 1 kg, taksirannya kira-kira 50 kg pada penerapan menaksir nilai pada soal sehari-hari, hitungan taksiran suku besar dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Nina di perpustakaan kecil tentang massa se karung beras ditaksir dari pembanding satu liter air; karung itu kira-kira 50 liter ukurannya Nina menjawab sambil menulis: dengan patokan satu liter air kira-kira 1 kg, taksirannya kira-kira 50 kg Pada penerapan Menaksir nilai pada soal sehari-hari, hitungan taksiran suku besar dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Guru menutup dengan latihan taksir massa 25 liter air Kunci: kira-kira 25 kg. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki pemeriksaan hasil pekerjaan tentang Menaksir nilai.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Nina di perpustakaan kecil tentang massa se karung beras ditaksir dari pembanding satu liter air; karung itu kira-kira 50 liter ukurannya Nina menjawab sambil menulis: dengan patokan satu liter air kira-kira 1 kg, taksirannya kira-kira 50 kg Pada penerapan Menaksir nilai pada soal sehari-hari, hitungan taksiran suku besar dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Guru menutup dengan latihan taksir massa 25 liter air Kunci: kira-kira 25 kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Menaksir nilai pada soal sehari-hari dalam bingkai taksiran suku besar; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Menaksir nilai dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menaksir nilai pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -3349,52 +3309,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Menaksir nilai sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan pemeriksaan hasil pekerjaan tentang menaksir nilai diharapkan sanggup bekerja sendiri pada taksiran suku besar: ia menyelesaikan "latihan pada subbab ini" dan mencocokkannya dengan kunci kunci yang tertulis.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengapa pemeriksaan hasil pekerjaan tentang Menaksir nilai ditempatkan pada rangkaian taksiran suku besar dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "taksir massa 25 liter air" dalam konteks taksiran suku besar sampai memperoleh kunci kira-kira 25 kg</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pemeriksaan hasil pekerjaan tentang Menaksir nilai wajib dihindari — pokok taksirsuku tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah pemeriksaan hasil pekerjaan tentang menaksir nilai pada taksiran suku besar, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menuntaskan "taksir massa 25 liter air" dalam konteks taksiran suku besar sampai memperoleh kunci kira-kira 25 kg</li>\n    <li>Ketelitian membedakan contoh dan latihan pada pemeriksaan hasil pekerjaan tentang menaksir nilai: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut hitungan baru berkunci kunci yang tertulis.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menaksir adalah memperkirakan besaran dengan pembanding yang dikenal sebelum alat ukur dipakai, lalu hasilnya dipakai menilai kewajaran bacaan alat. Pengertian yang bekerja pada pemeriksaan hasil pekerjaan tentang Menaksir nilai ialah ini: Pokok ini ditegaskan lagi dari sisi pokok taksirsuku agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas pemeriksaan hasil pekerjaan tentang Menaksir nilai di dalam rangkaian taksiran suku besar yang tidak dibahas subbab lain. Karena itu pembahasan pemeriksaan hasil pekerjaan tentang Menaksir nilai tidak dapat ditukar dengan subbab lain dalam taksiran suku besar, apalagi bila sampai melompat ke jawaban pokok taksirsuku tanpa memeriksa langkah dan syarat soalnya. Kedudukannya khas: subbab ini berdiri sesudah penerapan Menaksir nilai pada soal sehari-hari dan sebelum salah menentukan selisih, dan tekanan pemeriksaan hasil pekerjaan tentang Menaksir nilai tidak dibahas oleh keduanya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Menaksir nilai: mulai dari kunci kira-kira 25 kg, telusuri kembali langkah contoh pada taksiran suku besar, dan pastikan latihan "taksir massa 25 liter air" memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di bengkel sepeda, Maya yang tengah memeriksa ukuran peralatan diminta menuntaskan massa se karung beras ditaksir dari pembanding satu liter air; karung itu kira-kira 40 liter ukurannya Cara menyelesaikannya: dengan patokan satu liter air kira-kira 1 kg, taksirannya kira-kira 40 kg Subbab pemeriksaan hasil pekerjaan tentang Menaksir nilai menutup rangkaian taksiran suku besar dengan memeriksa pekerjaan memakai cara kedua yang berbeda dari cara pertama. Latihan lanjutannya berbunyi taksir massa 25 liter air Kunci: kira-kira 25 kg. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki salah menentukan selisih.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang Menaksir nilai dalam bingkai taksiran suku besar; kelanjutan berupa salah menentukan selisih dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Menaksir nilai ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari penerapan Menaksir nilai pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pemeriksaan hasil pekerjaan tentang Menaksir nilai sebagai tekanan baru pada taksiran suku besar. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang Menaksir nilai adalah melompat ke jawaban pokok taksirsuku tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "taksir massa 25 liter air" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci kira-kira 25 kg melalui cara kedua.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud pemeriksaan hasil pekerjaan tentang menaksir nilai di sini ialah pokok yang tampak pada contoh subbab ini — Contoh dalam kisah: di bengkel sepeda, Maya yang tengah memeriksa ukuran peralatan diminta menuntaskan massa se karung beras ditaksir dari pembanding satu liter air; karung itu kira-kira 40 liter ukur — dan pengertian itu tidak dicampur dengan pokok salah menentukan selisih maupun penerapan menaksir nilai pada soal sehari-hari.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok pemeriksaan hasil pekerjaan tentang menaksir nilai ialah membaca contohnya sampai tuntas (Contoh dalam kisah: di bengkel sepeda, Maya yang tengah memeriksa ukuran peralatan diminta menuntaskan massa se karung beras ditaksir dari pembanding satu liter air; karung itu kir), mengulangi langkah yang sama pada "latihan pada subbab ini", dan memeriksa jawaban akhir terhadap kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh dalam kisah: di bengkel sepeda, Maya yang tengah memeriksa ukuran peralatan diminta menuntaskan massa se karung beras ditaksir dari pembanding satu liter air; karung itu kira-kira 40 liter ukurannya Cara menyelesaikannya: dengan patokan satu liter air kira-kira 1 kg, taksirannya kira-kira 40 kg Subbab pemeriksaan hasil pekerjaan tentang Menaksir nilai menutup rangkaian taksiran suku besar dengan memeriksa pekerjaan memakai cara kedua yang berbeda dari cara pertama. Latihan lanjutannya berbunyi taksir massa 25 liter air Kunci: kira-kira 25 kg.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang menaksir nilai pada taksiran suku besar dibatasi sampai latihan berkunci kunci yang tertulis; bahasan salah menentukan selisih dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil pemeriksaan hasil pekerjaan tentang menaksir nilai dipakai lagi pada salah menentukan selisih dan berdiri di atas bekal penerapan menaksir nilai pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok taksiran suku besar pada subbab pemeriksaan hasil pekerjaan tentang menaksir nilai: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang menaksir nilai adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci kunci yang tertulis.</p>\n  </details>
 
 </details>
 
@@ -3417,7 +3338,7 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok kesalahan38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada salah menentukan selisih: Ilustrasinya, kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
+  <p>Pokok ini ditegaskan lagi dari sisi pokok kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada salah menentukan selisih: Ilustrasinya, kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa klaim pada salah menentukan selisih dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 5, 9, … ialah 21, bukan 17.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3438,10 +3359,10 @@
   <ul>
     <li>Kedudukan terlalu cepat menyimpulkan terhadap subbab sebelum dan sesudahnya dalam kesalahan lazim pada pola</li>
     <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada terlalu cepat menyimpulkan wajib dihindari — pokok kesalahan38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada terlalu cepat menyimpulkan wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada terlalu cepat menyimpulkan ialah ini: Bab kesalahan lazim pola dan barisan mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan yang memperlihatkannya ialah kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan terlalu cepat menyimpulkan tidak dapat ditukar dengan subbab lain dalam kesalahan lazim pada pola, apalagi bila sampai melompat ke jawaban pokok kesalahan38 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada terlalu cepat menyimpulkan ialah ini: Bab kesalahan lazim pola dan barisan mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan yang memperlihatkannya ialah kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan terlalu cepat menyimpulkan tidak dapat ditukar dengan subbab lain dalam kesalahan lazim pada pola, apalagi bila sampai melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk terlalu cepat menyimpulkan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 5, 9, … suku ke-4." yang jawabannya 17. Pemeriksaan balik menutup rangkaian terlalu cepat menyimpulkan ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3480,10 +3401,10 @@
   <ul>
     <li>Letak melanjutkan pola di antara subbab-subbab kesalahan lazim pada pola beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "barisan 7, 10, … suku ke-4." sampai memperoleh kunci 16</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok kesalahan38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada melanjutkan pola ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan melanjutkan pola tidak dapat ditukar dengan subbab lain dalam kesalahan lazim pada pola, apalagi bila sampai melompat ke jawaban pokok kesalahan38 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada melanjutkan pola ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan melanjutkan pola tidak dapat ditukar dengan subbab lain dalam kesalahan lazim pada pola, apalagi bila sampai melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada melanjutkan pola bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 7, 10, … suku ke-4.", dan diakhiri pencocokan dengan kunci 16 serta pengerjaan balik khas kesalahan lazim pada pola.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3511,10 +3432,10 @@
   <ul>
     <li>Pengertian kesalahan lazim pada pola sebagaimana dipakai khusus oleh memeriksa suku berikutnya</li>
     <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 11, 14, … ialah 23" sampai memperoleh kunci klaim salah; suku ke-6 ialah 26; suku ke-6 ialah 26</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa suku berikutnya wajib dihindari — pokok kesalahan38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa suku berikutnya wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim pola dan barisan mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Subbab memeriksa suku berikutnya menerapkan pengertian kesalahan lazim pada pola itu pada keadaan khasnya sendiri: kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok kesalahan38 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Bab kesalahan lazim pola dan barisan mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Subbab memeriksa suku berikutnya menerapkan pengertian kesalahan lazim pada pola itu pada keadaan khasnya sendiri: kesalahan pada pola dan barisan dibetulkan dengan memeriksa syarat soal lebih dulu. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa klaim pada memeriksa suku berikutnya pada kesalahan lazim pada pola dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 8, 10, … ialah 16, bukan 14.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3605,10 +3526,10 @@
   <ul>
     <li>Kedudukan melanjutkan pola terhadap subbab sebelum dan sesudahnya dalam soal cerita pola</li>
     <li>Keterampilan menuntaskan "barisan 7, 11, … suku ke-4." sampai memperoleh kunci 19</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok cerita38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok cerita tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam soal cerita pola, kedudukan melanjutkan pola bertumpu pada pengertian berikut. Soal cerita pola dan barisan menuntut soal keseharian diterjemahkan menjadi hitungan pola dan barisan, yang di dalam subbab melanjutkan pola ditekankan secara khusus, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Wujud nyatanya tampak ketika cerita sehari-hari diterjemahkan menjadi satu hitungan pokok pola dan barisan; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok cerita38 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama melanjutkan pola.</p>
+  <p>Dalam soal cerita pola, kedudukan melanjutkan pola bertumpu pada pengertian berikut. Soal cerita pola dan barisan menuntut soal keseharian diterjemahkan menjadi hitungan pola dan barisan, yang di dalam subbab melanjutkan pola ditekankan secara khusus, dikerjakan runtut, dan hasilnya ditafsirkan kembali ke cerita. Wujud nyatanya tampak ketika cerita sehari-hari diterjemahkan menjadi satu hitungan pokok pola dan barisan; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok cerita tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama melanjutkan pola.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk melanjutkan pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 7, 11, … suku ke-4." yang jawabannya 19. Pemeriksaan balik menutup rangkaian melanjutkan pola ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3635,10 +3556,10 @@
   <ul>
     <li>Pengertian soal cerita pola sebagaimana dipakai khusus oleh menjelaskan aturan pola</li>
     <li>Keterampilan menuntaskan "barisan 5, 8, … suku ke-4." sampai memperoleh kunci 14</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok cerita38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok cerita tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada menjelaskan aturan pola ialah ini: Pokok ini ditegaskan lagi dari sisi pokok cerita38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah cerita sehari-hari diterjemahkan menjadi satu hitungan pokok pola dan barisan. Karena itu pembahasan menjelaskan aturan pola tidak dapat ditukar dengan subbab lain dalam soal cerita pola, apalagi bila sampai melompat ke jawaban pokok cerita38 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada menjelaskan aturan pola ialah ini: Pokok ini ditegaskan lagi dari sisi pokok cerita agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah cerita sehari-hari diterjemahkan menjadi satu hitungan pokok pola dan barisan. Karena itu pembahasan menjelaskan aturan pola tidak dapat ditukar dengan subbab lain dalam soal cerita pola, apalagi bila sampai melompat ke jawaban pokok cerita tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja menjelaskan aturan pola dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 14 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 8, … suku ke-4." menjadi bukti penguasaan karena kuncinya 14.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3667,7 +3588,7 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membuat tabel pola, pengertian pokok soal cerita pola perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok cerita38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok pola dan barisan.</p>
+  <p>Untuk memahami membuat tabel pola, pengertian pokok soal cerita pola perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok cerita agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, cerita sehari-hari diterjemahkan menjadi satu hitungan pokok pola dan barisan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Selesaikan soal cerita pada membuat tabel pola pada soal cerita pola dengan membaca pertambahan tetapnya, menghitung banyak langkah dari hari pertama ke hari yang ditanya, lalu mengalikannya dengan pertambahan itu; pada contoh, hari ke-5 ialah 5 + 4×3 = 17.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3698,10 +3619,10 @@
   <ul>
     <li>Letak mengumpulkan contoh pola di antara subbab-subbab proyek galeri pola beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "barisan 8, 11, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mengumpulkan contoh pola wajib dihindari — pokok proyek38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mengumpulkan contoh pola wajib dihindari — pokok proyek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Proyek pola dan barisan meminta kelompok mengumpulkan data atau benda nyata, yang di dalam subbab mengumpulkan contoh pola ditekankan secara khusus, mengolahnya dengan pola dan barisan, dan menyajikan hasilnya untuk dinilai ketepatannya. Subbab mengumpulkan contoh pola menerapkan pengertian proyek galeri pola itu pada keadaan khasnya sendiri: hasil proyek pola dan barisan diumumkan bersama tabel hitungannya. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok proyek38 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Proyek pola dan barisan meminta kelompok mengumpulkan data atau benda nyata, yang di dalam subbab mengumpulkan contoh pola ditekankan secara khusus, mengolahnya dengan pola dan barisan, dan menyajikan hasilnya untuk dinilai ketepatannya. Subbab mengumpulkan contoh pola menerapkan pengertian proyek galeri pola itu pada keadaan khasnya sendiri: hasil proyek pola dan barisan diumumkan bersama tabel hitungannya. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok proyek tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengumpulkan contoh pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 8, 11, … suku ke-4." yang jawabannya 17. Pemeriksaan balik menutup rangkaian mengumpulkan contoh pola ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3711,7 +3632,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung membuat tabel pola yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengumpulkan contoh pola dalam rangkaian proyek galeri pola. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengumpulkan contoh pola ialah melompat ke jawaban pokok proyek38 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 17 dengan pengerjaan balik.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengumpulkan contoh pola ialah melompat ke jawaban pokok proyek tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 17 dengan pengerjaan balik.</p>
   
   
   
@@ -3732,7 +3653,7 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok proyek38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menjelaskan aturan: Ilustrasinya, hasil proyek pola dan barisan diumumkan bersama tabel hitungannya.</p>
+  <p>Pokok ini ditegaskan lagi dari sisi pokok proyek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menjelaskan aturan: Ilustrasinya, hasil proyek pola dan barisan diumumkan bersama tabel hitungannya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kerjakan proyek pada menjelaskan aturan dengan mencatat suku pertama dan pertambahan tetapnya, menuliskan catatan tiap pekan, lalu menjumlahkannya; pada contoh, jumlah 4 pekan pertama ialah 42 dari deret 6, 9, 12, 15.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3780,10 +3701,10 @@
   <ul>
     <li>Hal pertama yang ditegaskan pada melanjutkan pola: pengertian pokoknya dalam proyek galeri pola</li>
     <li>Keterampilan menuntaskan "barisan 6, 10, … suku ke-4." sampai memperoleh kunci 18</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok proyek38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok proyek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada melanjutkan pola ialah ini: Proyek pola dan barisan meminta kelompok mengumpulkan data atau benda nyata, yang di dalam subbab melanjutkan pola ditekankan secara khusus, mengolahnya dengan pola dan barisan, dan menyajikan hasilnya untuk dinilai ketepatannya. Keadaan yang memperlihatkannya ialah hasil proyek pola dan barisan diumumkan bersama tabel hitungannya. Karena itu pembahasan melanjutkan pola tidak dapat ditukar dengan subbab lain dalam proyek galeri pola, apalagi bila sampai melompat ke jawaban pokok proyek38 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada melanjutkan pola ialah ini: Proyek pola dan barisan meminta kelompok mengumpulkan data atau benda nyata, yang di dalam subbab melanjutkan pola ditekankan secara khusus, mengolahnya dengan pola dan barisan, dan menyajikan hasilnya untuk dinilai ketepatannya. Keadaan yang memperlihatkannya ialah hasil proyek pola dan barisan diumumkan bersama tabel hitungannya. Karena itu pembahasan melanjutkan pola tidak dapat ditukar dengan subbab lain dalam proyek galeri pola, apalagi bila sampai melompat ke jawaban pokok proyek tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk melanjutkan pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 6, 10, … suku ke-4." yang jawabannya 18. Pemeriksaan balik menutup rangkaian melanjutkan pola ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3851,10 +3772,10 @@
   <ul>
     <li>Letak soal cepat di antara subbab-subbab menguji pola dan barisan beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4." sampai memperoleh kunci 13</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal cepat wajib dihindari — pokok ujian38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal cepat wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam menguji pola dan barisan, kedudukan soal cepat bertumpu pada pengertian berikut. Ujian pola dan barisan mencampur soal cepat, yang di dalam subbab soal cepat ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan pola dan barisan mana yang sudah mantap. Wujud nyatanya tampak ketika soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ujian38 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama soal cepat.</p>
+  <p>Dalam menguji pola dan barisan, kedudukan soal cepat bertumpu pada pengertian berikut. Ujian pola dan barisan mencampur soal cepat, yang di dalam subbab soal cepat ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan pola dan barisan mana yang sudah mantap. Wujud nyatanya tampak ketika soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama soal cepat.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk soal cepat, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 7, 9, … suku ke-4." yang jawabannya 13. Pemeriksaan balik menutup rangkaian soal cepat ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3880,10 +3801,10 @@
   <ul>
     <li>Pengertian menguji pola dan barisan sebagaimana dipakai khusus oleh soal campuran</li>
     <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal campuran wajib dihindari — pokok ujian38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal campuran wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada soal campuran ialah ini: Pokok ini ditegaskan lagi dari sisi pokok ujian38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai. Karena itu pembahasan soal campuran tidak dapat ditukar dengan subbab lain dalam menguji pola dan barisan, apalagi bila sampai melompat ke jawaban pokok ujian38 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada soal campuran ialah ini: Pokok ini ditegaskan lagi dari sisi pokok ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai. Karena itu pembahasan soal campuran tidak dapat ditukar dengan subbab lain dalam menguji pola dan barisan, apalagi bila sampai melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja soal campuran dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 17 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 17.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -3935,10 +3856,10 @@
   <ul>
     <li>Pengertian yang menjadi tumpuan melanjutkan pola dan bedanya dari pokok tetangga</li>
     <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok ujian38 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada melanjutkan pola wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ujian pola dan barisan mencampur soal cepat, yang di dalam subbab melanjutkan pola ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan pola dan barisan mana yang sudah mantap. Subbab melanjutkan pola menerapkan pengertian menguji pola dan barisan itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok ujian38 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Ujian pola dan barisan mencampur soal cepat, yang di dalam subbab melanjutkan pola ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan pola dan barisan mana yang sudah mantap. Subbab melanjutkan pola menerapkan pengertian menguji pola dan barisan itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk melanjutkan pola, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 5, 7, … suku ke-4." yang jawabannya 11. Pemeriksaan balik menutup rangkaian melanjutkan pola ini.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4000,7 +3921,7 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian pokok menguji pola dan barisan perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok ujian38 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai.</p>
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian pokok menguji pola dan barisan perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari hitungan pola dan barisan yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hadapi soal campuran pada pemeriksaan hasil pekerjaan tentang soal cepat dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 21 sedangkan jumlah 4 suku pertama 42.</p>
   <h4>Contoh &amp; latihan</h4>

@@ -149,7 +149,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud mencoba kasus kecil pada membaca soal olimpiade? Jawabannya bertumpu pada pengertian ini: Membaca soal olimpiade berarti menandai apa yang diketahui, yang di dalam subbab mencoba kasus kecil ditekankan secara khusus, apa yang ditanyakan, dan syarat yang membatasi jawaban sebelum menghitung apa pun. Contoh keadaannya ialah keadaan khas mencoba kasus kecil di dalam rangkaian membaca soal olimpiade yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda mencoba kasus kecil dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah mengenali jebakan dan sebelum menulis jawaban lengkap, dan tekanan mencoba kasus kecil tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, mencoba kasus kecil dikerjakan dengan membaca soal membaca soal olimpiade, meniru alur contoh dari langkah , lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, mencoba kasus kecil dikerjakan dengan membaca soal membaca soal olimpiade, meniru alur contoh dari langkah contoh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk 1, 2, 3 kotak yang masing-masing berisi 4 kelereng, totalnya berturut-turut 4, 8, 12. Polanya bertambah 4 setiap kotak ditambah, sehingga untuk 4 kotak totalnya 16. Alasan umumnya: n kotak masing-masing berisi 4 kelereng memuat 4n kelereng; kasus kecil memperlihatkan pola itu sebelum alasan umumnya dipakai. Latihan: tulis total untuk 1, 2, 3 kotak berisi 3 kelereng, lalu total 4 kotak. Kunci: 3, 6, 9, lalu 12.</p>
   <h4>Batas Cakupan</h4>
@@ -248,7 +248,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja penerapan Menandai yang diketahui pada soal sehari-hari pada membaca soal olimpiade dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah penerapan menandai yang diketahui pada soal sehari-hari membuktikan bahwa membaca soal olimpiade bekerja pada peristiwa nyata, bukan hanya pada soal tertulis dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di warung ibu, Fajar yang tengah menyiapkan laporan kelompok diminta menuntaskan soal: 3 kotak berisi masing-masing 3 kelereng; diketahui 3 kotak dan 3 per kotak; jumlah 3×3=9. Cara menyelesaikannya:  penerapan Menandai yang diketahui pada soal sehari-hari membuktikan bahwa membaca soal olimpiade bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Latihan lanjutannya berbunyi untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya? Kunci: 5, 2 per kotak, total 10. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki menyusun tabel kasus.</p>
+  <p>Contoh dalam kisah: di warung ibu, Fajar yang tengah menyiapkan laporan kelompok diminta menuntaskan soal: 3 kotak berisi masing-masing 3 kelereng; diketahui 3 kotak dan 3 per kotak; jumlah 3×3=9. penerapan Menandai yang diketahui pada soal sehari-hari membuktikan bahwa membaca soal olimpiade bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Latihan lanjutannya berbunyi untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya? Kunci: 5, 2 per kotak, total 10.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Menandai yang diketahui pada soal sehari-hari dalam bingkai membaca soal olimpiade; kelanjutan berupa menyusun tabel kasus dibiarkan untuk subbab sesudahnya. Penanda batasnya pada membaca soal olimpiade ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menandai yang diketahui pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -307,7 +307,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja menyusun tabel kasus pada mencoba kasus kecil dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pola kasus kecil menunjukkan tiap baris menambah 2 kursi dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Joko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipakai pada baris ke-9. Penyelesaiannya berjalan sebagai berikut: pola kasus kecil menunjukkan tiap baris menambah 2 kursi. Soal sejajar untuk latihan ialah baris ke-6 pola 3, 5, 7. Kunci: 13. Hasil pengerjaan itu menjadi bekal Joko sebelum memasuki mengamati pola.</p>
+  <p>Contoh: Bayangkan Joko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipakai pada baris ke-9. Penyelesaiannya berjalan sebagai berikut: pola kasus kecil menunjukkan tiap baris menambah 2 kursi. Soal sejajar untuk latihan ialah baris ke-6 pola 3, 5, 7. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menyusun tabel kasus saja. Begitu pembahasan menyentuh mengamati pola, wilayahnya sudah berpindah ke subbab berikutnya dalam mencoba kasus kecil. Penanda batasnya pada mencoba kasus kecil ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun tabel kasus ini.</p>
   <h4>Keterkaitan</h4>
@@ -454,7 +454,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti subbab ini dirumuskan begini: Membandingkan strategi perlu dibaca dari pengertiannya, bukan dari judulnya saja.</li>
-    <li>Latihan pengujinya berbunyi "lanjutannya berbunyi baris ke-6 pola 3, 5, 7" dengan kunci 13..</li>
+    <li>Latihan pengujinya berbunyi "lanjutannya berbunyi baris ke-6 pola 3, 5, 7" dengan kunci 13.</li>
     <li>Kedudukannya menjembatani Mencoba kasus kecil menuju Menulis jawaban lengkap di dalam Mencoba kasus kecil.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -516,7 +516,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menulis jawaban lengkap dalam mencoba kasus kecil, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari pola kasus kecil menunjukkan tiap baris menambah 2 kursi — kemudian menguji diri pada "baris ke-6 pola 3, 5, 7." yang jawabannya 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tuti sedang menimbang bahan prakarya di balai warga ketika menjumpai persoalan contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipakai pada baris ke-9. Ia menanganinya begini: pola kasus kecil menunjukkan tiap baris menambah 2 kursi. Sesudah itu ia berlatih dengan baris ke-6 pola 3, 5, 7. Kunci: 13. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki menyusun bilangan dari digit.</p>
+  <p>Contoh: Tuti sedang menimbang bahan prakarya di balai warga ketika menjumpai persoalan contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipakai pada baris ke-9. Ia menanganinya begini: pola kasus kecil menunjukkan tiap baris menambah 2 kursi. Sesudah itu ia berlatih dengan baris ke-6 pola 3, 5, 7. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menulis jawaban lengkap saja. Begitu pembahasan menyentuh menyusun bilangan dari digit, wilayahnya sudah berpindah ke subbab berikutnya dalam mencoba kasus kecil. Penanda batasnya pada mencoba kasus kecil ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis jawaban lengkap ini.</p>
   <h4>Keterkaitan</h4>
@@ -574,7 +574,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menyusun bilangan dari digit pada rangkaian soal bilangan dan digit bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "terbesar dari angka 3, 7, 5.", dan diakhiri pencocokan dengan kunci 753 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sari di kelas seusai pelajaran selagi memeriksa ukuran peralatan menghadapi dari angka 7, 5, 3 bilangan terbesar 753 dan terkecil 357; selisihnya 396. Penyelesaiannya berjalan sebagai berikut: angka terbesar menempati ratusan pada bilangan terbesar. Soal sejajar untuk latihan ialah terbesar dari angka 3, 7, 5. Kunci: 753. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki contoh.</p>
+  <p>Contoh: Bayangkan Sari di kelas seusai pelajaran selagi memeriksa ukuran peralatan menghadapi dari angka 7, 5, 3 bilangan terbesar 753 dan terkecil 357; selisihnya 396. Penyelesaiannya berjalan sebagai berikut: angka terbesar menempati ratusan pada bilangan terbesar. Soal sejajar untuk latihan ialah terbesar dari angka 3, 7, 5. Kunci: 753.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyusun bilangan dari digit pada soal bilangan dan digit berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal bilangan dan digit ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun bilangan dari digit ini.</p>
   <h4>Keterkaitan</h4>
@@ -627,7 +627,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa contoh: mulai dari kunci 753, telusuri kembali langkah contoh pada soal bilangan dan digit, dan pastikan latihan "terbesar dari angka 3, 7, 5." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyusun data untuk mading di pos ronda, Maya menerima tantangan dari angka 5, 3, 1 bilangan terbesar 531 dan terkecil 135; selisihnya 396. Ia menjawab tantangan itu langkah demi langkah: angka terbesar menempati ratusan pada bilangan terbesar. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal bilangan dan digit sebelum kegiatan lain dikerjakan. Tantangan penutupnya: terbesar dari angka 3, 7, 5. Kunci: 753. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki mencoba kasus kecil.</p>
+  <p>Contoh: Sewaktu menyusun data untuk mading di pos ronda, Maya menerima tantangan dari angka 5, 3, 1 bilangan terbesar 531 dan terkecil 135; selisihnya 396. Ia menjawab tantangan itu langkah demi langkah: angka terbesar menempati ratusan pada bilangan terbesar. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal bilangan dan digit sebelum kegiatan lain dikerjakan. Tantangan penutupnya: terbesar dari angka 3, 7, 5. Kunci: 753.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah contoh dalam bingkai soal bilangan dan digit; kelanjutan berupa mencoba kasus kecil dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal bilangan dan digit ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -709,12 +709,12 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Membandingkan strategi dalam lingkungan Soal bilangan dan digit: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: dari angka 5, 3, 1 bi" sampai cocok dengan kunci 753..</p>
+  <p>Pembaca diarahkan menguasai Membandingkan strategi dalam lingkungan Soal bilangan dan digit: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: dari angka 5, 3, 1 bi" sampai cocok dengan kunci 753.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Mencoba kasus kecil, tekanan di sini terletak sepenuhnya pada Membandingkan strategi.</li>
     <li>Pengertian yang dipakai: Perhatikan pengertian ini sebelum mengerjakan membandingkan strategi.</li>
-    <li>Ukurannya ialah latihan "Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: dari angka 5, 3, 1 bi" yang berkunci 753..</li>
+    <li>Ukurannya ialah latihan "Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: dari angka 5, 3, 1 bi" yang berkunci 753.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Perhatikan pengertian ini sebelum mengerjakan membandingkan strategi. Membandingkan strategi berarti mengerjakan soal yang sama dengan dua jalan berbeda lalu mencocokkan hasilnya; dua jalan yang bertemu pada jawaban sama membuat jawaban itu kokoh. Dalam soal bilangan dan digit hal itu bertumpu pada pengertian: soal digit menyusun bilangan dari angka-angka yang diberikan dengan memperhatikan nilai tempat terbesar dan terkecilnya. Bila pengertian itu kabur, pekerjaan mudah tergelincir menjadi melompat ke jawaban susunan angka pembentuk bilangan tanpa memeriksa langkah dan syarat soalnya.</p>
@@ -767,7 +767,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti subbab ini dirumuskan begini: Menemukan pola umum dari kasus kecil berarti melihat perubahan yang sama pada beberapa ukuran dan menyatakannya satu kali untuk semua ukuran.</li>
-    <li>Latihan pengujinya berbunyi "aturan luas persegi dari 1, 4, 9" dengan kunci s kali s..</li>
+    <li>Latihan pengujinya berbunyi "aturan luas persegi dari 1, 4, 9" dengan kunci s kali s.</li>
     <li>Kedudukannya menjembatani Membandingkan strategi menuju penerapan Menyusun bilangan dari digit pada soal sehari-hari di dalam Soal bilangan dan digit.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -924,12 +924,12 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Memakai aturan sisa dalam lingkungan Soal sisa dan keterbagian: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "Contoh tanya-jawab: “Bagaimana menyelesaikan bayangkan Rudi di toko kelontong selagi menimbang bahan prakarya " sampai cocok dengan kunci 12. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Pertanyaan penutupnya:  Kunci: 12..</p>
+  <p>Pembaca diarahkan menguasai Memakai aturan sisa dalam lingkungan Soal sisa dan keterbagian: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "Contoh tanya-jawab: “Bagaimana menyelesaikan bayangkan Rudi toko kelontong selagi menimbang bahan prakarya " sampai cocok dengan kunci 12. Pertanyaan penutupnya:  Kunci: 12.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit, tekanan di sini terletak sepenuhnya pada Memakai aturan sisa.</li>
     <li>Pengertian yang dipakai: Perhatikan pengertian ini sebelum mengerjakan memakai aturan sisa.</li>
-    <li>Ukurannya ialah latihan "Contoh tanya-jawab: “Bagaimana menyelesaikan bayangkan Rudi di toko kelontong selagi menimbang bahan prakarya " yang berkunci 12. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki contoh. Pertanyaan penutupnya:  Kunci: 12..</li>
+    <li>Ukurannya ialah latihan "Contoh tanya-jawab: “Bagaimana menyelesaikan bayangkan Rudi toko kelontong selagi menimbang bahan prakarya " yang berkunci 12. Pertanyaan penutupnya:  Kunci: 12.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Perhatikan pengertian ini sebelum mengerjakan memakai aturan sisa. Soal sisa dan keterbagian mencari bilangan yang memenuhi sisa tertentu pada beberapa pembagi, dicari dengan mendaftar kelipatan atau sisa secara teratur Pada soal sisa dan keterbagian, pengertian itu dipakai khusus untuk memakai aturan sisa dan tidak ditukar dengan subbab tetangganya. Bila pengertian itu kabur, pekerjaan mudah tergelincir menjadi melompat ke jawaban sisa pembagian tanpa memeriksa langkah dan syarat soalnya.</p>
@@ -983,11 +983,11 @@
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — sisa pembagian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan 50 yang dibagi 7 menghasilkan 7 sisa 1 karena 7 x 7 = 49. Contoh sisa ini menunjukkan hasil bagi ditulis terpisah dari sisanya; mencampurkan keduanya menjadi 7,1 adalah kekeliruan tempat nilai.</p>
+  <p>Bilangan 50 yang dibagi 7 menghasilkan 7 sisa 1 karena 7×7 = 49. Contoh sisa ini menunjukkan hasil bagi ditulis terpisah dari sisanya; mencampurkan keduanya menjadi 7,1 adalah kekeliruan tempat nilai.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan pembagi dengan hasil bagi yang tidak melampaui bilangan, kurangkan untuk sisanya, dan tulis jawaban sebagai hasil bagi beserta sisa, bukan desimal campuran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 65 dibagi 8 adalah 8 sisa 1 sebab 8 x 8 = 64. Latihan: 47 dibagi 6. Kunci: 7 sisa 5.</p>
+  <p>Contoh: 65 dibagi 8 adalah 8 sisa 1 sebab 8×8 = 64. Latihan: 47 dibagi 6. Kunci: 7 sisa 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup contoh pada soal sisa dan keterbagian berhenti sebelum pokok mencoba kasus kecil; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal sisa dan keterbagian ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -1037,7 +1037,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa mencoba kasus kecil: mulai dari kunci 12, telusuri kembali langkah contoh pada soal sisa dan keterbagian, dan pastikan latihan "bilangan dibagi 5 sisa 2 terkecil di atas 10." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Bagas di kios fotokopi selagi membantu pekerjaan rumah: persoalannya ialah bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Tulisannya berbunyi: daftar bilangan bersisa 2 dari 5 adalah 2, 7, 12, 17, 22, 27; Langkah tersebut memang inti mencoba kasus kecil di dalam soal sisa dan keterbagian, jadi Bagas tidak melompatinya. yang pertama bersisa 1 dari 3 adalah 7. Di bawah catatan itu ia menambahkan latihan bilangan dibagi 5 sisa 2 terkecil di atas 10. Kunci: 12. Hasil pengerjaan itu menjadi bekal Bagas sebelum memasuki membandingkan strategi.</p>
+  <p>Catatan kerja Bagas di kios fotokopi selagi membantu pekerjaan rumah: persoalannya ialah bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Tulisannya berbunyi: daftar bilangan bersisa 2 dari 5 adalah 2, 7, 12, 17, 22, 27; Langkah tersebut memang inti mencoba kasus kecil di dalam soal sisa dan keterbagian, jadi Bagas tidak melompatinya. yang pertama bersisa 1 dari 3 adalah 7. Di bawah catatan itu ia menambahkan latihan bilangan dibagi 5 sisa 2 terkecil di atas 10. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan mencoba kasus kecil saja. Begitu pembahasan menyentuh membandingkan strategi, wilayahnya sudah berpindah ke subbab berikutnya dalam soal sisa dan keterbagian. Penanda batasnya pada soal sisa dan keterbagian ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba kasus kecil ini.</p>
   <h4>Keterkaitan</h4>
@@ -1088,7 +1088,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada soal sisa dan keterbagian, pengerjaan membandingkan strategi mengikuti alur contohnya sendiri: daftar bilangan bersisa 2 dari 5 adalah 2, 7, 12, 17, 22, 27; Fajar berhenti sejenak di sini untuk mencocokkan hasil sementara dengan tuntutan membandingkan strategi; sesudah itu latihan "bilangan dibagi 5 sisa 2 terkecil di atas 10." dikerjakan dan dicocokkan dengan kunci 12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu memeriksa ukuran peralatan di toko kelontong, Fajar menerima tantangan bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Ia menjawab tantangan itu langkah demi langkah: daftar bilangan bersisa 2 dari 5 adalah 2, 7, 12, 17, 22, 27; Fajar berhenti sejenak di sini untuk mencocokkan hasil sementara dengan tuntutan membandingkan strategi. yang pertama bersisa 1 dari 3 adalah 7. Tantangan penutupnya: bilangan dibagi 5 sisa 2 terkecil di atas 10. Kunci: 12. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki menulis jawaban lengkap.</p>
+  <p>Contoh: Sewaktu memeriksa ukuran peralatan di toko kelontong, Fajar menerima tantangan bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Ia menjawab tantangan itu langkah demi langkah: daftar bilangan bersisa 2 dari 5 adalah 2, 7, 12, 17, 22, 27; Fajar berhenti sejenak di sini untuk mencocokkan hasil sementara dengan tuntutan membandingkan strategi. yang pertama bersisa 1 dari 3 adalah 7. Tantangan penutupnya: bilangan dibagi 5 sisa 2 terkecil di atas 10. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membandingkan strategi dalam bingkai soal sisa dan keterbagian; kelanjutan berupa menulis jawaban lengkap dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal sisa dan keterbagian ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan strategi ini.</p>
   <h4>Keterkaitan</h4>
@@ -1137,11 +1137,11 @@
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis jawaban lengkap wajib dihindari — sisa pembagian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban sisa yang lengkap menuliskan pembagian, perkalian pemeriksa, dan kesimpulan sisa dalam bahasa soal. Untuk 38 permen dibagi 5 anak, jawaban lengkap berbunyi tiap anak 7 dan sisa 3 permen, diperiksa 5 x 7 + 3 = 38.</p>
+  <p>Jawaban sisa yang lengkap menuliskan pembagian, perkalian pemeriksa, dan kesimpulan sisa dalam bahasa soal. Untuk 38 permen dibagi 5 anak, jawaban lengkap berbunyi tiap anak 7 dan sisa 3 permen, diperiksa 5×7 + 3 = 38.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis hasil bagi dan sisa, kalikan pembagi dengan hasil bagi lalu tambahkan sisa, dan nyatakan sisa dengan satuan benda pada soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 29 buku dibagi 4 rak adalah 7 buku per rak sisa 1 buku; pemeriksaan 4 x 7 + 1 = 29. Latihan: 43 dibagi 6 dengan satuan pensil. Kunci: 7 pensil sisa 1 pensil.</p>
+  <p>Contoh: 29 buku dibagi 4 rak adalah 7 buku per rak sisa 1 buku; pemeriksaan 4×7 + 1 = 29. Latihan: 43 dibagi 6 dengan satuan pensil. Kunci: 7 pensil sisa 1 pensil.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menulis jawaban lengkap pada soal sisa dan keterbagian berhenti sebelum pokok membaca ciri soal; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal sisa dan keterbagian ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis jawaban lengkap ini.</p>
   <h4>Keterkaitan</h4>
@@ -1199,7 +1199,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari kata waktu bersamaan untuk KPK dan kata kelompok sama besar untuk FPB, lingkari kata penentu itu, dan catat operasi yang ditunjuknya di tepi soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lampu 6 dan 8 detik menyala bersama lagi pada KPK 24 detik. Latihan: 24 dan 36 permen dibagi ke kelompok sama besar terbanyak memakai apa? Kunci: FPB 12.</p>
+  <p>Contoh: lampu 6 dan 8 detik menyala bersama lagi pada KPK 24 detik. Latihan: 24 dan 36 permen dibagi kelompok sama besar terbanyak memakai apa? Kunci: FPB 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Lingkupnya berhenti pada memilih KPK atau FPB. Menghitung keduanya dengan faktorisasi prima dikerjakan pada contoh dan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1304,7 +1304,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah mencoba kasus kecil dapat ditulis bernomor: (1) baca persoalan soal KPK dan FPB dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu kpk untuk bertemu, fpb untuk membagi rata; (3) uji pada latihan "KPK 3 dan 5; FPB 18 dan 24."; (4) cocokkan dengan kunci 15; 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di toko kelontong, Rudi yang tengah menyiapkan laporan kelompok diminta menuntaskan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Cara menyelesaikannya: KPK untuk bertemu, FPB untuk membagi rata. Latihan lanjutannya berbunyi kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki membandingkan strategi.</p>
+  <p>Contoh dalam kisah: di toko kelontong, Rudi yang tengah menyiapkan laporan kelompok diminta menuntaskan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Cara menyelesaikannya: KPK untuk bertemu, FPB untuk membagi rata. Latihan lanjutannya berbunyi kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan mencoba kasus kecil saja. Begitu pembahasan menyentuh membandingkan strategi, wilayahnya sudah berpindah ke subbab berikutnya dalam soal KPK dan FPB. Penanda batasnya pada soal KPK dan FPB ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba kasus kecil ini.</p>
   <h4>Keterkaitan</h4>
@@ -1401,7 +1401,7 @@
     <ul>\n    <li>Pokok yang dibahas di sini ialah menulis jawaban lengkap pada soal kpk dan fpb sebagaimana dipakai dalam soal kpk dan fpb, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan menuntaskan "KPK 3 dan 5; FPB 18 dan 24." dalam konteks soal KPK dan FPB sampai memperoleh kunci 15; 6</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menulis jawaban lengkap pada soal kpk dan fpb — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>\n  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>\n  <p>Pada soal kpk dan fpb, menulis jawaban lengkap pada soal kpk dan fpb dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi r</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menulis jawaban lengkap pada soal kpk dan fpb mengikuti alur contoh subbab ini: Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Penyelesaiannya berjalan sebagai berikut: KPK untuk bertemu, FPB untuk membagi rata. Soal sejajar untuk latihan ialah kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6. Hasil pengerjaan itu menjadi bekal Tuti sebelum memasuki penerapan Membaca ciri soal pada soal sehari-hari.</p>
+  <p>Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Penyelesaiannya berjalan sebagai berikut: KPK untuk bertemu, FPB untuk membagi rata. Soal sejajar untuk latihan ialah kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6.</p>
   <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menulis jawaban lengkap pada soal kpk dan fpb dalam soal kpk dan fpb; pokok penerapan membaca ciri soal pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung membandingkan strategi pada soal kpk dan fpb yang sudah dikuasai pembaca, lalu mengarah pada penerapan membaca ciri soal pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok soal kpk dan fpb pada subbab menulis jawaban lengkap pada soal kpk dan fpb: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  </details>
 
   <details>
@@ -1418,11 +1418,11 @@
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Membaca ciri soal pada soal sehari-hari wajib dihindari — pokok kpkfpbsoal tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam soal KPK dan FPB, kedudukan penerapan Membaca ciri soal pada soal sehari-hari bertumpu pada pengertian berikut. Soal cerita KPK dikenali dari peristiwa yang bertemu atau berulang bersama, yang di dalam subbab penerapan Membaca ciri soal pada soal sehari-hari ditekankan secara khusus, soal FPB dikenali dari membagi rata ke kelompok terbesar yang sama banyak. Wujud nyatanya tampak ketika keadaan khas penerapan Membaca ciri soal pada soal sehari-hari di dalam rangkaian soal KPK dan FPB yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok kpkfpbsoal tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama penerapan Membaca ciri soal pada soal sehari-hari. Berbeda dari menulis jawaban lengkap yang mendahuluinya, subbab ini menekankan penerapan Membaca ciri soal pada soal sehari-hari; sesudahnya barulah menyusun hubungan dikerjakan.</p>
+  <p>Dalam soal KPK dan FPB, kedudukan penerapan Membaca ciri soal pada soal sehari-hari bertumpu pada pengertian berikut. Soal cerita KPK dikenali dari peristiwa yang bertemu atau berulang bersama, yang di dalam subbab penerapan Membaca ciri soal pada soal sehari-hari ditekankan secara khusus, soal FPB dikenali dari membagi rata kelompok terbesar yang sama banyak. Wujud nyatanya tampak ketika keadaan khas penerapan Membaca ciri soal pada soal sehari-hari di dalam rangkaian soal KPK dan FPB yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok kpkfpbsoal tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama penerapan Membaca ciri soal pada soal sehari-hari. Berbeda dari menulis jawaban lengkap yang mendahuluinya, subbab ini menekankan penerapan Membaca ciri soal pada soal sehari-hari; sesudahnya barulah menyusun hubungan dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Membaca ciri soal pada soal sehari-hari pada rangkaian soal KPK dan FPB bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "KPK 3 dan 5; FPB 18 dan 24.", dan diakhiri pencocokan dengan kunci 15; 6 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rudi sedang mengukur keperluan lomba kelas di halaman sekolah ketika menjumpai persoalan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Ia menanganinya begini: KPK untuk bertemu, FPB untuk membagi rata. penerapan Membaca ciri soal pada soal sehari-hari membuktikan bahwa soal KPK dan FPB bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Sesudah itu ia berlatih dengan kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6. Hasil pengerjaan itu menjadi bekal Rudi sebelum memasuki menyusun hubungan.</p>
+  <p>Contoh: Rudi sedang mengukur keperluan lomba kelas di halaman sekolah ketika menjumpai persoalan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Ia menanganinya begini: KPK untuk bertemu, FPB untuk membagi rata. penerapan Membaca ciri soal pada soal sehari-hari membuktikan bahwa soal KPK dan FPB bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Sesudah itu ia berlatih dengan kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Membaca ciri soal pada soal sehari-hari saja. Begitu pembahasan menyentuh menyusun hubungan, wilayahnya sudah berpindah ke subbab berikutnya dalam soal KPK dan FPB. Penanda batasnya pada soal KPK dan FPB ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Membaca ciri soal pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -1520,11 +1520,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Soal umur dan perbandingan, diuji oleh latihan "Catatan kerja Dedi di dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersau", dan dinyatakan tuntas bila kunci 13 dan 17 tahun. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki mencoba kasus kecil. terjangkau tanpa bantuan contoh.</p>
+  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Soal umur dan perbandingan, diuji oleh latihan "Catatan kerja Dedi dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersau", dan dinyatakan tuntas bila kunci 13 dan 17 tahun. terjangkau tanpa bantuan contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Yang pertama ditangkap pembaca ialah pengertian Contoh: Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam soal umur dan perbandingan.</li>
-    <li>Sesudah pengertian itu, latihan "Catatan kerja Dedi di dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersau" dikerjakan sampai kunci 13 dan 17 tahun. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki mencoba kasus kecil..</li>
+    <li>Sesudah pengertian itu, latihan "Catatan kerja Dedi dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersau" dikerjakan sampai kunci 13 dan 17 tahun.</li>
     <li>Bagian ini tidak mengulang Menyusun hubungan; ia melangkah khusus ke pekerjaan Contoh.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1532,7 +1532,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja contoh pada soal umur dan perbandingan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Dedi di dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Tulisannya berbunyi: (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal umur dan perbandingan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Di bawah catatan itu ia menambahkan latihan jumlah 30, selisih 4. Kunci: 13 dan 17 tahun. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki mencoba kasus kecil.</p>
+  <p>Catatan kerja Dedi dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Tulisannya berbunyi: (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal umur dan perbandingan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Di bawah catatan itu ia menambahkan latihan jumlah 30, selisih 4. Kunci: 13 dan 17 tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Batasnya tegas: pengertian dan latihan Contoh masuk, sedangkan Mencoba kasus kecil dan pengulangan Menyusun hubungan berada di luar uraian subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1573,7 +1573,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kasus kecil umur memakai umur bulat kecil 5 dan 10 tahun untuk melihat perbandingan dua kali lipat. Ketika keduanya bertambah 5 tahun menjadi 10 dan 15, perbandingannya tidak lagi dua kali lipat; kasus ini menunjukkan perbandingan umur berubah sedangkan selisih tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil dua umur kecil yang perbandingannya mudah, tambahkan tahun yang sama ke keduanya, dan periksa mana yang berubah: perbandingan atau selisihnya.</p>
+  <p>Ambil dua umur kecil yang perbandingannya mudah, tambahkan tahun yang sama keduanya, dan periksa mana yang berubah: perbandingan atau selisihnya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 4 dan 8 berselisih 4 dan berbanding 2; sesudah 6 tahun menjadi 10 dan 14 tetap berselisih 4 tetapi tidak berbanding 2. Latihan: selisih 7 dan 14 sesudah 3 tahun. Kunci: tetap 7.</p>
   <h4>Batas Cakupan</h4>
@@ -1680,7 +1680,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa menulis jawaban lengkap: mulai dari kunci 13 dan 17 tahun, telusuri kembali langkah contoh pada soal umur dan perbandingan, dan pastikan latihan "jumlah 30, selisih 4." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di serambi masjid, Andi yang tengah mengukur keperluan lomba kelas diminta menuntaskan jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Cara menyelesaikannya: (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19. Latihan lanjutannya berbunyi jumlah 30, selisih 4. Kunci: 13 dan 17 tahun. Hasil pengerjaan itu menjadi bekal Andi sebelum memasuki laju kerja.</p>
+  <p>Contoh dalam kisah: di serambi masjid, Andi yang tengah mengukur keperluan lomba kelas diminta menuntaskan jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Cara menyelesaikannya: (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19. Latihan lanjutannya berbunyi jumlah 30, selisih 4. Kunci: 13 dan 17 tahun.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menulis jawaban lengkap dalam bingkai soal umur dan perbandingan; kelanjutan berupa laju kerja dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal umur dan perbandingan ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis jawaban lengkap ini.</p>
   <h4>Keterkaitan</h4>
@@ -1736,7 +1736,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Laju kerja, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "laju 1/4 dan 1/4 per jam; waktu bersama?" sampai hasilnya cocok dengan kunci 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada laju kerja wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Sesudah contoh itu, kerjakan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada laju kerja wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Contoh terhitung: Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Sesudah contoh itu, kerjakan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada laju kerja wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup laju kerja pada soal kerja bersama berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab laju kerja ini.</p>
   <h4>Keterkaitan</h4>
@@ -1787,7 +1787,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah contoh dapat ditulis bernomor: (1) baca persoalan soal kerja bersama dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam; (3) uji pada latihan "laju 1/4 dan 1/4 per jam; waktu bersama?"; (4) cocokkan dengan kunci 2 jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas menyusun data untuk mading di perpustakaan kecil dan memperoleh soal ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Ia menulis langkahnya dengan teliti: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal kerja bersama ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki mencoba kasus kecil.</p>
+  <p>Contoh berbentuk cerita: Putri beraktivitas menyusun data untuk mading di perpustakaan kecil dan memperoleh soal Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Ia menulis langkahnya dengan teliti: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal kerja bersama ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah contoh dalam bingkai soal kerja bersama; kelanjutan berupa mencoba kasus kecil dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -1882,8 +1882,8 @@
   <ul>
     <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah membandingkan strategi pada soal kerja bersama: pengertian, pengerjaan, dan pemeriksaannya di dalam soal kerja bersama.</li>\n    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks soal kerja bersama sampai memperoleh kunci 2 jam</li>\n    <li>Kebiasaan memeriksa kembali jawaban membandingkan strategi pada soal kerja bersama dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Membandingkan strategi pada soal kerja bersama berarti pokok yang dikerjakan pada contoh berikut dalam soal kerja bersama: Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan ani menyelesaikan p Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur membandingkan strategi pada soal kerja bersama: tiru pengerjaan contohnya (Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan ani menyelesaikan p), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Ia menutup latihan dengan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Membandingkan strategi pada soal kerja bersama berarti pokok yang dikerjakan pada contoh berikut dalam soal kerja bersama: Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan Ani menyelesaikan p Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur membandingkan strategi pada soal kerja bersama: tiru pengerjaan contohnya (Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan Ani menyelesaikan p), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Ia menutup latihan dengan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — laju menyelesaikan pekerjaan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah membandingkan strategi pada soal kerja bersama saja; begitu pembahasan menyentuh menulis jawaban lengkap pada soal kerja bersama, wilayahnya berpindah ke subbab berikutnya dalam soal kerja bersama.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah mencoba kasus kecil pada soal kerja bersama, pembahasan bergerak ke membandingkan strategi pada soal kerja bersama dan hasilnya menjadi modal memasuki menulis jawaban lengkap pada soal kerja bersama. Sumber belajar yang sejalan untuk pokok soal kerja bersama pada subbab membandingkan strategi pada soal kerja bersama: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada membandingkan strategi pada soal kerja bersama karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
 
   <details>
@@ -1955,7 +1955,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja penerapan Laju kerja pada soal sehari-hari pada soal kerja bersama dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sinta di warung ibu selagi memeriksa ukuran peralatan menghadapi ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Penyelesaiannya berjalan sebagai berikut: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. penerapan Laju kerja pada soal sehari-hari membuktikan bahwa soal kerja bersama bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Soal sejajar untuk latihan ialah laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki pemeriksaan hasil pekerjaan tentang Laju kerja.</p>
+  <p>Contoh: Bayangkan Sinta di warung ibu selagi memeriksa ukuran peralatan menghadapi Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Penyelesaiannya berjalan sebagai berikut: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. penerapan Laju kerja pada soal sehari-hari membuktikan bahwa soal kerja bersama bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Soal sejajar untuk latihan ialah laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Laju kerja pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Laju kerja, wilayahnya sudah berpindah ke subbab berikutnya dalam soal kerja bersama. Penanda batasnya pada soal kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Laju kerja pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -2008,7 +2008,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Baca ulang pertanyaan soal, sebutkan strategi yang dipakai, nyatakan dalam satu kalimat bagaimana strategi itu menjawab pertanyaan tersebut, dan baru tuliskan jawaban akhirnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal bertanya sisa pembagian; strategi KPK tidak menjawab sisa, jadi diganti strategi pembagian bersisa sebelum jawaban ditulis. Latihan: apakah FPB menjawab pertanyaan "berapa sisanya"? Kunci: tidak.</p>
+  <p>Contoh: soal bertanya sisa pembagian; strategi KPK tidak menjawab sisa, jadiganti strategi pembagian bersisa sebelum jawaban ditulis. Latihan: apakah FPB menjawab pertanyaan "berapa sisanya"? Kunci: tidak.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan pemeriksaan hasil pekerjaan tentang Laju kerja saja. Begitu pembahasan menyentuh kadar, wilayahnya sudah berpindah ke subbab berikutnya dalam soal kerja bersama. Penanda batasnya pada soal kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Laju kerja ini.</p>
   <h4>Keterkaitan</h4>
@@ -2387,7 +2387,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk jarak dan waktu, langkah yang dilatih ialah: kecepatan adalah jarak dibagi waktu, 160 dibagi 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perjalanan 160 km dalam 2 jam berkecepatan 80 km/jam. Pengerjaan: kecepatan adalah jarak dibagi waktu, 160 dibagi 2. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: perjalanan 160 km dalam 2 jam berkecepatan 80 km/jam. Pengerjaan: kecepatan adalah jarak dibagi waktu, 160 dibagi 2. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada jarak dan waktu; pokok "Contoh pada soal kecepatan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2498,7 +2498,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada membandingkan strategi dapat dibaca dari contoh: pertama cara ini dibandingkan dengan jalan kedua yang berbeda untuk memastikan hasilnya sama; berikutnya kecepatan adalah jarak dibagi waktu, 140 dibagi 2; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perjalanan 140 km dalam 2 jam berkecepatan 70 km/jam. Pengerjaan: cara ini dibandingkan dengan jalan kedua yang berbeda untuk memastikan hasilnya sama; kecepatan adalah jarak dibagi waktu, 140 dibagi 2. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: perjalanan 140 km dalam 2 jam berkecepatan 70 km/jam. Pengerjaan: cara ini dibandingkan dengan jalan kedua yang berbeda untuk memastikan hasilnya sama; kecepatan adalah jarak dibagi waktu, 140 dibagi 2. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada membandingkan strategi pada soal kecepatan dalam soal kecepatan; pokok menulis jawaban lengkap pada soal kecepatan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -2563,21 +2563,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di penghujung Aturan perkalian, pembaca diharapkan dapat menjelaskan kembali pengertian subbab ini dengan kata-katanya sendiri lalu menuntaskan "Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana m" berkunci 12 cara. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki contoh..</p>
+  <p>Di penghujung Aturan perkalian, pembaca diharapkan dapat menjelaskan kembali pengertian subbab ini dengan kata-katanya sendiri lalu menuntaskan "Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana m" berkunci 12 cara.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Aturan perkalian dipelajari sebagai pekerjaan khas Soal menghitung banyak cara, dengan pengertian: Aturan perkalian menyatakan banyak cara menggabungkan pilihan adalah hasil kali banyak pilihan pada tiap tahap yang bebas.</li>
-    <li>Pekerjaan itu diuji pada "Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana m"; kunci 12 cara. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki contoh. adalah tanda berhenti yang sah.</li>
+    <li>Pekerjaan itu diuji pada "Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana m"; kunci 12 cara. adalah tanda berhenti yang sah.</li>
     <li>Sesudah subbab ini pembaca bergerak menuju Contoh.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan perkalian menyatakan banyak cara menggabungkan pilihan adalah hasil kali banyak pilihan pada tiap tahap yang bebas. Subbab aturan perkalian menerapkan pengertian soal menghitung banyak cara itu pada keadaan khasnya sendiri: keadaan khas aturan perkalian di dalam rangkaian soal menghitung banyak cara yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban gabungan pilihan bertahap tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Berbeda dari menulis jawaban lengkap yang mendahuluinya, subbab ini menekankan aturan perkalian; sesudahnya barulah contoh dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, aturan perkalian dikerjakan dengan membaca soal soal menghitung banyak cara, meniru alur contoh dari langkah tiap baju dipasangkan dengan semua celana, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, aturan perkalian dikerjakan dengan membaca soal menghitung banyak cara, meniru alur contoh dari langkah tiap baju dipasangkan dengan semua celana, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana menghasilkan 4×3 = 12 paduan pakaian. Tulisannya berbunyi: tiap baju dipasangkan dengan semua celana. Di bawah catatan itu ia menambahkan latihan 3 topi dan 4 syal. Kunci: 12 cara. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki contoh.</p>
+  <p>Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana menghasilkan 4×3 = 12 paduan pakaian. Tulisannya berbunyi: tiap baju dipasangkan dengan semua celana. Di bawah catatan itu ia menambahkan latihan 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak melebar ke Contoh; ia selesai begitu latihan Aturan perkalian tuntas dan kunci 12 cara. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki contoh. diperiksa.</p>
+  <p>Pembahasan tidak melebar ke Contoh; ia selesai begitu latihan Aturan perkalian tuntas dan kunci 12 cara. diperiksa.</p>
   <h4>Keterkaitan</h4>
   <p>Urutan belajar pada Soal menghitung banyak cara menempatkan Aturan perkalian sesudah Menulis jawaban lengkap; kedudukan itu menentukan bekal yang boleh dianggap sudah dikuasai pembaca. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
@@ -2663,19 +2663,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Kemampuan yang dibentuk ialah Mencoba kasus kecil sebagai bagian dari Soal menghitung banyak cara. Ukuran keberhasilannya sederhana: latihan "3 topi dan 4 syal." selesai dan hasilnya bertahan ketika diperiksa terhadap kunci 12 cara. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki membandingkan strategi..</p>
+  <p>Kemampuan yang dibentuk ialah Mencoba kasus kecil sebagai bagian dari Soal menghitung banyak cara. Ukuran keberhasilannya sederhana: latihan "3 topi dan 4 syal." selesai dan hasilnya bertahan ketika diperiksa terhadap kunci 12 cara.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga hal dibedakan sejak awal: pengertian Mencoba kasus kecil, cara mengerjakannya pada Soal menghitung banyak cara, dan latihan penutup "3 topi dan 4 syal.".</li>
     <li>Pengertiannya: Dalam soal menghitung banyak cara, kedudukan mencoba kasus kecil bertumpu pada pengertian berikut.</li>
-    <li>Kunci 12 cara. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki membandingkan strategi. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
+    <li>Kunci 12 cara. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam soal menghitung banyak cara, kedudukan mencoba kasus kecil bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi gabungan pilihan bertahap agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika keadaan khas mencoba kasus kecil di dalam rangkaian soal menghitung banyak cara yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban gabungan pilihan bertahap tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama mencoba kasus kecil. Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mencoba kasus kecil; sesudahnya barulah membandingkan strategi dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa mencoba kasus kecil: mulai dari kunci 12 cara, telusuri kembali langkah contoh pada soal menghitung banyak cara, dan pastikan latihan "3 topi dan 4 syal" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bima beraktivitas memeriksa ukuran peralatan di dapur rumah dan memperoleh soal 2 baju dan 3 celana menghasilkan 2×3 = 6 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki membandingkan strategi.</p>
+  <p>Contoh berbentuk cerita: Bima beraktivitas memeriksa ukuran peralatan di dapur rumah dan memperoleh soal 2 baju dan 3 celana menghasilkan 2×3 = 6 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya pekerjaan Mencoba kasus kecil yang menjadi isi. Soal yang menuntut Membandingkan strategi dijawab pada subbab berikutnya, bukan dipaksakan masuk ke sini.</p>
   <h4>Keterkaitan</h4>
@@ -2715,25 +2715,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Bila subbab ini selesai, pembaca tidak lagi menebak ketika menghadapi Membandingkan strategi; ia mengerjakan latihan "3 topi dan 4 syal." secara runtut dan berhenti hanya sesudah kunci 12 cara. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menulis jawaban lengkap. terkonfirmasi.</p>
+  <p>Bila subbab ini selesai, pembaca tidak lagi menebak ketika menghadapi Membandingkan strategi; ia mengerjakan latihan "3 topi dan 4 syal." secara runtut dan berhenti hanya sesudah kunci 12 cara. terkonfirmasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembaca memasuki Membandingkan strategi dari arah Mencoba kasus kecil: bekal sebelumnya dipakai, tekanannya berganti.</li>
     <li>Pengertian pegangannya ialah: Pokok ini ditegaskan lagi dari sisi gabungan pilihan bertahap agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
-    <li>Latihan "3 topi dan 4 syal." berkunci 12 cara. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menulis jawaban lengkap. menutup pembahasan subbab ini.</li>
+    <li>Latihan "3 topi dan 4 syal." berkunci 12 cara. menutup pembahasan subbab ini.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi gabungan pilihan bertahap agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab membandingkan strategi menerapkan pengertian soal menghitung banyak cara itu pada keadaan khasnya sendiri: keadaan khas membandingkan strategi di dalam rangkaian soal menghitung banyak cara yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban gabungan pilihan bertahap tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menulis jawaban lengkap, dan tekanan membandingkan strategi tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membandingkan strategi pada rangkaian soal menghitung banyak cara bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "3 topi dan 4 syal", dan diakhiri pencocokan dengan kunci 12 cara serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Putri beraktivitas membantu pekerjaan rumah di taman dekat rumah dan memperoleh soal 5 baju dan 4 celana menghasilkan 5×4 = 20 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menulis jawaban lengkap.</p>
+  <p>Contoh berbentuk cerita: Putri beraktivitas membantu pekerjaan rumah di taman dekat rumah dan memperoleh soal 5 baju dan 4 celana menghasilkan 5×4 = 20 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas: Membandingkan strategi beserta latihan "3 topi dan 4 syal.". Yang ditunda: seluruh pokok Menulis jawaban lengkap dan pendalaman Mencoba kasus kecil.</p>
   <h4>Keterkaitan</h4>
   <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Mencoba kasus kecil, berfokus pada Membandingkan strategi, dan menyerahkan pembaca kepada Menulis jawaban lengkap. Sumber belajar yang sejalan untuk pokok soal menghitung banyak cara pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada Membandingkan strategi kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci 12 cara. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki menulis jawaban lengkap. menuju langkah pertamanya.</p>
+  <p>Pada Membandingkan strategi kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci 12 cara. menuju langkah pertamanya.</p>
   
   
   
@@ -2777,7 +2777,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menulis jawaban lengkap dalam soal menghitung banyak cara, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari tiap baju dipasangkan dengan semua celana — kemudian menguji diri pada "3 topi dan 4 syal." yang jawabannya 12 cara.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Eko beraktivitas menimbang bahan prakarya di taman dekat rumah dan memperoleh soal 5 baju dan 3 celana menghasilkan 5×3 = 15 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki penerapan Aturan perkalian pada soal sehari-hari.</p>
+  <p>Contoh berbentuk cerita: Eko beraktivitas menimbang bahan prakarya di taman dekat rumah dan memperoleh soal 5 baju dan 3 celana menghasilkan 5×3 = 15 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menulis jawaban lengkap dalam bingkai soal menghitung banyak cara; kelanjutan berupa penerapan Aturan perkalian pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal menghitung banyak cara ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis jawaban lengkap ini.</p>
   <h4>Keterkaitan</h4>
@@ -2829,7 +2829,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Aturan perkalian pada soal sehari-hari pada rangkaian soal menghitung banyak cara bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "3 topi dan 4 syal.", dan diakhiri pencocokan dengan kunci 12 cara serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Nina di gudang kecil sekolah tentang 4 baju dan 4 celana menghasilkan 4×4 = 16 paduan pakaian. Nina menjawab sambil menulis: tiap baju dipasangkan dengan semua celana. penerapan penerapan Aturan perkalian pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai soal menghitung banyak cara tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Guru menutup dengan latihan 3 topi dan 4 syal. Kunci: 12 cara. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki pemeriksaan hasil pekerjaan tentang Aturan perkalian.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Nina di gudang kecil sekolah tentang 4 baju dan 4 celana menghasilkan 4×4 = 16 paduan pakaian. Nina menjawab sambil menulis: tiap baju dipasangkan dengan semua celana. penerapan Aturan perkalian pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai soal menghitung banyak cara tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Guru menutup dengan latihan 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Aturan perkalian pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Aturan perkalian, wilayahnya sudah berpindah ke subbab berikutnya dalam soal menghitung banyak cara. Penanda batasnya pada soal menghitung banyak cara ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Aturan perkalian pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
@@ -2876,7 +2876,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Aturan perkalian: mulai dari kunci 12 cara, telusuri kembali langkah contoh pada soal menghitung banyak cara, dan pastikan latihan "3 topi dan 4 syal." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Andi di pos ronda selagi mengatur jadwal piket menghadapi 3 baju dan 3 celana menghasilkan 3×3 = 9 paduan pakaian. Penyelesaiannya berjalan sebagai berikut: tiap baju dipasangkan dengan semua celana. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Aturan perkalian ialah kesesuaian satuan dan kewajaran hasil soal menghitung banyak cara; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Soal sejajar untuk latihan ialah 3 topi dan 4 syal. Kunci: 12 cara. Hasil pengerjaan itu menjadi bekal Andi sebelum memasuki prinsip dasar.</p>
+  <p>Contoh: Bayangkan Andi pos ronda selagi mengatur jadwal piket menghadapi 3 baju dan 3 celana menghasilkan 3×3 = 9 paduan pakaian. Penyelesaiannya berjalan sebagai berikut: tiap baju dipasangkan dengan semua celana. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Aturan perkalian ialah kesesuaian satuan dan kewajaran hasil soal menghitung banyak cara; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Soal sejajar untuk latihan ialah 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang Aturan perkalian pada soal menghitung banyak cara berhenti sebelum pokok prinsip dasar; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal menghitung banyak cara ialah besaran, satuan, dan alat yang menjadi ciri subbab pemeriksaan hasil pekerjaan tentang Aturan perkalian ini.</p>
   <h4>Keterkaitan</h4>
@@ -2972,19 +2972,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Soal kandang merpati, diuji oleh latihan "Contoh: Sewaktu menyusun data untuk mading di serambi masjid, Bima menerima tantangan 13 siswa dan 12 bulan ke", dan dinyatakan tuntas bila kunci satu sangkar berisi sekurang-kurangnya 2 burung. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki mencoba kasus kecil. terjangkau tanpa bantuan contoh.</p>
+  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Soal kandang merpati, diuji oleh latihan "Contoh: Sewaktu menyusun data untuk mading di serambi masjid, Bima menerima tantangan 13 siswa dan 12 bulan ke", dan dinyatakan tuntas bila kunci satu sangkar berisi sekurang-kurangnya 2 burung. terjangkau tanpa bantuan contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Yang pertama ditangkap pembaca ialah pengertian Contoh: Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi hubungan banyak benda dan kotak agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
-    <li>Sesudah pengertian itu, latihan "8 burung masuk 7 sangkar." dikerjakan sampai kunci satu sangkar berisi sekurang-kurangnya 2 burung. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki mencoba kasus kecil..</li>
+    <li>Sesudah pengertian itu, latihan "8 burung masuk 7 sangkar." dikerjakan sampai kunci satu sangkar berisi sekurang-kurangnya 2 burung.</li>
     <li>Bagian ini tidak mengulang Prinsip dasar; ia melangkah khusus ke pekerjaan Contoh.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi hubungan banyak benda dan kotak agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah tiga belas siswa tidak mungkin semuanya berbeda bulan lahirnya. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam soal kandang merpati, apalagi bila sampai melompat ke jawaban hubungan banyak benda dan kotak tanpa memeriksa langkah dan syarat soalnya. Di antara prinsip dasar dan mencoba kasus kecil, hanya subbab inilah yang menuntaskan contoh dalam rangkaian soal kandang merpati.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal soal kandang merpati, meniru alur contoh dari langkah 13 benda dimasukkan ke 12 kotak bulan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal kandang merpati, meniru alur contoh dari langkah 13 benda dimasukkan ke 12 kotak bulan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyusun data untuk mading di serambi masjid, Bima menerima tantangan 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Ia menjawab tantangan itu langkah demi langkah: 13 benda dimasukkan ke 12 kotak bulan. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal kandang merpati ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: 8 burung masuk 7 sangkar. Kunci: satu sangkar berisi sekurang-kurangnya 2 burung. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki mencoba kasus kecil.</p>
+  <p>Contoh: Sewaktu menyusun data untuk mading di serambi masjid, Bima menerima tantangan 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Ia menjawab tantangan itu langkah demi langkah: 13 benda dimasukkan ke 12 kotak bulan. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal kandang merpati ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: 8 burung masuk 7 sangkar. Kunci: satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Batas Cakupan</h4>
   <p>Batasnya tegas: pengertian dan latihan Contoh masuk, sedangkan Mencoba kasus kecil dan pengulangan Prinsip dasar berada di luar uraian subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -3127,19 +3127,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Fokus belajar tertuju pada Menulis jawaban lengkap di dalam Soal kandang merpati. Pembaca berlatih lewat "Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan", membandingkan hasilnya dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki mengenali pola., dan mengulang hanya pada langkah yang menyimpang.</p>
+  <p>Fokus belajar tertuju pada Menulis jawaban lengkap di dalam Soal kandang merpati. Pembaca berlatih lewat "Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan", membandingkan hasilnya dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung., dan mengulang hanya pada langkah yang menyimpang.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Menulis jawaban lengkap pada Soal kandang merpati.</li>
     <li>Dasarnya dirumuskan: Apa yang dimaksud menulis jawaban lengkap pada soal kandang merpati? Jawabannya bertumpu pada pengertian ini: Prinsip kandang merpati menyatakan bila benda lebih banyak daripada kotaknya, yang di dalam subbab menulis jawaban lengkap ditekankan secara khusus, sekurang-kurangnya satu kotak berisi lebih dari satu benda.</li>
-    <li>Pembuktian penguasaan diserahkan kepada latihan "Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan" dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki mengenali pola..</li>
+    <li>Pembuktian penguasaan diserahkan kepada latihan "Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan" dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud menulis jawaban lengkap pada soal kandang merpati? Jawabannya bertumpu pada pengertian ini: Prinsip kandang merpati menyatakan bila benda lebih banyak daripada kotaknya, yang di dalam subbab menulis jawaban lengkap ditekankan secara khusus, sekurang-kurangnya satu kotak berisi lebih dari satu benda. Contoh keadaannya ialah tiga belas siswa tidak mungkin semuanya berbeda bulan lahirnya, dan dari keadaan itulah pembaca melihat beda menulis jawaban lengkap dari subbab tetangganya. Di antara membandingkan strategi dan mengenali pola, hanya subbab inilah yang menuntaskan menulis jawaban lengkap dalam rangkaian soal kandang merpati.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah menulis jawaban lengkap dapat ditulis bernomor: (1) baca persoalan soal kandang merpati dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu 13 benda dimasukkan ke 12 kotak bulan; (3) uji pada latihan "8 burung masuk 7 sangkar."; (4) cocokkan dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Tulisannya berbunyi: 13 benda dimasukkan ke 12 kotak bulan. Di bawah catatan itu ia menambahkan latihan 8 burung masuk 7 sangkar. Kunci: satu sangkar berisi sekurang-kurangnya 2 burung. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki mengenali pola.</p>
+  <p>Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Tulisannya berbunyi: 13 benda dimasukkan ke 12 kotak bulan. Di bawah catatan itu ia menambahkan latihan 8 burung masuk 7 sangkar. Kunci: satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menutup diri pada Menulis jawaban lengkap. Ia tidak merangkum seluruh Soal kandang merpati dan tidak memulai Mengenali pola walaupun keduanya berdekatan.</p>
   <h4>Keterkaitan</h4>
@@ -3198,9 +3198,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud mengenali pola pada soal pola dan barisan? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi aturan yang membentuk susunan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah keadaan khas mengenali pola di dalam rangkaian soal pola dan barisan yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda mengenali pola dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah menulis jawaban lengkap dan sebelum contoh, dan tekanan mengenali pola tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, mengenali pola dikerjakan dengan membaca soal soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 4 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, mengenali pola dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 4 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyusun data untuk mading di pos ronda, Bima menerima tantangan barisan 4, 8, 12, … mempunyai beda 4; suku berikutnya 16. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 4 dari suku sebelumnya. Tantangan penutupnya: barisan 5, 9, … suku berikutnya? Kunci: 13. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki contoh.</p>
+  <p>Contoh: Sewaktu menyusun data untuk mading di pos ronda, Bima menerima tantangan barisan 4, 8, 12, … mempunyai beda 4; suku berikutnya 16. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 4 dari suku sebelumnya. Tantangan penutupnya: barisan 5, 9, … suku berikutnya? Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah mengenali pola dalam bingkai soal pola dan barisan; kelanjutan berupa contoh dibiarkan untuk subbab sesudahnya. Penanda batasnya pada soal pola dan barisan ialah besaran, satuan, dan alat yang menjadi ciri subbab mengenali pola ini.</p>
   <h4>Keterkaitan</h4>
@@ -3240,7 +3240,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi aturan yang membentuk susunan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab contoh menerapkan pengertian soal pola dan barisan itu pada keadaan khasnya sendiri: dalam contoh, besaran pada soal pola dan barisan dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban aturan yang membentuk susunan tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, contoh dikerjakan dengan membaca soal soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Catatan kerja Fajar di teras rumah tetangga selagi menyiapkan laporan kelompok: persoalannya ialah barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Tulisannya berbunyi: tiap suku ditambah 2 dari suku sebelumnya. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal pola dan barisan sebelum kegiatan lain dikerjakan. Di bawah catatan itu ia menambahkan latihan barisan 7, 9, … suku berikutnya? Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
@@ -3316,9 +3316,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum membandingkan strategi dikerjakan, pengertian soal pola dan barisan berikut perlu dipegang: Soal pola dan barisan pada olimpiade menuntut aturan suku ke-n ditemukan dari suku-suku awal dan dibuktikan pada suku berikutnya. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas membandingkan strategi di dalam rangkaian soal pola dan barisan yang tidak dibahas subbab lain; di situlah letak khas membandingkan strategi. Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menulis jawaban lengkap, dan tekanan membandingkan strategi tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, membandingkan strategi dikerjakan dengan membaca soal soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, membandingkan strategi dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam percakapan: guru bertanya kepada Maya di toko kelontong tentang barisan 7, 9, 11, … mempunyai beda 2; suku berikutnya 13. Maya menjawab sambil menulis: tiap suku ditambah 2 dari suku sebelumnya. Guru menutup dengan latihan barisan 8, 10, … suku berikutnya? Kunci: 12. Hasil pengerjaan itu menjadi bekal Maya sebelum memasuki menulis jawaban lengkap.</p>
+  <p>Contoh dalam percakapan: guru bertanya kepada Maya di toko kelontong tentang barisan 7, 9, 11, … mempunyai beda 2; suku berikutnya 13. Maya menjawab sambil menulis: tiap suku ditambah 2 dari suku sebelumnya. Guru menutup dengan latihan barisan 8, 10, … suku berikutnya? Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membandingkan strategi saja. Begitu pembahasan menyentuh menulis jawaban lengkap, wilayahnya sudah berpindah ke subbab berikutnya dalam soal pola dan barisan. Penanda batasnya pada soal pola dan barisan ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan strategi ini.</p>
   <h4>Keterkaitan</h4>
@@ -3399,9 +3399,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada soal pola dan barisan, penerapan mengenali pola pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Nina menerima tantangan barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Ia menjawab tantangan itu lang</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Singkatnya, penerapan Mengenali pola pada soal sehari-hari dikerjakan dengan membaca soal soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
+  <p>Singkatnya, penerapan Mengenali pola pada soal sehari-hari dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Nina menerima tantangan barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 2 dari suku sebelumnya. Pada penerapan Mengenali pola pada soal sehari-hari, hitungan soal pola dan barisan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: barisan 7, 9, … suku berikutnya? Kunci: 11. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki menyusun kemungkinan.</p>
+  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Nina menerima tantangan barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 2 dari suku sebelumnya. Pada penerapan Mengenali pola pada soal sehari-hari, hitungan soal pola dan barisan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: barisan 7, 9, … suku berikutnya? Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada penerapan mengenali pola pada soal sehari-hari dalam soal pola dan barisan; pokok menyusun kemungkinan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -3487,25 +3487,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menguasai Contoh berarti sanggup berpindah dari contoh menuju latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng" tanpa mengganti cara di tengah jalan; kunci 250 = 200+50. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki mencoba kasus kecil. menjadi penanda penguasaan itu.</p>
+  <p>Menguasai Contoh berarti sanggup berpindah dari contoh menuju latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng" tanpa mengganti cara di tengah jalan; kunci 250 = 200+50. menjadi penanda penguasaan itu.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dari pengertian menuju penerapan, urutan subbab ini ialah: pahami Contoh lewat rumusan "Pokok ini ditegaskan lagi dari sisi susunan pecahan uang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama."</li>
     <li>Terapkan rumusan itu pada latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng".</li>
-    <li>Nyatakan selesai hanya bila kunci 250 = 200+50. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki mencoba kasus kecil. diperoleh dan dapat dijelaskan kembali.</li>
+    <li>Nyatakan selesai hanya bila kunci 250 = 200+50. diperoleh dan dapat dijelaskan kembali.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi susunan pecahan uang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab contoh menerapkan pengertian soal uang dan kembalian itu pada keadaan khasnya sendiri: keadaan khas contoh di dalam rangkaian soal uang dan kembalian yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban susunan pecahan uang tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Berbeda dari menyusun kemungkinan yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah mencoba kasus kecil dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur contoh pada rangkaian soal uang dan kembalian bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "kembalian dari 500 untuk harga 250.", dan diakhiri pencocokan dengan kunci 250 = 200+50 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan sebagai berikut: kembalian disusun dari pecahan terbesar yang tersedia. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal uang dan kembalian sebelum kegiatan lain dikerjakan. Soal sejajar untuk latihan ialah kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki mencoba kasus kecil.</p>
+  <p>Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan sebagai berikut: kembalian disusun dari pecahan terbesar yang tersedia. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal uang dan kembalian sebelum kegiatan lain dikerjakan. Soal sejajar untuk latihan ialah kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batas akhirnya ialah kunci 250 = 200+50. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki mencoba kasus kecil. pada latihan Contoh; melampaui itu berarti memasuki Mencoba kasus kecil yang bukan urusan subbab ini.</p>
+  <p>Batas akhirnya ialah kunci 250 = 200+50. pada latihan Contoh; melampaui itu berarti memasuki Mencoba kasus kecil yang bukan urusan subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Pembaca yang selesai dari Menyusun kemungkinan memakai bekal itu di sini, dan hasil Contoh yang tuntas menjadi bekal memasuki Mencoba kasus kecil. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan penutup pada subbab ini ialah berhenti sesudah contoh dan menganggap latihan pasti sama. Latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng" tetap harus dikerjakan; kunci 250 = 200+50. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki mencoba kasus kecil. adalah buktinya.</p>
+  <p>Kekeliruan penutup pada subbab ini ialah berhenti sesudah contoh dan menganggap latihan pasti sama. Latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng" tetap harus dikerjakan; kunci 250 = 200+50. adalah buktinya.</p>
   
   
   
@@ -3553,7 +3553,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mencoba kasus kecil dalam soal uang dan kembalian, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kembalian disusun dari pecahan terbesar yang tersedia — kemudian menguji diri pada "kembalian dari 500 untuk harga 250." yang jawabannya 250 = 200+50.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sinta di pos ronda selagi menyusun data untuk mading menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan sebagai berikut: kembalian disusun dari pecahan terbesar yang tersedia. Soal sejajar untuk latihan ialah kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50. Hasil pengerjaan itu menjadi bekal Sinta sebelum memasuki membandingkan strategi.</p>
+  <p>Contoh: Bayangkan Sinta di pos ronda selagi menyusun data untuk mading menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan sebagai berikut: kembalian disusun dari pecahan terbesar yang tersedia. Soal sejajar untuk latihan ialah kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan mencoba kasus kecil saja. Begitu pembahasan menyentuh membandingkan strategi, wilayahnya sudah berpindah ke subbab berikutnya dalam soal uang dan kembalian. Penanda batasnya pada soal uang dan kembalian ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba kasus kecil ini.</p>
   <h4>Keterkaitan</h4>
@@ -3658,7 +3658,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan terbalik untuk memeriksa menulis jawaban lengkap: mulai dari kunci 250 = 200+50, telusuri kembali langkah contoh pada soal uang dan kembalian, dan pastikan latihan "kembalian dari 500 untuk harga 250" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Bima beraktivitas menimbang bahan prakarya di kios fotokopi dan memperoleh soal membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Ia menulis langkahnya dengan teliti: kembalian disusun dari pecahan terbesar yang tersedia. Latihan penutup untuknya: kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki membaca gambar.</p>
+  <p>Contoh berbentuk cerita: Bima beraktivitas menimbang bahan prakarya di kios fotokopi dan memperoleh soal membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Ia menulis langkahnya dengan teliti: kembalian disusun dari pecahan terbesar yang tersedia. Latihan penutup untuknya: kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menulis jawaban lengkap pada soal uang dan kembalian berhenti sebelum pokok membaca gambar; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada soal uang dan kembalian ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis jawaban lengkap ini.</p>
   <h4>Keterkaitan</h4>
@@ -3704,11 +3704,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sesudah mempelajari Membaca gambar pada Soal luas dan keliling, pembaca sanggup menyelesaikan latihan "Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 1" dan membuktikan sendiri bahwa kunci 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki contoh. memang tercapai.</p>
+  <p>Sesudah mempelajari Membaca gambar pada Soal luas dan keliling, pembaca sanggup menyelesaikan latihan "Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 1" dan membuktikan sendiri bahwa kunci 84 cm persegi; 38 cm. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti subbab ini dirumuskan begini: Pengertian yang bekerja pada membaca gambar ialah ini: Soal luas dan keliling pada olimpiade sering menyembunyikan bangun gabungan yang harus dipecah menjadi persegi dan persegi panjang.</li>
-    <li>Latihan pengujinya berbunyi "Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 1" dengan kunci 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki contoh..</li>
+    <li>Latihan pengujinya berbunyi "Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 1" dengan kunci 84 cm persegi; 38 cm.</li>
     <li>Kedudukannya menjembatani Menulis jawaban lengkap menuju Contoh di dalam Soal luas dan keliling.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3716,7 +3716,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membaca gambar dalam soal luas dan keliling, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari luas panjang kali lebar, keliling dua kali jumlah keduanya — kemudian menguji diri pada "12 kali 7 luas dan keliling." yang jawabannya 84 cm persegi; 38 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 13 cm kali 6 cm luasnya 78 cm persegi dan kelilingnya 38 cm. Ia menanganinya begini: luas panjang kali lebar, keliling dua kali jumlah keduanya. Sesudah itu ia berlatih dengan 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Eko sebelum memasuki contoh.</p>
+  <p>Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 13 cm kali 6 cm luasnya 78 cm persegi dan kelilingnya 38 cm. Ia menanganinya begini: luas panjang kali lebar, keliling dua kali jumlah keduanya. Sesudah itu ia berlatih dengan 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkupnya berhenti pada Membaca gambar dalam Soal luas dan keliling. Pokok Contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Menulis jawaban lengkap tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3767,7 +3767,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja contoh pada soal luas dan keliling dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah luas panjang kali lebar, keliling dua kali jumlah keduanya dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Putri sedang menyiapkan laporan kelompok di perpustakaan kecil ketika menjumpai persoalan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26 cm. Ia menanganinya begini: luas panjang kali lebar, keliling dua kali jumlah keduanya. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal luas dan keliling ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Putri sebelum memasuki mencoba kasus kecil.</p>
+  <p>Contoh: Putri sedang menyiapkan laporan kelompok di perpustakaan kecil ketika menjumpai persoalan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26 cm. Ia menanganinya begini: luas panjang kali lebar, keliling dua kali jumlah keduanya. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal luas dan keliling ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh mencoba kasus kecil, wilayahnya sudah berpindah ke subbab berikutnya dalam soal luas dan keliling. Penanda batasnya pada soal luas dan keliling ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
@@ -3860,7 +3860,7 @@
     <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah membandingkan strategi pada soal luas dan keliling pada soal luas dan keliling, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menuntaskan "12 kali 7 luas dan keliling." dalam konteks soal luas dan keliling sampai memperoleh kunci 84 cm persegi; 38 cm</li>\n    <li>Ketelitian membedakan contoh dan latihan pada membandingkan strategi pada soal luas dan keliling: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut hitungan baru berkunci kunci yang tertulis.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud membandingkan strategi pada soal luas dan keliling di sini ialah pokok yang tampak pada contoh subbab ini — Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26  — dan pengertian itu tidak dicampur dengan pokok menulis jawaban lengkap pada soal luas dan keliling maupun mencoba kasus kecil pada soal luas dan keliling.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok membandingkan strategi pada soal luas dan keliling ialah membaca contohnya sampai tuntas (Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi), mengulangi langkah yang sama pada "latihan pada subbab ini", dan memeriksa jawaban akhir terhadap kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26 cm.” Jawabnya ditulis runtut: luas panjang kali lebar, keliling dua kali jumlah keduanya. Pertanyaan penutupnya: lanjutannya berbunyi 12 kali 7 luas dan keliling Kunci: 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Dedi sebelum memasuki menulis jawaban lengkap.</p>
+  <p>Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26 cm.” Jawabnya ditulis runtut: luas panjang kali lebar, keliling dua kali jumlah keduanya. Pertanyaan penutupnya: lanjutannya berbunyi 12 kali 7 luas dan keliling Kunci: 84 cm persegi; 38 cm.</p>
   <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup membandingkan strategi pada soal luas dan keliling pada soal luas dan keliling dibatasi sampai latihan berkunci kunci yang tertulis; bahasan menulis jawaban lengkap pada soal luas dan keliling dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil membandingkan strategi pada soal luas dan keliling dipakai lagi pada menulis jawaban lengkap pada soal luas dan keliling dan berdiri di atas bekal mencoba kasus kecil pada soal luas dan keliling. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab membandingkan strategi pada soal luas dan keliling: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas membandingkan strategi pada soal luas dan keliling adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci kunci yang tertulis.</p>\n  </details>
 
   <details>
@@ -3868,51 +3868,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis jawaban lengkap dengan tepat, sebagai bagian dari penguasaan soal luas dan keliling.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap pada soal luas dan keliling dalam rangkaian soal luas dan keliling tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Di antara membandingkan strategi dan penerapan Membaca gambar pada soal sehari-hari, hanya subbab inilah yang menuntaskan menulis jawaban lengkap dalam rangkaian soal luas dan keliling.</li>
-    <li>Keterampilan menuntaskan "12 kali 7 luas dan keliling." dalam konteks soal luas dan keliling sampai memperoleh kunci 84 cm persegi; 38 cm</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis jawaban lengkap wajib dihindari — ukuran bidang dan kelilingnya tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <li>Inti bahasan subbab ini adalah menulis jawaban lengkap pada soal luas dan keliling: pengertian, pengerjaan, dan pemeriksaannya di dalam soal luas dan keliling.</li>\n    <li>Keterampilan menuntaskan "12 kali 7 luas dan keliling." dalam konteks soal luas dan keliling sampai memperoleh kunci 84 cm persegi; 38 cm</li>\n    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada soal luas dan keliling dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan dengan subbab tetangganya, menulis jawaban lengkap dibedakan oleh tekanannya sendiri di dalam soal luas dan keliling. Pokok ini ditegaskan lagi dari sisi ukuran bidang dan kelilingnya agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: keadaan khas menulis jawaban lengkap di dalam rangkaian soal luas dan keliling yang tidak dibahas subbab lain. Di antara membandingkan strategi dan penerapan Membaca gambar pada soal sehari-hari, hanya subbab inilah yang menuntaskan menulis jawaban lengkap dalam rangkaian soal luas dan keliling.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah menulis jawaban lengkap dapat ditulis bernomor: (1) baca persoalan soal luas dan keliling dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu luas panjang kali lebar, keliling dua kali jumlah keduanya; (3) uji pada latihan "12 kali 7 luas dan keliling."; (4) cocokkan dengan kunci 84 cm persegi; 38 cm.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di taman dekat rumah, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan persegi panjang 10 cm kali 6 cm luasnya 60 cm persegi dan kelilingnya 32 cm. Cara menyelesaikannya: luas panjang kali lebar, keliling dua kali jumlah keduanya. Latihan lanjutannya berbunyi 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm. Hasil pengerjaan itu menjadi bekal Bagas sebelum memasuki penerapan Membaca gambar pada soal sehari-hari.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan menulis jawaban lengkap saja. Begitu pembahasan menyentuh penerapan Membaca gambar pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam soal luas dan keliling. Penanda batasnya pada soal luas dan keliling ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis jawaban lengkap ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari membandingkan strategi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada soal luas dan keliling. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menulis jawaban lengkap pada soal luas dan keliling berarti pokok yang dikerjakan pada contoh berikut dalam soal luas dan keliling: Contoh dalam kisah: di taman dekat rumah, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan persegi panjang 10 cm kali 6 cm luasnya 60 cm persegi dan kelilingnya 32 cm. Cara menyelesaik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menulis jawaban lengkap pada soal luas dan keliling: tiru pengerjaan contohnya (Contoh dalam kisah: di taman dekat rumah, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan persegi panjang 10 cm kali 6 cm luasnya 60 cm persegi dan kelilingnya 32 cm. Cara menyelesaik), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh dalam kisah: di taman dekat rumah, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan persegi panjang 10 cm kali 6 cm luasnya 60 cm persegi dan kelilingnya 32 cm. Cara menyelesaikannya: luas panjang kali lebar, keliling dua kali jumlah keduanya. Latihan lanjutannya berbunyi 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menulis jawaban lengkap pada soal luas dan keliling saja; begitu pembahasan menyentuh penerapan membaca gambar pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam soal luas dan keliling.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membandingkan strategi pada soal luas dan keliling, pembahasan bergerak ke menulis jawaban lengkap pada soal luas dan keliling dan hasilnya menjadi modal memasuki penerapan membaca gambar pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab menulis jawaban lengkap pada soal luas dan keliling: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Membaca gambar pada soal sehari-hari</h3></summary>
@@ -4248,7 +4210,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa langkah dalam menulis jawaban olimpiade, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari alasan pasangan ditulis, bukan hanya hasil akhir — kemudian menguji diri pada "tulis alasan 1+…+10 = 55." yang jawabannya 5 pasang berjumlah 11.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Nina sedang membantu pekerjaan rumah di dapur rumah ketika menjumpai persoalan contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Ia menanganinya begini: alasan pasangan ditulis, bukan hanya hasil akhir. Pada memeriksa langkah, pekerjaan menulis jawaban olimpiade diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Sesudah itu ia berlatih dengan tulis alasan 1+…+10 = 55. Kunci: 5 pasang berjumlah 11. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki penerapan Menuliskan langkah pada soal sehari-hari.</p>
+  <p>Contoh: Nina sedang membantu pekerjaan rumah di dapur rumah ketika menjumpai persoalan contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Ia menanganinya begini: alasan pasangan ditulis, bukan hanya hasil akhir. Pada memeriksa langkah, pekerjaan menulis jawaban olimpiade diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Sesudah itu ia berlatih dengan tulis alasan 1+…+10 = 55. Kunci: 5 pasang berjumlah 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memeriksa langkah pada menulis jawaban olimpiade berhenti sebelum pokok penerapan Menuliskan langkah pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menulis jawaban olimpiade ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa langkah ini.</p>
   <h4>Keterkaitan</h4>
@@ -4288,52 +4250,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menuliskan langkah pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan menuliskan langkah pada soal sehari-hari dalam rangkaian menulis jawaban olimpiade tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Hal pertama yang ditegaskan pada penerapan Menuliskan langkah pada soal sehari-hari: pengertian pokoknya dalam menulis jawaban olimpiade</li>
-    <li>Keterampilan menuntaskan "tulis alasan 1+…+10 = 55." dalam konteks menulis jawaban olimpiade sampai memperoleh kunci 5 pasang berjumlah 11</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Menuliskan langkah pada soal sehari-hari wajib dihindari — pokok tulisjawaban tanpa memeriksa langkah dan syarat soalnya</li>
+    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan menuliskan langkah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam menulis jawaban olimpiade.</li>\n    <li>Keterampilan menuntaskan "tulis alasan 1+…+10 = 55." dalam konteks menulis jawaban olimpiade sampai memperoleh kunci 5 pasang berjumlah 11</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan menuliskan langkah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok penerapan Menuliskan langkah pada soal sehari-hari dalam menulis jawaban olimpiade berdiri di atas pengertian berikut. Menuliskan langkah berarti menuangkan jalan penyelesaian sebagai urutan tindakan yang dapat diperiksa, bukan hanya menuliskan jawaban akhir. Dalam menulis jawaban olimpiade hal itu bertumpu pada pengertian: jawaban olimpiade ditulis sebagai rangkaian langkah yang tiap langkahnya mempunyai alasan, bukan hanya jawaban akhir. Karena itu melompat ke jawaban pokok tulisjawaban tanpa memeriksa langkah dan syarat soalnya diperlakukan sebagai kekeliruan khas subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Urutannya: baca persoalan Menulis jawaban olimpiade, tiru alur contoh yang diberikan, dan tutup dengan latihan "ialah tulis alasan 1+…+10 = 55"; berhenti hanya bila kunci 5 pasang berjumlah 11 tercapai.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Menuliskan langkah pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam menulis jawaban olimpiade: Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan menuliskan langkah pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan ditulis, bukan hanya hasil akhir. Kerjakan dengan pengertian penerapan Menuliskan langkah pada soal sehari-hari langkah demi langkah, lalu lanjutkan ke latihan ialah tulis alasan 1+…+10 = 55 Kunci: 5 pasang berjumlah 11.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan penerapan Menuliskan langkah pada soal sehari-hari saja. Begitu pembahasan menyentuh salah membaca soal, wilayahnya sudah berpindah ke subbab berikutnya dalam menulis jawaban olimpiade. Penanda batasnya pada menulis jawaban olimpiade ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menuliskan langkah pada soal sehari-hari ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa langkah, urutan menulis jawaban olimpiade berlanjut ke penerapan Menuliskan langkah pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menuliskan langkah pada soal sehari-hari karena melompat ke jawaban pokok tulisjawaban tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 5 pasang berjumlah 11 terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan menuliskan langkah pada soal sehari-hari saja; begitu pembahasan menyentuh salah membaca soal, wilayahnya berpindah ke subbab berikutnya dalam menulis jawaban olimpiade.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah memeriksa langkah pada menulis jawaban olimpiade, pembahasan bergerak ke penerapan menuliskan langkah pada soal sehari-hari dan hasilnya menjadi modal memasuki salah membaca soal. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab penerapan menuliskan langkah pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan menuliskan langkah pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
 
 </details>
 
@@ -4353,10 +4276,10 @@
   <ul>
     <li>Letak salah membaca soal di antara subbab-subbab kesalahan lazim di olimpiade beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada salah membaca soal wajib dihindari — pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada salah membaca soal wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada salah membaca soal ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan salah membaca soal tidak dapat ditukar dengan subbab lain dalam kesalahan lazim di olimpiade, apalagi bila sampai melompat ke jawaban pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada salah membaca soal ialah ini: Pokok ini ditegaskan lagi dari sisi pokok kesalahan agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan salah membaca soal tidak dapat ditukar dengan subbab lain dalam kesalahan lazim di olimpiade, apalagi bila sampai melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja salah membaca soal dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 17 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 17.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4384,7 +4307,7 @@
   <ul>
     <li>Mengapa menghitung ganda ditempatkan pada rangkaian kesalahan lazim di olimpiade dan pengertian apa yang menopangnya</li>
     <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 11, 16, … ialah 31" dalam konteks kesalahan lazim di olimpiade sampai memperoleh kunci klaim salah; suku ke-6 ialah 36; suku ke-6 ialah 36</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menghitung ganda wajib dihindari — pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menghitung ganda wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum menghitung ganda dikerjakan, pengertian kesalahan lazim di olimpiade berikut perlu dipegang: Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Bila pengertian itu diterapkan, muncullah keadaan seperti kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu; di situlah letak khas menghitung ganda.</p>
@@ -4408,10 +4331,10 @@
   <ul>
     <li>Letak mencoba kasus kecil di antara subbab-subbab kesalahan lazim di olimpiade beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "barisan 7, 11, … suku ke-4." sampai memperoleh kunci 19</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mencoba kasus kecil wajib dihindari — pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mencoba kasus kecil wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada mencoba kasus kecil ialah ini: Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan yang memperlihatkannya ialah kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan mencoba kasus kecil tidak dapat ditukar dengan subbab lain dalam kesalahan lazim di olimpiade, apalagi bila sampai melompat ke jawaban pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada mencoba kasus kecil ialah ini: Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Keadaan yang memperlihatkannya ialah kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu. Karena itu pembahasan mencoba kasus kecil tidak dapat ditukar dengan subbab lain dalam kesalahan lazim di olimpiade, apalagi bila sampai melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada mencoba kasus kecil bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 7, 11, … suku ke-4.", dan diakhiri pencocokan dengan kunci 19 serta pengerjaan balik khas kesalahan lazim di olimpiade.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4443,20 +4366,20 @@
   <ul>
     <li>Hal pertama yang ditegaskan pada membandingkan strategi: pengertian pokoknya dalam kesalahan lazim di olimpiade</li>
     <li>Keterampilan menuntaskan "barisan 6, 8, … suku ke-4." sampai memperoleh kunci 12</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — pokok kesalahan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Subbab membandingkan strategi menerapkan pengertian kesalahan lazim di olimpiade itu pada keadaan khasnya sendiri: kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Subbab membandingkan strategi menerapkan pengertian kesalahan lazim di olimpiade itu pada keadaan khasnya sendiri: kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membandingkan strategi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 6, 8, … suku ke-4." yang jawabannya 12. Pemeriksaan balik menutup rangkaian membandingkan strategi ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Andi di halaman sekolah selagi menyiapkan laporan kelompok menghadapi barisan 6, 8, 10, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 12. Soal sejajar untuk latihan ialah barisan 6, 8, … suku ke-4. Kunci: 12.</p>
+  <p>Contoh: Bayangkan Andi halaman sekolah selagi menyiapkan laporan kelompok menghadapi barisan 6, 8, 10, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 12. Soal sejajar untuk latihan ialah barisan 6, 8, … suku ke-4. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup membandingkan strategi pada kesalahan lazim di olimpiade berhenti sebelum pokok memeriksa langkah; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah mencoba kasus kecil, urutan kesalahan lazim di olimpiade berlanjut ke membandingkan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas membandingkan strategi adalah melompat ke jawaban pokok kesalahan41 tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 6, 8, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 12 melalui cara kedua.</p>
+  <p>Jebakan khas membandingkan strategi adalah melompat ke jawaban pokok kesalahan tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "barisan 6, 8, … suku ke-4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 12 melalui cara kedua.</p>
   
   
   
@@ -4498,7 +4421,7 @@
   <ul>
     <li>Letak menyiapkan soal di antara subbab-subbab simulasi olimpiade kelas beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "baris untuk kata "sisa pembagian"" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci penalaran modular/sisa</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyiapkan soal wajib dihindari — pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyiapkan soal wajib dihindari — pokok simulasi tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks keputusan pada peringkat campuran olimpiade adalah tabel yang memilih strategi menurut ciri soal: ada kata "sisa", pakai modular; ada "paling sedikit pasti", pakai prinsip sarang merpati. Pemilihan strategi dibaca dari tabel, bukan dihafal urutannya.</p>
@@ -4549,14 +4472,14 @@
   <ul>
     <li>Pengertian yang menjadi tumpuan mengatur waktu dan bedanya dari pokok tetangga</li>
     <li>Keterampilan menuntaskan "4 soal dalam 20 menit" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci 5 menit tiap soal</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mengatur waktu wajib dihindari — pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mengatur waktu wajib dihindari — pokok simulasi tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pokok ini ditegaskan lagi dari sisi pokok simulasi41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab mengatur waktu menerapkan pengertian simulasi olimpiade kelas itu pada keadaan khasnya sendiri: keadaan khas mengatur waktu di dalam rangkaian simulasi olimpiade kelas yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Di antara menyiapkan soal dan membahas bersama, hanya subbab inilah yang menuntaskan mengatur waktu dalam rangkaian simulasi olimpiade kelas.</p>
+  <p>Pokok ini ditegaskan lagi dari sisi pokok simulasi agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab mengatur waktu menerapkan pengertian simulasi olimpiade kelas itu pada keadaan khasnya sendiri: keadaan khas mengatur waktu di dalam rangkaian simulasi olimpiade kelas yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok simulasi tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Di antara menyiapkan soal dan membahas bersama, hanya subbab inilah yang menuntaskan mengatur waktu dalam rangkaian simulasi olimpiade kelas.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada simulasi olimpiade kelas, pengerjaan mengatur waktu mengikuti alur contohnya sendiri: batas waktu dibagi banyak soal untuk mengatur laju; sesudah itu latihan "4 soal dalam 20 menit" dikerjakan dan dicocokkan dengan kunci 5 menit tiap soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Fajar beraktivitas mengatur jadwal piket di gudang kecil sekolah dan memperoleh soal contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bila dibagi rata. Ia menulis langkahnya dengan teliti: batas waktu dibagi banyak soal untuk mengatur laju. Latihan penutup untuknya: 4 soal dalam 20 menit. Kunci: 5 menit tiap soal. Hasil pengerjaan itu menjadi bekal Fajar sebelum memasuki membahas bersama.</p>
+  <p>Contoh berbentuk cerita: Fajar beraktivitas mengatur jadwal piket di gudang kecil sekolah dan memperoleh soal contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bila dibagi rata. Ia menulis langkahnya dengan teliti: batas waktu dibagi banyak soal untuk mengatur laju. Latihan penutup untuknya: 4 soal dalam 20 menit. Kunci: 5 menit tiap soal.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan mengatur waktu saja. Begitu pembahasan menyentuh membahas bersama, wilayahnya sudah berpindah ke subbab berikutnya dalam simulasi olimpiade kelas. Penanda batasnya pada simulasi olimpiade kelas ialah besaran, satuan, dan alat yang menjadi ciri subbab mengatur waktu ini.</p>
   <h4>Keterkaitan</h4>
@@ -4594,12 +4517,12 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diarahkan menguasai Membahas bersama dalam lingkungan Simulasi olimpiade kelas: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "ciri pengesah untuk soal kelompok sama besar." sampai cocok dengan kunci FPB..</p>
+  <p>Pembaca diarahkan menguasai Membahas bersama dalam lingkungan Simulasi olimpiade kelas: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "ciri pengesah untuk soal kelompok sama besar." sampai cocok dengan kunci FPB.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari Mengatur waktu, tekanan di sini terletak sepenuhnya pada Membahas bersama.</li>
     <li>Pengertian yang dipakai: Membahas simulasi bersama berarti jawaban yang berbeda dibuka alasannya di depan kelas: satu kelompok menjelaskan mengapa memilih KPK, kelompok lain mengapa FPB.</li>
-    <li>Ukurannya ialah latihan "ciri pengesah untuk soal kelompok sama besar" yang berkunci FPB..</li>
+    <li>Ukurannya ialah latihan "ciri pengesah untuk soal kelompok sama besar" yang berkunci FPB.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membahas simulasi bersama berarti jawaban yang berbeda dibuka alasannya di depan kelas: satu kelompok menjelaskan mengapa memilih KPK, kelompok lain mengapa FPB. Pembahasan berhenti pada alasan yang sesuai ciri soal, bukan pada siapa yang menjawab paling cepat.</p>
@@ -4653,7 +4576,7 @@
   <ul>
     <li>Pengertian yang menjadi tumpuan menulis jawaban lengkap dan bedanya dari pokok tetangga</li>
     <li>Keterampilan menuntaskan "apakah KPK(4, 6) = 12 bersisa 2 bila dibagi 6?" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci tidak</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis jawaban lengkap wajib dihindari — pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menulis jawaban lengkap wajib dihindari — pokok simulasi tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Menguji matriks keputusan berarti menjalankan satu soal pada dua baris strategi yang berdekatan dan memeriksa hasilnya. Baris yang memberi jawaban mustahil ditandai supaya tidak dipilih lagi untuk ciri soal tersebut.</p>
@@ -4704,7 +4627,7 @@
   <ul>
     <li>Kedudukan memeriksa langkah terhadap subbab sebelum dan sesudahnya dalam simulasi olimpiade kelas</li>
     <li>Keterampilan menuntaskan "alasan langkah 240/60 = 4" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci waktu = jarak dibagi kecepatan</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa langkah wajib dihindari — pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa langkah wajib dihindari — pokok simulasi tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Memeriksa langkah sesudah simulasi berarti urutan pengerjaan dibaca mundur dari jawaban menuju soal. Langkah pertama yang tidak dapat dijelaskan dari langkah sebelumnya ditandai sebagai tempat latihan berikutnya dimulai.</p>
@@ -4717,7 +4640,7 @@
   <h4>Keterkaitan</h4>
   <p>Bekal dari menulis jawaban lengkap dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa langkah sebagai tekanan baru pada simulasi olimpiade kelas. Sumber belajar yang sejalan untuk pokok simulasi olimpiade kelas pada subbab memeriksa langkah: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat memeriksa langkah karena melompat ke jawaban pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 5 menit tiap soal terbukti kembali.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa langkah karena melompat ke jawaban pokok simulasi tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 5 menit tiap soal terbukti kembali.</p>
   
   
   
@@ -4757,20 +4680,20 @@
   <ul>
     <li>Berbeda dari memeriksa langkah yang mendahuluinya, subbab ini menekankan penerapan Menyiapkan soal pada soal sehari-hari; sesudahnya barulah soal cepat dikerjakan.</li>
     <li>Keterampilan menuntaskan "4 soal dalam 20 menit." dalam konteks simulasi olimpiade kelas sampai memperoleh kunci 5 menit tiap soal</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Menyiapkan soal pada soal sehari-hari wajib dihindari — pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Menyiapkan soal pada soal sehari-hari wajib dihindari — pokok simulasi tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum penerapan Menyiapkan soal pada soal sehari-hari dikerjakan, pengertian simulasi olimpiade kelas berikut perlu dipegang: Simulasi olimpiade adalah latihan mengerjakan soal dalam batas waktu dan aturan seperti lomba sebenarnya, yang di dalam subbab penerapan Menyiapkan soal pada soal sehari-hari ditekankan secara khusus, lalu membahasnya bersama. Bila pengertian itu diterapkan, muncullah keadaan seperti keadaan khas penerapan Menyiapkan soal pada soal sehari-hari di dalam rangkaian simulasi olimpiade kelas yang tidak dibahas subbab lain; di situlah letak khas penerapan Menyiapkan soal pada soal sehari-hari. Berbeda dari memeriksa langkah yang mendahuluinya, subbab ini menekankan penerapan Menyiapkan soal pada soal sehari-hari; sesudahnya barulah soal cepat dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Menyiapkan soal pada soal sehari-hari pada rangkaian simulasi olimpiade kelas bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "4 soal dalam 20 menit.", dan diakhiri pencocokan dengan kunci 5 menit tiap soal serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: di kelas seusai pelajaran, Nina yang tengah menyiapkan laporan kelompok diminta menuntaskan contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bila dibagi rata. Cara menyelesaikannya: batas waktu dibagi banyak soal untuk mengatur laju. penerapan penerapan Menyiapkan soal pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai simulasi olimpiade kelas tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Latihan lanjutannya berbunyi 4 soal dalam 20 menit. Kunci: 5 menit tiap soal. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki soal cepat.</p>
+  <p>Contoh dalam kisah: di kelas seusai pelajaran, Nina yang tengah menyiapkan laporan kelompok diminta menuntaskan contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bila dibagi rata. Cara menyelesaikannya: batas waktu dibagi banyak soal untuk mengatur laju. penerapan Menyiapkan soal pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai simulasi olimpiade kelas tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Latihan lanjutannya berbunyi 4 soal dalam 20 menit. Kunci: 5 menit tiap soal.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Menyiapkan soal pada soal sehari-hari dalam bingkai simulasi olimpiade kelas; kelanjutan berupa soal cepat dibiarkan untuk subbab sesudahnya. Penanda batasnya pada simulasi olimpiade kelas ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menyiapkan soal pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah memeriksa langkah, urutan simulasi olimpiade kelas berlanjut ke penerapan Menyiapkan soal pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menyiapkan soal pada soal sehari-hari ialah melompat ke jawaban pokok simulasi41 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 5 menit tiap soal dengan pengerjaan balik.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Menyiapkan soal pada soal sehari-hari ialah melompat ke jawaban pokok simulasi tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 5 menit tiap soal dengan pengerjaan balik.</p>
   
   
   
@@ -4817,10 +4740,10 @@
   <ul>
     <li>Hal pertama yang ditegaskan pada soal cepat: pengertian pokoknya dalam menguji olimpiade dasar</li>
     <li>Keterampilan menuntaskan "barisan 6, 10, … suku ke-4." sampai memperoleh kunci 18</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal cepat wajib dihindari — pokok ujian41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal cepat wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ujian soal olimpiade dasar mencampur soal cepat, yang di dalam subbab soal cepat ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan soal olimpiade dasar mana yang sudah mantap. Subbab soal cepat menerapkan pengertian menguji olimpiade dasar itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
+  <p>Ujian soal olimpiade dasar mencampur soal cepat, yang di dalam subbab soal cepat ditekankan secara khusus, soal hitungan, dan soal cerita untuk melihat keterampilan soal olimpiade dasar mana yang sudah mantap. Subbab soal cepat menerapkan pengertian menguji olimpiade dasar itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada soal cepat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 6, 10, … suku ke-4.", dan diakhiri pencocokan dengan kunci 18 serta pengerjaan balik khas menguji olimpiade dasar.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4830,7 +4753,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung penerapan Menyiapkan soal pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke soal cepat dalam rangkaian menguji olimpiade dasar. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat soal cepat karena melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 18 terbukti kembali.</p>
+  <p>Pembaca kerap tergelincir saat soal cepat karena melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 18 terbukti kembali.</p>
   
   
   
@@ -4852,7 +4775,7 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami soal campuran, pengertian pokok menguji olimpiade dasar perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok ujian41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai.</p>
+  <p>Untuk memahami soal campuran, pengertian pokok menguji olimpiade dasar perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hadapi soal campuran pada soal campuran dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 18 sedangkan jumlah 4 suku pertama 44.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4873,10 +4796,10 @@
   <ul>
     <li>Kedudukan soal cerita terhadap subbab sebelum dan sesudahnya dalam menguji olimpiade dasar</li>
     <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal cerita wajib dihindari — pokok ujian41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada soal cerita wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian yang bekerja pada soal cerita ialah ini: Pokok ini ditegaskan lagi dari sisi pokok ujian41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai. Karena itu pembahasan soal cerita tidak dapat ditukar dengan subbab lain dalam menguji olimpiade dasar, apalagi bila sampai melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya.</p>
+  <p>Pengertian yang bekerja pada soal cerita ialah ini: Pokok ini ditegaskan lagi dari sisi pokok ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai. Karena itu pembahasan soal cerita tidak dapat ditukar dengan subbab lain dalam menguji olimpiade dasar, apalagi bila sampai melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hadapi soal campuran pada soal cerita dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 17 sedangkan jumlah 4 suku pertama 40.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -4906,20 +4829,20 @@
   <ul>
     <li>Mengapa membandingkan strategi ditempatkan pada rangkaian menguji olimpiade dasar dan pengertian apa yang menopangnya</li>
     <li>Keterampilan menuntaskan "barisan 7, 9, … suku ke-4." sampai memperoleh kunci 13</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — pokok ujian41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan strategi wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam menguji olimpiade dasar, kedudukan membandingkan strategi bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok ujian41 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama membandingkan strategi.</p>
+  <p>Dalam menguji olimpiade dasar, kedudukan membandingkan strategi bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi pokok ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama membandingkan strategi.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membandingkan strategi, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "barisan 7, 9, … suku ke-4." yang jawabannya 13. Pemeriksaan balik menutup rangkaian membandingkan strategi ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Rudi di kelas seusai pelajaran selagi menyusun data untuk mading menghadapi barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 13. Soal sejajar untuk latihan ialah barisan 7, 9, … suku ke-4. Kunci: 13.</p>
+  <p>Contoh: Bayangkan Rudi kelas seusai pelajaran selagi menyusun data untuk mading menghadapi barisan 7, 9, 11, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 13. Soal sejajar untuk latihan ialah barisan 7, 9, … suku ke-4. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membandingkan strategi saja. Begitu pembahasan menyentuh memeriksa langkah, wilayahnya sudah berpindah ke subbab berikutnya dalam menguji olimpiade dasar.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah soal cerita, urutan menguji olimpiade dasar berlanjut ke membandingkan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan strategi karena melompat ke jawaban pokok ujian41 tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 13 terbukti kembali.</p>
+  <p>Pembaca kerap tergelincir saat membandingkan strategi karena melompat ke jawaban pokok ujian tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 13 terbukti kembali.</p>
   
   
   
@@ -4939,7 +4862,7 @@
   <ul>
     <li>Letak memeriksa langkah di antara subbab-subbab menguji olimpiade dasar beserta tekanan khasnya</li>
     <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 8, 11, …" sampai memperoleh kunci 70</li>
-    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa langkah wajib dihindari — pokok ujian41 tanpa memeriksa langkah dan syarat soalnya</li>
+    <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa langkah wajib dihindari — pokok ujian tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada menguji olimpiade dasar, memeriksa langkah pada menguji olimpiade dasar dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh ujian pada memeriksa langkah pada menguji olimpiade dasar: (1) suku ke-6 barisan 5, 7, … ialah 5 + 5×2 = 15; (2) jumlah 4 suku pertamanya 32; (3) bedanya 2. Pengerjaan: keti</p>
