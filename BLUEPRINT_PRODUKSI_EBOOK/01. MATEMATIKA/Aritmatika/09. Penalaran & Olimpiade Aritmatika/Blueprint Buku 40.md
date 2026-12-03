@@ -197,7 +197,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa memecah bilangan ditempatkan pada rangkaian sifat penyebaran untuk hitung cepat dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "6×(3+4). Ia menutup latihan dengan penutup untuknya: 6×(3+4)" dalam konteks sifat penyebaran untuk hitung cepat sampai memperoleh kunci 42</li>
+    <li>Keterampilan menuntaskan "6×(3+4)" dalam konteks sifat penyebaran untuk hitung cepat sampai memperoleh kunci 42</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memecah bilangan wajib dihindari — pokok distributif tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -205,7 +205,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulailah dari pengertian Memecah bilangan, terapkan pada contoh, dan periksa pekerjaanmu secara terbalik mulai dari kunci 42 untuk latihan "6×(3+4). Ia menutup latihan dengan penutup untuknya: 6×(3+4)".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih Memecah bilangan, seorang siswa menghadapi persoalan ini: 3×(4+6) = 3×4 + 3×6 = 12 + 18 = 30. Latihan penutup untuknya: 6×(3+4). Ia menutup latihan dengan penutup untuknya: 6×(3+4) Kunci: 42.</p>
+  <p>Contoh: Sewaktu berlatih Memecah bilangan, seorang siswa menghadapi persoalan ini: 3×(4+6) = 3×4 + 3×6 = 12 + 18 = 30. Latihan: 6×(3+4). Kunci: 42.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memecah bilangan pada sifat penyebaran untuk hitung cepat berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada sifat penyebaran untuk hitung cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab memecah bilangan ini.</p>
   <h4>Keterkaitan</h4>
@@ -569,7 +569,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menguji trik pada bilangan lain dan penerapan Trik setengah dari sepuluh pada soal sehari-hari, hanya subbab inilah yang menuntaskan memilih trik yang tepat dalam rangkaian mengalikan dengan lima dan dua puluh lima.</li>
-    <li>Keterampilan menuntaskan "16×5 dengan cara ×10÷2. Sesudah contoh itu, kerjakan penutup untuknya: 16×5 dengan cara ×10÷2" dalam konteks mengalikan dengan lima dan dua puluh lima sampai memperoleh kunci 80</li>
+    <li>Keterampilan menuntaskan "16×5 dengan cara ×10÷2" dalam konteks mengalikan dengan lima dan dua puluh lima sampai memperoleh kunci 80</li>
     <li>Kewaspadaan terhadap mengalikan dua puluh — kekeliruan yang pada memilih trik yang tepat wajib dihindari — lima dengan membagi dua, tertukar dengan cara mengalikan lima</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -577,7 +577,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Memilih trik yang tepat, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "penutup untuknya: 16×5 dengan cara ×10÷2" sampai hasilnya cocok dengan kunci 80.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: 12×25 dihitung 12×100÷4 = 1.200÷4 = 300. Latihan penutup untuknya: 16×5 dengan cara ×10÷2. Sesudah contoh itu, kerjakan penutup untuknya: 16×5 dengan cara ×10÷2 Kunci: 80.</p>
+  <p>Contoh terhitung: 12×25 dihitung 12×100÷4 = 1.200÷4 = 300. Latihan: 16×5 dengan cara ×10÷2. Kunci: 80.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memilih trik yang tepat pada mengalikan dengan lima dan dua puluh lima berhenti sebelum pokok penerapan Trik setengah dari sepuluh pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada mengalikan dengan lima dan dua puluh lima ialah besaran, satuan, dan alat yang menjadi ciri subbab memilih trik yang tepat ini.</p>
   <h4>Keterkaitan</h4>
@@ -869,15 +869,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan memilih trik yang tepat dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "23×11 dengan menyisipkan 2+3." dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 253</li>
+    <li>Keterampilan menuntaskan "6×10" dalam konteks mengalikan dengan sembilan dan sebelas sampai memperoleh kunci 60</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Perhatikan pengertian ini sebelum mengerjakan memilih trik yang tepat. Memilih trik yang tepat berarti mencocokkan bentuk bilangan pada soal dengan syarat trik yang tersedia sebelum menghitung. Dalam mengalikan dengan sembilan dan sebelas hal itu bertumpu pada pengertian: mengalikan sembilan sama dengan mengalikan sepuluh dikurangi bilangan itu sendiri; mengalikan sebelas pada bilangan dua angka menyisipkan jumlah kedua angka di tengahnya bila jumlah itu satu angka. Bila pengertian itu kabur, pekerjaan mudah tergelincir menjadi melompat ke jawaban pokok kali911 tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutannya: baca persoalan Mengalikan dengan sembilan dan sebelas, tiru alur contoh yang diberikan, dan tutup dengan latihan "23×11 dengan menyisipkan 2+3."; berhenti hanya bila kunci 253       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya tercapai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: Contoh: Dedi sedang menyusun data untuk mading di kelas seusai pelajaran ketika menjumpai persoalan 4×9 = 4×10−4 = 40−4 = 36. Kerjakan dengan pengertian Memilih trik yang tepat langkah demi langkah, lalu lanjutkan ke latihan 23×11 dengan menyisipkan 2+3. Kunci: 253\n  <h4>Batas Cakupan</h4>
+  <p>Urutannya: baca persoalan Mengalikan dengan sembilan dan sebelas, tiru alur contoh yang diberikan, dan tutup dengan latihan "6×10"; berhenti hanya bila kunci 253       Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — pokok kali911 tanpa memeriksa langkah dan syarat soalnya tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 4×10 = 40 diuraikan sebagai 4×9 + 4 = 36 + 4. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 6×10. Kunci: 60.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memilih trik yang tepat saja. Begitu pembahasan menyentuh trik meminjam cepat, wilayahnya sudah berpindah ke subbab berikutnya dalam mengalikan dengan sembilan dan sebelas. Penanda batasnya pada mengalikan dengan sembilan dan sebelas ialah besaran, satuan, dan alat yang menjadi ciri subbab memilih trik yang tepat ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menguji trik pada bilangan lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memilih trik yang tepat sebagai tekanan baru pada mengalikan dengan sembilan dan sebelas. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -1434,21 +1433,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari membandingkan dengan cara biasa yang mendahuluinya, subbab ini menekankan menguji trik pada bilangan lain; sesudahnya barulah memilih trik yang tepat dikerjakan.</li>
-    <li>Keterampilan menuntaskan "1+…+10." dalam konteks jumlah bilangan berurutan sampai memperoleh kunci 55</li>
+    <li>Keterampilan menuntaskan "jumlah 1+2+…+30" dalam konteks jumlah bilangan berurutan sampai memperoleh kunci 465</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji trik pada bilangan lain wajib dihindari — penjumlahan suku tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada menguji trik pada bilangan lain ialah ini: Pokok ini ditegaskan lagi dari sisi penjumlahan suku agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah keadaan khas menguji trik pada bilangan lain di dalam rangkaian jumlah bilangan berurutan yang tidak dibahas subbab lain. Karena itu pembahasan menguji trik pada bilangan lain tidak dapat ditukar dengan subbab lain dalam jumlah bilangan berurutan, apalagi bila sampai melompat ke jawaban penjumlahan suku tanpa memeriksa langkah dan syarat soalnya. Berbeda dari membandingkan dengan cara biasa yang mendahuluinya, subbab ini menekankan menguji trik pada bilangan lain; sesudahnya barulah memilih trik yang tepat dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menguji trik pada bilangan lain pada rangkaian jumlah bilangan berurutan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "1+…+10.", dan diakhiri pencocokan dengan kunci 55 serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu memeriksa ukuran peralatan di kios fotokopi, Maya menerima tantangan 1+2+…+10 = 10×11÷2 = 55. Ia menjawab tantangan itu langkah demi langkah: pasangan awal-akhir berjumlah 11 sebanyak 5 pasang. Tantangan penutupnya: 1+…+10. Kunci: 55.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Prosedur menguji trik pada bilangan lain pada rangkaian jumlah bilangan berurutan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "jumlah 1+2+…+30", dan diakhiri pencocokan dengan kunci 55 serta pengerjaan balik.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: jumlah 1+2+…+20 dihitung dengan pasangan awal-akhir: 10 pasang × 21 = 210. Pengerjaan: tiap pasangan berjumlah 21 dan banyaknya separuh dari 20. Latihan: jumlah 1+2+…+30. Kunci: 465.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji trik pada bilangan lain dalam bingkai jumlah bilangan berurutan; kelanjutan berupa memilih trik yang tepat dibiarkan untuk subbab sesudahnya. Penanda batasnya pada jumlah bilangan berurutan ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji trik pada bilangan lain ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung membandingkan dengan cara biasa yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji trik pada bilangan lain dalam rangkaian jumlah bilangan berurutan. Sumber belajar yang sejalan untuk pokok jumlah bilangan berurutan pada subbab menguji trik pada bilangan lain: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji trik pada bilangan lain adalah melompat ke jawaban penjumlahan suku tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "1+…+10." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 55 melalui cara kedua.</p>
+  <p>Jebakan khas menguji trik pada bilangan lain adalah melompat ke jawaban penjumlahan suku tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "jumlah 1+2+…+30" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 55 melalui cara kedua.</p>
   
   
   
@@ -1473,6 +1470,9 @@
   </details>
 
   <details>
+  </details>
+
+  <details>
   <summary><h3>E. Memilih trik yang tepat pada jumlah bilangan berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
@@ -1482,16 +1482,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan memilih trik yang tepat terhadap subbab sebelum dan sesudahnya dalam jumlah bilangan berurutan</li>
-    <li>Keterampilan menuntaskan "1+…+10." dalam konteks jumlah bilangan berurutan sampai memperoleh kunci 55</li>
+    <li>Keterampilan menuntaskan "jumlah 1+2+…+30" dalam konteks jumlah bilangan berurutan sampai memperoleh kunci 465</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — penjumlahan suku tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam jumlah bilangan berurutan, kedudukan memilih trik yang tepat bertumpu pada pengertian berikut. Jumlah bilangan berurutan dari satu sampai n sama dengan n dikali (n tambah satu) dibagi dua, yang di dalam subbab memilih trik yang tepat ditekankan secara khusus, dari pasangan awal-akhir yang jumlahnya sama. Wujud nyatanya tampak ketika keadaan khas memilih trik yang tepat di dalam rangkaian jumlah bilangan berurutan yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban penjumlahan suku tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama memilih trik yang tepat. Berbeda dari menguji trik pada bilangan lain yang mendahuluinya, subbab ini menekankan memilih trik yang tepat; sesudahnya barulah penerapan Menjumlah berpasangan pada soal sehari-hari dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa memilih trik yang tepat: mulai dari kunci 55, telusuri kembali langkah contoh pada jumlah bilangan berurutan, dan pastikan latihan "1+…+10." memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sinta sedang merapikan catatan pelajaran di pos ronda ketika menjumpai persoalan 1+2+…+10 = 10×11÷2 = 55. Ia menanganinya begini: pasangan awal-akhir berjumlah 11 sebanyak 5 pasang. Sesudah itu ia berlatih dengan 1+…+10. Kunci: 55.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Urutan terbalik untuk memeriksa memilih trik yang tepat: mulai dari kunci 55, telusuri kembali langkah contoh pada jumlah bilangan berurutan, dan pastikan latihan "jumlah 1+2+…+30" memang menuntut langkah yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: jumlah 1+2+…+20 dihitung dengan pasangan awal-akhir: 10 pasang × 21 = 210. Pengerjaan: tiap pasangan berjumlah 21 dan banyaknya separuh dari 20. Latihan: jumlah 1+2+…+30. Kunci: 465.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memilih trik yang tepat pada jumlah bilangan berurutan berhenti sebelum pokok penerapan Menjumlah berpasangan pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada jumlah bilangan berurutan ialah besaran, satuan, dan alat yang menjadi ciri subbab memilih trik yang tepat ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari menguji trik pada bilangan lain dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memilih trik yang tepat sebagai tekanan baru pada jumlah bilangan berurutan. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -2573,16 +2571,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak contoh di antara subbab-subbab taksiran cepat beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "taksir 38×12." dalam konteks taksiran cepat sampai memperoleh kunci kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456)</li>
+    <li>Keterampilan menuntaskan "52×21" dalam konteks taksiran cepat sampai memperoleh kunci 1092</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok taksircepat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Apa yang dimaksud contoh pada taksiran cepat? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi pokok taksircepat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah keadaan khas contoh di dalam rangkaian taksiran cepat yang tidak dibahas subbab lain, dan dari keadaan itulah pembaca melihat beda contoh dari subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah membulatkan dan sebelum membandingkan dengan cara biasa, dan tekanan contoh tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh pada rangkaian taksiran cepat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "taksir 38×12.", dan diakhiri pencocokan dengan kunci kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456) serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Sinta di toko kelontong selagi membantu pekerjaan rumah menghadapi 49×21 ditaksir 50×20 = 1.000; hasil sebenarnya 1.029, dekat dengan taksiran. Penyelesaiannya berjalan sebagai berikut: kedua faktor dibulatkan ke puluhan terdekat. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari taksiran cepat sebelum kegiatan lain dikerjakan. Soal sejajar untuk latihan ialah taksir 38×12. Kunci: kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456).</p>
-  <h4>Batas Cakupan</h4>
+  <p>Prosedur contoh pada rangkaian taksiran cepat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "52×21", dan diakhiri pencocokan dengan kunci kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456) serta pengerjaan balik.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 50×21 = 1050 diuraikan sebagai 50×20 + 50 = 1000 + 50. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 52×21. Kunci: 1092.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh membandingkan dengan cara biasa, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran cepat. Penanda batasnya pada taksiran cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari membulatkan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada taksiran cepat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -2694,16 +2690,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa memilih trik yang tepat ditempatkan pada rangkaian taksiran cepat dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "taksir 38×12." dalam konteks taksiran cepat sampai memperoleh kunci kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456)</li>
+    <li>Keterampilan menuntaskan "52×21" dalam konteks taksiran cepat sampai memperoleh kunci 1092</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memilih trik yang tepat wajib dihindari — pokok taksircepat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam taksiran cepat, kedudukan memilih trik yang tepat bertumpu pada pengertian berikut. Taksiran cepat membulatkan tiap faktor ke bilangan yang mudah dikalikan, yang di dalam subbab memilih trik yang tepat ditekankan secara khusus, dan hasil kalinya menjadi perkiraan yang dekat dengan hasil sebenarnya. Wujud nyatanya tampak ketika keadaan khas memilih trik yang tepat di dalam rangkaian taksiran cepat yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok taksircepat tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama memilih trik yang tepat. Kedudukannya khas: subbab ini berdiri sesudah menguji trik pada bilangan lain dan sebelum penerapan Membulatkan pada soal sehari-hari, dan tekanan memilih trik yang tepat tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja memilih trik yang tepat pada taksiran cepat dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah kedua faktor dibulatkan ke puluhan terdekat dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Lala di taman dekat rumah selagi mengukur keperluan lomba kelas: persoalannya ialah 49×21 ditaksir 50×20 = 1.000; hasil sebenarnya 1.029, dekat dengan taksiran. Tulisannya berbunyi: kedua faktor dibulatkan ke puluhan terdekat. Di bawah catatan itu ia menambahkan latihan taksir 38×12. Kunci: kira-kira 480 dengan membulatkan 38 menjadi 40 (hasil sebenarnya 456).</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 50×21 = 1050 diuraikan sebagai 50×20 + 50 = 1000 + 50. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 52×21. Kunci: 1092.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memilih trik yang tepat dalam bingkai taksiran cepat; kelanjutan berupa penerapan Membulatkan pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran cepat ialah besaran, satuan, dan alat yang menjadi ciri subbab memilih trik yang tepat ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah menguji trik pada bilangan lain, urutan taksiran cepat berlanjut ke memilih trik yang tepat; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -2906,16 +2900,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari memeriksa paritas yang mendahuluinya, subbab ini menekankan membandingkan dengan cara biasa; sesudahnya barulah menguji trik pada bilangan lain dikerjakan.</li>
-    <li>Keterampilan menuntaskan "periksa 13×12 dengan 13×10+13×2. Sesudah contoh itu, kerjakan penutup untuknya: periksa 13×12 dengan 13×10+13×2" dalam konteks memeriksa hasil cara kedua sampai memperoleh kunci 156</li>
+    <li>Keterampilan menuntaskan "26×6" dalam konteks memeriksa hasil cara kedua sampai memperoleh kunci 156</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membandingkan dengan cara biasa wajib dihindari — pokok periksacepat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud membandingkan dengan cara biasa ialah sebagai berikut. Membandingkan dengan cara biasa berarti menghitung ulang soal dengan cara panjang lazim untuk memastikan trik cepat memberi jawaban yang sama. Dalam memeriksa hasil cara kedua hal itu bertumpu pada pengertian: memeriksa hasil hitung cepat dilakukan dengan cara kedua yang berbeda jalurnya; dua hasil yang sama membuat jawaban dapat dipercaya. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban pokok periksacepat tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk Membandingkan dengan cara biasa, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "penutup untuknya: periksa 13×12 dengan 13×10+13×2" sampai hasilnya cocok dengan kunci 156.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: 24×15 diperiksa dua cara: 24×10+24×5 = 240+120 = 360 dan 15×24 = 360; kedua cara sama. Latihan penutup untuknya: periksa 13×12 dengan 13×10+13×2. Sesudah contoh itu, kerjakan penutup untuknya: periksa 13×12 dengan 13×10+13×2 Kunci: 156.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 24×6 = 144 diuraikan sebagai 24×5 + 24 = 120 + 24. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 26×6. Kunci: 156.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membandingkan dengan cara biasa saja. Begitu pembahasan menyentuh menguji trik pada bilangan lain, wilayahnya sudah berpindah ke subbab berikutnya dalam memeriksa hasil cara kedua. Penanda batasnya pada memeriksa hasil cara kedua ialah besaran, satuan, dan alat yang menjadi ciri subbab membandingkan dengan cara biasa ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari memeriksa paritas dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membandingkan dengan cara biasa sebagai tekanan baru pada memeriksa hasil cara kedua. Sumber belajar yang sejalan untuk pokok memeriksa hasil cara kedua pada subbab membandingkan dengan cara biasa: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -3111,16 +3103,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara ciri bilangan yang mudah dan membandingkan dengan cara biasa, hanya subbab inilah yang menuntaskan contoh dalam rangkaian mengenali bentuk bilangan.</li>
-    <li>Keterampilan menuntaskan "45²." dalam konteks mengenali bentuk bilangan sampai memperoleh kunci 2.025.025</li>
+    <li>Keterampilan menuntaskan "7×7" dalam konteks mengenali bentuk bilangan sampai memperoleh kunci 49.025.025</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok bentukbil tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk bilangan tertentu mempunyai pola hitung khusus, yang di dalam subbab contoh ditekankan secara khusus, misalnya bilangan berakhir lima yang dikuadratkan selalu berakhir dua puluh lima. Subbab contoh menerapkan pengertian mengenali bentuk bilangan itu pada keadaan khasnya sendiri: keadaan khas contoh di dalam rangkaian mengenali bentuk bilangan yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok bentukbil tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Di antara ciri bilangan yang mudah dan membandingkan dengan cara biasa, hanya subbab inilah yang menuntaskan contoh dalam rangkaian mengenali bentuk bilangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada mengenali bentuk bilangan, pengerjaan contoh mengikuti alur contohnya sendiri: Kedudukan contoh di sini ialah jembatan: sesudah contoh mengenali bentuk bilangan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh; sesudah itu latihan "45²." dikerjakan dan dicocokkan dengan kunci 2.025.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di toko kelontong, Lala menerima tantangan 55² dihitung 5×6 = 30 lalu akhiri 25 menjadi 3025. Ia menjawab tantangan itu langkah demi langkah:  Kedudukan contoh di sini ialah jembatan: sesudah contoh mengenali bentuk bilangan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: 45². Kunci: 2.025.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Pada mengenali bentuk bilangan, pengerjaan contoh mengikuti alur contohnya sendiri: Kedudukan contoh di sini ialah jembatan: sesudah contoh mengenali bentuk bilangan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh; sesudah itu latihan "7×7" dikerjakan dan dicocokkan dengan kunci 2.025.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 5×7 = 35 diuraikan sebagai 5×6 + 5 = 30 + 5. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 7×7. Kunci: 49.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah contoh dalam bingkai mengenali bentuk bilangan; kelanjutan berupa membandingkan dengan cara biasa dibiarkan untuk subbab sesudahnya. Penanda batasnya pada mengenali bentuk bilangan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari ciri bilangan yang mudah dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada mengenali bentuk bilangan. Sumber belajar yang sejalan untuk pokok mengenali bentuk bilangan pada subbab contoh: Marecek dkk., *Prealgebra 2e*, OpenStax (2020)., *Prealgebra 2e*, OpenStax (2020).</p>
@@ -3492,7 +3482,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Menentukan batas waktu pada Latihan berwaktu.</li>
-    <li>Dasarnya dirumuskan: Apa yang dimaksud menentukan batas waktu pada latihan berwaktu? Jawabannya bertumpu pada pengertian ini: Latihan berwaktu melatih hitungan pokok dijawab cepat dan tepat dalam batas detik, yang di dalam subbab menentukan batas waktu ditekankan secara khusus, dengan kunci diperiksa sesudah satu rangkaian selesai. Keterampilan itu diuji pada latihan "12×5. Latihan penutupnya: berwaktu: 12×5" berkunci 60.</li>
+    <li>Keterampilan menuntaskan "12×5" dalam konteks latihan berwaktu sampai memperoleh kunci 60</li>
     <li>Pembuktian penguasaan diserahkan kepada latihan "12×5. Latihan penutupnya: berwaktu: 12×5" dengan kunci 60.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3500,7 +3490,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kerjakan Menentukan batas waktu dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "berwaktu: 12×5" berkunci 60.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pengerjaan: contoh berwaktu: 4×7 dijawab 28 dalam batas lima detik dengan kunci diperiksa sesudah rangkaian. Latihan berwaktu: 12×5. Latihan penutupnya: berwaktu: 12×5 Kunci: 60.</p>
+  <p>Contoh pengerjaan: contoh berwaktu: 4×7 dijawab 28 dalam batas lima detik dengan kunci diperiksa sesudah rangkaian. Latihan: 12×5. Kunci: 60.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menutup diri pada Menentukan batas waktu. Ia tidak merangkum seluruh Latihan berwaktu dan tidak memulai Membandingkan dengan cara biasa walaupun keduanya berdekatan.</p>
   <h4>Keterkaitan</h4>

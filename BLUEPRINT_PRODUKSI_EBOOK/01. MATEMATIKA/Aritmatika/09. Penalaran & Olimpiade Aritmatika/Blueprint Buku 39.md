@@ -1743,16 +1743,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari memeriksa semua petunjuk yang mendahuluinya, subbab ini menekankan penerapan Jarak dan waktu pada soal sehari-hari; sesudahnya barulah pemeriksaan hasil pekerjaan tentang Jarak dan waktu dikerjakan.</li>
-    <li>Keterampilan menuntaskan "120 km dalam 2 jam." dalam konteks teka-teki perjalanan sampai memperoleh kunci 60 km/jam</li>
+    <li>Keterampilan menuntaskan "perjalanan 240 km dalam 2 jam" dalam konteks teka-teki perjalanan sampai memperoleh kunci 120 km/jam</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Jarak dan waktu pada soal sehari-hari wajib dihindari — pokok perjalanantek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam teka-teki perjalanan, kedudukan penerapan Jarak dan waktu pada soal sehari-hari bertumpu pada pengertian berikut. Kecepatan adalah jarak yang ditempuh setiap satuan waktu, yang di dalam subbab penerapan Jarak dan waktu pada soal sehari-hari ditekankan secara khusus, jarak sama dengan kecepatan dikali waktu tempuh. Wujud nyatanya tampak ketika keadaan khas penerapan Jarak dan waktu pada soal sehari-hari di dalam rangkaian teka-teki perjalanan yang tidak dibahas subbab lain; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok perjalanantek tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama penerapan Jarak dan waktu pada soal sehari-hari. Berbeda dari memeriksa semua petunjuk yang mendahuluinya, subbab ini menekankan penerapan Jarak dan waktu pada soal sehari-hari; sesudahnya barulah pemeriksaan hasil pekerjaan tentang Jarak dan waktu dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Jarak dan waktu pada soal sehari-hari pada rangkaian teka-teki perjalanan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "120 km dalam 2 jam.", dan diakhiri pencocokan dengan kunci 60 km/jam serta pengerjaan balik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Maya sedang menimbang bahan prakarya di teras rumah tetangga ketika menjumpai persoalan perjalanan 140 km dalam 2 jam berkecepatan 70 km/jam. Ia menanganinya begini: kecepatan adalah jarak dibagi waktu, 140 dibagi 2. penerapan Jarak dan waktu pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai teka-teki perjalanan tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Sesudah itu ia berlatih dengan 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Prosedur penerapan Jarak dan waktu pada soal sehari-hari pada rangkaian teka-teki perjalanan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "perjalanan 240 km dalam 2 jam", dan diakhiri pencocokan dengan kunci 60 km/jam serta pengerjaan balik.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: perjalanan 200 km dalam 2 jam berkecepatan 100 km/jam. Pengerjaan: kecepatan adalah jarak dibagi waktu, 200 dibagi 2. Latihan: perjalanan 240 km dalam 2 jam. Kunci: 120 km/jam.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Jarak dan waktu pada soal sehari-hari dalam bingkai teka-teki perjalanan; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Jarak dan waktu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki perjalanan ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Jarak dan waktu pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah memeriksa semua petunjuk, urutan teka-teki perjalanan berlanjut ke penerapan Jarak dan waktu pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -1791,16 +1789,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama teka-teki perjalanan dibedah dari sisi pemeriksaan hasil pekerjaan tentang Jarak dan waktu</li>
-    <li>Keterampilan menyelesaikan soal "120 km dalam 2 jam" sampai memperoleh kunci 60 km/jam</li>
+    <li>Keterampilan menyelesaikan soal "perjalanan 340 km dalam 4 jam" sampai memperoleh kunci 85 km/jam</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok perjalanantek agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Jarak dan waktu: Ilustrasinya, pada pokok teka-teki bilangan aturan utamanya diterapkan pada satu contoh kecil yang dapat diperiksa langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Jarak dan waktu berjalan runtut: diawali kecepatan adalah jarak dibagi waktu, 240 dibagi 4; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perjalanan 240 km dalam 4 jam berkecepatan 60 km/jam. Pengerjaan: kecepatan adalah jarak dibagi waktu, 240 dibagi 4. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: perjalanan 300 km dalam 4 jam berkecepatan 75 km/jam. Pengerjaan: kecepatan adalah jarak dibagi waktu, 300 dibagi 4. Latihan: perjalanan 340 km dalam 4 jam. Kunci: 85 km/jam.</p>\n  <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Jarak dan waktu; sambungan materinya diteruskan pada bab berikutnya, "Teka-teki kerja bersama".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "penerapan Jarak dan waktu pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Teka-teki kerja bersama". Sumber belajar yang sejalan untuk pokok teka-teki perjalanan pada subbab pemeriksaan hasil pekerjaan tentang jarak dan waktu: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -1927,16 +1923,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari waktu bersama yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Keterampilan menuntaskan "pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 4 jam</li>
     <li>Kewaspadaan terhadap menjumlahkan waktu dua — kekeliruan yang pada menguji tebakan wajib dihindari — pekerja, padahal yang dijumlahkan adalah lajunya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Menguji tebakan perlu dibaca dari pengertiannya, bukan dari judulnya saja. Menguji tebakan berarti mengajukan satu jawaban calon lalu memeriksanya pada semua syarat soal; tebakan yang gagal satu syarat saja langsung diganti. Dalam teka-teki kerja bersama hal itu bertumpu pada pengertian: laju kerja adalah bagian pekerjaan yang selesai dalam satu satuan waktu; laju dua pekerja yang bekerja bersama adalah jumlah laju masing-masing. Satu hal yang dijaga sejak awal: jangan sampai menjumlahkan waktu dua pekerja, padahal yang dijumlahkan adalah lajunya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula ajukan tebakan yang masuk akal, gantikan ke dalam tiap syarat, dan perbaiki tebakan berdasarkan syarat yang gagal sampai semua syarat cocok. Sesudah itu contoh dikerjakan dari langkah laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam, dan rangkaian ditutup latihan "lanjutannya berbunyi laju 1/4 dan 1/4 per jam; waktu bersama?" berkunci 2 jam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Catatan kerja Joko: persoalan yang dihadapi ialah di kios fotokopi, Dedi yang tengah mengukur keperluan lomba kelas diminta menuntaskan Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Tulisannya berbunyi: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. Di bawah catatan itu ia menambahkan latihan lanjutannya berbunyi laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Mula-mula ajukan tebakan yang masuk akal, gantikan ke dalam tiap syarat, dan perbaiki tebakan berdasarkan syarat yang gagal sampai semua syarat cocok. Sesudah itu contoh dikerjakan dari langkah laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam, dan rangkaian ditutup latihan "pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama?" berkunci 2 jam.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: ani menyelesaikan pekerjaan dalam 12 jam dan Budi dalam 6 jam; lajunya 1/12 + 1/6 = 1/4 pekerjaan per jam, jadi bersama selesai dalam 4 jam. Pengerjaan: laju dijumlahkan karena keduanya bekerja pada pekerjaan yang sama. Latihan: pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama? Kunci: 4 jam, sebab lajunya 1/8 + 1/8 = 1/4.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji tebakan pada teka-teki kerja bersama berhenti sebelum pokok menyingkirkan kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah waktu bersama, urutan teka-teki kerja bersama berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -2080,53 +2074,11 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Laju kerja pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan teka-teki kerja bersama.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan laju kerja pada soal sehari-hari diharapkan sanggup bekerja sendiri pada teka-teki kerja bersama: ia menyelesaikan "pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama?" dan mencocokkannya dengan kunci 4 jam.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa semua petunjuk dan sebelum kadar campuran, dan tekanan penerapan Laju kerja pada soal sehari-hari tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "lanjutannya berbunyi laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 2 jam</li>
-    <li>Kewaspadaan terhadap menjumlahkan waktu dua — kekeliruan yang pada penerapan Laju kerja pada soal sehari-hari wajib dihindari — pekerja, padahal yang dijumlahkan adalah lajunya</li>
+    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan laju kerja pada soal sehari-hari pada teka-teki kerja bersama, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menuntaskan "pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 4 jam</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan laju kerja pada soal sehari-hari: contoh memberi jalan, sedangkan "pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama?" menuntut hitungan baru berkunci 4 jam.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pokok penerapan Laju kerja pada soal sehari-hari dalam teka-teki kerja bersama berdiri di atas pengertian berikut. penerapan berarti membawa hitungan bab ini ke peristiwa sehari-hari yang benar-benar dialami pembaca, lalu menafsirkan hasilnya kembali ke peristiwa itu. Dalam teka-teki kerja bersama hal itu bertumpu pada pengertian: laju kerja adalah bagian pekerjaan yang selesai dalam satu satuan waktu; laju dua pekerja yang bekerja bersama adalah jumlah laju masing-masing. Karena itu menjumlahkan waktu dua pekerja, padahal yang dijumlahkan adalah lajunya diperlakukan sebagai kekeliruan khas subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pekerjaan dengan urutan terbalik: mulai dari kunci 2 jam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu berlatih penerapan Laju kerja pada soal sehari-hari, Andi menerima tantangan di kelas seusai pelajaran, Bima yang tengah menyiapkan laporan kelompok diminta menuntaskan Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Ia menjawab tantangan itu langkah demi langkah: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. penerapan Laju kerja pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai teka-teki kerja bersama tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Tantangan penutupnya: lanjutannya berbunyi laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menuntaskan penerapan Laju kerja pada soal sehari-hari saja. Begitu pembahasan menyentuh kadar campuran, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki kerja bersama. Penanda batasnya pada teka-teki kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Laju kerja pada soal sehari-hari ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Laju kerja pada soal sehari-hari dalam rangkaian teka-teki kerja bersama. Sumber belajar yang sejalan untuk pokok teka-teki kerja bersama pada subbab penerapan laju kerja pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Laju kerja pada soal sehari-hari karena menjumlahkan waktu dua pekerja, padahal yang dijumlahkan adalah lajunya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2 jam terbukti kembali.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan laju kerja pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — \n Contoh: ani menyelesaikan pekerjaan dalam 12 jam dan Budi dalam 6 jam; lajunya 1/12 + 1/6 = 1/4 pekerjaan per jam, jadi bersama selesai dalam 4 jam. Pengerjaan: laju dijumlahkan karena keduanya bek — dan pengertian itu tidak dicampur dengan pokok kadar campuran maupun memeriksa semua petunjuk pada teka-teki kerja bersama.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan laju kerja pada soal sehari-hari ialah membaca contohnya sampai tuntas (\n Contoh: ani menyelesaikan pekerjaan dalam 12 jam dan Budi dalam 6 jam; lajunya 1/12 + 1/6 = 1/4 pekerjaan per jam, jadi bersama selesai dalam 4 jam. Pengerjaan: laju dijumlahkan), mengulangi langkah yang sama pada "pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama?", dan memeriksa jawaban akhir terhadap kunci 4 jam.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: ani menyelesaikan pekerjaan dalam 12 jam dan Budi dalam 6 jam; lajunya 1/12 + 1/6 = 1/4 pekerjaan per jam, jadi bersama selesai dalam 4 jam. Pengerjaan: laju dijumlahkan karena keduanya bekerja pada pekerjaan yang sama. Latihan: pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama? Kunci: 4 jam, sebab lajunya 1/8 + 1/8 = 1/4.</p>\n  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan laju kerja pada soal sehari-hari pada teka-teki kerja bersama dibatasi sampai latihan berkunci 4 jam; bahasan kadar campuran dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan laju kerja pada soal sehari-hari dipakai lagi pada kadar campuran dan berdiri di atas bekal memeriksa semua petunjuk pada teka-teki kerja bersama. Sumber belajar yang sejalan untuk pokok teka-teki kerja bersama pada subbab penerapan laju kerja pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan laju kerja pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "pekerja pertama 8 jam dan kedua 8 jam; berapa lama bersama?" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 4 jam.</p>\n  </details>
 
 </details>
 

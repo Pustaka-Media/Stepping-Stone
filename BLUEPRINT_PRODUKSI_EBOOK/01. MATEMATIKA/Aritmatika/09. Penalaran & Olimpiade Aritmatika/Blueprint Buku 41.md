@@ -3003,16 +3003,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan mencoba kasus kecil terhadap subbab sebelum dan sesudahnya dalam soal pola dan barisan</li>
-    <li>Keterampilan menuntaskan "barisan 5, 9, … suku berikutnya?" dalam konteks soal pola dan barisan sampai memperoleh kunci 13</li>
+    <li>Keterampilan menuntaskan "barisan 8, 12, … suku ke-4" dalam konteks soal pola dan barisan sampai memperoleh kunci 20</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mencoba kasus kecil wajib dihindari — aturan yang membentuk susunan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam soal pola dan barisan, kedudukan mencoba kasus kecil bertumpu pada pengertian berikut. Soal pola dan barisan pada olimpiade menuntut aturan suku ke-n ditemukan dari suku-suku awal dan dibuktikan pada suku berikutnya. Wujud nyatanya tampak ketika dalam mencoba kasus kecil, besaran pada soal pola dan barisan dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa melompat ke jawaban aturan yang membentuk susunan tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama mencoba kasus kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada soal pola dan barisan, pengerjaan mencoba kasus kecil mengikuti alur contohnya sendiri: tiap suku ditambah 4 dari suku sebelumnya; sesudah itu latihan "barisan 5, 9, … suku berikutnya?" dikerjakan dan dicocokkan dengan kunci 13.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu memeriksa ukuran peralatan di bengkel sepeda, Tuti menerima tantangan barisan 4, 8, 12, … mempunyai beda 4; suku berikutnya 16. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 4 dari suku sebelumnya. Tantangan penutupnya: barisan 5, 9, … suku berikutnya? Kunci: 13.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Pada soal pola dan barisan, pengerjaan mencoba kasus kecil mengikuti alur contohnya sendiri: tiap suku ditambah 4 dari suku sebelumnya; sesudah itu latihan "barisan 8, 12, … suku ke-4" dikerjakan dan dicocokkan dengan kunci 13.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 7, 11, 15, … mempunyai beda 4; suku berikutnya 19. Pengerjaan: tiap suku ditambah 4 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×4. Latihan: barisan 8, 12, … suku ke-4. Kunci: 20.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan mencoba kasus kecil saja. Begitu pembahasan menyentuh membandingkan strategi, wilayahnya sudah berpindah ke subbab berikutnya dalam soal pola dan barisan. Penanda batasnya pada soal pola dan barisan ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba kasus kecil ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah contoh, urutan soal pola dan barisan berlanjut ke mencoba kasus kecil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal pola dan barisan pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -3100,16 +3098,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak penerapan Mengenali pola pada soal sehari-hari di antara subbab-subbab soal pola dan barisan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "barisan 7, 9, … suku berikutnya?" dalam konteks soal pola dan barisan sampai memperoleh kunci 11</li>
+    <li>Keterampilan menuntaskan "barisan 10, 12, … suku ke-4" dalam konteks soal pola dan barisan sampai memperoleh kunci 16</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Mengenali pola pada soal sehari-hari wajib dihindari — aturan yang membentuk susunan tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada soal pola dan barisan, penerapan mengenali pola pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Nina menerima tantangan barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Ia menjawab tantangan itu lang</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, penerapan Mengenali pola pada soal sehari-hari dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Nina menerima tantangan barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 2 dari suku sebelumnya. Pada penerapan Mengenali pola pada soal sehari-hari, hitungan soal pola dan barisan dibawa keluar kelas: pembaca diminta menemukan sendiri peristiwa hariannya yang memakai hitungan itu. Tantangan penutupnya: barisan 7, 9, … suku berikutnya? Kunci: 11.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 9, 11, 13, … mempunyai beda 2; suku berikutnya 15. Pengerjaan: tiap suku ditambah 2 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×2. Latihan: barisan 10, 12, … suku ke-4. Kunci: 16.</p>\n  <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada penerapan mengenali pola pada soal sehari-hari dalam soal pola dan barisan; pokok menyusun kemungkinan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarah pada menyusun kemungkinan. Sumber belajar yang sejalan untuk pokok soal pola dan barisan pada subbab penerapan mengenali pola pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
@@ -3866,13 +3862,16 @@
 
   <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan menuliskan langkah pada soal sehari-hari dalam rangkaian menulis jawaban olimpiade tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan menuliskan langkah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam menulis jawaban olimpiade.</li>\n    <li>Keterampilan menuntaskan "tulis alasan 1+…+10 = 55." dalam konteks menulis jawaban olimpiade sampai memperoleh kunci 5 pasang berjumlah 11</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan menuliskan langkah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>
+    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan menuliskan langkah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam menulis jawaban olimpiade.</li>\n    <li>Keterampilan menuntaskan "jumlah 1+2+…+40" dalam konteks menulis jawaban olimpiade sampai memperoleh kunci 820</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan menuliskan langkah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Menuliskan langkah pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam menulis jawaban olimpiade: Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan menuliskan langkah pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan ditulis, bukan hanya hasil akhir. Kerjakan dengan pengertian penerapan Menuliskan langkah pada soal sehari-hari langkah demi langkah, lalu lanjutkan ke latihan ialah tulis alasan 1+…+10 = 55 Kunci: 5 pasang berjumlah 11.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan menuliskan langkah pada soal sehari-hari saja; begitu pembahasan menyentuh salah membaca soal, wilayahnya berpindah ke subbab berikutnya dalam menulis jawaban olimpiade.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah memeriksa langkah pada menulis jawaban olimpiade, pembahasan bergerak ke penerapan menuliskan langkah pada soal sehari-hari dan hasilnya menjadi modal memasuki salah membaca soal. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab penerapan menuliskan langkah pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan menuliskan langkah pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Menuliskan langkah pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam menulis jawaban olimpiade: Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan menuliskan langkah pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di), terapkan langkah yang sama pada latihan "jumlah 1+2+…+40", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: jumlah 1+2+…+30 dihitung dengan pasangan awal-akhir: 15 pasang × 31 = 465. Pengerjaan: tiap pasangan berjumlah 31 dan banyaknya separuh dari 30. Latihan: jumlah 1+2+…+40. Kunci: 820.</p>\n  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan menuliskan langkah pada soal sehari-hari saja; begitu pembahasan menyentuh salah membaca soal, wilayahnya berpindah ke subbab berikutnya dalam menulis jawaban olimpiade.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah memeriksa langkah pada menulis jawaban olimpiade, pembahasan bergerak ke penerapan menuliskan langkah pada soal sehari-hari dan hasilnya menjadi modal memasuki salah membaca soal. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab penerapan menuliskan langkah pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan menuliskan langkah pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "jumlah 1+2+…+40" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>\n  </details>
 
 </details>
+
+<details>
+</details>
+
+
 
 <details>
 <summary><h2>Bab 16: Kesalahan lazim di olimpiade</h2></summary>

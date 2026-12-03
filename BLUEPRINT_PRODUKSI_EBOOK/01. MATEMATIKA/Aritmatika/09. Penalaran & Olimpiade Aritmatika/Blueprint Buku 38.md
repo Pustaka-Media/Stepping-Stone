@@ -395,16 +395,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok barisan aritmatika ditinjau khusus lewat menjelaskan aturan pola</li>
-    <li>Keterampilan menyelesaikan soal "barisan 8, 12, … suku berikutnya?" sampai memperoleh kunci 16</li>
+    <li>Keterampilan menyelesaikan soal "barisan 11, 15, … suku ke-4" sampai memperoleh kunci 23</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok aritmatika agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menjelaskan aturan pola: Ilustrasinya, barisan 3, 5, 7 berbedasama dua pada setiap langkahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menjelaskan aturan pola dapat dibaca dari contoh: pertama aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; berikutnya tiap suku ditambah 4 dari suku sebelumnya; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: barisan 7, 11, 15, … mempunyai beda 4; suku berikutnya 19. Pengerjaan: aturan pola dinyatakan dengan kata-kata sendiri sesudah suku berikutnya ditemukan; tiap suku ditambah 4 dari suku sebelumnya. Latihan: barisan 8, 12, … suku berikutnya? Kunci: 16.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 10, 14, 18, … mempunyai beda 4; suku berikutnya 22. Pengerjaan: tiap suku ditambah 4 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×4. Latihan: barisan 11, 15, … suku ke-4. Kunci: 23.</p>\n  <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan aturan pola; sambungan materinya diteruskan pada bab berikutnya, "Jumlah suku barisan aritmatika".</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Membuat tabel pola pada barisan aritmatika", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Jumlah suku barisan aritmatika". Sumber belajar yang sejalan untuk pokok barisan aritmatika pada subbab menjelaskan aturan pola: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -599,16 +597,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak penerapan Menjumlahkan berpasangan pada soal sehari-hari di antara subbab-subbab jumlah suku barisan aritmatika beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "jumlah 6 suku pertama mulai 7 beda 2." dalam konteks jumlah suku barisan aritmatika sampai memperoleh kunci 72</li>
+    <li>Keterampilan menuntaskan "barisan 10, 12, … suku ke-4" dalam konteks jumlah suku barisan aritmatika sampai memperoleh kunci 16</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Menjumlahkan berpasangan pada soal sehari-hari wajib dihindari — penjumlahan suku tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam jumlah suku barisan aritmatika, kedudukan penerapan Menjumlahkan berpasangan pada soal sehari-hari bertumpu pada pengertian berikut. Pokok ini ditegaskan lagi dari sisi penjumlahan suku agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Wujud nyatanya tampak ketika dalam penerapan Menjumlahkan berpasangan pada soal sehari-hari, besaran pada jumlah suku barisan aritmatika dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa melompat ke jawaban penjumlahan suku tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama penerapan Menjumlahkan berpasangan pada soal sehari-hari.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, penerapan Menjumlahkan berpasangan pada soal sehari-hari dikerjakan dengan membaca soal jumlah suku barisan aritmatika, meniru alur contoh dari langkah pasangkan awal-akhir, jumlahnya 3 pasang kali 22 = 66, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Putri sedang mengukur keperluan lomba kelas di pos ronda ketika menjumpai persoalan jumlah 6 suku pertama barisan 6, 8, 10, … Ia menanganinya begini: pasangkan awal-akhir, jumlahnya 3 pasang kali 22 = 66. penerapan Menjumlahkan berpasangan pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai jumlah suku barisan aritmatika tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Sesudah itu ia berlatih dengan jumlah 6 suku pertama mulai 7 beda 2. Kunci: 72.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 9, 11, 13, … mempunyai beda 2; suku berikutnya 15. Pengerjaan: tiap suku ditambah 2 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×2. Latihan: barisan 10, 12, … suku ke-4. Kunci: 16.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Menjumlahkan berpasangan pada soal sehari-hari dalam bingkai jumlah suku barisan aritmatika; kelanjutan berupa pemeriksaan hasil pekerjaan tentang Menjumlahkan berpasangan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada jumlah suku barisan aritmatika ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menjumlahkan berpasangan pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari memeriksa suku berikutnya dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Menjumlahkan berpasangan pada soal sehari-hari sebagai tekanan baru pada jumlah suku barisan aritmatika. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
@@ -940,16 +936,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan memeriksa suku berikutnya dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "1, 4, 9, … suku berikutnya?" dalam konteks barisan bertingkat sampai memperoleh kunci 16</li>
+    <li>Keterampilan menuntaskan "25, 36, 49, … suku berikutnya?" dalam konteks barisan bertingkat sampai memperoleh kunci 64</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa suku berikutnya wajib dihindari — pokok bertingkat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam barisan bertingkat, kedudukan memeriksa suku berikutnya bertumpu pada pengertian berikut. Barisan bertingkat adalah barisan yang selisihnya tidak tetap, yang di dalam subbab memeriksa suku berikutnya ditekankan secara khusus, tetapi selisih dari selisihnya tetap; bilangan kuadrat adalah contoh utamanya. Wujud nyatanya tampak ketika dalam memeriksa suku berikutnya, besaran pada barisan bertingkat dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa melompat ke jawaban pokok bertingkat tanpa memeriksa langkah dan syarat soalnya harus dicegah sejak langkah pertama memeriksa suku berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Singkatnya, memeriksa suku berikutnya dikerjakan dengan membaca soal barisan bertingkat, meniru alur contoh dari langkah selisihnya 9, 11, lalu 13, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Eko sedang menyusun data untuk mading di toko kelontong ketika menjumpai persoalan barisan 16, 25, 36, … adalah kuadrat berurutan; suku berikutnya 49. Ia menanganinya begini: selisihnya 9, 11, lalu 13. Pemeriksaan pada memeriksa suku berikutnya mencocokkan tiap baris pekerjaan barisan bertingkat dengan tuntutan soalnya satu per satu. Sesudah itu ia berlatih dengan 1, 4, 9, … suku berikutnya? Kunci: 16.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 16, 25, 36, … adalah kuadrat berurutan; suku berikutnya 49. Pengerjaan: selisihnya naik 2 tiap langkah, dari 9 menjadi 11 lalu 13. Latihan: 25, 36, 49, … suku berikutnya? Kunci: 64.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memeriksa suku berikutnya saja. Begitu pembahasan menyentuh membuat tabel pola, wilayahnya sudah berpindah ke subbab berikutnya dalam barisan bertingkat. Penanda batasnya pada barisan bertingkat ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa suku berikutnya ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung melanjutkan pola yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa suku berikutnya dalam rangkaian barisan bertingkat. Sumber belajar yang sejalan: Kirk, *Contemporary Mathematics*, OpenStax (2023), §2.1.</p>
@@ -981,16 +975,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa membuat tabel pola ditempatkan pada rangkaian barisan bertingkat dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "1, 4, 9, … suku berikutnya?" dalam konteks barisan bertingkat sampai memperoleh kunci 16</li>
+    <li>Keterampilan menuntaskan "9, 16, 25, … suku berikutnya?" dalam konteks barisan bertingkat sampai memperoleh kunci 36</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membuat tabel pola wajib dihindari — pokok bertingkat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, membuat tabel pola dibedakan oleh tekanannya sendiri di dalam barisan bertingkat. Barisan bertingkat adalah barisan yang selisihnya tidak tetap, yang di dalam subbab membuat tabel pola ditekankan secara khusus, tetapi selisih dari selisihnya tetap; bilangan kuadrat adalah contoh utamanya. Keadaan penandanya: dalam membuat tabel pola, besaran pada barisan bertingkat dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa membuat tabel pola: mulai dari kunci 16, telusuri kembali langkah contoh pada barisan bertingkat, dan pastikan latihan "1, 4, 9, … suku berikutnya?" memang menuntut langkah yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu menyusun data untuk mading di balai warga, Sinta menerima tantangan barisan 4, 9, 16, … adalah kuadrat berurutan; suku berikutnya 25. Ia menjawab tantangan itu langkah demi langkah: selisihnya 5, 7, lalu 9. Tantangan penutupnya: 1, 4, 9, … suku berikutnya? Kunci: 16.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Urutan terbalik untuk memeriksa membuat tabel pola: mulai dari kunci 16, telusuri kembali langkah contoh pada barisan bertingkat, dan pastikan latihan "9, 16, 25, … suku berikutnya?" memang menuntut langkah yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 4, 9, 16, … adalah kuadrat berurutan; suku berikutnya 25. Pengerjaan: selisihnya naik 2 tiap langkah, dari 5 menjadi 7 lalu 9. Latihan: 9, 16, 25, … suku berikutnya? Kunci: 36.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membuat tabel pola saja. Begitu pembahasan menyentuh penerapan Selisih tingkat kedua pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam barisan bertingkat. Penanda batasnya pada barisan bertingkat ialah besaran, satuan, dan alat yang menjadi ciri subbab membuat tabel pola ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung memeriksa suku berikutnya yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membuat tabel pola dalam rangkaian barisan bertingkat. Sumber belajar yang sejalan untuk pokok barisan bertingkat pada subbab membuat tabel pola: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -1020,16 +1012,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak penerapan Selisih tingkat kedua pada soal sehari-hari di antara subbab-subbab barisan bertingkat beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "1, 4, 9, … suku berikutnya?" dalam konteks barisan bertingkat sampai memperoleh kunci 16</li>
+    <li>Keterampilan menuntaskan "9, 16, 25, … suku berikutnya?" dalam konteks barisan bertingkat sampai memperoleh kunci 36</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Selisih tingkat kedua pada soal sehari-hari wajib dihindari — pokok bertingkat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok bertingkat agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab penerapan Selisih tingkat kedua pada soal sehari-hari menerapkan pengertian barisan bertingkat itu pada keadaan khasnya sendiri: dalam penerapan Selisih tingkat kedua pada soal sehari-hari, besaran pada barisan bertingkat dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok bertingkat tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penerapan Selisih tingkat kedua pada soal sehari-hari dapat ditulis bernomor: (1) baca persoalan barisan bertingkat dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu selisihnya 5, 7, lalu 9; (3) uji pada latihan "1, 4, 9, … suku berikutnya?"; (4) cocokkan dengan kunci 16.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu merapikan catatan pelajaran di taman dekat rumah, Maya menerima tantangan barisan 4, 9, 16, … adalah kuadrat berurutan; suku berikutnya 25. Ia menjawab tantangan itu langkah demi langkah: selisihnya 5, 7, lalu 9. penerapan Selisih tingkat kedua pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai barisan bertingkat tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Tantangan penutupnya: 1, 4, 9, … suku berikutnya? Kunci: 16.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Langkah penerapan Selisih tingkat kedua pada soal sehari-hari dapat ditulis bernomor: (1) baca persoalan barisan bertingkat dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu selisihnya 5, 7, lalu 9; (3) uji pada latihan "9, 16, 25, … suku berikutnya?"; (4) cocokkan dengan kunci 16.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 4, 9, 16, … adalah kuadrat berurutan; suku berikutnya 25. Pengerjaan: selisihnya naik 2 tiap langkah, dari 5 menjadi 7 lalu 9. Latihan: 9, 16, 25, … suku berikutnya? Kunci: 36.</p>\n  <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan Selisih tingkat kedua pada soal sehari-hari pada barisan bertingkat berhenti sebelum pokok mengenali dua aturan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada barisan bertingkat ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Selisih tingkat kedua pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari membuat tabel pola dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Selisih tingkat kedua pada soal sehari-hari sebagai tekanan baru pada barisan bertingkat. Sumber belajar yang sejalan untuk pokok barisan bertingkat pada subbab penerapan selisih tingkat kedua pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -3130,16 +3120,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa membuat tabel pola ditempatkan pada rangkaian taksiran suku besar dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "suku ke-50 pola 2, 5, 8, …" dalam konteks taksiran suku besar sampai memperoleh kunci 149</li>
+    <li>Keterampilan menuntaskan "barisan 7, 10, … suku ke-4" dalam konteks taksiran suku besar sampai memperoleh kunci 16</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada membuat tabel pola wajib dihindari — pokok taksirsuku tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Taksiran suku besar memperkirakan nilai suku yang jauh kedudukannya dengan aturan pola, yang di dalam subbab membuat tabel pola ditekankan secara khusus, dan hasilnyadinyatakan sebagai perkiraan yang dapat diperiksa kemudian. Subbab membuat tabel pola menerapkan pengertian taksiran suku besar itu pada keadaan khasnya sendiri: keadaan khas membuat tabel pola di dalam rangkaian taksiran suku besar yang tidak dibahas subbab lain. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok taksirsuku tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya. Kedudukannya khas: subbab ini berdiri sesudah memeriksa suku berikutnya dan sebelum menjelaskan aturan pola, dan tekanan membuat tabel pola tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tata kerja membuat tabel pola pada taksiran suku besar dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah taksiran diperoleh dari rumus dugaan yang sama dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sewaktu merapikan catatan pelajaran di bengkel sepeda, Nina menerima tantangan suku ke-100 barisan 3, 6, 9, … ditaksir dari aturan +3: nilainya 3 tambah 99 kali 3 = 300, ditaksir kira-kira 300. Ia menjawab tantangan itu langkah demi langkah: taksiran diperoleh dari rumus dugaan yang sama. Tantangan penutupnya: suku ke-50 pola 2, 5, 8, … Kunci: 149.</p>
-  <h4>Batas Cakupan</h4>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 6, 9, 12, … mempunyai beda 3; suku berikutnya 15. Pengerjaan: tiap suku ditambah 3 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×3. Latihan: barisan 7, 10, … suku ke-4. Kunci: 16.</p>\n  <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan membuat tabel pola saja. Begitu pembahasan menyentuh menjelaskan aturan pola, wilayahnya sudah berpindah ke subbab berikutnya dalam taksiran suku besar. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab membuat tabel pola ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung memeriksa suku berikutnya yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membuat tabel pola dalam rangkaian taksiran suku besar. Sumber belajar yang sejalan untuk pokok taksiran suku besar pada subbab membuat tabel pola: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -3176,16 +3164,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada menjelaskan aturan pola: pengertian pokoknya dalam taksiran suku besar</li>
-    <li>Keterampilan menuntaskan "suku ke-50 pola 2, 5, 8, …" dalam konteks taksiran suku besar sampai memperoleh kunci 149</li>
+    <li>Keterampilan menuntaskan "barisan 8, 11, … suku ke-4" dalam konteks taksiran suku besar sampai memperoleh kunci 17</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menjelaskan aturan pola wajib dihindari — pokok taksirsuku tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada menjelaskan aturan pola ialah ini: Taksiran suku besar memperkirakan nilai suku yang jauh kedudukannya dengan aturan pola, yang di dalam subbab menjelaskan aturan pola ditekankan secara khusus, dan hasilnyadinyatakan sebagai perkiraan yang dapat diperiksa kemudian. Keadaan yang memperlihatkannya ialah keadaan khas menjelaskan aturan pola di dalam rangkaian taksiran suku besar yang tidak dibahas subbab lain. Karena itu pembahasan menjelaskan aturan pola tidak dapat ditukar dengan subbab lain dalam taksiran suku besar, apalagi bila sampai melompat ke jawaban pokok taksirsuku tanpa memeriksa langkah dan syarat soalnya. Kedudukannya khas: subbab ini berdiri sesudah membuat tabel pola dan sebelum penerapan Menaksir nilai pada soal sehari-hari, dan tekanan menjelaskan aturan pola tidak dibahas oleh keduanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah menjelaskan aturan pola dapat ditulis bernomor: (1) baca persoalan taksiran suku besar dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu taksiran diperoleh dari rumus dugaan yang sama; (3) uji pada latihan "suku ke-50 pola 2, 5, 8, …"; (4) cocokkan dengan kunci 149.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh berbentuk cerita: Lala beraktivitas merapikan catatan pelajaran di kelas seusai pelajaran dan memperoleh soal suku ke-100 barisan 4, 7, 10, … ditaksir dari aturan +3: nilainya 4 tambah 99 kali 3 = 301, ditaksir kira-kira 300. Ia menulis langkahnya dengan teliti: taksiran diperoleh dari rumus dugaan yang sama. Latihan penutup untuknya: suku ke-50 pola 2, 5, 8, … Kunci: 149.</p>
-  <h4>Batas Cakupan</h4>
+  <p>Langkah menjelaskan aturan pola dapat ditulis bernomor: (1) baca persoalan taksiran suku besar dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu taksiran diperoleh dari rumus dugaan yang sama; (3) uji pada latihan "barisan 8, 11, … suku ke-4"; (4) cocokkan dengan kunci 149.</p>
+  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: barisan 7, 10, 13, … mempunyai beda 3; suku berikutnya 16. Pengerjaan: tiap suku ditambah 3 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×3. Latihan: barisan 8, 11, … suku ke-4. Kunci: 17.</p>\n  <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menjelaskan aturan pola dalam bingkai taksiran suku besar; kelanjutan berupa penerapan Menaksir nilai pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada taksiran suku besar ialah besaran, satuan, dan alat yang menjadi ciri subbab menjelaskan aturan pola ini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah membuat tabel pola, urutan taksiran suku besar berlanjut ke menjelaskan aturan pola; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok taksiran suku besar pada subbab menjelaskan aturan pola: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>
@@ -3864,11 +3850,9 @@
 
   <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan soal cepat pada soal sehari-hari diharapkan sanggup bekerja sendiri pada menguji pola dan barisan: ia menyelesaikan "jumlah 5 suku pertama barisan 11, 15, …" dan mencocokkannya dengan kunci 95.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan soal cepat pada soal sehari-hari pada menguji pola dan barisan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 11, 15, …" sampai memperoleh kunci 95</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan soal cepat pada soal sehari-hari: contoh memberi jalan, sedangkan "jumlah 5 suku pertama barisan 11, 15, …" menuntut hitungan baru berkunci 95.</li>\n  </ul>\n  </ul>\n  </ul>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan soal cepat pada soal sehari-hari pada menguji pola dan barisan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan menyelesaikan soal "7×4" sampai memperoleh kunci 28</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan soal cepat pada soal sehari-hari: contoh memberi jalan, sedangkan "jumlah 5 suku pertama barisan 11, 15, …" menuntut hitungan baru berkunci 95.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan soal cepat pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 8, 11, … ialah 8 + 5×3 = 23; (2) jumlah 4 suku pertamanya 50; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda ya — dan pengertian itu tidak dicampur dengan pokok pemeriksaan hasil pekerjaan tentang soal cepat maupun menjelaskan aturan pola pada menguji pola dan barisan.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan soal cepat pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 8, 11, … ialah 8 + 5×3 = 23; (2) jumlah 4 suku pertamanya 50; (3) bedanya 3. Pengerjaan: ketiga ), mengulangi langkah yang sama pada "jumlah 5 suku pertama barisan 11, 15, …", dan memeriksa jawaban akhir terhadap kunci 95.</p>\n  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 8, 11, … ialah 8 + 5×3 = 23; (2) jumlah 4 suku pertamanya 50; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 11, 15, …. Kunci: 95, sebab 5×11 + 10×4 = 95.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan soal cepat pada soal sehari-hari pada menguji pola dan barisan dibatasi sampai latihan berkunci 95; bahasan pemeriksaan hasil pekerjaan tentang soal cepat dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan soal cepat pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang soal cepat dan berdiri di atas bekal menjelaskan aturan pola pada menguji pola dan barisan. Sumber belajar yang sejalan untuk pokok menguji pola dan barisan pada subbab penerapan soal cepat pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan soal cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "jumlah 5 suku pertama barisan 11, 15, …" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 95.</p>\n  </details>\n\n  <details>\n  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan soal cepat pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 8, 11, … ialah 8 + 5×3 = 23; (2) jumlah 4 suku pertamanya 50; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda ya — dan pengertian itu tidak dicampur dengan pokok pemeriksaan hasil pekerjaan tentang soal cepat maupun menjelaskan aturan pola pada menguji pola dan barisan.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan soal cepat pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 8, 11, … ialah 8 + 5×3 = 23; (2) jumlah 4 suku pertamanya 50; (3) bedanya 3. Pengerjaan: ketiga ), mengulangi langkah yang sama pada "jumlah 5 suku pertama barisan 11, 15, …", dan memeriksa jawaban akhir terhadap kunci 95.</p>\n  <h4>Contoh &amp; latihan</h4>\n  <p>Contoh: 5×4 = 20 diuraikan sebagai 5×3 + 5 = 15 + 5. Pengerjaan: perkalian dipecah supaya dapat diperiksa dari hasil yang sudah dikenal. Latihan: 7×4. Kunci: 28.</p>\n  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan soal cepat pada soal sehari-hari pada menguji pola dan barisan dibatasi sampai latihan berkunci 95; bahasan pemeriksaan hasil pekerjaan tentang soal cepat dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan soal cepat pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang soal cepat dan berdiri di atas bekal menjelaskan aturan pola pada menguji pola dan barisan. Sumber belajar yang sejalan untuk pokok menguji pola dan barisan pada subbab penerapan soal cepat pada soal sehari-hari: Kirk, *Contemporary Mathematics*, OpenStax (2023).</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan soal cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "7×4" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 95.</p>\n  </details>\n\n  <details>\n  </details>\n\n  <details>\n  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
