@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 39</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Teka-teki Aritmatika" menguraikan rangkaian bab berikut: bilangan yang hilang; teka-teki umur; teka-teki timbangan; teka-teki koin; teka-teki kandang hewan; teka-teki jadwal bertemu; teka-teki perjalanan; teka-teki kerja bersama — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika yang sama — Buku 38 ("Pola Bilangan dan Barisan"); Buku 40 ("Strategi Menghitung Cepat") — membahas pokoknya masing-masing dan tidak diulang di sini. Sisanya sengaja tidak dimasukkan ke dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Teka-teki Aritmatika" menguraikan 18 bab berikut: Bab 1 Bilangan yang hilang; Bab 2 Teka-teki umur; Bab 3 Teka-teki timbangan; Bab 4 Teka-teki koin; Bab 5 Teka-teki kandang hewan; Bab 6 Teka-teki jadwal bertemu; Bab 7 Teka-teki perjalanan; Bab 8 Teka-teki kerja bersama; Bab 9 Teka-teki campuran bahan; Bab 10 Teka-teki logika angka; Bab 11 Teka-teki urutan tempat; Bab 12 Teka-teki dadu; Bab 13 Teka-teki potongan; Bab 14 Teka-teki lilin dan waktu; Bab 15 Strategi memecahkan teka-teki; Bab 16 Kesalahan lazim memecahkan teka-teki; Bab 17 Proyek teka-teki kelas; Bab 18 Menguji teka-teki — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika yang sama — Buku 38 ("Pola Bilangan dan Barisan"); Buku 40 ("Strategi Menghitung Cepat") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Bilangan yang hilang</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membaca petunjuk; Menyusun calon jawaban; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan yang hilang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca petunjuk; Menyusun calon jawaban; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Membaca petunjuk pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan yang hilang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca petunjuk</h3></summary>
@@ -31,7 +31,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membaca petunjuk. Materi "Menyusun calon jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Menyusun calon jawaban". Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Menyusun calon jawaban". Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab membaca petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
 
   </details>
@@ -46,7 +46,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara membaca petunjuk dan menguji tebakan, hanya subbab inilah yang menuntaskan menyusun calon jawaban dalam rangkaian bilangan yang hilang.</li>
-    <li>Keterampilan menuntaskan "Suatu bilangan ditambah 3 sama dengan 12." dalam konteks bilangan yang hilang sampai memperoleh kunci 9, karena 9+3=12</li>
+    <li>Keterampilan menuntaskan "susun calon untuk x+5 = 13" dalam konteks bilangan yang hilang sampai memperoleh kunci calon 8, karena 9+3=12</li>
     <li>Kewaspadaan terhadap menerapkan operasi yang — kekeliruan yang pada menyusun calon jawaban wajib dihindari — sama, bukan kebalikannya, untuk menemukan bilangan yang hilang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -58,7 +58,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyusun calon jawaban dalam bingkai bilangan yang hilang; kelanjutan berupa menguji tebakan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bilangan yang hilang ialah besaran, satuan, dan alat yang menjadi ciri subbab menyusun calon jawaban ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari membaca petunjuk dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyusun calon jawaban sebagai tekanan baru pada bilangan yang hilang. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari membaca petunjuk dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyusun calon jawaban sebagai tekanan baru pada bilangan yang hilang. Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab menyusun calon jawaban: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menyusun calon jawaban ialah menerapkan operasi yang sama, bukan kebalikannya, untuk menemukan bilangan yang hilang. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 9, karena 9+3=12 dengan pengerjaan balik.</p>
   
@@ -94,7 +94,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada menguji tebakan: pengertian pokoknya dalam bilangan yang hilang</li>
-    <li>Keterampilan menuntaskan "Suatu bilangan ditambah 3 sama dengan 12." dalam konteks bilangan yang hilang sampai memperoleh kunci 9, karena 9+3=12</li>
+    <li>Keterampilan menuntaskan "yang hilang pada 5, 10, ..., 20" dalam konteks bilangan yang hilang sampai memperoleh kunci 15, karena 9+3=12</li>
     <li>Kewaspadaan terhadap menerapkan operasi yang — kekeliruan yang pada menguji tebakan wajib dihindari — sama, bukan kebalikannya, untuk menemukan bilangan yang hilang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -106,9 +106,9 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai bilangan yang hilang; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada bilangan yang hilang ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyusun calon jawaban, urutan bilangan yang hilang berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menyusun calon jawaban, urutan bilangan yang hilang berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji tebakan adalah menerapkan operasi yang sama, bukan kebalikannya, untuk menemukan bilangan yang hilang. Karena itu latihan "Suatu bilangan ditambah 3 sama dengan 12." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 9, karena 9+3=12 melalui cara kedua.</p>
+  <p>Jebakan khas menguji tebakan adalah menerapkan operasi yang sama, bukan kebalikannya, untuk menemukan bilangan yang hilang. Karena itu latihan "yang hilang pada 5, 10, ..., 20" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 9, karena 9+3=12 melalui cara kedua.</p>
   
   
   
@@ -140,7 +140,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menguji tebakan yang mendahuluinya, subbab ini menekankan menyingkirkan kemungkinan; sesudahnya barulah memeriksa semua petunjuk dikerjakan.</li>
-    <li>Keterampilan menuntaskan "Suatu bilangan ditambah 3 sama dengan 12." dalam konteks bilangan yang hilang sampai memperoleh kunci 9, karena 9+3=12</li>
+    <li>Keterampilan menuntaskan "apakah x + 4 = 9 mempunyai jawaban cacah?" dalam konteks bilangan yang hilang sampai memperoleh kunci ya, karena 9+3=12</li>
     <li>Kewaspadaan terhadap menerapkan operasi yang — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — sama, bukan kebalikannya, untuk menemukan bilangan yang hilang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -152,7 +152,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyingkirkan kemungkinan pada bilangan yang hilang berhenti sebelum pokok memeriksa semua petunjuk; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada bilangan yang hilang ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada bilangan yang hilang. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada bilangan yang hilang. Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -189,7 +189,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti bilangan yang hilang yang menjadi perhatian di sini ialah memeriksa semua petunjuk</li>
-    <li>Keterampilan menyelesaikan soal "Suatu bilangan ditambah 3 sama dengan 12" sampai memperoleh kunci 9, karena 9+3=12</li>
+    <li>Keterampilan menyelesaikan soal "uji kandidat untuk x+2 = 8 dan 3x = 18" sampai memperoleh kunci x = 6, karena 9+3=12</li>
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -201,7 +201,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa semua petunjuk; kelanjutannya pada "penerapan Membaca petunjuk pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyingkirkan kemungkinan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca petunjuk pada soal sehari-hari". Materi ini sejalan dengan Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari "Menyingkirkan kemungkinan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Membaca petunjuk pada soal sehari-hari". Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa semua petunjuk ialah menerapkan operasi yang sama, bukan kebalikannya, untuk menemukan bilangan yang hilang. Karena itu hasil pengerjaan 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -218,7 +218,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa penerapan Membaca petunjuk pada soal sehari-hari ditempatkan pada rangkaian bilangan yang hilang dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "Suatu bilangan ditambah 3 sama dengan 12." dalam konteks bilangan yang hilang sampai memperoleh kunci 9, karena 9+3=12</li>
+    <li>Keterampilan menuntaskan "15 buku dengan 6 buku di rak pertama; berapa isi rak kedua?" dalam konteks bilangan yang hilang sampai memperoleh kunci 9 buku, karena 9+3=12</li>
     <li>Kewaspadaan terhadap menerapkan operasi yang — kekeliruan yang pada penerapan Membaca petunjuk pada soal sehari-hari wajib dihindari — sama, bukan kebalikannya, untuk menemukan bilangan yang hilang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -230,9 +230,9 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Membaca petunjuk pada soal sehari-hari saja. Begitu pembahasan menyentuh usia sekarang, wilayahnya sudah berpindah ke subbab berikutnya dalam bilangan yang hilang. Penanda batasnya pada bilangan yang hilang ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Membaca petunjuk pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Membaca petunjuk pada soal sehari-hari dalam rangkaian bilangan yang hilang. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Membaca petunjuk pada soal sehari-hari dalam rangkaian bilangan yang hilang. Sumber belajar yang sejalan untuk pokok bilangan yang hilang pada subbab penerapan membaca petunjuk pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan Membaca petunjuk pada soal sehari-hari adalah menerapkan operasi yang sama, bukan kebalikannya, untuk menemukan bilangan yang hilang. Karena itu latihan "Suatu bilangan ditambah 3 sama dengan 12." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 9, karena 9+3=12 melalui cara kedua.</p>
+  <p>Jebakan khas penerapan Membaca petunjuk pada soal sehari-hari adalah menerapkan operasi yang sama, bukan kebalikannya, untuk menemukan bilangan yang hilang. Karena itu latihan "15 buku dengan 6 buku di rak pertama; berapa isi rak kedua?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 9, karena 9+3=12 melalui cara kedua.</p>
   
   
   
@@ -262,7 +262,7 @@
 <details>
 <summary><h2>Bab 2: Teka-teki umur</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui usia sekarang; Selisih usia tetap; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki umur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Usia sekarang; Selisih usia tetap; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki umur sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Usia sekarang</h3></summary>
@@ -317,7 +317,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti subbab ini dirumuskan begini: Bandingkan dengan subbab tetangganya, selisih usia tetap dibedakan oleh tekanannya sendiri di dalam teka-teki umur.</li>
-    <li>Latihan pengujinya berbunyi "Contoh: Sewaktu membantu pekerjaan rumah di perpustakaan kecil, Sari menerima tantangan jumlah umur dua bersau" dengan kunci 13 dan 17 tahun. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki menguji tebakan..</li>
+    <li>Latihan pengujinya berbunyi "jumlah 30, selisih 4." dengan kunci 13 dan 17 tahun. Hasil pengerjaan itu menjadi bekal Sari sebelum memasuki menguji tebakan..</li>
     <li>Kedudukannya menjembatani Usia sekarang menuju Menguji tebakan di dalam Teka-teki umur.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -329,7 +329,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkupnya berhenti pada Selisih usia tetap dalam Teka-teki umur. Pokok Menguji tebakan sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Usia sekarang tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari Usia sekarang dibawa masuk, lalu diarahkan khusus menuju Selisih usia tetap; dari sini jalan belajar berlanjut ke Menguji tebakan dalam Teka-teki umur. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari Usia sekarang dibawa masuk, lalu diarahkan khusus menuju Selisih usia tetap; dari sini jalan belajar berlanjut ke Menguji tebakan dalam Teka-teki umur. Sumber belajar yang sejalan untuk pokok teka-teki umur pada subbab selisih usia tetap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -412,7 +412,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menguji tebakan dan memeriksa semua petunjuk, hanya subbab inilah yang menuntaskan menyingkirkan kemungkinan dalam rangkaian teka-teki umur.</li>
-    <li>Keterampilan menuntaskan "jumlah 30, selisih 4." dalam konteks teka-teki umur sampai memperoleh kunci 13 dan 17 tahun</li>
+    <li>Keterampilan menuntaskan "sisa 50 dibagi 7" dalam konteks teka-teki umur sampai memperoleh kunci 1</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — hubungan usia antar waktu tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -424,9 +424,9 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyingkirkan kemungkinan dalam bingkai teka-teki umur; kelanjutan berupa memeriksa semua petunjuk dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki umur ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menguji tebakan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyingkirkan kemungkinan dalam rangkaian teka-teki umur. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung menguji tebakan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyingkirkan kemungkinan dalam rangkaian teka-teki umur. Sumber belajar yang sejalan untuk pokok teka-teki umur pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menyingkirkan kemungkinan adalah melompat ke jawaban hubungan usia antar waktu tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "jumlah 30, selisih 4." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 13 dan 17 tahun melalui cara kedua.</p>
+  <p>Jebakan khas menyingkirkan kemungkinan adalah melompat ke jawaban hubungan usia antar waktu tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "sisa 50 dibagi 7" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 13 dan 17 tahun melalui cara kedua.</p>
   
   
   
@@ -463,7 +463,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menyingkirkan kemungkinan yang mendahuluinya, subbab ini menekankan memeriksa semua petunjuk; sesudahnya barulah dua anak timbangan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "jumlah 30, selisih 4." dalam konteks teka-teki umur sampai memperoleh kunci 13 dan 17 tahun</li>
+    <li>Keterampilan menuntaskan "bolehkah bilangan habis dibagi 2 sekaligus ganjil?" dalam konteks teka-teki umur sampai memperoleh kunci tidak boleh</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — hubungan usia antar waktu tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -475,7 +475,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memeriksa semua petunjuk saja. Begitu pembahasan menyentuh dua anak timbangan, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki umur. Penanda batasnya pada teka-teki umur ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyingkirkan kemungkinan, urutan teka-teki umur berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menyingkirkan kemungkinan, urutan teka-teki umur berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki umur pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -503,7 +503,7 @@
 <details>
 <summary><h2>Bab 3: Teka-teki timbangan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui dua anak timbangan; Menyeimbangkan; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki timbangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Dua anak timbangan; Menyeimbangkan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Dua anak timbangan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Dua anak timbangan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki timbangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dua anak timbangan</h3></summary>
@@ -515,7 +515,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari memeriksa semua petunjuk yang mendahuluinya, subbab ini menekankan dua anak timbangan; sesudahnya barulah menyeimbangkan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "timbangan membaca 3 kg 250 g dalam gram" dalam konteks teka-teki timbangan sampai memperoleh kunci 3.250 g</li>
+    <li>Keterampilan menuntaskan "timbangan membaca 3 kg 250 g dalam gram" dalam konteks teka-teki timbangan sampai memperoleh kunci 3.250 g.250 g</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada dua anak timbangan wajib dihindari — pokok timbangtek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -527,7 +527,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup dua anak timbangan pada teka-teki timbangan berhenti sebelum pokok menyeimbangkan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki timbangan ialah besaran, satuan, dan alat yang menjadi ciri subbab dua anak timbangan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa semua petunjuk, urutan teka-teki timbangan berlanjut ke dua anak timbangan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah memeriksa semua petunjuk, urutan teka-teki timbangan berlanjut ke dua anak timbangan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki timbangan pada subbab dua anak timbangan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -560,7 +560,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari dua anak timbangan yang mendahuluinya, subbab ini menekankan menyeimbangkan; sesudahnya barulah menguji tebakan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "susunan untuk 11 gram." dalam konteks teka-teki timbangan sampai memperoleh kunci 8 tambah 2 tambah 1</li>
+    <li>Keterampilan menuntaskan "susunan untuk 11 gram" dalam konteks teka-teki timbangan sampai memperoleh kunci 8 tambah 2 tambah 1</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyeimbangkan wajib dihindari — pokok timbangtek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -572,7 +572,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menyeimbangkan saja. Begitu pembahasan menyentuh menguji tebakan, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki timbangan. Penanda batasnya pada teka-teki timbangan ialah besaran, satuan, dan alat yang menjadi ciri subbab menyeimbangkan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah dua anak timbangan, urutan teka-teki timbangan berlanjut ke menyeimbangkan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah dua anak timbangan, urutan teka-teki timbangan berlanjut ke menyeimbangkan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki timbangan pada subbab menyeimbangkan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menyeimbangkan karena melompat ke jawaban pokok timbangtek tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 8 tambah 2 tambah 1 terbukti kembali.</p>
   
@@ -608,7 +608,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menyeimbangkan yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "susunan untuk 11 gram." dalam konteks teka-teki timbangan sampai memperoleh kunci 8 tambah 2 tambah 1</li>
+    <li>Keterampilan menuntaskan "jumlah lima tahun lagi" dalam konteks teka-teki timbangan sampai memperoleh kunci 33</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok timbangtek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -620,9 +620,9 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai teka-teki timbangan; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki timbangan ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menyeimbangkan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki timbangan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menyeimbangkan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki timbangan. Sumber belajar yang sejalan untuk pokok teka-teki timbangan pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok timbangtek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "susunan untuk 11 gram." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 8 tambah 2 tambah 1 melalui cara kedua.</p>
+  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok timbangtek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "jumlah lima tahun lagi" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 8 tambah 2 tambah 1 melalui cara kedua.</p>
   
   
   
@@ -843,7 +843,7 @@
 <details>
 <summary><h2>Bab 4: Teka-teki koin</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui jumlah dan nilai koin; Kombinasi; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki koin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah dan nilai koin; Kombinasi; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki koin sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah dan nilai koin</h3></summary>
@@ -855,7 +855,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa jumlah dan nilai koin ditempatkan pada rangkaian teka-teki koin dan pengertian apa yang menopangnya</li>
-    <li>Keterampilan menuntaskan "susun 700 rupiah dari 500 dan 200." dalam konteks teka-teki koin sampai memperoleh kunci 500 tambah 200</li>
+    <li>Keterampilan menuntaskan "jumlah 40, bagian 13" dalam konteks teka-teki koin sampai memperoleh kunci 27</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada jumlah dan nilai koin wajib dihindari — susunan keping uang tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -867,7 +867,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah jumlah dan nilai koin dalam bingkai teka-teki koin; kelanjutan berupa kombinasi dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki koin ialah besaran, satuan, dan alat yang menjadi ciri subbab jumlah dan nilai koin ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Dua anak timbangan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke jumlah dan nilai koin dalam rangkaian teka-teki koin. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Dua anak timbangan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke jumlah dan nilai koin dalam rangkaian teka-teki koin. Sumber belajar yang sejalan untuk pokok teka-teki koin pada subbab jumlah dan nilai koin: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -967,7 +967,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai teka-teki koin; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki koin ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung kombinasi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki koin. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung kombinasi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki koin. Sumber belajar yang sejalan untuk pokok teka-teki koin pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menguji tebakan ialah melompat ke jawaban susunan keping uang tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 500 tambah 200 dengan pengerjaan balik.</p>
   
@@ -1005,7 +1005,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan menyingkirkan kemungkinan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "susun 700 rupiah dari 500 dan 200." dalam konteks teka-teki koin sampai memperoleh kunci 500 tambah 200</li>
+    <li>Keterampilan menuntaskan "sisa sesudah koin 10 ribu untuk bayar 25 ribu" dalam konteks teka-teki koin sampai memperoleh kunci 15 ribu</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — susunan keping uang tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1017,7 +1017,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyingkirkan kemungkinan dalam bingkai teka-teki koin; kelanjutan berupa memeriksa semua petunjuk dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki koin ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki koin. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki koin. Sumber belajar yang sejalan untuk pokok teka-teki koin pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -1054,7 +1054,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada memeriksa semua petunjuk: pengertian pokoknya dalam teka-teki koin</li>
-    <li>Keterampilan menuntaskan "susun 700 rupiah dari 500 dan 200." dalam konteks teka-teki koin sampai memperoleh kunci 500 tambah 200</li>
+    <li>Keterampilan menuntaskan "susun 700 rupiah dari 500 dan 200" dalam konteks teka-teki koin sampai memperoleh kunci 500 tambah 200</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — susunan keping uang tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1066,7 +1066,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memeriksa semua petunjuk saja. Begitu pembahasan menyentuh jumlah hewan dan kaki, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki koin. Penanda batasnya pada teka-teki koin ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menyingkirkan kemungkinan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa semua petunjuk sebagai tekanan baru pada teka-teki koin. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menyingkirkan kemungkinan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa semua petunjuk sebagai tekanan baru pada teka-teki koin. Sumber belajar yang sejalan untuk pokok teka-teki koin pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -1096,7 +1096,7 @@
 <details>
 <summary><h2>Bab 5: Teka-teki kandang hewan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui jumlah hewan dan kaki; Menyusun kemungkinan; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kandang hewan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah hewan dan kaki; Menyusun kemungkinan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Jumlah hewan dan kaki pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kandang hewan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah hewan dan kaki</h3></summary>
@@ -1169,19 +1169,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada menguji tebakan: pengertian pokoknya dalam teka-teki kandang hewan</li>
-    <li>Keterampilan menuntaskan "10 hewan 28 kaki." sampai memperoleh kunci 4 kambing, 6 ayam</li>
+    <li>Keterampilan menuntaskan "10 hewan 28 kaki" sampai memperoleh kunci 4 kambing, 6 ayam</li>
     <li>Kewaspadaan terhadap mengira semua hewan — kekeliruan yang pada menguji tebakan wajib dihindari — berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengertian yang bekerja pada menguji tebakan ialah ini: Teka-teki kandang memakai jumlah hewan dan jumlah kaki untuk menentukan banyak hewan berkaki dua dan berkaki empat di kandang itu. Keadaan yang memperlihatkannya ialah kelebihan kaki dari anggapan semua ayam menunjukkan banyaknya kambing. Karena itu pembahasan menguji tebakan tidak dapat ditukar dengan subbab lain dalam teka-teki kandang hewan, apalagi bila sampai mengira semua hewan berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menguji tebakan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "10 hewan 28 kaki.", dan diakhiri pencocokan dengan kunci 4 kambing, 6 ayam serta pengerjaan balik khas teka-teki kandang hewan.</p>
+  <p>Prosedur pada menguji tebakan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "10 hewan 28 kaki", dan diakhiri pencocokan dengan kunci 4 kambing, 6 ayam serta pengerjaan balik khas teka-teki kandang hewan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh berbentuk cerita: Lala beraktivitas menimbang bahan prakarya di teras rumah tetangga dan memperoleh soal kandang berisi 11 hewan berkaki 32; kambingnya 5 ekor. Ia menulis langkahnya dengan teliti: bila semua ayam, kaki 22; Lala berhenti sejenak di sini untuk mencocokkan hasil sementara dengan tuntutan menguji tebakan. kelebihan 10 kaki berarti 5 kambing, ayamnya 6. Latihan penutup untuknya: 10 hewan 28 kaki. Kunci: 4 kambing, 6 ayam.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai teka-teki kandang hewan; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyusun kemungkinan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki kandang hewan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung menyusun kemungkinan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki kandang hewan. Sumber belajar yang sejalan untuk pokok teka-teki kandang hewan pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menguji tebakan karena mengira semua hewan berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 4 kambing, 6 ayam terbukti kembali.</p>
   
@@ -1202,7 +1202,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan menyingkirkan kemungkinan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "10 hewan 28 kaki." sampai memperoleh kunci 4 kambing, 6 ayam</li>
+    <li>Keterampilan menuntaskan "10 hewan 28 kaki" sampai memperoleh kunci 4 kambing, 6 ayam</li>
     <li>Kewaspadaan terhadap mengira semua hewan — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1214,9 +1214,9 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyingkirkan kemungkinan pada teka-teki kandang hewan berhenti sebelum pokok memeriksa semua petunjuk; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menguji tebakan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyingkirkan kemungkinan dalam rangkaian teka-teki kandang hewan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung menguji tebakan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyingkirkan kemungkinan dalam rangkaian teka-teki kandang hewan. Sumber belajar yang sejalan untuk pokok teka-teki kandang hewan pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menyingkirkan kemungkinan adalah mengira semua hewan berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan. Karena itu latihan "10 hewan 28 kaki." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 4 kambing, 6 ayam melalui cara kedua.</p>
+  <p>Jebakan khas menyingkirkan kemungkinan adalah mengira semua hewan berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan. Karena itu latihan "10 hewan 28 kaki" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 4 kambing, 6 ayam melalui cara kedua.</p>
   
   
   
@@ -1278,7 +1278,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Jumlah hewan dan kaki pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Teka-teki jadwal bertemu".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa semua petunjuk", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Teka-teki jadwal bertemu". Rujukan pendamping: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah "Memeriksa semua petunjuk", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Teka-teki jadwal bertemu". Sumber belajar yang sejalan untuk pokok teka-teki kandang hewan pada subbab penerapan jumlah hewan dan kaki pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab penerapan Jumlah hewan dan kaki pada soal sehari-hari adalah mengira semua hewan berkaki empat sehingga jumlah kaki selalu empat kali jumlah hewan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 11 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1290,7 +1290,7 @@
 <details>
 <summary><h2>Bab 6: Teka-teki jadwal bertemu</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui periode dua kegiatan; Waktu bertemu; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki jadwal bertemu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Periode dua kegiatan; Waktu bertemu; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki jadwal bertemu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Periode dua kegiatan</h3></summary>
@@ -1314,7 +1314,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup periode dua kegiatan pada teka-teki jadwal bertemu berhenti sebelum pokok waktu bertemu; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki jadwal bertemu ialah besaran, satuan, dan alat yang menjadi ciri subbab periode dua kegiatan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah penerapan Jumlah hewan dan kaki pada soal sehari-hari, urutan teka-teki jadwal bertemu berlanjut ke periode dua kegiatan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah penerapan Jumlah hewan dan kaki pada soal sehari-hari, urutan teka-teki jadwal bertemu berlanjut ke periode dua kegiatan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki jadwal bertemu pada subbab periode dua kegiatan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -1349,7 +1349,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari periode dua kegiatan yang mendahuluinya, subbab ini menekankan waktu bertemu; sesudahnya barulah menguji tebakan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "tiap 3 hari dan 5 hari." dalam konteks teka-teki jadwal bertemu sampai memperoleh kunci 15 hari</li>
+    <li>Keterampilan menuntaskan "jarak 180 km, kecepatan 40 dan 50 km/jam" dalam konteks teka-teki jadwal bertemu sampai memperoleh kunci 2 jam</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada waktu bertemu wajib dihindari — pokok jadwaltemu tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1361,7 +1361,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup waktu bertemu pada teka-teki jadwal bertemu berhenti sebelum pokok menguji tebakan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki jadwal bertemu ialah besaran, satuan, dan alat yang menjadi ciri subbab waktu bertemu ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung periode dua kegiatan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke waktu bertemu dalam rangkaian teka-teki jadwal bertemu. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung periode dua kegiatan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke waktu bertemu dalam rangkaian teka-teki jadwal bertemu. Sumber belajar yang sejalan untuk pokok teka-teki jadwal bertemu pada subbab waktu bertemu: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -1396,7 +1396,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari waktu bertemu yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "tiap 3 hari dan 5 hari." dalam konteks teka-teki jadwal bertemu sampai memperoleh kunci 15 hari</li>
+    <li>Keterampilan menuntaskan "sisa jarak sesudah 1 jam untuk kecepatan 45 dan 35 pada jarak 160 km" dalam konteks teka-teki jadwal bertemu sampai memperoleh kunci 80 km</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok jadwaltemu tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1408,9 +1408,9 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji tebakan pada teka-teki jadwal bertemu berhenti sebelum pokok menyingkirkan kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki jadwal bertemu ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari waktu bertemu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki jadwal bertemu. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari waktu bertemu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki jadwal bertemu. Sumber belajar yang sejalan untuk pokok teka-teki jadwal bertemu pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok jadwaltemu tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "tiap 3 hari dan 5 hari." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 15 hari melalui cara kedua.</p>
+  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok jadwaltemu tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "sisa jarak sesudah 1 jam untuk kecepatan 45 dan 35 pada jarak 160 km" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 15 hari melalui cara kedua.</p>
   
   
   
@@ -1541,7 +1541,7 @@
 <details>
 <summary><h2>Bab 7: Teka-teki perjalanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui jarak dan waktu; Kecepatan; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki perjalanan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jarak dan waktu; Kecepatan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Jarak dan waktu pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Jarak dan waktu — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki perjalanan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jarak dan waktu</h3></summary>
@@ -1864,7 +1864,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Jarak dan waktu; sambungan materinya diteruskan pada bab berikutnya, "Teka-teki kerja bersama".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Jarak dan waktu pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Teka-teki kerja bersama". Materi ini sejalan dengan Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari "penerapan Jarak dan waktu pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Teka-teki kerja bersama". Sumber belajar yang sejalan untuk pokok teka-teki perjalanan pada subbab pemeriksaan hasil pekerjaan tentang jarak dan waktu: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
 
   </details>
@@ -1874,7 +1874,7 @@
 <details>
 <summary><h2>Bab 8: Teka-teki kerja bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui laju kerja; Waktu bersama; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kerja bersama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Laju kerja; Waktu bersama; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Laju kerja pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki kerja bersama sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Laju kerja</h3></summary>
@@ -1937,7 +1937,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara laju kerja dan menguji tebakan, hanya subbab inilah yang menuntaskan waktu bersama dalam rangkaian teka-teki kerja bersama.</li>
-    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Keterampilan menuntaskan "laju 1/2 dan 1/4 bersama" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 4/3 jam</li>
     <li>Kewaspadaan terhadap menjumlahkan waktu dua — kekeliruan yang pada waktu bersama wajib dihindari — pekerja, padahal yang dijumlahkan adalah lajunya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1949,7 +1949,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup waktu bersama pada teka-teki kerja bersama berhenti sebelum pokok menguji tebakan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab waktu bersama ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah laju kerja, urutan teka-teki kerja bersama berlanjut ke waktu bersama; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah laju kerja, urutan teka-teki kerja bersama berlanjut ke waktu bersama; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki kerja bersama pada subbab waktu bersama: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -2053,7 +2053,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batasnya pada membuang kemungkinan waktu bersama, bukan mencari waktu bersama yang tepat dengan menjumlahkan laju. Perhitungan laju itu milik subbab kerja bersama yang lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Prinsip menyingkirkan dipakai di banyak teka-teki; pada kerja bersama prinsip itu berbunyi bantuan kawan tidak mungkin memperlambat pekerja tercepat. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Prinsip menyingkirkan dipakai di banyak teka-teki; pada kerja bersama prinsip itu berbunyi bantuan kawan tidak mungkin memperlambat pekerja tercepat. Sumber belajar yang sejalan untuk pokok teka-teki kerja bersama pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -2093,7 +2093,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan memeriksa semua petunjuk dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Keterampilan menuntaskan "periksa laju 1/4 dengan waktu 4 jam" dalam konteks teka-teki kerja bersama sampai memperoleh kunci tepat 1 pekerjaan</li>
     <li>Kewaspadaan terhadap menjumlahkan waktu dua — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — pekerja, padahal yang dijumlahkan adalah lajunya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2105,7 +2105,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memeriksa semua petunjuk dalam bingkai teka-teki kerja bersama; kelanjutan berupa penerapan Laju kerja pada soal sehari-hari dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyingkirkan kemungkinan, urutan teka-teki kerja bersama berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menyingkirkan kemungkinan, urutan teka-teki kerja bersama berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki kerja bersama pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat memeriksa semua petunjuk karena menjumlahkan waktu dua pekerja, padahal yang dijumlahkan adalah lajunya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2 jam terbukti kembali.</p>
   
@@ -2146,7 +2146,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa semua petunjuk dan sebelum kadar campuran, dan tekanan penerapan Laju kerja pada soal sehari-hari tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Keterampilan menuntaskan "lanjutannya berbunyi laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks teka-teki kerja bersama sampai memperoleh kunci 2 jam</li>
     <li>Kewaspadaan terhadap menjumlahkan waktu dua — kekeliruan yang pada penerapan Laju kerja pada soal sehari-hari wajib dihindari — pekerja, padahal yang dijumlahkan adalah lajunya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2158,7 +2158,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Laju kerja pada soal sehari-hari saja. Begitu pembahasan menyentuh kadar campuran, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki kerja bersama. Penanda batasnya pada teka-teki kerja bersama ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Laju kerja pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Laju kerja pada soal sehari-hari dalam rangkaian teka-teki kerja bersama. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Laju kerja pada soal sehari-hari dalam rangkaian teka-teki kerja bersama. Sumber belajar yang sejalan untuk pokok teka-teki kerja bersama pada subbab penerapan laju kerja pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat penerapan Laju kerja pada soal sehari-hari karena menjumlahkan waktu dua pekerja, padahal yang dijumlahkan adalah lajunya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 2 jam terbukti kembali.</p>
   
@@ -2194,7 +2194,7 @@
 <details>
 <summary><h2>Bab 9: Teka-teki campuran bahan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui kadar campuran; Komposisi; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki campuran bahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Kadar campuran; Komposisi; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki campuran bahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kadar campuran</h3></summary>
@@ -2218,7 +2218,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kadar satu campuran jadi. Mencampur dua sirup untuk memperoleh kadar gabungan dikerjakan pada subbab pemeriksaan petunjuk, sedangkan membuat sirup dari bahan mentah bukan pokok bahasan di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal membagi dua besaran yang sejenis menjadi modal utama: pembaca yang sudah lancar menentukan laju kini memakai pembagian yang sama untuk gula dibagi seluruh sirup. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal membagi dua besaran yang sejenis menjadi modal utama: pembaca yang sudah lancar menentukan laju kini memakai pembagian yang sama untuk gula dibagi seluruh sirup. Sumber belajar yang sejalan untuk pokok teka-teki campuran bahan pada subbab kadar campuran: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khasnya ialah membagi gula dengan air pelarut saja, bukan dengan seluruh sirup. Sirup 40 ml gula yang dilarutkan sampai 250 ml berkadar 16%, bukan 40 dibagi air 210 ml.</p>
   
@@ -2260,7 +2260,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah kadar campuran dan sebelum menguji tebakan, dan tekanan komposisi tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "1 kg Rp6.000 dan 1 kg Rp10.000." dalam konteks teka-teki campuran bahan sampai memperoleh kunci Rp8.000 per kg</li>
+    <li>Keterampilan menuntaskan "perbandingan 1 : 4 dari 500 gram" dalam konteks teka-teki campuran bahan sampai memperoleh kunci 100 dan 400 gram.000 per kg</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada komposisi wajib dihindari — kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2272,7 +2272,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup komposisi pada teka-teki campuran bahan berhenti sebelum pokok menguji tebakan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki campuran bahan ialah besaran, satuan, dan alat yang menjadi ciri subbab komposisi ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari kadar campuran dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju komposisi sebagai tekanan baru pada teka-teki campuran bahan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari kadar campuran dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju komposisi sebagai tekanan baru pada teka-teki campuran bahan. Sumber belajar yang sejalan untuk pokok teka-teki campuran bahan pada subbab komposisi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -2311,21 +2311,21 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah komposisi dan sebelum menyingkirkan kemungkinan, dan tekanan menguji tebakan tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "1 kg Rp6.000 dan 1 kg Rp10.000." dalam konteks teka-teki campuran bahan sampai memperoleh kunci Rp8.000 per kg</li>
+    <li>Keterampilan menuntaskan "1 kg Rp6.000 dan 1 kg Rp10.000" dalam konteks teka-teki campuran bahan sampai memperoleh kunci Rp8.000 per kg.000 per kg</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud menguji tebakan ialah sebagai berikut. Menguji tebakan berarti mengajukan satu jawaban calon lalu memeriksanya pada semua syarat soal; tebakan yang gagal satu syarat saja langsung diganti. Dalam teka-teki campuran bahan hal itu bertumpu pada pengertian: kadar campuran adalah rata-rata tertimbang dari kadar bahan-bahannya menurut banyaknya masing-masing bahan. Kekeliruan yang dijaga pada subbab ini: melompat ke jawaban kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk Menguji tebakan, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "lanjutannya berbunyi 1 kg Rp6.000 dan 1 kg Rp10.000" sampai hasilnya cocok dengan kunci Rp8.</p>
+  <p>Untuk Menguji tebakan, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "1 kg Rp6.000 dan 1 kg Rp10.000" sampai hasilnya cocok dengan kunci Rp8.000 per kg.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: 2 kg beras Rp8.000 per kg dicampur 3 kg beras Rp10.000 per kg; harga campuran Rp9.200 per kg. Cara menyelesaikannya: (2 kali 8.000 ditambah 3 kali 10.000) dibagi 5 sama dengan 9.200. Sesudah contoh itu, kerjakan lanjutannya berbunyi 1 kg Rp6.000 dan 1 kg Rp10.000 Kunci: Rp8.</p>
+  <p>Contoh terhitung: 2 kg beras Rp8.000 per kg dicampur 3 kg beras Rp10.000 per kg; harga campuran Rp9.200 per kg. Cara menyelesaikannya: (2 kali 8.000 ditambah 3 kali 10.000) dibagi 5 sama dengan 9.200. Latihan: 1 kg Rp6.000 dan 1 kg Rp10.000. Kunci: Rp8.000 per kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji tebakan pada teka-teki campuran bahan berhenti sebelum pokok menyingkirkan kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki campuran bahan ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung komposisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki campuran bahan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung komposisi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki campuran bahan. Sumber belajar yang sejalan untuk pokok teka-teki campuran bahan pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "1 kg Rp6.000 dan 1 kg Rp10.000." selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci Rp8.000 per kg melalui cara kedua.</p>
+  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "1 kg Rp6.000 dan 1 kg Rp10.000" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci Rp8.000 per kg melalui cara kedua.</p>
   
   
   
@@ -2364,7 +2364,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak menyingkirkan kemungkinan di antara subbab-subbab teka-teki campuran bahan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "1 kg Rp6.000 dan 1 kg Rp10.000." dalam konteks teka-teki campuran bahan sampai memperoleh kunci Rp8.000 per kg</li>
+    <li>Keterampilan menuntaskan "bolehkah campuran 10% dan 30% berkadar 5%?" dalam konteks teka-teki campuran bahan sampai memperoleh kunci tidak boleh.000 per kg</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — kadar bahan yang digabung tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2376,7 +2376,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyingkirkan kemungkinan dalam bingkai teka-teki campuran bahan; kelanjutan berupa memeriksa semua petunjuk dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki campuran bahan ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki campuran bahan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki campuran bahan. Sumber belajar yang sejalan untuk pokok teka-teki campuran bahan pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -2427,7 +2427,7 @@
   <h4>Batas Cakupan</h4>
   <p>Lingkupnya hanya menilai susunan campuran yang sudah diusulkan. Merancang resep baru dari awal dan menimbang bahan padat tidak masuk pemeriksaan petunjuk ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Laju kerja mengajarkan satu hasil diperiksa dari beberapa sisi; di sini pemeriksaan itu pindah menjadi tiga petunjuk campuran yang semuanya harus lolos bersama. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Laju kerja mengajarkan satu hasil diperiksa dari beberapa sisi; di sini pemeriksaan itu pindah menjadi tiga petunjuk campuran yang semuanya harus lolos bersama. Sumber belajar yang sejalan untuk pokok teka-teki campuran bahan pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khasnya ialah berhenti sesudah volume cocok lalu lupa memeriksa kadarnya. Susunan 100 ml dan 300 ml dapat berjumlah benar 400 ml tetapi tetap salah bila gula gabungannya tidak mencapai kadar yang diminta.</p>
   
@@ -2464,7 +2464,7 @@
 <details>
 <summary><h2>Bab 10: Teka-teki logika angka</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui pernyataan benar dan salah; Tabel kemungkinan; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki logika angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Pernyataan benar dan salah; Tabel kemungkinan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Pernyataan benar dan salah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Pernyataan benar dan salah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki logika angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pernyataan benar dan salah</h3></summary>
@@ -2476,7 +2476,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada pernyataan benar dan salah: pengertian pokoknya dalam teka-teki logika angka</li>
-    <li>Keterampilan menuntaskan "apakah "semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci salah, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "harga 60 ribu potong 10%"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci dibayar 54 ribu, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada pernyataan benar dan salah wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2488,7 +2488,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup pernyataan benar dan salah pada teka-teki logika angka berhenti sebelum pokok tabel kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab pernyataan benar dan salah ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari memeriksa semua petunjuk dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pernyataan benar dan salah sebagai tekanan baru pada teka-teki logika angka. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari memeriksa semua petunjuk dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pernyataan benar dan salah sebagai tekanan baru pada teka-teki logika angka. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab pernyataan benar dan salah: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -2527,7 +2527,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah pernyataan benar dan salah dan sebelum menguji tebakan, dan tekanan tabel kemungkinan tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "apakah "semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci salah, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "100 ribu potong 50% lalu 50%"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci 25 ribu, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada tabel kemungkinan wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2539,7 +2539,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan tabel kemungkinan saja. Begitu pembahasan menyentuh menguji tebakan, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki logika angka. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab tabel kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung pernyataan benar dan salah yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke tabel kemungkinan dalam rangkaian teka-teki logika angka. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung pernyataan benar dan salah yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke tabel kemungkinan dalam rangkaian teka-teki logika angka. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab tabel kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -2578,7 +2578,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan menguji tebakan dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "apakah "semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci salah, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "harga 80 ribu potong 25%"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci 60 ribu, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2590,7 +2590,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji tebakan pada teka-teki logika angka berhenti sebelum pokok menyingkirkan kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung tabel kemungkinan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki logika angka. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung tabel kemungkinan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian teka-teki logika angka. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menguji tebakan karena melompat ke jawaban pokok logikaangka tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci salah, 6 kelipatan 3 yang genap terbukti kembali.</p>
   
@@ -2631,7 +2631,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menguji tebakan yang mendahuluinya, subbab ini menekankan menyingkirkan kemungkinan; sesudahnya barulah memeriksa semua petunjuk dikerjakan.</li>
-    <li>Keterampilan menuntaskan "apakah "semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci salah, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "bolehkah harga 100 ribu dipotong 27% menjadi 50 ribu?"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci tidak, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2643,7 +2643,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyingkirkan kemungkinan pada teka-teki logika angka berhenti sebelum pokok memeriksa semua petunjuk; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji tebakan, urutan teka-teki logika angka berlanjut ke menyingkirkan kemungkinan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menguji tebakan, urutan teka-teki logika angka berlanjut ke menyingkirkan kemungkinan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -2733,19 +2733,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara memeriksa semua petunjuk dan pemeriksaan hasil pekerjaan tentang Pernyataan benar dan salah, hanya subbab inilah yang menuntaskan penerapan Pernyataan benar dan salah pada soal sehari-hari dalam rangkaian teka-teki logika angka.</li>
-    <li>Keterampilan menuntaskan "apakah "semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci salah, 6 kelipatan 3 yang genap</li>
+    <li>Keterampilan menuntaskan "apakah "semua kelipatan 3 ganjil" benar?"semua kelipatan 3 ganjil" benar?" dalam konteks teka-teki logika angka sampai memperoleh kunci salah, 6 kelipatan 3 yang genap</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Pernyataan benar dan salah pada soal sehari-hari wajib dihindari — pokok logikaangka tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, penerapan Pernyataan benar dan salah pada soal sehari-hari dibedakan oleh tekanannya sendiri di dalam teka-teki logika angka. Teka-teki logika angka memakai pernyataan tentang bilangan yang dinilai benar atau salah, yang di dalam subbab penerapan Pernyataan benar dan salah pada soal sehari-hari ditekankan secara khusus, lalu kemungkinan yang bertentangan disingkirkan satu demi satu. Keadaan penandanya: keadaan khas penerapan Pernyataan benar dan salah pada soal sehari-hari di dalam rangkaian teka-teki logika angka yang tidak dibahas subbab lain. Di antara memeriksa semua petunjuk dan pemeriksaan hasil pekerjaan tentang Pernyataan benar dan salah, hanya subbab inilah yang menuntaskan penerapan Pernyataan benar dan salah pada soal sehari-hari dalam rangkaian teka-teki logika angka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan terbalik untuk memeriksa penerapan Pernyataan benar dan salah pada soal sehari-hari: mulai dari kunci salah, 6 kelipatan 3 yang genap, telusuri kembali langkah contoh pada teka-teki logika angka, dan pastikan latihan "apakah "semua kelipatan 3 ganjil" benar?" memang menuntut langkah yang sama.</p>
+  <p>Urutan terbalik untuk memeriksa penerapan Pernyataan benar dan salah pada soal sehari-hari: mulai dari kunci salah, 6 kelipatan 3 yang genap, telusuri kembali langkah contoh pada teka-teki logika angka, dan pastikan latihan "apakah "semua kelipatan 3 ganjil" benar?"semua kelipatan 3 ganjil" benar?" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh berbentuk cerita: Bima beraktivitas merapikan catatan pelajaran di pos ronda dan memperoleh soal pernyataan "semua bilangan prima ganjil" salah karena 2 adalah bilangan prima yang genap. Ia menulis langkahnya dengan teliti: satu contoh penyangkal cukup menggugurkan kata semua. penerapan Pernyataan benar dan salah pada soal sehari-hari membuktikan bahwa teka-teki logika angka bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Latihan penutup untuknya: apakah "semua kelipatan 3 ganjil" benar? Kunci: salah, 6 kelipatan 3 yang genap. Hasil pengerjaan itu menjadi bekal Bima sebelum memasuki pemeriksaan hasil pekerjaan tentang Pernyataan benar dan salah.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Pernyataan benar dan salah pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Pernyataan benar dan salah, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki logika angka. Penanda batasnya pada teka-teki logika angka ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Pernyataan benar dan salah pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa semua petunjuk, urutan teka-teki logika angka berlanjut ke penerapan Pernyataan benar dan salah pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah memeriksa semua petunjuk, urutan teka-teki logika angka berlanjut ke penerapan Pernyataan benar dan salah pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki logika angka pada subbab penerapan pernyataan benar dan salah pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat penerapan Pernyataan benar dan salah pada soal sehari-hari karena melompat ke jawaban pokok logikaangka tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci salah, 6 kelipatan 3 yang genap terbukti kembali.</p>
   
@@ -2832,7 +2832,7 @@
 <details>
 <summary><h2>Bab 11: Teka-teki urutan tempat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui petunjuk posisi; Menyusun urutan; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki urutan tempat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Petunjuk posisi; Menyusun urutan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki urutan tempat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Petunjuk posisi</h3></summary>
@@ -2907,7 +2907,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas: Menyusun urutan beserta latihan "dua suku sesudah 7, 11, 15.". Yang ditunda: seluruh pokok Menguji tebakan dan pendalaman Petunjuk posisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Petunjuk posisi, berfokus pada Menyusun urutan, dan menyerahkan pembaca kepada Menguji tebakan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Petunjuk posisi, berfokus pada Menyusun urutan, dan menyerahkan pembaca kepada Menguji tebakan. Sumber belajar yang sejalan untuk pokok teka-teki urutan tempat pada subbab menyusun urutan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pada Menyusun urutan kesalahan muncul berupa jawaban benar yang tidak dapat dijelaskan. Pembaca diminta menelusuri kembali dari kunci 19 dan 23. menuju langkah pertamanya.</p>
   
@@ -2943,7 +2943,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan menguji tebakan terhadap subbab sebelum dan sesudahnya dalam teka-teki urutan tempat</li>
-    <li>Keterampilan menuntaskan "Dedi belakang Eko, Eko belakang Fajar; urutan depan ke belakang?" dalam konteks teka-teki urutan tempat sampai memperoleh kunci Fajar, Eko, Dedi</li>
+    <li>Keterampilan menuntaskan "calon untuk hasil 14 dengan aturan sama" dalam konteks teka-teki urutan tempat sampai memperoleh kunci 4, Eko, Dedi</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok urutantempat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2955,7 +2955,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menguji tebakan saja. Begitu pembahasan menyentuh menyingkirkan kemungkinan, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki urutan tempat. Penanda batasnya pada teka-teki urutan tempat ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menyusun urutan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki urutan tempat. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menyusun urutan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menguji tebakan sebagai tekanan baru pada teka-teki urutan tempat. Sumber belajar yang sejalan untuk pokok teka-teki urutan tempat pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menguji tebakan karena melompat ke jawaban pokok urutantempat tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci Fajar, Eko, Dedi terbukti kembali.</p>
   
@@ -3004,11 +3004,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lingkari pasangan yang selalu bersebelahan, perlakukan pasangan itu sebagai satu blok, susun blok dan anak lain, lalu kalikan dua untuk urutan dalam blok yang dapat bertukar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rani dan Sari selalu bersebelahan di antara 4 anak. Keduanya menjadi satu blok, sehingga susunan luarnya 3! = 6 dan urutan dalamnya 2, total 12. Latihan: blok bersebelahan di antara 3 anak lain selain blok. Kunci: 24 susunan.</p>
+  <p>Contoh: Rani dan Sari selalu bersebelahan di antara 4 anak. Keduanya menjadi satu blok, sehingga susunan luarnya 3! = 6 dan urutan dalamnya 2, total 12. Latihan: blok bersebelahan di antara 3 anak lain selain blok. Kunci: 48 susunan, sebab 4! = 24 susunan luar dikali 2 urutan dalam blok.</p>
   <h4>Batas Cakupan</h4>
   <p>Batasnya hanya pada ikatan tepat bersebelahan. Syarat berhadapan, berjauhan, atau urutan tempat melingkar tidak dibahas dalam subbab urutan tempat ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Menandai yang diketahui berubah wujud menjadi melingkari pasangan bersebelahan; pasangan yang terlingkari itulah bekal menyusun semua urutan yang mungkin. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Menandai yang diketahui berubah wujud menjadi melingkari pasangan bersebelahan; pasangan yang terlingkari itulah bekal menyusun semua urutan yang mungkin. Sumber belajar yang sejalan untuk pokok teka-teki urutan tempat pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3048,7 +3048,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menyingkirkan kemungkinan dan jumlah sisi berlawanan, hanya subbab inilah yang menuntaskan memeriksa semua petunjuk dalam rangkaian teka-teki urutan tempat.</li>
-    <li>Keterampilan menuntaskan "Dedi belakang Eko, Eko belakang Fajar; urutan depan ke belakang?" dalam konteks teka-teki urutan tempat sampai memperoleh kunci Fajar, Eko, Dedi</li>
+    <li>Keterampilan menuntaskan "periksa kandidat 15 terhadap "ganjil dan kelipatan 5"" dalam konteks teka-teki urutan tempat sampai memperoleh kunci lolos keduanya, Eko, Dedi</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — pokok urutantempat tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3060,7 +3060,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah memeriksa semua petunjuk dalam bingkai teka-teki urutan tempat; kelanjutan berupa jumlah sisi berlawanan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki urutan tempat ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menyingkirkan kemungkinan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa semua petunjuk sebagai tekanan baru pada teka-teki urutan tempat. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menyingkirkan kemungkinan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa semua petunjuk sebagai tekanan baru pada teka-teki urutan tempat. Sumber belajar yang sejalan untuk pokok teka-teki urutan tempat pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3094,7 +3094,7 @@
 <details>
 <summary><h2>Bab 12: Teka-teki dadu</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui jumlah sisi berlawanan; Contoh; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki dadu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jumlah sisi berlawanan; Contoh; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Jumlah sisi berlawanan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki dadu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah sisi berlawanan</h3></summary>
@@ -3107,7 +3107,7 @@
   <ul>
     <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Jumlah sisi berlawanan pada Teka-teki dadu.</li>
     <li>Dasarnya dirumuskan: Pokok jumlah sisi berlawanan dalam teka-teki dadu berdiri di atas pengertian berikut.</li>
-    <li>Pembuktian penguasaan diserahkan kepada latihan "Contoh: Sewaktu berlatih jumlah sisi berlawanan, Putri menerima tantangan di gudang kecil sekolah, Nina yang t" dengan kunci 1. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki contoh..</li>
+    <li>Pembuktian penguasaan diserahkan kepada latihan "lanjutannya berbunyi atas 6, bawah berapa?" dengan kunci 1. Hasil pengerjaan itu menjadi bekal Nina sebelum memasuki contoh..</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok jumlah sisi berlawanan dalam teka-teki dadu berdiri di atas pengertian berikut. Pada dadu lazim, jumlah mata dua sisi yang berlawanan selalu tujuh; sisi atas diketahui berarti sisi bawah adalah pasangan tujuhannya Pada teka-teki dadu, pengertian itu dipakai khusus untuk jumlah sisi berlawanan dan tidak ditukar dengan subbab tetangganya. Karena itu melompat ke jawaban pasangan sisi berlawanan tanpa memeriksa langkah dan syarat soalnya diperlakukan sebagai kekeliruan khas subbab ini.</p>
@@ -3118,7 +3118,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menutup diri pada Jumlah sisi berlawanan. Ia tidak merangkum seluruh Teka-teki dadu dan tidak memulai Contoh walaupun keduanya berdekatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Pada peta Teka-teki dadu, Jumlah sisi berlawanan bukan pokok lepas; ia menyambung Memeriksa semua petunjuk dengan pokok berikutnya melalui pengertian yang sama-sama dipakai. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Pada peta Teka-teki dadu, Jumlah sisi berlawanan bukan pokok lepas; ia menyambung Memeriksa semua petunjuk dengan pokok berikutnya melalui pengertian yang sama-sama dipakai. Sumber belajar yang sejalan untuk pokok teka-teki dadu pada subbab jumlah sisi berlawanan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3271,7 +3271,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyingkirkan kemungkinan dalam bingkai teka-teki dadu; kelanjutan berupa memeriksa semua petunjuk dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki dadu ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji tebakan, urutan teka-teki dadu berlanjut ke menyingkirkan kemungkinan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menguji tebakan, urutan teka-teki dadu berlanjut ke menyingkirkan kemungkinan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki dadu pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3364,7 +3364,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan Jumlah sisi berlawanan pada soal sehari-hari pada teka-teki dadu berhenti sebelum pokok banyak potongan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki dadu ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Jumlah sisi berlawanan pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Jumlah sisi berlawanan pada soal sehari-hari dalam rangkaian teka-teki dadu. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Jumlah sisi berlawanan pada soal sehari-hari dalam rangkaian teka-teki dadu. Sumber belajar yang sejalan untuk pokok teka-teki dadu pada subbab penerapan jumlah sisi berlawanan pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat penerapan Jumlah sisi berlawanan pada soal sehari-hari karena melompat ke jawaban pasangan sisi berlawanan tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1 terbukti kembali.</p>
   
@@ -3397,7 +3397,7 @@
 <details>
 <summary><h2>Bab 13: Teka-teki potongan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui banyak potongan; Contoh; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki potongan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Banyak potongan; Contoh; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki potongan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Banyak potongan</h3></summary>
@@ -3421,7 +3421,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkupnya berhenti pada Banyak potongan dalam Teka-teki potongan. Pokok Contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan penerapan Jumlah sisi berlawanan pada soal sehari-hari tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari penerapan Jumlah sisi berlawanan pada soal sehari-hari dibawa masuk, lalu diarahkan khusus menuju Banyak potongan; dari sini jalan belajar berlanjut ke Contoh dalam Teka-teki potongan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari penerapan Jumlah sisi berlawanan pada soal sehari-hari dibawa masuk, lalu diarahkan khusus menuju Banyak potongan; dari sini jalan belajar berlanjut ke Contoh dalam Teka-teki potongan. Sumber belajar yang sejalan untuk pokok teka-teki potongan pada subbab banyak potongan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3458,7 +3458,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara banyak potongan dan menguji tebakan, hanya subbab inilah yang menuntaskan contoh dalam rangkaian teka-teki potongan.</li>
-    <li>Keterampilan menuntaskan "5 potongan tali diperoleh dari berapa kali memotong?" dalam konteks teka-teki potongan sampai memperoleh kunci 4 kali</li>
+    <li>Keterampilan menuntaskan "tali 40 meter dipotong 8 meter" dalam konteks teka-teki potongan sampai memperoleh kunci 5 potongan</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada contoh wajib dihindari — pokok potongantek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3470,7 +3470,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup contoh pada teka-teki potongan berhenti sebelum pokok menguji tebakan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki potongan ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah banyak potongan, urutan teka-teki potongan berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah banyak potongan, urutan teka-teki potongan berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki potongan pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3505,7 +3505,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "5 potongan tali diperoleh dari berapa kali memotong?" dalam konteks teka-teki potongan sampai memperoleh kunci 4 kali</li>
+    <li>Keterampilan menuntaskan "enam gergajian menghasilkan berapa bagian?" dalam konteks teka-teki potongan sampai memperoleh kunci 7 bagian</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok potongantek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3517,7 +3517,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai teka-teki potongan; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki potongan ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah contoh, urutan teka-teki potongan berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah contoh, urutan teka-teki potongan berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki potongan pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menguji tebakan karena melompat ke jawaban pokok potongantek tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 4 kali terbukti kembali.</p>
   
@@ -3555,7 +3555,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak menyingkirkan kemungkinan di antara subbab-subbab teka-teki potongan beserta tekanan khasnya</li>
-    <li>Keterampilan menuntaskan "5 potongan tali diperoleh dari berapa kali memotong?" dalam konteks teka-teki potongan sampai memperoleh kunci 4 kali</li>
+    <li>Keterampilan menuntaskan "kali memotong untuk 12 bagian" dalam konteks teka-teki potongan sampai memperoleh kunci 11 kali</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — pokok potongantek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3567,7 +3567,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyingkirkan kemungkinan pada teka-teki potongan berhenti sebelum pokok memeriksa semua petunjuk; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada teka-teki potongan ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki potongan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki potongan. Sumber belajar yang sejalan untuk pokok teka-teki potongan pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3616,7 +3616,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan memeriksa semua petunjuk saja. Begitu pembahasan menyentuh lama menyala, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki potongan. Penanda batasnya pada teka-teki potongan ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyingkirkan kemungkinan, urutan teka-teki potongan berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menyingkirkan kemungkinan, urutan teka-teki potongan berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki potongan pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3647,7 +3647,7 @@
 <details>
 <summary><h2>Bab 14: Teka-teki lilin dan waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui lama menyala; Habis bersamaan; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki lilin dan waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Lama menyala; Habis bersamaan; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk; penerapan Lama menyala pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Lama menyala — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teka-teki lilin dan waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Lama menyala</h3></summary>
@@ -3659,7 +3659,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa semua petunjuk dan sebelum habis bersamaan, dan tekanan lama menyala tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "lilin 3 jam dan 5 jam bersama; yang padam pertama sesudah?" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci 3 jam</li>
+    <li>Keterampilan menuntaskan "lilin 15 cm, laju 3 cm per jam" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci 5 jam</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada lama menyala wajib dihindari — pokok lilintek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3671,7 +3671,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah lama menyala dalam bingkai teka-teki lilin dan waktu; kelanjutan berupa habis bersamaan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki lilin dan waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab lama menyala ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke lama menyala dalam rangkaian teka-teki lilin dan waktu. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke lama menyala dalam rangkaian teka-teki lilin dan waktu. Sumber belajar yang sejalan untuk pokok teka-teki lilin dan waktu pada subbab lama menyala: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3710,7 +3710,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari lama menyala yang mendahuluinya, subbab ini menekankan habis bersamaan; sesudahnya barulah menguji tebakan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "lilin 3 jam dan 5 jam bersama; yang padam pertama sesudah?" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci 3 jam</li>
+    <li>Keterampilan menuntaskan "KPK 3 dan 6 jam" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci 6 jam</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada habis bersamaan wajib dihindari — pokok lilintek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3722,7 +3722,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan habis bersamaan saja. Begitu pembahasan menyentuh menguji tebakan, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki lilin dan waktu. Penanda batasnya pada teka-teki lilin dan waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab habis bersamaan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung lama menyala yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke habis bersamaan dalam rangkaian teka-teki lilin dan waktu. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung lama menyala yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke habis bersamaan dalam rangkaian teka-teki lilin dan waktu. Sumber belajar yang sejalan untuk pokok teka-teki lilin dan waktu pada subbab habis bersamaan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3761,7 +3761,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari habis bersamaan yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
-    <li>Keterampilan menuntaskan "lilin 3 jam dan 5 jam bersama; yang padam pertama sesudah?" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci 3 jam</li>
+    <li>Keterampilan menuntaskan "lampu 2 dan 4 detik bersama lagi" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci detik ke-4</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok lilintek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3773,9 +3773,9 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menguji tebakan dalam bingkai teka-teki lilin dan waktu; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada teka-teki lilin dan waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah habis bersamaan, urutan teka-teki lilin dan waktu berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah habis bersamaan, urutan teka-teki lilin dan waktu berlanjut ke menguji tebakan; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok teka-teki lilin dan waktu pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok lilintek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "lilin 3 jam dan 5 jam bersama; yang padam pertama sesudah?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 3 jam melalui cara kedua.</p>
+  <p>Jebakan khas menguji tebakan adalah melompat ke jawaban pokok lilintek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "lampu 2 dan 4 detik bersama lagi" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 3 jam melalui cara kedua.</p>
   
   
   
@@ -3814,7 +3814,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menguji tebakan dan memeriksa semua petunjuk, hanya subbab inilah yang menuntaskan menyingkirkan kemungkinan dalam rangkaian teka-teki lilin dan waktu.</li>
-    <li>Keterampilan menuntaskan "lilin 3 jam dan 5 jam bersama; yang padam pertama sesudah?" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci 3 jam</li>
+    <li>Keterampilan menuntaskan "lilin 8 jam diklaim padam jam ke-6" dalam konteks teka-teki lilin dan waktu sampai memperoleh kunci gugur</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — pokok lilintek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -3826,7 +3826,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menyingkirkan kemungkinan saja. Begitu pembahasan menyentuh memeriksa semua petunjuk, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki lilin dan waktu. Penanda batasnya pada teka-teki lilin dan waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki lilin dan waktu. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari menguji tebakan dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada teka-teki lilin dan waktu. Sumber belajar yang sejalan untuk pokok teka-teki lilin dan waktu pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -3930,7 +3930,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan penerapan Lama menyala pada soal sehari-hari saja. Begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang Lama menyala, wilayahnya sudah berpindah ke subbab berikutnya dalam teka-teki lilin dan waktu. Penanda batasnya pada teka-teki lilin dan waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Lama menyala pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Lama menyala pada soal sehari-hari dalam rangkaian teka-teki lilin dan waktu. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung memeriksa semua petunjuk yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Lama menyala pada soal sehari-hari dalam rangkaian teka-teki lilin dan waktu. Sumber belajar yang sejalan untuk pokok teka-teki lilin dan waktu pada subbab penerapan lama menyala pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Jebakan khas penerapan Lama menyala pada soal sehari-hari adalah melompat ke jawaban pokok lilintek tanpa memeriksa langkah dan syarat soalnya. Karena itu latihan "lilin 3 jam dan 5 jam bersama; yang padam pertama sesudah?" selalu dikerjakan sesudah contoh dipahami, lalu jawabannya dicocokkan dengan kunci 3 jam melalui cara kedua.</p>
   
@@ -4019,7 +4019,7 @@
 <details>
 <summary><h2>Bab 15: Strategi memecahkan teka-teki</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menulis yang diketahui; Mencoba kasus kecil; Menyingkirkan kemungkinan; Menguji tebakan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan strategi memecahkan teka-teki sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menulis yang diketahui; Mencoba kasus kecil; Menyingkirkan kemungkinan; Menguji tebakan; Memeriksa semua petunjuk; penerapan Menulis yang diketahui pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan strategi memecahkan teka-teki sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis yang diketahui</h3></summary>
@@ -4082,7 +4082,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan mencoba kasus kecil dan bedanya dari pokok tetangga</li>
-    <li>Keterampilan menuntaskan "jumlah 11 selisih 3." dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 7 dan 4</li>
+    <li>Keterampilan menuntaskan "buat rencana untuk 5 pak × 10 dibagi 5 anak" dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 50 lalu 10</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada mencoba kasus kecil wajib dihindari — pokok strategitek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -4094,7 +4094,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah mencoba kasus kecil dalam bingkai strategi memecahkan teka-teki; kelanjutan berupa menyingkirkan kemungkinan dibiarkan untuk subbab sesudahnya. Penanda batasnya pada strategi memecahkan teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab mencoba kasus kecil ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menulis yang diketahui yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian strategi memecahkan teka-teki. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung menulis yang diketahui yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian strategi memecahkan teka-teki. Sumber belajar yang sejalan untuk pokok strategi memecahkan teka-teki pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -4133,7 +4133,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menguji tebakan, dan tekanan menyingkirkan kemungkinan tidak dibahas oleh keduanya.</li>
-    <li>Keterampilan menuntaskan "jumlah 11 selisih 3." dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 7 dan 4</li>
+    <li>Keterampilan menuntaskan "10 − 6÷2" dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 7</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyingkirkan kemungkinan wajib dihindari — pokok strategitek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -4145,7 +4145,7 @@
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menyingkirkan kemungkinan pada strategi memecahkan teka-teki berhenti sebelum pokok menguji tebakan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada strategi memecahkan teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab menyingkirkan kemungkinan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari mencoba kasus kecil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada strategi memecahkan teka-teki. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Bekal dari mencoba kasus kecil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyingkirkan kemungkinan sebagai tekanan baru pada strategi memecahkan teka-teki. Sumber belajar yang sejalan untuk pokok strategi memecahkan teka-teki pada subbab menyingkirkan kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menyingkirkan kemungkinan ialah melompat ke jawaban pokok strategitek tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 7 dan 4 dengan pengerjaan balik.</p>
   
@@ -4186,7 +4186,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menyingkirkan kemungkinan dan memeriksa semua petunjuk, hanya subbab inilah yang menuntaskan menguji tebakan dalam rangkaian strategi memecahkan teka-teki.</li>
-    <li>Keterampilan menuntaskan "jumlah 11 selisih 3." dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 7 dan 4</li>
+    <li>Keterampilan menuntaskan "uji pada 4 gergajian" dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 5 bagian</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok strategitek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -4198,7 +4198,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menguji tebakan saja. Begitu pembahasan menyentuh memeriksa semua petunjuk, wilayahnya sudah berpindah ke subbab berikutnya dalam strategi memecahkan teka-teki. Penanda batasnya pada strategi memecahkan teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung menyingkirkan kemungkinan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian strategi memecahkan teka-teki. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung menyingkirkan kemungkinan yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian strategi memecahkan teka-teki. Sumber belajar yang sejalan untuk pokok strategi memecahkan teka-teki pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menguji tebakan karena melompat ke jawaban pokok strategitek tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 7 dan 4 terbukti kembali.</p>
   
@@ -4291,7 +4291,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari memeriksa semua petunjuk yang mendahuluinya, subbab ini menekankan penerapan Menulis yang diketahui pada soal sehari-hari; sesudahnya barulah salah menafsirkan petunjuk dikerjakan.</li>
-    <li>Keterampilan menuntaskan "jumlah 11 selisih 3." dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 7 dan 4</li>
+    <li>Keterampilan menuntaskan "total 2 kg gula seharga 17 ribu per kg" dalam konteks strategi memecahkan teka-teki sampai memperoleh kunci 34 ribu</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada penerapan Menulis yang diketahui pada soal sehari-hari wajib dihindari — pokok strategitek tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -4303,7 +4303,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan Menulis yang diketahui pada soal sehari-hari dalam bingkai strategi memecahkan teka-teki; kelanjutan berupa salah menafsirkan petunjuk dibiarkan untuk subbab sesudahnya. Penanda batasnya pada strategi memecahkan teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab penerapan Menulis yang diketahui pada soal sehari-hari ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah memeriksa semua petunjuk, urutan strategi memecahkan teka-teki berlanjut ke penerapan Menulis yang diketahui pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah memeriksa semua petunjuk, urutan strategi memecahkan teka-teki berlanjut ke penerapan Menulis yang diketahui pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok strategi memecahkan teka-teki pada subbab penerapan menulis yang diketahui pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat penerapan Menulis yang diketahui pada soal sehari-hari karena melompat ke jawaban pokok strategitek tanpa memeriksa langkah dan syarat soalnya. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 7 dan 4 terbukti kembali.</p>
   
@@ -4339,7 +4339,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim memecahkan teka-teki</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui salah menafsirkan petunjuk; Melupakan satu syarat; Menguji tebakan; Menyingkirkan kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim memecahkan teka-teki sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah menafsirkan petunjuk; Melupakan satu syarat; Menguji tebakan; Menyingkirkan kemungkinan; Memeriksa semua petunjuk — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim memecahkan teka-teki sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menafsirkan petunjuk</h3></summary>
@@ -4363,7 +4363,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya salah menafsirkan petunjuk. Materi "Melupakan satu syarat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Melupakan satu syarat". Materi ini sejalan dengan Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Melupakan satu syarat". Sumber belajar yang sejalan untuk pokok kesalahan lazim memecahkan teka-teki pada subbab salah menafsirkan petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
 
   </details>
@@ -4374,7 +4374,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa melupakan satu syarat dengan tepat, sebagai bagian dari penguasaan kesalahan lazim memecahkan teka-teki.</p>
+  <p>Di akhir subbab melupakan satu syarat pada kesalahan lazim memecahkan teka-teki, pembaca mampu menangani pokok melupakan satu syarat secara mandiri, dibuktikan dengan menuntaskan latihan "barisan 5, 8, … suku ke-4" sampai memperoleh kunci 14.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok kesalahan lazim memecahkan teka-teki ditinjau khusus lewat melupakan satu syarat</li>
@@ -4382,20 +4382,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bab kesalahan lazim teka-teki bilangan mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Dalam subbab ini pengertian tersebut difokuskan pada melupakan satu syarat: Ilustrasinya, kesalahan pada teka-teki bilangan dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
+  <p>Pada kesalahan lazim memecahkan teka-teki, melupakan satu syarat dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: barisan 5, 8, 11, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 14. Latihan: barisan 5, 8, …</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk melupakan satu syarat, langkah yang dilatih ialah: suku berikutnya 14; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: barisan 5, 8, 11, … dikerjakan dengan aturan tambah 3 sampai suku yang diminta dan diperiksa pada suku tetangganya. Pengerjaan: suku berikutnya 14. Latihan: barisan 5, 8, … suku ke-4. Kunci: 14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya melupakan satu syarat. Materi "Menguji tebakan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Cakupan subbab ini berhenti pada melupakan satu syarat dalam kesalahan lazim memecahkan teka-teki; pokok menguji tebakan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah menafsirkan petunjuk" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menguji tebakan". Rujukan pendamping: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
-  
-
-  </details>
-
-  <details>
+  <p>Subbab ini menyambung salah menafsirkan petunjuk yang sudah dikuasai pembaca, lalu mengarah pada menguji tebakan. Sumber belajar yang sejalan untuk pokok kesalahan lazim memecahkan teka-teki pada subbab melupakan satu syarat: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <summary><h3>C. Menguji tebakan</h3></summary>
 
   <p><strong>Brief:</strong></p>
@@ -4467,19 +4462,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian kesalahan lazim memecahkan teka-teki sebagaimana dipakai khusus oleh memeriksa semua petunjuk</li>
-    <li>Keterampilan menuntaskan "barisan 6, 8, … suku ke-4." dalam konteks kesalahan lazim memecahkan teka-teki sampai memperoleh kunci 12</li>
+    <li>Keterampilan menuntaskan "barisan 6, 8, … suku ke-4" dalam konteks kesalahan lazim memecahkan teka-teki sampai memperoleh kunci 12</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada memeriksa semua petunjuk wajib dihindari — pokok kesalahan39 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bandingkan dengan subbab tetangganya, memeriksa semua petunjuk dibedakan oleh tekanannya sendiri di dalam kesalahan lazim memecahkan teka-teki. Pokok ini ditegaskan lagi dari sisi pokok kesalahan39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan penandanya: kesalahan pada teka-teki bilangan dibetulkan dengan memeriksa syarat soal lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah memeriksa semua petunjuk dapat ditulis bernomor: (1) baca persoalan kesalahan lazim memecahkan teka-teki dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu suku berikutnya 12; (3) uji pada latihan "barisan 6, 8, … suku ke-4."; (4) cocokkan dengan kunci 12.</p>
+  <p>Langkah memeriksa semua petunjuk dapat ditulis bernomor: (1) baca persoalan kesalahan lazim memecahkan teka-teki dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu suku berikutnya 12; (3) uji pada latihan "barisan 6, 8, … suku ke-4"; (4) cocokkan dengan kunci 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh berbentuk cerita: Putri beraktivitas menyiapkan laporan kelompok di kelas seusai pelajaran dan memperoleh soal barisan 6, 8, 10, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 12. Pemeriksaan pada memeriksa semua petunjuk mencocokkan tiap baris pekerjaan kesalahan lazim memecahkan teka-teki dengan tuntutan soalnya satu per satu. Latihan penutup untuknya: barisan 6, 8, … suku ke-4. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memeriksa semua petunjuk pada kesalahan lazim memecahkan teka-teki berhenti sebelum pokok membuat teka-teki serupa; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada kesalahan lazim memecahkan teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa semua petunjuk ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menyingkirkan kemungkinan, urutan kesalahan lazim memecahkan teka-teki berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menyingkirkan kemungkinan, urutan kesalahan lazim memecahkan teka-teki berlanjut ke memeriksa semua petunjuk; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok kesalahan lazim memecahkan teka-teki pada subbab memeriksa semua petunjuk: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -4492,7 +4487,7 @@
 <details>
 <summary><h2>Bab 17: Proyek teka-teki kelas</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membuat teka-teki serupa; Menguji pada teman; Menyajikan hasil; Menguji tebakan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek teka-teki kelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membuat teka-teki serupa; Menguji pada teman; Menyajikan hasil; Menguji tebakan; Memeriksa semua petunjuk; penerapan Membuat teka-teki serupa pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek teka-teki kelas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membuat teka-teki serupa</h3></summary>
@@ -4516,7 +4511,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membuat teka-teki serupa; pokok "Menguji pada teman" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menguji pada teman". Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menguji pada teman". Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab membuat teka-teki serupa: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
 
   </details>
@@ -4543,7 +4538,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menguji pada teman. Materi "Menyajikan hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Membuat teka-teki serupa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan hasil". Materi ini sejalan dengan Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah "Membuat teka-teki serupa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan hasil". Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab menguji pada teman: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menguji pada teman ialah melompat ke jawaban pokok proyek39 tanpa memeriksa langkah dan syarat soalnya. Obatnya, pengerjaan 5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -4560,7 +4555,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian proyek teka-teki kelas sebagaimana dipakai khusus oleh menyajikan hasil</li>
-    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." sampai memperoleh kunci 11</li>
+    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4" sampai memperoleh kunci 11</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menyajikan hasil wajib dihindari — pokok proyek39 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -4572,7 +4567,7 @@
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menuntaskan menyajikan hasil saja. Begitu pembahasan menyentuh menguji tebakan, wilayahnya sudah berpindah ke subbab berikutnya dalam proyek teka-teki kelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah menguji pada teman, urutan proyek teka-teki kelas berlanjut ke menyajikan hasil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah menguji pada teman, urutan proyek teka-teki kelas berlanjut ke menyajikan hasil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok proyek teka-teki kelas pada subbab menyajikan hasil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
   
   
@@ -4686,7 +4681,7 @@
 <details>
 <summary><h2>Bab 18: Menguji teka-teki</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui teka-teki cepat; Teka-teki campuran; Teka-teki cerita; Menguji tebakan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji teka-teki sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Teka-teki Aritmatika" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Teka-teki cepat; Teka-teki campuran; Teka-teki cerita; Menguji tebakan; Menyingkirkan kemungkinan; penerapan Teka-teki cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Teka-teki cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji teka-teki sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Teka-teki cepat</h3></summary>
@@ -4747,7 +4742,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas teka-teki campuran; kelanjutannya pada "Teka-teki cerita" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Teka-teki cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Teka-teki cerita". Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Sesudah "Teka-teki cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Teka-teki cerita". Sumber belajar yang sejalan untuk pokok menguji teka-teki pada subbab teka-teki campuran: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   
 
   </details>
@@ -4796,19 +4791,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian menguji teka-teki sebagaimana dipakai khusus oleh menguji tebakan</li>
-    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." dalam konteks menguji teka-teki sampai memperoleh kunci 17</li>
+    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4" dalam konteks menguji teka-teki sampai memperoleh kunci 17</li>
     <li>Kewaspadaan terhadap melompat ke jawaban — kekeliruan yang pada menguji tebakan wajib dihindari — pokok ujian39 tanpa memeriksa langkah dan syarat soalnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pokok ini ditegaskan lagi dari sisi pokok ujian39 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Subbab menguji tebakan menerapkan pengertian menguji teka-teki itu pada keadaan khasnya sendiri: soal ujian dikerjakan dari hitungan teka-teki bilangan yang paling dikuasai. Penerapan tersebut dijaga dari kekeliruan melompat ke jawaban pokok ujian39 tanpa memeriksa langkah dan syarat soalnya, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah menguji tebakan dapat ditulis bernomor: (1) baca persoalan menguji teka-teki dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu suku berikutnya 17; (3) uji pada latihan "barisan 5, 9, … suku ke-4."; (4) cocokkan dengan kunci 17.</p>
+  <p>Langkah menguji tebakan dapat ditulis bernomor: (1) baca persoalan menguji teka-teki dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu suku berikutnya 17; (3) uji pada latihan "barisan 5, 9, … suku ke-4"; (4) cocokkan dengan kunci 17.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh berbentuk cerita: Rina beraktivitas menimbang bahan prakarya di perpustakaan kecil dan memperoleh soal barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menulis langkahnya dengan teliti: suku berikutnya 17. Latihan penutup untuknya: barisan 5, 9, … suku ke-4. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menguji tebakan pada menguji teka-teki berhenti sebelum pokok menyingkirkan kemungkinan; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada menguji teka-teki ialah besaran, satuan, dan alat yang menjadi ciri subbab menguji tebakan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung teka-teki cerita yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian menguji teka-teki. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung teka-teki cerita yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menguji tebakan dalam rangkaian menguji teka-teki. Sumber belajar yang sejalan untuk pokok menguji teka-teki pada subbab menguji tebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menguji tebakan ialah melompat ke jawaban pokok ujian39 tanpa memeriksa langkah dan syarat soalnya. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 17 dengan pengerjaan balik.</p>
   
@@ -4914,7 +4909,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Teka-teki cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Teka-teki cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  <p>Subbab ini menyambung "penerapan Teka-teki cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan untuk pokok menguji teka-teki pada subbab pemeriksaan hasil pekerjaan tentang teka-teki cepat: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab pemeriksaan hasil pekerjaan tentang Teka-teki cepat adalah melompat ke jawaban pokok ujian39 tanpa memeriksa langkah dan syarat soalnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 dan memeriksa kewajaran hasil akhirnya.</p>
   
