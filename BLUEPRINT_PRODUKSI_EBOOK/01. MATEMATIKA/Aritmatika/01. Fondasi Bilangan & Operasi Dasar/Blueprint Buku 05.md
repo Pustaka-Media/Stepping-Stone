@@ -219,11 +219,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami aturan dasar, pengertian pokok kali dan bagi dikerjakan lebih dahulu perlu ditegaskan lebih dulu. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Ilustrasinya, 15 buku gambar yang dibagi rata ke 3 anak memberi 5 buku gambar kepada setiap anak.</p>
+  <p>Pada kali dan bagi dikerjakan lebih dahulu, pokok aturan dasar tampak pada pengerjaan contoh subbab ini: hitung 18x8 - 14. Pengerjaan: x dikerjakan lebih dulu: 18x8 = 144; lalu 144 - 14 = 130. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan aturan dasar mengikuti urutan tetap. Mula-mula baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 14÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 14÷2.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 18x8 - 14. Pengerjaan: x dikerjakan lebih dulu: 18x8 = 144; lalu 144 - 14 = 130. — lalu mengulangi langkah yang sama pada latihan "hitung 20x8 - 14" dan memeriksa jawaban akhir terhadap kunci 146.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 14÷2 dengan pengurangan berulang: 14 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 7 kali pengurangan, jadi 14÷2 = 7. Latihan: hitung 16÷2. Kunci: 8.</p>
+  <p>Contoh: hitung 18x8 - 14. Pengerjaan: x dikerjakan lebih dulu: 18x8 = 144; lalu 144 - 14 = 130. Latihan: hitung 20x8 - 14. Kunci: 146.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas aturan dasar; kelanjutannya pada "Contoh dengan dua operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -253,19 +253,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Dalam subbab ini pengertian tersebut difokuskan pada contoh dengan dua operasi: Ilustrasinya, 36 pensil yang dibagi rata ke 4 anak memberi 9 pensil kepada setiap anak.</p>
+  <p>Pada kali dan bagi dikerjakan lebih dahulu, pokok contoh dengan dua operasi tampak pada pengerjaan contoh subbab ini: hitung 53x9 + 13. Pengerjaan: x dikerjakan lebih dulu: 53x9 = 477; lalu 477 + 13 = 490. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan contoh dengan dua operasi mengikuti urutan tetap. Langkah awalnya baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 36÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 36÷6.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 53x9 + 13. Pengerjaan: x dikerjakan lebih dulu: 53x9 = 477; lalu 477 + 13 = 490. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 55x9 + 13" dan cocokkan hasilnya dengan kunci 508.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7.</p>
+  <p>Contoh: hitung 53x9 + 13. Pengerjaan: x dikerjakan lebih dulu: 53x9 = 477; lalu 477 + 13 = 490. Latihan: hitung 55x9 + 13. Kunci: 508.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya contoh dengan dua operasi. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Aturan dasar", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kali dan bagi dikerjakan lebih dahulu pada subbab contoh dengan dua operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 36÷6 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 53x9 + 13 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -282,11 +280,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami kesalahan lazim, pengertian pokok kali dan bagi dikerjakan lebih dahulu perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 24 buku gambar yang dibagi rata ke 3 anak memberi 8 buku gambar kepada setiap anak.</p>
+  <p>Pada kali dan bagi dikerjakan lebih dahulu, pokok kesalahan lazim tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 26x4 + 18 = 126. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 26x4 = 104; lalu 104 + 18 = 122; jadi hasil yang benar 122, bukan 126. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kesalahan lazim mengikuti urutan tetap. Mula-mula baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 53 + 68 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 121; pengerjaan balik 121 − 68 = 53 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 26x4 + 18 = 126. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 26x4 = 104; lalu 104 + 18 = 122; jadi hasil yang benar 122, bukan 126. — lalu mengulangi langkah yang sama pada latihan "periksa 28x4 + 18 = 134" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 7 + 3×4 tentang kesalahan lazim. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 7 + 12 = 19; mengerjakan dari kiri mentah-mentah memberi (7+3)×4 = 40 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 9 + 3×4. Kunci: 21.</p>
+  <p>Contoh: periksa pengerjaan 26x4 + 18 = 126. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 26x4 = 104; lalu 104 + 18 = 122; jadi hasil yang benar 122, bukan 126. Latihan: periksa 28x4 + 18 = 134. Kunci: keliru; yang benar 130.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kesalahan lazim; kelanjutannya pada "Memeriksa dengan cara lain" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -316,11 +314,11 @@
     <li>Pada subbab ini ditekankan bahwa setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Pada subbab ini tekanan diberikan pada memeriksa dengan cara lain: Ilustrasinya, 20 stiker yang dibagi rata ke 5 anak memberi 4 stiker kepada setiap anak.</p>
+  <p>Pada kali dan bagi dikerjakan lebih dahulu, pokok memeriksa dengan cara lain tampak pada pengerjaan contoh subbab ini: hitung 33 + 8x14. Pengerjaan: x dikerjakan lebih dulu: 8x14 = 112; lalu 33 + 112 = 145. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa dengan cara lain berjalan sebagai berikut. Pertama-tama baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 12÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 12÷2.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 33 + 8x14. Pengerjaan: x dikerjakan lebih dulu: 8x14 = 112; lalu 33 + 112 = 145. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 35 + 8x14" dan cocokkan hasilnya dengan kunci 147.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷2 dengan pengurangan berulang: 12 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 6 kali pengurangan, jadi 12÷2 = 6. Latihan: hitung 14÷2. Kunci: 7.</p>
+  <p>Contoh: hitung 33 + 8x14. Pengerjaan: x dikerjakan lebih dulu: 8x14 = 112; lalu 33 + 112 = 145. Latihan: hitung 35 + 8x14. Kunci: 147.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa dengan cara lain. Materi "Cerita belanja" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -350,11 +348,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami cerita belanja, pengertian pokok kali dan bagi dikerjakan lebih dahulu perlu ditegaskan lebih dulu. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Ilustrasinya, 24 buku gambar yang dibagi rata ke 3 anak memberi 8 buku gambar kepada setiap anak.</p>
+  <p>Pada kali dan bagi dikerjakan lebih dahulu, pokok cerita belanja tampak pada pengerjaan contoh subbab ini: hitung 60x9 - 27. Pengerjaan: x dikerjakan lebih dulu: 60x9 = 540; lalu 540 - 27 = 513. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan cerita belanja mengikuti urutan tetap. Pertama-tama baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 30÷5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 30÷5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 60x9 - 27. Pengerjaan: x dikerjakan lebih dulu: 60x9 = 540; lalu 540 - 27 = 513. — lalu mengulangi langkah yang sama pada latihan "hitung 62x9 - 27" dan memeriksa jawaban akhir terhadap kunci 531.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7.</p>
+  <p>Contoh: hitung 60x9 - 27. Pengerjaan: x dikerjakan lebih dulu: 60x9 = 540; lalu 540 - 27 = 513. Latihan: hitung 62x9 - 27. Kunci: 531.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita belanja; sambungan materinya diteruskan pada bab berikutnya, "Tanda kurung mengubah urutan".</p>
   <h4>Keterkaitan</h4>
@@ -774,15 +772,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok menyusun kalimat matematika ditinjau khusus lewat dari cerita ke lambang</li>
-    <li>Keterampilan menuntaskan "tuliskan "sembilan puluh tiga" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 93</li>
+    <li>Keterampilan menuntaskan "Putri membeli 6 kantong berisi 4 telur dan 17 telur lepas. Tuliskan kalimatnya dan hasilnya"sembilan puluh tiga" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 41</li>
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Tekanan subbab ini ada pada dari cerita ke lambang: Ilustrasinya, 6 kelompok yang masing-masing berisi 4 kelereng memuat 24 kelereng seluruhnya.</p>
+  <p>Pada menyusun kalimat matematika, pokok dari cerita ke lambang tampak pada pengerjaan contoh subbab ini: Putri membeli 5 kantong berisi 4 telur dan 17 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 17 + 5x4; kali lebih dulu 5x4 = 20; lalu 17 + 20 = 37 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab dari cerita ke lambang berjalan sebagai berikut. Pertama-tama baca pengertian menyusun kalimat matematika dan perhatikan pengerjaan dari cerita ke lambang pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 76 dibaca "tujuh puluh enam" karena angka 7 menempati puluhan dan 6 menempati satuan; sebutan "delapan puluh tiga" ditulis 83.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Putri membeli 5 kantong berisi 4 telur dan 17 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 17 + 5x4; kali lebih dulu 5x4 = 20; lalu 17 + 20 = 37. Sesudah langkah itu dikuasai, terapkan pada latihan "Putri membeli 6 kantong berisi 4 telur dan 17 telur lepas. Tuliskan kalimatnya dan hasilnya" dan cocokkan hasilnya dengan kunci 41.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 76 lalu tuliskan sebutan "delapan puluh tiga" menjadi lambang. Pengerjaan: 76 dibaca "tujuh puluh enam" karena angka 7 menempati puluhan dan 6 menempati satuan; sebutan "delapan puluh tiga" ditulis 83. Latihan: tuliskan "sembilan puluh tiga" sebagai lambang. Kunci: 93.</p>
+  <p>Contoh: Putri membeli 5 kantong berisi 4 telur dan 17 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 17 + 5x4; kali lebih dulu 5x4 = 20; lalu 17 + 20 = 37. Latihan: Putri membeli 6 kantong berisi 4 telur dan 17 telur lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 41.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas dari cerita ke lambang; kelanjutannya pada "Dari gambar ke lambang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -808,15 +806,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok menyusun kalimat matematika ditinjau khusus lewat dari gambar ke lambang</li>
-    <li>Keterampilan menuntaskan "tuliskan "sembilan puluh satu" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 91</li>
+    <li>Keterampilan menuntaskan "Sinta membeli 6 kantong berisi 7 apel dan 17 apel lepas. Tuliskan kalimatnya dan hasilnya"sembilan puluh satu" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 59</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami dari gambar ke lambang, pengertian pokok menyusun kalimat matematika perlu ditegaskan lebih dulu. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Ilustrasinya, 3 kelompok yang masing-masing berisi 3 jeruk memuat 9 jeruk seluruhnya.</p>
+  <p>Pada menyusun kalimat matematika, pokok dari gambar ke lambang tampak pada pengerjaan contoh subbab ini: Sinta membeli 5 kantong berisi 7 apel dan 17 apel lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 17 + 5x7; kali lebih dulu 5x7 = 35; lalu 17 + 35 = 52. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan dari gambar ke lambang mengikuti urutan tetap. Pertama-tama baca pengertian menyusun kalimat matematika dan perhatikan pengerjaan dari gambar ke lambang pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sinta membeli 5 kantong berisi 7 apel dan 17 apel lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 17 + 5x7; kali lebih dulu 5x7 = 35; lalu 17 + 35 = 52. — lalu mengulangi langkah yang sama pada latihan "Sinta membeli 6 kantong berisi 7 apel dan 17 apel lepas. Tuliskan kalimatnya dan hasilnya" dan memeriksa jawaban akhir terhadap kunci 59.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 74 lalu tuliskan sebutan "delapan puluh satu" menjadi lambang. Pengerjaan: 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81. Latihan: tuliskan "sembilan puluh satu" sebagai lambang. Kunci: 91.</p>
+  <p>Contoh: Sinta membeli 5 kantong berisi 7 apel dan 17 apel lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 17 + 5x7; kali lebih dulu 5x7 = 35; lalu 17 + 35 = 52. Latihan: Sinta membeli 6 kantong berisi 7 apel dan 17 apel lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 59.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada dari gambar ke lambang; pokok "Memilih operasi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -846,19 +844,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Pada subbab ini tekanan diberikan pada memilih operasi: Ilustrasinya, 4 kelompok yang masing-masing berisi 7 stiker memuat 28 stiker seluruhnya.</p>
+  <p>Pada menyusun kalimat matematika, pokok memilih operasi tampak pada pengerjaan contoh subbab ini: Raka membeli 6 kantong berisi 3 kartu gambar dan 15 kartu gambar lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 15 + 6x3; kali lebih dulu 6x3 = 18; lalu Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memilih operasi, urutan pengerjaannya begini. Mula-mula baca pengertian menyusun kalimat matematika dan perhatikan pengerjaan 5×6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 5×6.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Raka membeli 6 kantong berisi 3 kartu gambar dan 15 kartu gambar lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 15 + 6x3; kali lebih dulu 6x3 = 18; lalu 15 + 18 = 33. Sesudah langkah itu dikuasai, terapkan pada latihan "Raka membeli 7 kantong berisi 3 kartu gambar dan 15 kartu gambar lepas. Tuliskan kalimatnya dan hasilnya" dan cocokkan hasilnya dengan kunci 36.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5×6. Pengerjaan sebagai penjumlahan berulang: 6 + 6 + 6 + 6 + 6 = 30. Latihan: hitung 6×6. Kunci: 36.</p>
+  <p>Contoh: Raka membeli 6 kantong berisi 3 kartu gambar dan 15 kartu gambar lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 15 + 6x3; kali lebih dulu 6x3 = 18; lalu 15 + 18 = 33. Latihan: Raka membeli 7 kantong berisi 3 kartu gambar dan 15 kartu gambar lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 36.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih operasi; pokok "Memeriksa kesesuaian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Dari gambar ke lambang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa kesesuaian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun kalimat matematika pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×6 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 15 + 18 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -875,11 +871,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa kesesuaian: Ilustrasinya, 6 kelompok yang masing-masing berisi 9 stiker memuat 54 stiker seluruhnya.</p>
+  <p>Pada menyusun kalimat matematika, pokok memeriksa kesesuaian tampak pada pengerjaan contoh subbab ini: Sinta membeli 3 kantong berisi 4 stiker dan 4 stiker lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 4 + 3x4; kali lebih dulu 3x4 = 12; lalu 4 + 12 = 16. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa kesesuaian, urutan pengerjaannya begini. Mula-mula baca pengertian menyusun kalimat matematika dan perhatikan pengerjaan 6×7 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6×7.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sinta membeli 3 kantong berisi 4 stiker dan 4 stiker lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 4 + 3x4; kali lebih dulu 3x4 = 12; lalu 4 + 12 = 16. — lalu mengulangi langkah yang sama pada latihan "Sinta membeli 4 kantong berisi 4 stiker dan 4 stiker lepas. Tuliskan kalimatnya dan hasilnya" dan memeriksa jawaban akhir terhadap kunci 20.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6×7. Pengerjaan sebagai penjumlahan berulang: 7 + 7 + 7 + 7 + 7 + 7 = 42. Latihan: hitung 7×8. Kunci: 56.</p>
+  <p>Contoh: Sinta membeli 3 kantong berisi 4 stiker dan 4 stiker lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 4 + 3x4; kali lebih dulu 3x4 = 12; lalu 4 + 12 = 16. Latihan: Sinta membeli 4 kantong berisi 4 stiker dan 4 stiker lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 20.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa kesesuaian; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -905,15 +901,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama menyusun kalimat matematika dibedah dari sisi menulis kesimpulan</li>
-    <li>Keterampilan menuntaskan "tuliskan "seratus lima" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 105</li>
+    <li>Keterampilan menuntaskan "Sinta membeli 5 kantong berisi 8 stiker dan 13 stiker lepas. Tuliskan kalimatnya dan hasilnya"seratus lima" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 53</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 6 kelompok yang masing-masing berisi 4 apel memuat 24 apel seluruhnya.</p>
+  <p>Pada menyusun kalimat matematika, pokok menulis kesimpulan tampak pada pengerjaan contoh subbab ini: Sinta membeli 4 kantong berisi 8 stiker dan 13 stiker lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 13 + 4x8; kali lebih dulu 4x8 = 32; lalu 13 + 32 =  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kesimpulan, urutan pengerjaannya begini. Pertama-tama baca pengertian menyusun kalimat matematika dan perhatikan pengerjaan menulis kesimpulan pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 88 dibaca "delapan puluh delapan" karena angka 8 menempati puluhan dan 8 menempati satuan; sebutan "sembilan puluh lima" ditulis 95.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Sinta membeli 4 kantong berisi 8 stiker dan 13 stiker lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 13 + 4x8; kali lebih dulu 4x8 = 32; lalu 13 + 32 = 45. Sesudah langkah itu dikuasai, terapkan pada latihan "Sinta membeli 5 kantong berisi 8 stiker dan 13 stiker lepas. Tuliskan kalimatnya dan hasilnya" dan cocokkan hasilnya dengan kunci 53.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 88 lalu tuliskan sebutan "sembilan puluh lima" menjadi lambang. Pengerjaan: 88 dibaca "delapan puluh delapan" karena angka 8 menempati puluhan dan 8 menempati satuan; sebutan "sembilan puluh lima" ditulis 95. Latihan: tuliskan "seratus lima" sebagai lambang. Kunci: 105.</p>
+  <p>Contoh: Sinta membeli 4 kantong berisi 8 stiker dan 13 stiker lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 13 + 4x8; kali lebih dulu 4x8 = 32; lalu 13 + 32 = 45. Latihan: Sinta membeli 5 kantong berisi 8 stiker dan 13 stiker lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 53.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Dari cerita ke lambang pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -939,15 +935,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti menyusun kalimat matematika yang menjadi perhatian di sini ialah penerapan Dari cerita ke lambang pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "tuliskan "sembilan puluh lima" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 95</li>
+    <li>Keterampilan menuntaskan "Eko membeli 5 kantong berisi 4 telur dan 14 telur lepas. Tuliskan kalimatnya dan hasilnya"sembilan puluh lima" sebagai lambang." dalam konteks menyusun kalimat matematika sampai memperoleh kunci 34</li>
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Pada subbab ini tekanan diberikan pada penerapan Dari cerita ke lambang pada soal sehari-hari: Ilustrasinya, 4 kelompok yang masing-masing berisi 5 kelereng memuat 20 kelereng seluruhnya.</p>
+  <p>Pada menyusun kalimat matematika, pokok penerapan dari cerita ke lambang pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Eko membeli 4 kantong berisi 4 telur dan 14 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 14 + 4x4; kali lebih dulu 4x4 = 16; lalu 14 + 16 = 30. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Dari cerita ke lambang pada soal sehari-hari, urutan pengerjaannya begini. Langkah awalnya baca pengertian menyusun kalimat matematika dan perhatikan pengerjaan penerapan dari cerita ke lambang pada soal sehari-hari pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 78 dibaca "tujuh puluh delapan" karena angka 7 menempati puluhan dan 8 menempati satuan; sebutan "delapan puluh lima" ditulis 85.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Eko membeli 4 kantong berisi 4 telur dan 14 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 14 + 4x4; kali lebih dulu 4x4 = 16; lalu 14 + 16 = 30. — lalu mengulangi langkah yang sama pada latihan "Eko membeli 5 kantong berisi 4 telur dan 14 telur lepas. Tuliskan kalimatnya dan hasilnya" dan memeriksa jawaban akhir terhadap kunci 34.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 78 lalu tuliskan sebutan "delapan puluh lima" menjadi lambang. Pengerjaan: 78 dibaca "tujuh puluh delapan" karena angka 7 menempati puluhan dan 8 menempati satuan; sebutan "delapan puluh lima" ditulis 85. Latihan: tuliskan "sembilan puluh lima" sebagai lambang. Kunci: 95.</p>
+  <p>Contoh: Eko membeli 4 kantong berisi 4 telur dan 14 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 14 + 4x4; kali lebih dulu 4x4 = 16; lalu 14 + 16 = 30. Latihan: Eko membeli 5 kantong berisi 4 telur dan 14 telur lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 34.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dari cerita ke lambang pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Sifat operasi untuk memudahkan".</p>
   <h4>Keterkaitan</h4>
@@ -1352,19 +1348,17 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada langkah bersusun: Ilustrasinya, pada 9 + 3×5 perkalian dimenangkan lebih dulu sehingga hasilnya 24. Catatan pembeda subbab ini: pada 9 + 4×5 perkalian dimenangkan lebih dulu sehingga hasilnya 29; gambaran itu menegaskan sisi langkah bersusun yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: pada 7 + 3×5 perkalian dimenangkan lebih dulu sehingga hasilnya 22. Dari gambaran itu pembaca melihat wujud nyata langkah bersusun dalam bab ini.</p>
+  <p>Pada operasi campuran bilangan besar, pokok langkah bersusun tampak pada pengerjaan contoh subbab ini: hitung 268 + 5x298. Pengerjaan: x dikerjakan lebih dulu: 5x298 = 1490; lalu 268 + 1490 = 1758. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 8 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 8 + 42 = 50. — lalu mengulangi langkah yang sama pada latihan "hitung 48 − 7×6" dan memeriksa jawaban akhir terhadap kunci 6.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 268 + 5x298. Pengerjaan: x dikerjakan lebih dulu: 5x298 = 1490; lalu 268 + 1490 = 1758. — lalu mengulangi langkah yang sama pada latihan "hitung 270 + 5x298" dan memeriksa jawaban akhir terhadap kunci 1760.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 8 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 8 + 42 = 50. Latihan: hitung 48 − 7×6. Kunci: 6.</p>
+  <p>Contoh: hitung 268 + 5x298. Pengerjaan: x dikerjakan lebih dulu: 5x298 = 1490; lalu 268 + 1490 = 1758. Latihan: hitung 270 + 5x298. Kunci: 1760.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada langkah bersusun; pokok "Menyimpan dan meminjam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyimpan dan meminjam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab langkah bersusun., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada langkah bersusun ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 8 + 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada langkah bersusun ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 268 + 5x298 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -1381,11 +1375,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyimpan dan meminjam, pengertian pokok operasi campuran bilangan besar perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 4 + 4×6 perkalian dimenangkan lebih dulu sehingga hasilnya 28. Pembeda nyatanya terletak pada keadaan berikut: pengerjaan pada bilangan 128 memperlihatkan pengertian itu secara nyata. Keadaan itu dipakai untuk menunjukkan maksud menyimpan dan meminjam secara khusus.</p>
+  <p>Pada operasi campuran bilangan besar, pokok menyimpan dan meminjam tampak pada pengerjaan contoh subbab ini: hitung 452x5 - 266. Pengerjaan: x dikerjakan lebih dulu: 452x5 = 2260; lalu 2260 - 266 = 1994. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyimpan dan meminjam mengikuti urutan tetap. Langkah awalnya baca pengertian operasi campuran bilangan besar dan perhatikan pengerjaan 68 + 28 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 8 + 8 = 16, tulis 6 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 96.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 452x5 - 266. Pengerjaan: x dikerjakan lebih dulu: 452x5 = 2260; lalu 2260 - 266 = 1994. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 454x5 - 266" dan cocokkan hasilnya dengan kunci 2004.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 68 + 28 bersusun. Pengerjaan: satuan 8 + 8 = 16, tulis 6 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 96. Latihan: hitung 88 + 23. Kunci: 111.</p>
+  <p>Contoh: hitung 452x5 - 266. Pengerjaan: x dikerjakan lebih dulu: 452x5 = 2260; lalu 2260 - 266 = 1994. Latihan: hitung 454x5 - 266. Kunci: 2004.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan dan meminjam; pokok "Memeriksa dengan taksiran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1415,19 +1409,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa dengan taksiran, pengertian pokok operasi campuran bilangan besar perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 4 + 6×2 perkalian dimenangkan lebih dulu sehingga hasilnya 16.</p>
+  <p>Pada operasi campuran bilangan besar, pokok memeriksa dengan taksiran tampak pada pengerjaan contoh subbab ini: hitung 178 + 8x128. Pengerjaan: x dikerjakan lebih dulu: 8x128 = 1024; lalu 178 + 1024 = 1202. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan taksiran, urutan pengerjaannya begini. Mula-mula baca pengertian operasi campuran bilangan besar dan perhatikan pengerjaan 68 + 48 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 68 dibulatkan menjadi 70 dan 48 menjadi 50, sehingga taksiran jumlahnya 70 + 50 = 120, dekat dengan hasil tepat 116.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 178 + 8x128. Pengerjaan: x dikerjakan lebih dulu: 8x128 = 1024; lalu 178 + 1024 = 1202. — lalu mengulangi langkah yang sama pada latihan "hitung 180 + 8x128" dan memeriksa jawaban akhir terhadap kunci 1204.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 68 + 48. Pengerjaan: 68 dibulatkan menjadi 70 dan 48 menjadi 50, sehingga taksiran jumlahnya 70 + 50 = 120, dekat dengan hasil tepat 116. Latihan: taksirlah 73 + 48. Kunci: sekitar 120.</p>
+  <p>Contoh: hitung 178 + 8x128. Pengerjaan: x dikerjakan lebih dulu: 8x128 = 1024; lalu 178 + 1024 = 1202. Latihan: hitung 180 + 8x128. Kunci: 1204.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan taksiran; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Menyimpan dan meminjam", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab memeriksa dengan taksiran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat memeriksa dengan taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 68 + 48 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat memeriksa dengan taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 178 + 8x128 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -1446,17 +1438,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada operasi campuran bilangan besar, menyusun langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalny</p>
+  <p>Pada operasi campuran bilangan besar, pokok menyusun langkah tampak pada pengerjaan contoh subbab ini: hitung 209 + 7x165. Pengerjaan: x dikerjakan lebih dulu: 7x165 = 1155; lalu 209 + 1155 = 1364. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19 − 7×2" dan cocokkan hasilnya dengan kunci 5.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 209 + 7x165. Pengerjaan: x dikerjakan lebih dulu: 7x165 = 1155; lalu 209 + 1155 = 1364. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 211 + 7x165" dan cocokkan hasilnya dengan kunci 1366.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5.</p>
+  <p>Contoh: hitung 209 + 7x165. Pengerjaan: x dikerjakan lebih dulu: 7x165 = 1155; lalu 209 + 1155 = 1364. Latihan: hitung 211 + 7x165. Kunci: 1366.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada menyusun langkah dalam operasi campuran bilangan besar; pokok cerita bilangan besar sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung memeriksa dengan taksiran yang sudah dikuasai pembaca, lalu mengarah pada cerita bilangan besar. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab menyusun langkah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada menyusun langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 19 − 7×2" dari syaratnya, lalu cocokkan dengan kunci 5.</p>
+  <p>Kesalahan umum Kesalahan yang kerap muncul pada menyusun langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 19 − 209 + 7x165" dari syaratnya, lalu cocokkan dengan kunci 5.</p>
   </details>
 
   <details>
@@ -1473,11 +1465,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Pada subbab ini tekanan diberikan pada cerita bilangan besar: Ilustrasinya, pada 9 + 6×2 perkalian dimenangkan lebih dulu sehingga hasilnya 21. Sisi khas cerita bilangan besar tampak ketika pada 5 + 6×4 perkalian dimenangkan lebih dulu sehingga hasilnya 29. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Pada operasi campuran bilangan besar, pokok cerita bilangan besar tampak pada pengerjaan contoh subbab ini: hitung 358x9 - 272. Pengerjaan: x dikerjakan lebih dulu: 358x9 = 3222; lalu 3222 - 272 = 2950. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 4×3. Pengerjaan: tandai kali lebih dulu, 4×3 = 12; lalu jumlahkan, 3 + 12 = 15. — lalu mengulangi langkah yang sama pada latihan "hitung 18 − 4×3" dan memeriksa jawaban akhir terhadap kunci 6.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 358x9 - 272. Pengerjaan: x dikerjakan lebih dulu: 358x9 = 3222; lalu 3222 - 272 = 2950. — lalu mengulangi langkah yang sama pada latihan "hitung 360x9 - 272" dan memeriksa jawaban akhir terhadap kunci 2968.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 4×3. Pengerjaan: tandai kali lebih dulu, 4×3 = 12; lalu jumlahkan, 3 + 12 = 15. Latihan: hitung 18 − 4×3. Kunci: 6.</p>
+  <p>Contoh: hitung 358x9 - 272. Pengerjaan: x dikerjakan lebih dulu: 358x9 = 3222; lalu 3222 - 272 = 2950. Latihan: hitung 360x9 - 272. Kunci: 2968.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita bilangan besar; pokok "penerapan Langkah bersusun pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1507,19 +1499,17 @@
     <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Langkah bersusun pada soal sehari-hari: Ilustrasinya, pada 6 + 6×6 perkalian dimenangkan lebih dulu sehingga hasilnya 42.</p>
+  <p>Pada operasi campuran bilangan besar, pokok penerapan langkah bersusun pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 125x4 + 343. Pengerjaan: x dikerjakan lebih dulu: 125x4 = 500; lalu 500 + 343 = 843. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 2×5. Pengerjaan: tandai kali lebih dulu, 2×5 = 10; lalu jumlahkan, 3 + 10 = 13. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 14 − 2×5" dan cocokkan hasilnya dengan kunci 4.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 125x4 + 343. Pengerjaan: x dikerjakan lebih dulu: 125x4 = 500; lalu 500 + 343 = 843. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 127x4 + 343" dan cocokkan hasilnya dengan kunci 851.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 2×5. Pengerjaan: tandai kali lebih dulu, 2×5 = 10; lalu jumlahkan, 3 + 10 = 13. Latihan: hitung 14 − 2×5. Kunci: 4.</p>
+  <p>Contoh: hitung 125x4 + 343. Pengerjaan: x dikerjakan lebih dulu: 125x4 = 500; lalu 500 + 343 = 843. Latihan: hitung 127x4 + 343. Kunci: 851.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Langkah bersusun pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membaca soal dua operasi".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Cerita bilangan besar" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca soal dua operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab penerapan langkah bersusun pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 3 + 2 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 125x4 + 343 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
 </details>
@@ -1539,15 +1529,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama membaca soal dua operasi dibedah dari sisi penanda operasi pada soal</li>
-    <li>Keterampilan menuntaskan "tuliskan "tujuh puluh tiga" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 73</li>
+    <li>Keterampilan menuntaskan "Eko membeli 6 kantong berisi 3 apel dan 15 apel lepas. Tuliskan kalimatnya dan hasilnya"tujuh puluh tiga" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 33</li>
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penanda operasi pada soal, pengertian pokok membaca soal dua operasi perlu ditegaskan lebih dulu. Lambang bilangan adalah tulisan angkanya, sedangkan nama bilangan adalah sebutannya dalam kata. Ilustrasinya, lambang 38 dibaca "tiga puluh delapan" dan sebutan itu ditulis kembali menjadi 38. Satu gambaran yang hanya dibahas di sini: lambang 36 dibaca "tiga puluh enam" dan sebutan itu ditulis kembali menjadi 36. Dari gambaran itu pembaca melihat wujud nyata penanda operasi pada soal dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu lambang 35 dibaca "tiga puluh lima" dan sebutan itu ditulis kembali menjadi 35; keadaan tersebut menjadi ciri penanda operasi pada soal pada bab ini. Satu gambaran yang hanya dibahas di sini: lambang 48 dibaca "empat puluh delapan" dan sebutan itu ditulis kembali menjadi 48. Dari gambaran itu pembaca melihat wujud nyata penanda operasi pada soal dalam bab ini.</p>
+  <p>Pada membaca soal dua operasi, pokok penanda operasi pada soal tampak pada pengerjaan contoh subbab ini: Eko membeli 5 kantong berisi 3 apel dan 15 apel lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 15 + 5x3; kali lebih dulu 5x3 = 15; lalu 15 + 15 = 30. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penanda operasi pada soal mengikuti urutan tetap. Pertama-tama baca pengertian membaca soal dua operasi dan perhatikan pengerjaan penanda operasi pada soal pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 56 dibaca "lima puluh enam" karena angka 5 menempati puluhan dan 6 menempati satuan; sebutan "enam puluh tiga" ditulis 63.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Eko membeli 5 kantong berisi 3 apel dan 15 apel lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 15 + 5x3; kali lebih dulu 5x3 = 15; lalu 15 + 15 = 30. Sesudah langkah itu dikuasai, terapkan pada latihan "Eko membeli 6 kantong berisi 3 apel dan 15 apel lepas. Tuliskan kalimatnya dan hasilnya" dan cocokkan hasilnya dengan kunci 33.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 56 lalu tuliskan sebutan "enam puluh tiga" menjadi lambang. Pengerjaan: 56 dibaca "lima puluh enam" karena angka 5 menempati puluhan dan 6 menempati satuan; sebutan "enam puluh tiga" ditulis 63. Latihan: tuliskan "tujuh puluh tiga" sebagai lambang. Kunci: 73.</p>
+  <p>Contoh: Eko membeli 5 kantong berisi 3 apel dan 15 apel lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 15 + 5x3; kali lebih dulu 5x3 = 15; lalu 15 + 15 = 30. Latihan: Eko membeli 6 kantong berisi 3 apel dan 15 apel lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 33.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penanda operasi pada soal; kelanjutannya pada "Menentukan urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1568,15 +1558,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama membaca soal dua operasi dibedah dari sisi menentukan urutan</li>
-    <li>Keterampilan menuntaskan "urutkan 19, 8, 15 dari yang terbesar." dalam konteks membaca soal dua operasi sampai memperoleh kunci 19</li>
+    <li>Keterampilan menuntaskan "Putri membeli 3 kantong berisi 3 kartu gambar dan 9 kartu gambar lepas. Tuliskan kalimatnya dan hasilnya" dalam konteks membaca soal dua operasi sampai memperoleh kunci 18</li>
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lambang bilangan adalah tulisan angkanya, sedangkan nama bilangan adalah sebutannya dalam kata. Dalam subbab ini pengertian tersebut difokuskan pada menentukan urutan: Ilustrasinya, lambang 56 dibaca "lima puluh enam" dan sebutan itu ditulis kembali menjadi 56.</p>
+  <p>Pada membaca soal dua operasi, pokok menentukan urutan tampak pada pengerjaan contoh subbab ini: Putri membeli 2 kantong berisi 3 kartu gambar dan 9 kartu gambar lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 9 + 2x3; kali lebih dulu 2x3 = 6; lalu 9 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menentukan urutan mengikuti urutan tetap. Pertama-tama baca pengertian membaca soal dua operasi dan perhatikan pengerjaan menentukan urutan pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Putri membeli 2 kantong berisi 3 kartu gambar dan 9 kartu gambar lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 9 + 2x3; kali lebih dulu 2x3 = 6; lalu 9 + 6 = 15. — lalu mengulangi langkah yang sama pada latihan "Putri membeli 3 kantong berisi 3 kartu gambar dan 9 kartu gambar lepas. Tuliskan kalimatnya dan hasilnya" dan memeriksa jawaban akhir terhadap kunci 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8.</p>
+  <p>Contoh: Putri membeli 2 kantong berisi 3 kartu gambar dan 9 kartu gambar lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 9 + 2x3; kali lebih dulu 2x3 = 6; lalu 9 + 6 = 15. Latihan: Putri membeli 3 kantong berisi 3 kartu gambar dan 9 kartu gambar lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 18.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menentukan urutan; pokok "Memilih operasi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1593,27 +1583,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memilih operasi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab memilih operasi pada membaca soal dua operasi, pembaca mampu menangani pokok memilih operasi secara mandiri, dibuktikan dengan menuntaskan latihan "Eko membeli 4 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimatnya dan hasilnya" sampai memperoleh kunci 46.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama membaca soal dua operasi dibedah dari sisi memilih operasi</li>
-    <li>Keterampilan menuntaskan "tuliskan "enam puluh tiga" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 63</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah memilih operasi sebagaimana dipakai dalam membaca soal dua operasi, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "Eko membeli 4 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimatnya dan hasilnya"enam puluh tiga" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 46</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada memilih operasi — latihan "Eko membeli 4 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimatnya dan hasilnya" wajib dihitung sendiri sebelum dicocokkan dengan kunci 46.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lambang bilangan adalah tulisan angkanya, sedangkan nama bilangan adalah sebutannya dalam kata. Pada subbab ini tekanan diberikan pada memilih operasi: Ilustrasinya, lambang 69 dibaca "enam puluh sembilan" dan sebutan itu ditulis kembali menjadi 69.</p>
+  <p>Pada membaca soal dua operasi, memilih operasi dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Eko membeli 3 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 18 + 3x7; kali lebih dulu 3x7 = 21; lalu 18 + 21 = 39. Latihan: Eko</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memilih operasi, urutan pengerjaannya begini. Langkah awalnya baca pengertian membaca soal dua operasi dan perhatikan pengerjaan memilih operasi pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 46 dibaca "empat puluh enam" karena angka 4 menempati puluhan dan 6 menempati satuan; sebutan "lima puluh tiga" ditulis 53.</p>
+  <p>Kerjakan memilih operasi mengikuti alur contoh subbab ini: Contoh: Eko membeli 3 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 18 + 3x7; kali lebih dulu 3x7 = 21; lalu 18 + 21 = 39. Latihan: Eko membeli 4 kantong b Sesudah langkah itu dikuasai, uji diri pada latihan "Eko membeli 4 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimatnya dan hasilnya" dan berhenti hanya bila kunci 46 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 46 lalu tuliskan sebutan "lima puluh tiga" menjadi lambang. Pengerjaan: 46 dibaca "empat puluh enam" karena angka 4 menempati puluhan dan 6 menempati satuan; sebutan "lima puluh tiga" ditulis 53. Latihan: tuliskan "enam puluh tiga" sebagai lambang. Kunci: 63.</p>
+  <p>Contoh: Eko membeli 3 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 18 + 3x7; kali lebih dulu 3x7 = 21; lalu 18 + 21 = 39. Latihan: Eko membeli 4 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 46.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memilih operasi. Materi "Memeriksa jawaban" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Cakupan subbab ini berhenti pada memilih operasi dalam membaca soal dua operasi; pokok memeriksa jawaban sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menentukan urutan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung menentukan urutan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab memilih operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan yang kerap muncul pada memilih operasi ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "Eko membeli 4 kantong berisi 7 telur dan 18 telur lepas. Tuliskan kalimatnya dan hasilnya" dari syaratnya, lalu cocokkan dengan kunci 46.</p>
   </details>
 
   <details>
@@ -1622,32 +1612,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa jawaban secara berurutan dan tidak melompat langkah.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban dalam rangkaian membaca soal dua operasi tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "Raka membeli 5 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimatnya dan hasilnya" berkunci 46 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membaca soal dua operasi ditinjau khusus lewat memeriksa jawaban</li>
-    <li>Keterampilan menuntaskan "tuliskan "delapan puluh" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 80</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah memeriksa jawaban: pengertian, pengerjaan, dan pemeriksaannya di dalam membaca soal dua operasi.</li>
+    <li>Keterampilan menuntaskan "Raka membeli 5 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimatnya dan hasilnya"delapan puluh" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 46</li>
+    <li>Kebiasaan memeriksa kembali jawaban memeriksa jawaban dengan jalan balik, terutama sesudah mengerjakan "Raka membeli 5 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimatnya dan hasilnya" yang berkunci 46.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa jawaban, pengertian pokok membaca soal dua operasi perlu ditegaskan lebih dulu. Satu bilangan dapat ditulis sebagai lambang angka dan dapat pula dibaca sebagai nama dalam kata. Ilustrasinya, lambang 66 dibaca "enam puluh enam" dan sebutan itu ditulis kembali menjadi 66.</p>
+  <p>Memeriksa jawaban berarti pokok yang dikerjakan pada contoh berikut dalam membaca soal dua operasi: Contoh: Raka membeli 4 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 6 + 4x8; kali lebih dulu 4x8 = 32; lalu 6 + 32 = 38. Latihan: Rak Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa jawaban berjalan sebagai berikut. Mula-mula baca pengertian membaca soal dua operasi dan perhatikan pengerjaan memeriksa jawaban pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 63 dibaca "enam puluh tiga" karena angka 6 menempati puluhan dan 3 menempati satuan; sebutan "tujuh puluh" ditulis 70.</p>
+  <p>Prosedur memeriksa jawaban: tiru pengerjaan contohnya (Contoh: Raka membeli 4 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 6 + 4x8; kali lebih dulu 4x8 = 32; lalu 6 + 32 = 38. Latihan: Rak), terapkan langkah yang sama pada latihan "Raka membeli 5 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimatnya dan hasilnya", lalu cocokkan hasilnya dengan kunci 46.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 63 lalu tuliskan sebutan "tujuh puluh" menjadi lambang. Pengerjaan: 63 dibaca "enam puluh tiga" karena angka 6 menempati puluhan dan 3 menempati satuan; sebutan "tujuh puluh" ditulis 70. Latihan: tuliskan "delapan puluh" sebagai lambang. Kunci: 80.</p>
+  <p>Contoh: Raka membeli 4 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 6 + 4x8; kali lebih dulu 4x8 = 32; lalu 6 + 32 = 38. Latihan: Raka membeli 5 kantong berisi 8 permen dan 6 permen lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 46.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Yang diselesaikan di sini ialah memeriksa jawaban saja; begitu pembahasan menyentuh menulis kesimpulan, wilayahnya berpindah ke subbab berikutnya dalam membaca soal dua operasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Sesudah memilih operasi, pembahasan bergerak ke memeriksa jawaban dan hasilnya menjadi modal memasuki menulis kesimpulan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab memeriksa jawaban.</p>
   </details>
 
   <details>
@@ -1661,16 +1644,16 @@
   <ul>
     <ul>
     <li>Yang menjadi perhatian utama ialah menulis kesimpulan pada membaca soal dua operasi, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menuntaskan "tuliskan "tujuh puluh tiga" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 73</li>
+    <li>Keterampilan menuntaskan "Dewi membeli 7 kantong berisi 3 biji saga dan 13 biji saga lepas. Tuliskan kalimatnya dan hasilnya"tujuh puluh tiga" sebagai lambang." dalam konteks membaca soal dua operasi sampai memperoleh kunci 34</li>
     <li>Ketelitian membedakan contoh dan latihan pada menulis kesimpulan: contoh memberi jalan, sedangkan "tuliskan "tujuh puluh tiga" sebagai lambang" menuntut hitungan baru berkunci 73.</li>
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud menulis kesimpulan di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: bacalah lambang 56 lalu tuliskan sebutan "enam puluh tiga" menjadi lambang. Pengerjaan: 56 dibaca "lima puluh enam" karena angka 5 menempati puluhan dan 6 menempati satuan; sebutan "enam puluh — dan pengertian itu tidak dicampur dengan pokok memecah langkah maupun memeriksa jawaban.</p>
+  <p>Pada membaca soal dua operasi, pokok menulis kesimpulan tampak pada pengerjaan contoh subbab ini: Dewi membeli 6 kantong berisi 3 biji saga dan 13 biji saga lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 13 + 6x3; kali lebih dulu 6x3 = 18; lalu 13 +  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok menulis kesimpulan ialah membaca contohnya sampai tuntas (Contoh: bacalah lambang 56 lalu tuliskan sebutan "enam puluh tiga" menjadi lambang. Pengerjaan: 56 dibaca "lima puluh enam" karena angka 5 menempati puluhan dan 6 menempati satuan;), mengulangi langkah yang sama pada "tuliskan "tujuh puluh tiga" sebagai lambang", dan memeriksa jawaban akhir terhadap kunci 73.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dewi membeli 6 kantong berisi 3 biji saga dan 13 biji saga lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 13 + 6x3; kali lebih dulu 6x3 = 18; lalu 13 + 18 = 31. Sesudah langkah itu dikuasai, terapkan pada latihan "Dewi membeli 7 kantong berisi 3 biji saga dan 13 biji saga lepas. Tuliskan kalimatnya dan hasilnya" dan cocokkan hasilnya dengan kunci 34.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 56 lalu tuliskan sebutan "enam puluh tiga" menjadi lambang. Pengerjaan: 56 dibaca "lima puluh enam" karena angka 5 menempati puluhan dan 6 menempati satuan; sebutan "enam puluh tiga" ditulis 63. Latihan: tuliskan "tujuh puluh tiga" sebagai lambang. Kunci: 73.</p>
+  <p>Contoh: Dewi membeli 6 kantong berisi 3 biji saga dan 13 biji saga lepas. Tuliskan kalimat matematikanya dan hasilnya. Pengerjaan: kalimatnya 13 + 6x3; kali lebih dulu 6x3 = 18; lalu 13 + 18 = 31. Latihan: Dewi membeli 7 kantong berisi 3 biji saga dan 13 biji saga lepas. Tuliskan kalimatnya dan hasilnya. Kunci: 34.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menulis kesimpulan pada membaca soal dua operasi dibatasi sampai latihan berkunci 73; bahasan memecah langkah dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1915,17 +1898,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun rencana berarti pokok yang dikerjakan pada contoh berikut dalam soal tiga langkah: Contoh: hitung 3 + 2×4. Pengerjaan: tandai kali lebih dulu, 2×4 = 8; lalu jumlahkan, 3 + 8 = 11. Latihan: hitung 19 − 2×4. Kunci: 11. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada soal tiga langkah, pokok menyusun rencana tampak pada pengerjaan contoh subbab ini: hitung 5 + 6x6 - 4. Pengerjaan: langkah pertama kali: 6x6 = 36; langkah kedua tambah: 5 + 36 = 41; langkah ketiga kurang: 41 - 4 = 37. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 2×4. Pengerjaan: tandai kali lebih dulu, 2×4 = 8; lalu jumlahkan, 3 + 8 = 11. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19 − 2×4" dan cocokkan hasilnya dengan kunci 11.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 6x6 - 4. Pengerjaan: langkah pertama kali: 6x6 = 36; langkah kedua tambah: 5 + 36 = 41; langkah ketiga kurang: 41 - 4 = 37. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 7 + 6x6 - 4" dan cocokkan hasilnya dengan kunci 39.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 2×4. Pengerjaan: tandai kali lebih dulu, 2×4 = 8; lalu jumlahkan, 3 + 8 = 11. Latihan: hitung 19 − 2×4. Kunci: 11.</p>
+  <p>Contoh: hitung 5 + 6x6 - 4. Pengerjaan: langkah pertama kali: 6x6 = 36; langkah kedua tambah: 5 + 36 = 41; langkah ketiga kurang: 41 - 4 = 37. Latihan: hitung 7 + 6x6 - 4. Kunci: 39.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyusun rencana saja; begitu pembahasan menyentuh menentukan urutan, wilayahnya berpindah ke subbab berikutnya dalam soal tiga langkah.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah pemeriksaan hasil pekerjaan tentang memecah langkah, pembahasan bergerak ke menyusun rencana dan hasilnya menjadi modal memasuki menentukan urutan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal tiga langkah pada subbab menyusun rencana.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menyusun rencana karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 19 − 2×4" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 11.</p>
+  <p>Kesalahan umum Pembaca kerap tergelincir pada menyusun rencana karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 19 − 5 + 6x6 - 4" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 11.</p>
   </details>
 
   <details>
@@ -1939,16 +1922,16 @@
   <ul>
     <ul>
     <li>Yang menjadi perhatian utama ialah menentukan urutan pada soal tiga langkah, dibedah dari pengerjaan contohnya sendiri.</li>
-    <li>Keterampilan menuntaskan "urutkan 20, 9, 16 dari yang terbesar." dalam konteks soal tiga langkah sampai memperoleh kunci 20</li>
+    <li>Keterampilan menuntaskan "hitung 16 + 7x4 - 11" dalam konteks soal tiga langkah sampai memperoleh kunci 33</li>
     <li>Ketelitian membedakan contoh dan latihan pada menentukan urutan: contoh memberi jalan, sedangkan "urutkan 20, 9, 16 dari yang terbesar" menuntut hitungan baru berkunci 20.</li>
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud menentukan urutan di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: urutkan 15, 8, 19, 11 dari yang terkecil. Pengerjaan: bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19. Latihan: urutkan 20, 9, 16 dari yang terbesar. Kunci: 20 — dan pengertian itu tidak dicampur dengan pokok menyimpan hasil antara maupun menyusun rencana.</p>
+  <p>Pada soal tiga langkah, pokok menentukan urutan tampak pada pengerjaan contoh subbab ini: hitung 14 + 7x4 - 11. Pengerjaan: langkah pertama kali: 7x4 = 28; langkah kedua tambah: 14 + 28 = 42; langkah ketiga kurang: 42 - 11 = 31. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok menentukan urutan ialah membaca contohnya sampai tuntas (Contoh: urutkan 15, 8, 19, 11 dari yang terkecil. Pengerjaan: bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19. Latihan: urutkan 20, 9, 16 dari yang), mengulangi langkah yang sama pada "urutkan 20, 9, 16 dari yang terbesar", dan memeriksa jawaban akhir terhadap kunci 20.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 14 + 7x4 - 11. Pengerjaan: langkah pertama kali: 7x4 = 28; langkah kedua tambah: 14 + 28 = 42; langkah ketiga kurang: 42 - 11 = 31. — lalu mengulangi langkah yang sama pada latihan "hitung 16 + 7x4 - 11" dan memeriksa jawaban akhir terhadap kunci 33.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 15, 8, 19, 11 dari yang terkecil. Pengerjaan: bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19. Latihan: urutkan 20, 9, 16 dari yang terbesar. Kunci: 20, 16, 9.</p>
+  <p>Contoh: hitung 14 + 7x4 - 11. Pengerjaan: langkah pertama kali: 7x4 = 28; langkah kedua tambah: 14 + 28 = 42; langkah ketiga kurang: 42 - 11 = 31. Latihan: hitung 16 + 7x4 - 11. Kunci: 33.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menentukan urutan pada soal tiga langkah dibatasi sampai latihan berkunci 20; bahasan menyimpan hasil antara dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1971,19 +1954,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Pada subbab ini tekanan diberikan pada menyimpan hasil antara: Ilustrasinya, pada 5 + 4×2 perkalian dimenangkan lebih dulu sehingga hasilnya 13.</p>
+  <p>Pada soal tiga langkah, pokok menyimpan hasil antara tampak pada pengerjaan contoh subbab ini: hitung 13 + 7x12 - 6. Pengerjaan: langkah pertama kali: 7x12 = 84; langkah kedua tambah: 13 + 84 = 97; langkah ketiga kurang: 97 - 6 = 91. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyimpan hasil antara mengikuti urutan tetap. Langkah awalnya baca pengertian soal tiga langkah dan perhatikan pengerjaan 129 + 35 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 9 + 5 = 14, tulis 4 simpan 1; puluhan 12 + 3 + 1 simpanan = 16; hasilnya 164.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 13 + 7x12 - 6. Pengerjaan: langkah pertama kali: 7x12 = 84; langkah kedua tambah: 13 + 84 = 97; langkah ketiga kurang: 97 - 6 = 91. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 15 + 7x12 - 6" dan cocokkan hasilnya dengan kunci 93.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 129 + 35 bersusun. Pengerjaan: satuan 9 + 5 = 14, tulis 4 simpan 1; puluhan 12 + 3 + 1 simpanan = 16; hasilnya 164. Latihan: hitung 149 + 30. Kunci: 179.</p>
+  <p>Contoh: hitung 13 + 7x12 - 6. Pengerjaan: langkah pertama kali: 7x12 = 84; langkah kedua tambah: 13 + 84 = 97; langkah ketiga kurang: 97 - 6 = 91. Latihan: hitung 15 + 7x12 - 6. Kunci: 93.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menyimpan hasil antara. Materi "Memeriksa hasil akhir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Menentukan urutan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil akhir". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal tiga langkah pada subbab menyimpan hasil antara., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Pada pengerjaan 129 + 35 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Pada pengerjaan 13 + 7x12 - 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -2000,11 +1981,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Tekanan subbab ini ada pada memeriksa hasil akhir: Ilustrasinya, pada 3 + 4×4 perkalian dimenangkan lebih dulu sehingga hasilnya 19.</p>
+  <p>Pada soal tiga langkah, pokok memeriksa hasil akhir tampak pada pengerjaan contoh subbab ini: hitung 17 + 3x6 - 7. Pengerjaan: langkah pertama kali: 3x6 = 18; langkah kedua tambah: 17 + 18 = 35; langkah ketiga kurang: 35 - 7 = 28. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 8×6. Pengerjaan: tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 5 + 48 = 53. — lalu mengulangi langkah yang sama pada latihan "hitung 59 − 8×6" dan memeriksa jawaban akhir terhadap kunci 11.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 17 + 3x6 - 7. Pengerjaan: langkah pertama kali: 3x6 = 18; langkah kedua tambah: 17 + 18 = 35; langkah ketiga kurang: 35 - 7 = 28. — lalu mengulangi langkah yang sama pada latihan "hitung 19 + 3x6 - 7" dan memeriksa jawaban akhir terhadap kunci 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 8×6. Pengerjaan: tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 5 + 48 = 53. Latihan: hitung 59 − 8×6. Kunci: 11.</p>
+  <p>Contoh: hitung 17 + 3x6 - 7. Pengerjaan: langkah pertama kali: 3x6 = 18; langkah kedua tambah: 17 + 18 = 35; langkah ketiga kurang: 35 - 7 = 28. Latihan: hitung 19 + 3x6 - 7. Kunci: 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil akhir. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2030,15 +2011,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti soal tiga langkah yang menjadi perhatian di sini ialah menulis kesimpulan</li>
-    <li>Keterampilan menuntaskan "tuliskan "tujuh puluh" sebagai lambang." dalam konteks soal tiga langkah sampai memperoleh kunci 70</li>
+    <li>Keterampilan menuntaskan "hitung 39 + 6x5 - 3"tujuh puluh" sebagai lambang." dalam konteks soal tiga langkah sampai memperoleh kunci 66</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, pada 9 + 5×4 perkalian dimenangkan lebih dulu sehingga hasilnya 29.</p>
+  <p>Pada soal tiga langkah, pokok menulis kesimpulan tampak pada pengerjaan contoh subbab ini: hitung 37 + 6x5 - 3. Pengerjaan: langkah pertama kali: 6x5 = 30; langkah kedua tambah: 37 + 30 = 67; langkah ketiga kurang: 67 - 3 = 64. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis kesimpulan mengikuti urutan tetap. Pertama-tama baca pengertian soal tiga langkah dan perhatikan pengerjaan menulis kesimpulan pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 53 dibaca "lima puluh tiga" karena angka 5 menempati puluhan dan 3 menempati satuan; sebutan "enam puluh" ditulis 60.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 37 + 6x5 - 3. Pengerjaan: langkah pertama kali: 6x5 = 30; langkah kedua tambah: 37 + 30 = 67; langkah ketiga kurang: 67 - 3 = 64. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 39 + 6x5 - 3" dan cocokkan hasilnya dengan kunci 66.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 53 lalu tuliskan sebutan "enam puluh" menjadi lambang. Pengerjaan: 53 dibaca "lima puluh tiga" karena angka 5 menempati puluhan dan 3 menempati satuan; sebutan "enam puluh" ditulis 60. Latihan: tuliskan "tujuh puluh" sebagai lambang. Kunci: 70.</p>
+  <p>Contoh: hitung 37 + 6x5 - 3. Pengerjaan: langkah pertama kali: 6x5 = 30; langkah kedua tambah: 37 + 30 = 67; langkah ketiga kurang: 67 - 3 = 64. Latihan: hitung 39 + 6x5 - 3. Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Memilih strategi menghitung".</p>
   <h4>Keterkaitan</h4>
@@ -2268,11 +2249,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Pada subbab ini tekanan diberikan pada membulatkan bilangan: Ilustrasinya, 56 dibulatkan menjadi 60 sebelum hasil akhirnya diperkirakan.</p>
+  <p>Pada taksiran pada operasi campuran, pokok membulatkan bilangan tampak pada pengerjaan contoh subbab ini: taksirlah hasil 62 + 13x5. Pengerjaan: bulatkan lebih dulu: 62 menjadi kira-kira 60 dan 13 menjadi kira-kira 10; taksirannya 60 + 10x5 = 60 + 50 = 110; hasil tepatnya 127, dekat de Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membulatkan bilangan mengikuti urutan tetap. Pertama-tama baca pengertian taksiran pada operasi campuran dan perhatikan pengerjaan 54 + 58 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 54 dibulatkan menjadi 50 dan 58 menjadi 60, sehingga taksiran jumlahnya 50 + 60 = 110, dekat dengan hasil tepat 112.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah hasil 62 + 13x5. Pengerjaan: bulatkan lebih dulu: 62 menjadi kira-kira 60 dan 13 menjadi kira-kira 10; taksirannya 60 + 10x5 = 60 + 50 = 110; hasil tepatnya 127, dekat dengan taksiran. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah hasil 65 + 13x5" dan cocokkan hasilnya dengan kunci kira-kira 110.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 54 + 58. Pengerjaan: 54 dibulatkan menjadi 50 dan 58 menjadi 60, sehingga taksiran jumlahnya 50 + 60 = 110, dekat dengan hasil tepat 112. Latihan: taksirlah 59 + 58. Kunci: sekitar 120.</p>
+  <p>Contoh: taksirlah hasil 62 + 13x5. Pengerjaan: bulatkan lebih dulu: 62 menjadi kira-kira 60 dan 13 menjadi kira-kira 10; taksirannya 60 + 10x5 = 60 + 50 = 110; hasil tepatnya 127, dekat dengan taksiran. Latihan: taksirlah hasil 65 + 13x5. Kunci: kira-kira 110.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membulatkan bilangan. Materi "Menaksir hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2302,19 +2283,17 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menaksir hasil, pengertian pokok taksiran pada operasi campuran perlu ditegaskan lebih dulu. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Ilustrasinya, 88 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan.</p>
+  <p>Pada taksiran pada operasi campuran, pokok menaksir hasil tampak pada pengerjaan contoh subbab ini: taksirlah hasil 66 + 32x6. Pengerjaan: bulatkan lebih dulu: 66 menjadi kira-kira 70 dan 32 menjadi kira-kira 30; taksirannya 70 + 30x6 = 70 + 180 = 250; hasil tepatnya 258, dekat d Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menaksir hasil berjalan sebagai berikut. Mula-mula baca pengertian taksiran pada operasi campuran dan perhatikan pengerjaan 75 + 63 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 75 dibulatkan menjadi 80 dan 63 menjadi 60, sehingga taksiran jumlahnya 80 + 60 = 140, dekat dengan hasil tepat 138.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 66 + 32x6. Pengerjaan: bulatkan lebih dulu: 66 menjadi kira-kira 70 dan 32 menjadi kira-kira 30; taksirannya 70 + 30x6 = 70 + 180 = 250; hasil tepatnya 258, dekat dengan taksiran. — lalu mengulangi langkah yang sama pada latihan "taksirlah hasil 69 + 32x6" dan memeriksa jawaban akhir terhadap kunci kira-kira 250.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 75 + 63. Pengerjaan: 75 dibulatkan menjadi 80 dan 63 menjadi 60, sehingga taksiran jumlahnya 80 + 60 = 140, dekat dengan hasil tepat 138. Latihan: taksirlah 80 + 63. Kunci: sekitar 140.</p>
+  <p>Contoh: taksirlah hasil 66 + 32x6. Pengerjaan: bulatkan lebih dulu: 66 menjadi kira-kira 70 dan 32 menjadi kira-kira 30; taksirannya 70 + 30x6 = 70 + 180 = 250; hasil tepatnya 258, dekat dengan taksiran. Latihan: taksirlah hasil 69 + 32x6. Kunci: kira-kira 250.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menaksir hasil; kelanjutannya pada "Menilai kewajaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Membulatkan bilangan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menilai kewajaran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok taksiran pada operasi campuran pada subbab menaksir hasil., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 75 + 63 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 70 + 180 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -2331,11 +2310,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menilai kewajaran, pengertian pokok taksiran pada operasi campuran perlu ditegaskan lebih dulu. Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Ilustrasinya, 129 dibulatkan menjadi 130 sebelum hasil akhirnya diperkirakan.</p>
+  <p>Pada taksiran pada operasi campuran, pokok menilai kewajaran tampak pada pengerjaan contoh subbab ini: taksirlah hasil 67 + 25x8. Pengerjaan: bulatkan lebih dulu: 67 menjadi kira-kira 70 dan 25 menjadi kira-kira 20; taksirannya 70 + 20x8 = 70 + 160 = 230; hasil tepatnya 267, dekat d Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menilai kewajaran mengikuti urutan tetap. Langkah awalnya baca pengertian taksiran pada operasi campuran dan perhatikan pengerjaan 113 + 38 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 113 dibulatkan menjadi 110 dan 38 menjadi 40, sehingga taksiran jumlahnya 110 + 40 = 150, dekat dengan hasil tepat 151.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah hasil 67 + 25x8. Pengerjaan: bulatkan lebih dulu: 67 menjadi kira-kira 70 dan 25 menjadi kira-kira 20; taksirannya 70 + 20x8 = 70 + 160 = 230; hasil tepatnya 267, dekat dengan taksiran. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah hasil 70 + 25x8" dan cocokkan hasilnya dengan kunci kira-kira 230.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 113 + 38. Pengerjaan: 113 dibulatkan menjadi 110 dan 38 menjadi 40, sehingga taksiran jumlahnya 110 + 40 = 150, dekat dengan hasil tepat 151. Latihan: taksirlah 118 + 38. Kunci: sekitar 160.</p>
+  <p>Contoh: taksirlah hasil 67 + 25x8. Pengerjaan: bulatkan lebih dulu: 67 menjadi kira-kira 70 dan 25 menjadi kira-kira 20; taksirannya 70 + 20x8 = 70 + 160 = 230; hasil tepatnya 267, dekat dengan taksiran. Latihan: taksirlah hasil 70 + 25x8. Kunci: kira-kira 230.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Memilih taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2365,19 +2344,17 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Dalam subbab ini pengertian tersebut difokuskan pada memilih taksiran: Ilustrasinya, 86 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan.</p>
+  <p>Pada taksiran pada operasi campuran, pokok memilih taksiran tampak pada pengerjaan contoh subbab ini: taksirlah hasil 83 + 26x5. Pengerjaan: bulatkan lebih dulu: 83 menjadi kira-kira 80 dan 26 menjadi kira-kira 30; taksirannya 80 + 30x5 = 80 + 150 = 230; hasil tepatnya 213, dekat d Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memilih taksiran, urutan pengerjaannya begini. Langkah awalnya baca pengertian taksiran pada operasi campuran dan perhatikan pengerjaan 105 + 24 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 105 dibulatkan menjadi 110 dan 24 menjadi 20, sehingga taksiran jumlahnya 110 + 20 = 130, dekat dengan hasil tepat 129.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 83 + 26x5. Pengerjaan: bulatkan lebih dulu: 83 menjadi kira-kira 80 dan 26 menjadi kira-kira 30; taksirannya 80 + 30x5 = 80 + 150 = 230; hasil tepatnya 213, dekat dengan taksiran. — lalu mengulangi langkah yang sama pada latihan "taksirlah hasil 86 + 26x5" dan memeriksa jawaban akhir terhadap kunci kira-kira 240.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 105 + 24. Pengerjaan: 105 dibulatkan menjadi 110 dan 24 menjadi 20, sehingga taksiran jumlahnya 110 + 20 = 130, dekat dengan hasil tepat 129. Latihan: taksirlah 110 + 24. Kunci: sekitar 130.</p>
+  <p>Contoh: taksirlah hasil 83 + 26x5. Pengerjaan: bulatkan lebih dulu: 83 menjadi kira-kira 80 dan 26 menjadi kira-kira 30; taksirannya 80 + 30x5 = 80 + 150 = 230; hasil tepatnya 213, dekat dengan taksiran. Latihan: taksirlah hasil 86 + 26x5. Kunci: kira-kira 240.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih taksiran. Materi "Memeriksa dengan hasil tepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menilai kewajaran" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan hasil tepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok taksiran pada operasi campuran pada subbab memilih taksiran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 105 + 24 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada memilih taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 80 + 150 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -2394,11 +2371,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Tekanan subbab ini ada pada memeriksa dengan hasil tepat: Ilustrasinya, 114 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
+  <p>Pada taksiran pada operasi campuran, pokok memeriksa dengan hasil tepat tampak pada pengerjaan contoh subbab ini: taksirlah hasil 42 + 20x4. Pengerjaan: bulatkan lebih dulu: 42 menjadi kira-kira 40 dan 20 menjadi kira-kira 20; taksirannya 40 + 20x4 = 40 + 80 = 120; hasil tepatnya 122, dekat de Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa dengan hasil tepat mengikuti urutan tetap. Langkah awalnya baca pengertian taksiran pada operasi campuran dan perhatikan pengerjaan 115 + 47 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 115 dibulatkan menjadi 120 dan 47 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 162.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah hasil 42 + 20x4. Pengerjaan: bulatkan lebih dulu: 42 menjadi kira-kira 40 dan 20 menjadi kira-kira 20; taksirannya 40 + 20x4 = 40 + 80 = 120; hasil tepatnya 122, dekat dengan taksiran. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah hasil 45 + 20x4" dan cocokkan hasilnya dengan kunci kira-kira 120.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 115 + 47. Pengerjaan: 115 dibulatkan menjadi 120 dan 47 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 162. Latihan: taksirlah 120 + 47. Kunci: sekitar 170.</p>
+  <p>Contoh: taksirlah hasil 42 + 20x4. Pengerjaan: bulatkan lebih dulu: 42 menjadi kira-kira 40 dan 20 menjadi kira-kira 20; taksirannya 40 + 20x4 = 40 + 80 = 120; hasil tepatnya 122, dekat dengan taksiran. Latihan: taksirlah hasil 45 + 20x4. Kunci: kira-kira 120.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan hasil tepat; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim urutan operasi".</p>
   <h4>Keterkaitan</h4>
@@ -2435,11 +2412,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Tekanan subbab ini ada pada mengerjakan dari kiri tanpa aturan: Ilustrasinya, jawaban 84 + 2 = 86 dibuktikan dengan 86 − 2 yang kembali ke 84. Catatan pembeda subbab ini: jawaban 69 + 8 = 77 dibuktikan dengan 77 − 8 yang kembali ke 69; gambaran itu menegaskan sisi mengerjakan dari kiri tanpa aturan yang tidak ditekankan subbab lain.</p>
+  <p>Pada kesalahan lazim urutan operasi, pokok mengerjakan dari kiri tanpa aturan tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 58x9 - 7 = 524. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 58x9 = 522; lalu 522 - 7 = 515; jadi hasil yang benar 515, bukan 524. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengerjakan dari kiri tanpa aturan, urutan pengerjaannya begini. Langkah awalnya baca pengertian kesalahan lazim urutan operasi dan perhatikan pengerjaan 79 + 55 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 134; pengerjaan balik 134 − 55 = 79 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 58x9 - 7 = 524. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 58x9 = 522; lalu 522 - 7 = 515; jadi hasil yang benar 515, bukan 524. — lalu mengulangi langkah yang sama pada latihan "periksa 60x9 - 7 = 542" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 9 + 3×7 tentang mengerjakan dari kiri tanpa aturan. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 9 + 21 = 30; mengerjakan dari kiri mentah-mentah memberi (9+3)×7 = 84 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 11 + 3×7. Kunci: 32.</p>
+  <p>Contoh: periksa pengerjaan 58x9 - 7 = 524. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 58x9 = 522; lalu 522 - 7 = 515; jadi hasil yang benar 515, bukan 524. Latihan: periksa 60x9 - 7 = 542. Kunci: keliru; yang benar 533.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengerjakan dari kiri tanpa aturan; kelanjutannya pada "Lupa tanda kurung" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2471,11 +2448,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud lupa tanda kurung di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 3 + 3×4 tentang lupa tanda kurung. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 3 + 12 = 15; mengerjakan dari kiri mentah-mentah memberi (3+3)×4 = 24 yang berbeda, — dan pengertian itu tidak dicampur dengan pokok salah tanda maupun mengerjakan dari kiri tanpa aturan.</p>
+  <p>Pada kesalahan lazim urutan operasi, pokok lupa tanda kurung tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 58x5 + 8 = 303. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 58x5 = 290; lalu 290 + 8 = 298; jadi hasil yang benar 298, bukan 303. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok lupa tanda kurung ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 3 + 3×4 tentang lupa tanda kurung. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 3 + 12 = 15; mengerjakan dari kiri mentah-mentah memberi (3+3)×), mengulangi langkah yang sama pada "periksa 5 + 3×4", dan memeriksa jawaban akhir terhadap kunci 17.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 58x5 + 8 = 303. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 58x5 = 290; lalu 290 + 8 = 298; jadi hasil yang benar 298, bukan 303. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 60x5 + 8 = 313" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 3 + 3×4 tentang lupa tanda kurung. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 3 + 12 = 15; mengerjakan dari kiri mentah-mentah memberi (3+3)×4 = 24 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 5 + 3×4. Kunci: 17.</p>
+  <p>Contoh: periksa pengerjaan 58x5 + 8 = 303. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 58x5 = 290; lalu 290 + 8 = 298; jadi hasil yang benar 298, bukan 303. Latihan: periksa 60x5 + 8 = 313. Kunci: keliru; yang benar 308.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup lupa tanda kurung pada kesalahan lazim urutan operasi dibatasi sampai latihan berkunci 17; bahasan salah tanda dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2488,32 +2465,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil salah tanda tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca yang menuntaskan salah tanda diharapkan sanggup bekerja sendiri pada kesalahan lazim urutan operasi: ia menyelesaikan "periksa 51x3 - 18 = 138" dan mencocokkannya dengan kunci keliru; yang benar 135.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok kesalahan lazim urutan operasi ditinjau khusus lewat salah tanda</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah salah tanda pada kesalahan lazim urutan operasi, dibedah dari pengerjaan contohnya sendiri.</li>
     <li>Pengerjaan 83 + 68 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Ketelitian membedakan contoh dan latihan pada salah tanda: contoh memberi jalan, sedangkan "periksa 51x3 - 18 = 138" menuntut hitungan baru berkunci keliru; yang benar 135.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Dalam subbab ini pengertian tersebut difokuskan pada salah tanda: Ilustrasinya, jawaban 105 + 4 = 109 dibuktikan dengan 109 − 4 yang kembali ke 105.</p>
+  <p>Yang dimaksud salah tanda di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 49x3 - 18 = 132. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 49x3 = 147; lalu 147 - 18 = 129; jadi hasil yang benar 129, bukan 132. Latihan: periksa 51x3 - 18 = 1 — dan pengertian itu tidak dicampur dengan pokok salah memilih operasi maupun lupa tanda kurung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan salah tanda mengikuti urutan tetap. Mula-mula baca pengertian kesalahan lazim urutan operasi dan perhatikan pengerjaan 83 + 68 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 151; pengerjaan balik 151 − 68 = 83 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok salah tanda ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 49x3 - 18 = 132. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 49x3 = 147; lalu 147 - 18 = 129; jadi hasil yang benar 129, bukan 132. Latihan: p), mengulangi langkah yang sama pada "periksa 51x3 - 18 = 138", dan memeriksa jawaban akhir terhadap kunci keliru; yang benar 135.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 5 + 3×4 tentang salah tanda. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 5 + 12 = 17; mengerjakan dari kiri mentah-mentah memberi (5+3)×4 = 32 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 7 + 3×4. Kunci: 19.</p>
+  <p>Contoh: periksa pengerjaan 49x3 - 18 = 132. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 49x3 = 147; lalu 147 - 18 = 129; jadi hasil yang benar 129, bukan 132. Latihan: periksa 51x3 - 18 = 138. Kunci: keliru; yang benar 135.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah tanda; kelanjutannya pada "Salah memilih operasi" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Ruang lingkup salah tanda pada kesalahan lazim urutan operasi dibatasi sampai latihan berkunci keliru; yang benar 135; bahasan salah memilih operasi dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Lupa tanda kurung" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Salah memilih operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab salah tanda., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Hasil salah tanda dipakai lagi pada salah memilih operasi dan berdiri di atas bekal lupa tanda kurung. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab salah tanda.</p>
   </details>
 
   <details>
@@ -2530,19 +2500,17 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami salah memilih operasi, pengertian pokok kesalahan lazim urutan operasi perlu ditegaskan lebih dulu. Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Ilustrasinya, jawaban 98 + 4 = 102 dibuktikan dengan 102 − 4 yang kembali ke 98.</p>
+  <p>Pada kesalahan lazim urutan operasi, pokok salah memilih operasi tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 56x8 + 13 = 469. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 56x8 = 448; lalu 448 + 13 = 461; jadi hasil yang benar 461, bukan 469. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab salah memilih operasi berjalan sebagai berikut. Langkah awalnya baca pengertian kesalahan lazim urutan operasi dan perhatikan pengerjaan 98 + 53 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 151; pengerjaan balik 151 − 53 = 98 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 56x8 + 13 = 469. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 56x8 = 448; lalu 448 + 13 = 461; jadi hasil yang benar 461, bukan 469. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 58x8 + 13 = 485" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 4 + 3×5 tentang salah memilih operasi. Pengerjaan: kali lebih dulu, 3×5 = 15; lalu jumlahkan, 4 + 15 = 19; mengerjakan dari kiri mentah-mentah memberi (4+3)×5 = 35 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 6 + 3×5. Kunci: 21.</p>
+  <p>Contoh: periksa pengerjaan 56x8 + 13 = 469. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 56x8 = 448; lalu 448 + 13 = 461; jadi hasil yang benar 461, bukan 469. Latihan: periksa 58x8 + 13 = 485. Kunci: keliru; yang benar 477.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah memilih operasi; pokok "Cara memeriksa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Salah tanda" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab salah memilih operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 98 + 53 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 56x8 + 13 = 469 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -2559,11 +2527,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Dalam subbab ini pengertian tersebut difokuskan pada cara memeriksa: Ilustrasinya, jawaban 45 + 4 = 49 dibuktikan dengan 49 − 4 yang kembali ke 45.</p>
+  <p>Pada kesalahan lazim urutan operasi, pokok cara memeriksa tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 7 + 7x29 = 406. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 7x29 = 203; lalu 7 + 203 = 210; jadi hasil yang benar 210, bukan 406. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab cara memeriksa berjalan sebagai berikut. Pertama-tama baca pengertian kesalahan lazim urutan operasi dan perhatikan pengerjaan 126 + 28 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 154; pengerjaan balik 154 − 28 = 126 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 7 + 7x29 = 406. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 7x29 = 203; lalu 7 + 203 = 210; jadi hasil yang benar 210, bukan 406. — lalu mengulangi langkah yang sama pada latihan "periksa 9 + 7x29 = 219" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 8 + 3×4 tentang cara memeriksa. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 8 + 12 = 20; mengerjakan dari kiri mentah-mentah memberi (8+3)×4 = 44 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 10 + 3×4. Kunci: 22.</p>
+  <p>Contoh: periksa pengerjaan 7 + 7x29 = 406. Pengerjaan: hasil itu keliru. x dikerjakan lebih dulu: 7x29 = 203; lalu 7 + 203 = 210; jadi hasil yang benar 210, bukan 406. Latihan: periksa 9 + 7x29 = 219. Kunci: keliru; yang benar 212.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2593,19 +2561,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari: Ilustrasinya, jawaban 118 + 3 = 121 dibuktikan dengan 121 − 3 yang kembali ke 118. Catatan pembeda subbab ini: jawaban 123 + 6 = 129 dibuktikan dengan 129 − 6 yang kembali ke 123; gambaran itu menegaskan sisi penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
+  <p>Pada kesalahan lazim urutan operasi, pokok penerapan mengerjakan dari kiri tanpa aturan pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 47x5 + 11. Pengerjaan: x dikerjakan lebih dulu: 47x5 = 235; lalu 235 + 11 = 246. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari, urutan pengerjaannya begini. Langkah awalnya baca pengertian kesalahan lazim urutan operasi dan perhatikan pengerjaan 76 + 55 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 131; pengerjaan balik 131 − 55 = 76 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 47x5 + 11. Pengerjaan: x dikerjakan lebih dulu: 47x5 = 235; lalu 235 + 11 = 246. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 49x5 + 11" dan cocokkan hasilnya dengan kunci 256.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 6 + 3×7 tentang penerapan mengerjakan dari kiri tanpa aturan pada soal sehari-hari. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 6 + 21 = 27; mengerjakan dari kiri mentah-mentah memberi (6+3)×7 = 63 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 8 + 3×7. Kunci: 29.</p>
+  <p>Contoh: hitung 47x5 + 11. Pengerjaan: x dikerjakan lebih dulu: 47x5 = 235; lalu 235 + 11 = 246. Latihan: hitung 49x5 + 11. Kunci: 256.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Cara memeriksa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab penerapan mengerjakan dari kiri tanpa aturan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 76 + 55 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 47x5 + 11 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -2624,11 +2590,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan berarti pokok yang dikerjakan pada contoh berikut dalam kesalahan lazim urutan operasi: Contoh: periksa pengerjaan 4 + 3×7 tentang mengerjakan dari kiri tanpa aturan. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 4 + 21 = 25; mengerjakan dari kiri mentah-mentah memberi (4+3)×7 = Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada kesalahan lazim urutan operasi, pokok pemeriksaan hasil pekerjaan tentang mengerjakan dari kiri tanpa aturan tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 42x6 - 8 tentang mengerjakan dari kiri tanpa aturan. Pengerjaan: x dikerjakan lebih dulu: 42x6 = 252; lalu 252 - 8 = 244; diperiksa dengan mengerjakan ulang 42x6 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang mengerjakan dari kiri tanpa aturan: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 4 + 3×7 tentang mengerjakan dari kiri tanpa aturan. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 4 + 21 = 25; mengerjakan dari kiri mentah-mentah memberi (4+3)×7 =), terapkan langkah yang sama pada latihan "periksa 6 + 3×7", lalu cocokkan hasilnya dengan kunci 27.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 42x6 - 8 tentang mengerjakan dari kiri tanpa aturan. Pengerjaan: x dikerjakan lebih dulu: 42x6 = 252; lalu 252 - 8 = 244; diperiksa dengan mengerjakan ulang 42x6 - 8 memberi 244, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 44x6 - 8" dan memeriksa jawaban akhir terhadap kunci 256.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 4 + 3×7 tentang mengerjakan dari kiri tanpa aturan. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 4 + 21 = 25; mengerjakan dari kiri mentah-mentah memberi (4+3)×7 = 49 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 6 + 3×7. Kunci: 27.</p>
+  <p>Contoh: periksa pengerjaan 42x6 - 8 tentang mengerjakan dari kiri tanpa aturan. Pengerjaan: x dikerjakan lebih dulu: 42x6 = 252; lalu 252 - 8 = 244; diperiksa dengan mengerjakan ulang 42x6 - 8 memberi 244, jadi pengerjaan benar. Latihan: periksa 44x6 - 8. Kunci: 256, dan cek baliknya memberi 256.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang mengerjakan dari kiri tanpa aturan saja; begitu pembahasan menyentuh belanja harian, wilayahnya berpindah ke subbab berikutnya dalam kesalahan lazim urutan operasi.</p>
   <h4>Keterkaitan</h4>
@@ -2656,11 +2622,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada belanja harian: Ilustrasinya, pada 6 + 8×4 perkalian dimenangkan lebih dulu sehingga hasilnya 38.</p>
+  <p>Pada operasi campuran dalam kehidupan, pokok belanja harian tampak pada pengerjaan contoh subbab ini: hitung total belanja Sinta: 3 bungkus seharga 8 ribu dan satu biskuit 8 ribu. Pengerjaan: 3x8 = 24; lalu 8 + 24 = 32 ribu rupiah. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 3 + 8 = 11. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19 − 4×2" dan cocokkan hasilnya dengan kunci 11.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung total belanja Sinta: 3 bungkus seharga 8 ribu dan satu biskuit 8 ribu. Pengerjaan: 3x8 = 24; lalu 8 + 24 = 32 ribu rupiah. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung total belanja bila bungkusnya 4" dan cocokkan hasilnya dengan kunci 40 ribu rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 3 + 8 = 11. Latihan: hitung 19 − 4×2. Kunci: 11.</p>
+  <p>Contoh: hitung total belanja Sinta: 3 bungkus seharga 8 ribu dan satu biskuit 8 ribu. Pengerjaan: 3x8 = 24; lalu 8 + 24 = 32 ribu rupiah. Latihan: hitung total belanja bila bungkusnya 4. Kunci: 40 ribu rupiah.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya belanja harian. Materi "Mengikuti resep" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2690,11 +2656,11 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengikuti resep, pengertian pokok operasi campuran dalam kehidupan perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 8 + 5×2 perkalian dimenangkan lebih dulu sehingga hasilnya 18.</p>
+  <p>Pada operasi campuran dalam kehidupan, pokok mengikuti resep tampak pada pengerjaan contoh subbab ini: hitung total belanja Raka: 2 bungkus seharga 7 ribu dan satu biskuit 8 ribu. Pengerjaan: 2x7 = 14; lalu 8 + 14 = 22 ribu rupiah. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 3×2. Pengerjaan: tandai kali lebih dulu, 3×2 = 6; lalu jumlahkan, 5 + 6 = 11. — lalu mengulangi langkah yang sama pada latihan "hitung 16 − 3×2" dan memeriksa jawaban akhir terhadap kunci 10.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung total belanja Raka: 2 bungkus seharga 7 ribu dan satu biskuit 8 ribu. Pengerjaan: 2x7 = 14; lalu 8 + 14 = 22 ribu rupiah. — lalu mengulangi langkah yang sama pada latihan "hitung total belanja bila bungkusnya 3" dan memeriksa jawaban akhir terhadap kunci 29 ribu rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 3×2. Pengerjaan: tandai kali lebih dulu, 3×2 = 6; lalu jumlahkan, 5 + 6 = 11. Latihan: hitung 16 − 3×2. Kunci: 10.</p>
+  <p>Contoh: hitung total belanja Raka: 2 bungkus seharga 7 ribu dan satu biskuit 8 ribu. Pengerjaan: 2x7 = 14; lalu 8 + 14 = 22 ribu rupiah. Latihan: hitung total belanja bila bungkusnya 3. Kunci: 29 ribu rupiah.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengikuti resep. Materi "Menghitung waktu perjalanan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2716,27 +2682,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menghitung waktu perjalanan dengan tepat, sebagai bagian dari penguasaan operasi campuran dalam kehidupan.</p>
+  <p>Di akhir subbab menghitung waktu perjalanan pada operasi campuran dalam kehidupan, pembaca mampu menangani pokok menghitung waktu perjalanan secara mandiri, dibuktikan dengan menuntaskan latihan "hitung total belanja bila bungkusnya 4" sampai memperoleh kunci 30 ribu rupiah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti operasi campuran dalam kehidupan yang menjadi perhatian di sini ialah menghitung waktu perjalanan</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menghitung waktu perjalanan sebagaimana dipakai dalam operasi campuran dalam kehidupan, bukan kedudukan subbab ini di antara tetangganya.</li>
     <li>Latihan berjenjang memakai pengerjaan 6 + 7 dan soal-soal setara dengannya</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menghitung waktu perjalanan — latihan "hitung total belanja bila bungkusnya 4" wajib dihitung sendiri sebelum dicocokkan dengan kunci 30 ribu rupiah.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menghitung waktu perjalanan, pengertian pokok operasi campuran dalam kehidupan perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 7 + 7×4 perkalian dimenangkan lebih dulu sehingga hasilnya 35.</p>
+  <p>Pada operasi campuran dalam kehidupan, menghitung waktu perjalanan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung total belanja Budi: 3 bungkus seharga 7 ribu dan satu biskuit 2 ribu. Pengerjaan: 3x7 = 21; lalu 2 + 21 = 23 ribu rupiah. Latihan: hitung total belanja bila bungkusnya 4. Kunci: 30 ribu</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 6 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 6 + 14 = 20. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 18 − 7×2" dan cocokkan hasilnya dengan kunci 4.</p>
+  <p>Kerjakan menghitung waktu perjalanan mengikuti alur contoh subbab ini: Contoh: hitung total belanja Budi: 3 bungkus seharga 7 ribu dan satu biskuit 2 ribu. Pengerjaan: 3x7 = 21; lalu 2 + 21 = 23 ribu rupiah. Latihan: hitung total belanja bila bungkusnya 4. Kunci: 30 ribu rupiah. Sesudah langkah itu dikuasai, uji diri pada latihan "hitung total belanja bila bungkusnya 4" dan berhenti hanya bila kunci 30 ribu rupiah tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 6 + 14 = 20. Latihan: hitung 18 − 7×2. Kunci: 4.</p>
+  <p>Contoh: hitung total belanja Budi: 3 bungkus seharga 7 ribu dan satu biskuit 2 ribu. Pengerjaan: 3x7 = 21; lalu 2 + 21 = 23 ribu rupiah. Latihan: hitung total belanja bila bungkusnya 4. Kunci: 30 ribu rupiah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menghitung waktu perjalanan; kelanjutannya pada "Mengatur uang jajan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Cakupan subbab ini berhenti pada menghitung waktu perjalanan dalam operasi campuran dalam kehidupan; pokok mengatur uang jajan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengikuti resep" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Mengatur uang jajan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab menghitung waktu perjalanan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung mengikuti resep yang sudah dikuasai pembaca, lalu mengarah pada mengatur uang jajan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab menghitung waktu perjalanan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung waktu perjalanan ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 6 + 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan yang kerap muncul pada menghitung waktu perjalanan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung total belanja bila bungkusnya 4" dari syaratnya, lalu cocokkan dengan kunci 30 ribu rupiah.</p>
   </details>
 
   <details>
@@ -2755,11 +2721,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengatur uang jajan berarti pokok yang dikerjakan pada contoh berikut dalam operasi campuran dalam kehidupan: Contoh: harga belanjaan Rp5000, dibayar dengan Rp6000. Pengerjaan: kembalian = 6000 − 5000 = Rp1000. Latihan: harga Rp6000, dibayar Rp7000. Kunci: Rp1000. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada operasi campuran dalam kehidupan, pokok mengatur uang jajan tampak pada pengerjaan contoh subbab ini: hitung total belanja Eko: 3 bungkus seharga 3 ribu dan satu biskuit 4 ribu. Pengerjaan: 3x3 = 9; lalu 4 + 9 = 13 ribu rupiah. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengatur uang jajan: tiru pengerjaan contohnya (Contoh: harga belanjaan Rp5000, dibayar dengan Rp6000. Pengerjaan: kembalian = 6000 − 5000 = Rp1000. Latihan: harga Rp6000, dibayar Rp7000. Kunci: Rp1000.), terapkan langkah yang sama pada latihan "harga Rp6000, dibayar Rp7000", lalu cocokkan hasilnya dengan kunci Rp1000.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung total belanja Eko: 3 bungkus seharga 3 ribu dan satu biskuit 4 ribu. Pengerjaan: 3x3 = 9; lalu 4 + 9 = 13 ribu rupiah. — lalu mengulangi langkah yang sama pada latihan "hitung total belanja bila bungkusnya 4" dan memeriksa jawaban akhir terhadap kunci 16 ribu rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga belanjaan Rp5000, dibayar dengan Rp6000. Pengerjaan: kembalian = 6000 − 5000 = Rp1000. Latihan: harga Rp6000, dibayar Rp7000. Kunci: Rp1000.</p>
+  <p>Contoh: hitung total belanja Eko: 3 bungkus seharga 3 ribu dan satu biskuit 4 ribu. Pengerjaan: 3x3 = 9; lalu 4 + 9 = 13 ribu rupiah. Latihan: hitung total belanja bila bungkusnya 4. Kunci: 16 ribu rupiah.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah mengatur uang jajan saja; begitu pembahasan menyentuh menulis kesimpulan, wilayahnya berpindah ke subbab berikutnya dalam operasi campuran dalam kehidupan.</p>
   <h4>Keterkaitan</h4>
@@ -2778,17 +2744,17 @@
     <ul>
     <ul>
     <li>Pokok yang dibahas di sini ialah menulis kesimpulan sebagaimana dipakai dalam operasi campuran dalam kehidupan, bukan kedudukan subbab ini di antara tetangganya.</li>
-    <li>Keterampilan menuntaskan "tuliskan "enam puluh lima" sebagai lambang." dalam konteks operasi campuran dalam kehidupan sampai memperoleh kunci 65</li>
+    <li>Keterampilan menuntaskan "hitung total belanja bila bungkusnya 6"enam puluh lima" sebagai lambang." dalam konteks operasi campuran dalam kehidupan sampai memperoleh kunci 53 ribu rupiah</li>
     <li>Kewaspadaan terhadap meniru hasil contoh pada menulis kesimpulan — latihan "tuliskan "enam puluh lima" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 65.</li>
   </ul>
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada operasi campuran dalam kehidupan, menulis kesimpulan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bacalah lambang 48 lalu tuliskan sebutan "lima puluh lima" menjadi lambang. Pengerjaan: 48 dibaca "empat puluh delapan" karena angka 4 menempati puluhan dan 8 menempati satuan; sebutan "lima p</p>
+  <p>Pada operasi campuran dalam kehidupan, pokok menulis kesimpulan tampak pada pengerjaan contoh subbab ini: hitung total belanja Dodi: 5 bungkus seharga 8 ribu dan satu biskuit 5 ribu. Pengerjaan: 5x8 = 40; lalu 5 + 40 = 45 ribu rupiah. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan menulis kesimpulan mengikuti alur contoh subbab ini: Contoh: bacalah lambang 48 lalu tuliskan sebutan "lima puluh lima" menjadi lambang. Pengerjaan: 48 dibaca "empat puluh delapan" karena angka 4 menempati puluhan dan 8 menempati satuan; sebutan "lima puluh lima" ditulis 5 Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan "enam puluh lima" sebagai lambang" dan berhenti hanya bila kunci 65 tercapai.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung total belanja Dodi: 5 bungkus seharga 8 ribu dan satu biskuit 5 ribu. Pengerjaan: 5x8 = 40; lalu 5 + 40 = 45 ribu rupiah. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung total belanja bila bungkusnya 6" dan cocokkan hasilnya dengan kunci 53 ribu rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 48 lalu tuliskan sebutan "lima puluh lima" menjadi lambang. Pengerjaan: 48 dibaca "empat puluh delapan" karena angka 4 menempati puluhan dan 8 menempati satuan; sebutan "lima puluh lima" ditulis 55. Latihan: tuliskan "enam puluh lima" sebagai lambang. Kunci: 65.</p>
+  <p>Contoh: hitung total belanja Dodi: 5 bungkus seharga 8 ribu dan satu biskuit 5 ribu. Pengerjaan: 5x8 = 40; lalu 5 + 40 = 45 ribu rupiah. Latihan: hitung total belanja bila bungkusnya 6. Kunci: 53 ribu rupiah.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada menulis kesimpulan dalam operasi campuran dalam kehidupan; pokok penerapan belanja harian pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -2815,17 +2781,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud penerapan belanja harian pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. — dan pengertian itu tidak dicampur dengan pokok mengisi tanda operasi maupun menulis kesimpulan.</p>
+  <p>Pada operasi campuran dalam kehidupan, pokok penerapan belanja harian pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Eko membeli 3 bungkus permen seharga 7 ribu rupiah tiap bungkus dan sebungkus biskuit seharga 7 ribu rupiah. Pengerjaan: 3x7 = 21 ribu untuk permen; total belanja 7 + 21 = 28 ribu  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. — lalu mengulangi langkah yang sama pada latihan "hitung 21 − 5×2" dan memeriksa jawaban akhir terhadap kunci 11.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Eko membeli 3 bungkus permen seharga 7 ribu rupiah tiap bungkus dan sebungkus biskuit seharga 7 ribu rupiah. Pengerjaan: 3x7 = 21 ribu untuk permen; total belanja 7 + 21 = 28 ribu rupiah. — lalu mengulangi langkah yang sama pada latihan "Eko membeli 4 bungkus permen seharga 7 ribu dan biskuit seharga 7 ribu" dan memeriksa jawaban akhir terhadap kunci 35 ribu rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11.</p>
+  <p>Contoh: Eko membeli 3 bungkus permen seharga 7 ribu rupiah tiap bungkus dan sebungkus biskuit seharga 7 ribu rupiah. Pengerjaan: 3x7 = 21 ribu untuk permen; total belanja 7 + 21 = 28 ribu rupiah. Latihan: Eko membeli 4 bungkus permen seharga 7 ribu dan biskuit seharga 7 ribu. Kunci: 35 ribu rupiah.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan belanja harian pada soal sehari-hari pada operasi campuran dalam kehidupan dibatasi sampai latihan berkunci 11; bahasan mengisi tanda operasi dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil penerapan belanja harian pada soal sehari-hari dipakai lagi pada mengisi tanda operasi dan berdiri di atas bekal menulis kesimpulan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab penerapan belanja harian pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan belanja harian pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 21 − 5×2" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 11.</p>
+  <p>Kesalahan umum Jebakan khas penerapan belanja harian pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 21 − 7 + 21" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 11.</p>
   </details>
 
 </details>
@@ -2849,19 +2815,17 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada mengisi tanda operasi: Ilustrasinya, pada 5 + 6×3 perkalian dimenangkan lebih dulu sehingga hasilnya 23. Catatan pembeda subbab ini: pada 5 + 8×6 perkalian dimenangkan lebih dulu sehingga hasilnya 53; gambaran itu menegaskan sisi mengisi tanda operasi yang tidak ditekankan subbab lain.</p>
+  <p>Pada permainan dan teka-teki operasi, pokok mengisi tanda operasi tampak pada pengerjaan contoh subbab ini: isi tanda operasi yang tepat: 11 ... 7 = 18. Pengerjaan: tanda yang benar adalah + karena 11 + 7 = 18; tanda x memberi 77 dan tanda - memberi 4, keduanya tidak sama dengan 18. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 7 + 20 = 27. — lalu mengulangi langkah yang sama pada latihan "hitung 25 − 4×5" dan memeriksa jawaban akhir terhadap kunci 5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: isi tanda operasi yang tepat: 11 ... 7 = 18. Pengerjaan: tanda yang benar adalah + karena 11 + 7 = 18; tanda x memberi 77 dan tanda - memberi 4, keduanya tidak sama dengan 18. — lalu mengulangi langkah yang sama pada latihan "isi tanda operasi yang tepat: 13 ... 7 = 20" dan memeriksa jawaban akhir terhadap kunci +.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 7 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 7 + 20 = 27. Latihan: hitung 25 − 4×5. Kunci: 5.</p>
+  <p>Contoh: isi tanda operasi yang tepat: 11 ... 7 = 18. Pengerjaan: tanda yang benar adalah + karena 11 + 7 = 18; tanda x memberi 77 dan tanda - memberi 4, keduanya tidak sama dengan 18. Latihan: isi tanda operasi yang tepat: 13 ... 7 = 20. Kunci: +.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengisi tanda operasi; kelanjutannya pada "Membuat hasil tertentu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Membuat hasil tertentu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab mengisi tanda operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 + 4 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 11 + 7 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -2878,11 +2842,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Tekanan subbab ini ada pada membuat hasil tertentu: Ilustrasinya, pada 7 + 8×5 perkalian dimenangkan lebih dulu sehingga hasilnya 47.</p>
+  <p>Pada permainan dan teka-teki operasi, pokok membuat hasil tertentu tampak pada pengerjaan contoh subbab ini: buatlah hasil 120 dari bilangan 12 dan 9 dengan satu kali dan satu tambah. Pengerjaan: 12x9 = 108, lalu 108 + 12 = 120; jadi kalimatnya 12x9 + 12. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 5 + 42 = 47. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 46 − 7×6" dan cocokkan hasilnya dengan kunci 4.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: buatlah hasil 120 dari bilangan 12 dan 9 dengan satu kali dan satu tambah. Pengerjaan: 12x9 = 108, lalu 108 + 12 = 120; jadi kalimatnya 12x9 + 12. Sesudah langkah itu dikuasai, terapkan pada latihan "buatlah hasil 132 dari bilangan 12 dan 10 dengan satu kali dan satu tambah" dan cocokkan hasilnya dengan kunci 12x10 + 12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 5 + 42 = 47. Latihan: hitung 46 − 7×6. Kunci: 4.</p>
+  <p>Contoh: buatlah hasil 120 dari bilangan 12 dan 9 dengan satu kali dan satu tambah. Pengerjaan: 12x9 = 108, lalu 108 + 12 = 120; jadi kalimatnya 12x9 + 12. Latihan: buatlah hasil 132 dari bilangan 12 dan 10 dengan satu kali dan satu tambah. Kunci: 12x10 + 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membuat hasil tertentu; pokok "Menebak operasi yang hilang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2916,17 +2880,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menebak operasi yang hilang berarti pokok yang dikerjakan pada contoh berikut dalam permainan dan teka-teki operasi: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 18 − 7×2. Kunci: 4. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada permainan dan teka-teki operasi, pokok menebak operasi yang hilang tampak pada pengerjaan contoh subbab ini: isi tanda operasi yang tepat: 12 ... 9 = 21. Pengerjaan: tanda yang benar adalah + karena 12 + 9 = 21; tanda x memberi 108 dan tanda - memberi 3, keduanya tidak sama dengan 21. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. — lalu mengulangi langkah yang sama pada latihan "hitung 18 − 7×2" dan memeriksa jawaban akhir terhadap kunci 4.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: isi tanda operasi yang tepat: 12 ... 9 = 21. Pengerjaan: tanda yang benar adalah + karena 12 + 9 = 21; tanda x memberi 108 dan tanda - memberi 3, keduanya tidak sama dengan 21. — lalu mengulangi langkah yang sama pada latihan "isi tanda operasi yang tepat: 14 ... 9 = 23" dan memeriksa jawaban akhir terhadap kunci +.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 18 − 7×2. Kunci: 4.</p>
+  <p>Contoh: isi tanda operasi yang tepat: 12 ... 9 = 21. Pengerjaan: tanda yang benar adalah + karena 12 + 9 = 21; tanda x memberi 108 dan tanda - memberi 3, keduanya tidak sama dengan 21. Latihan: isi tanda operasi yang tepat: 14 ... 9 = 23. Kunci: +.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menebak operasi yang hilang saja; begitu pembahasan menyentuh memeriksa jawaban, wilayahnya berpindah ke subbab berikutnya dalam permainan dan teka-teki operasi.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah membuat hasil tertentu, pembahasan bergerak ke menebak operasi yang hilang dan hasilnya menjadi modal memasuki memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab menebak operasi yang hilang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menebak operasi yang hilang karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 18 − 7×2" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 4.</p>
+  <p>Kesalahan umum Pembaca kerap tergelincir pada menebak operasi yang hilang karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 18 − 12 + 9" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 4.</p>
   </details>
 
   <details>
@@ -2951,17 +2915,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud memeriksa jawaban di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 3 + 5×4. Pengerjaan: tandai kali lebih dulu, 5×4 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 25 − 5×4. Kunci: 5. — dan pengertian itu tidak dicampur dengan pokok menjelaskan alasan maupun menebak operasi yang hilang.</p>
+  <p>Pada permainan dan teka-teki operasi, pokok memeriksa jawaban tampak pada pengerjaan contoh subbab ini: buatlah hasil 84 dari bilangan 12 dan 6 dengan satu kali dan satu tambah. Pengerjaan: 12x6 = 72, lalu 72 + 12 = 84; jadi kalimatnya 12x6 + 12. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 5×4. Pengerjaan: tandai kali lebih dulu, 5×4 = 20; lalu jumlahkan, 3 + 20 = 23. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 25 − 5×4" dan cocokkan hasilnya dengan kunci 5.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: buatlah hasil 84 dari bilangan 12 dan 6 dengan satu kali dan satu tambah. Pengerjaan: 12x6 = 72, lalu 72 + 12 = 84; jadi kalimatnya 12x6 + 12. Sesudah langkah itu dikuasai, terapkan pada latihan "buatlah hasil 96 dari bilangan 12 dan 7 dengan satu kali dan satu tambah" dan cocokkan hasilnya dengan kunci 12x7 + 12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 5×4. Pengerjaan: tandai kali lebih dulu, 5×4 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 25 − 5×4. Kunci: 5.</p>
+  <p>Contoh: buatlah hasil 84 dari bilangan 12 dan 6 dengan satu kali dan satu tambah. Pengerjaan: 12x6 = 72, lalu 72 + 12 = 84; jadi kalimatnya 12x6 + 12. Latihan: buatlah hasil 96 dari bilangan 12 dan 7 dengan satu kali dan satu tambah. Kunci: 12x7 + 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup memeriksa jawaban pada permainan dan teka-teki operasi dibatasi sampai latihan berkunci 5; bahasan menjelaskan alasan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil memeriksa jawaban dipakai lagi pada menjelaskan alasan dan berdiri di atas bekal menebak operasi yang hilang. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab memeriksa jawaban.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas memeriksa jawaban adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 25 − 5×4" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 5.</p>
+  <p>Kesalahan umum Jebakan khas memeriksa jawaban adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 25 − 72 + 12" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 5.</p>
   </details>
 
   <details>
@@ -2980,17 +2944,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud menjelaskan alasan di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 7 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 7 + 30 = 37. Latihan: hitung 41 − 5×6. Kunci: 11. — dan pengertian itu tidak dicampur dengan pokok mengubah soal yang ada maupun memeriksa jawaban.</p>
+  <p>Pada permainan dan teka-teki operasi, pokok menjelaskan alasan tampak pada pengerjaan contoh subbab ini: buatlah hasil 110 dari bilangan 11 dan 9 dengan satu kali dan satu tambah. Pengerjaan: 11x9 = 99, lalu 99 + 11 = 110; jadi kalimatnya 11x9 + 11. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 7 + 30 = 37. — lalu mengulangi langkah yang sama pada latihan "hitung 41 − 5×6" dan memeriksa jawaban akhir terhadap kunci 11.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: buatlah hasil 110 dari bilangan 11 dan 9 dengan satu kali dan satu tambah. Pengerjaan: 11x9 = 99, lalu 99 + 11 = 110; jadi kalimatnya 11x9 + 11. — lalu mengulangi langkah yang sama pada latihan "buatlah hasil 121 dari bilangan 11 dan 10 dengan satu kali dan satu tambah" dan memeriksa jawaban akhir terhadap kunci 11x10 + 11.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 7 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 7 + 30 = 37. Latihan: hitung 41 − 5×6. Kunci: 11.</p>
+  <p>Contoh: buatlah hasil 110 dari bilangan 11 dan 9 dengan satu kali dan satu tambah. Pengerjaan: 11x9 = 99, lalu 99 + 11 = 110; jadi kalimatnya 11x9 + 11. Latihan: buatlah hasil 121 dari bilangan 11 dan 10 dengan satu kali dan satu tambah. Kunci: 11x10 + 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menjelaskan alasan pada permainan dan teka-teki operasi dibatasi sampai latihan berkunci 11; bahasan mengubah soal yang ada dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil menjelaskan alasan dipakai lagi pada mengubah soal yang ada dan berdiri di atas bekal memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab menjelaskan alasan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menjelaskan alasan adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 41 − 5×6" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 11.</p>
+  <p>Kesalahan umum Jebakan khas menjelaskan alasan adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 41 − 99 + 11" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 11.</p>
   </details>
 
 </details>
@@ -3014,19 +2978,17 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengubah soal yang ada, pengertian pokok menyusun soal sendiri perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 9 + 3×6 perkalian dimenangkan lebih dulu sehingga hasilnya 27. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada 9 + 8×3 perkalian dimenangkan lebih dulu sehingga hasilnya 33, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas mengubah soal yang ada tampak ketika pada 3 + 8×3 perkalian dimenangkan lebih dulu sehingga hasilnya 27. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Pada menyusun soal sendiri, pokok mengubah soal yang ada tampak pada pengerjaan contoh subbab ini: susunlah soal cerita untuk kalimat 3 + 5x4. Pengerjaan: contoh soal buatan: "Putri membeli 5 kantong berisi 4 pensil dan 3 pensil lepas. Berapa pensil Putri seluruhnya?" Jawabannya Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 6 + 8×2. Pengerjaan: tandai kali lebih dulu, 8×2 = 16; lalu jumlahkan, 6 + 16 = 22. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 25 − 8×2" dan cocokkan hasilnya dengan kunci 9.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: susunlah soal cerita untuk kalimat 3 + 5x4. Pengerjaan: contoh soal buatan: "Putri membeli 5 kantong berisi 4 pensil dan 3 pensil lepas. Berapa pensil Putri seluruhnya?" Jawabannya 3 + 20 = 23. Sesudah langkah itu dikuasai, terapkan pada latihan "susunlah soal cerita untuk kalimat 6 + 5x4" dan cocokkan hasilnya dengan kunci soal buatan sendiri yang jawabannya 26.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6 + 8×2. Pengerjaan: tandai kali lebih dulu, 8×2 = 16; lalu jumlahkan, 6 + 16 = 22. Latihan: hitung 25 − 8×2. Kunci: 9.</p>
+  <p>Contoh: susunlah soal cerita untuk kalimat 3 + 5x4. Pengerjaan: contoh soal buatan: "Putri membeli 5 kantong berisi 4 pensil dan 3 pensil lepas. Berapa pensil Putri seluruhnya?" Jawabannya 3 + 20 = 23. Latihan: susunlah soal cerita untuk kalimat 6 + 5x4. Kunci: soal buatan sendiri yang jawabannya 26.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengubah soal yang ada; kelanjutannya pada "Menyusun soal dua langkah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal dua langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab mengubah soal yang ada., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat mengubah soal yang ada ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 6 + 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat mengubah soal yang ada ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 3 + 20 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -3047,17 +3009,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menyusun soal dua langkah berarti pokok yang dikerjakan pada contoh berikut dalam menyusun soal sendiri: Contoh: hitung 3 + 6×2. Pengerjaan: tandai kali lebih dulu, 6×2 = 12; lalu jumlahkan, 3 + 12 = 15. Latihan: hitung 17 − 6×2. Kunci: 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada menyusun soal sendiri, pokok menyusun soal dua langkah tampak pada pengerjaan contoh subbab ini: susunlah soal cerita untuk kalimat 15 + 4x3. Pengerjaan: contoh soal buatan: "Raka membeli 4 kantong berisi 3 biji saga dan 15 biji saga lepas. Berapa biji saga Raka seluruhnya?" J Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 6×2. Pengerjaan: tandai kali lebih dulu, 6×2 = 12; lalu jumlahkan, 3 + 12 = 15. — lalu mengulangi langkah yang sama pada latihan "hitung 17 − 6×2" dan memeriksa jawaban akhir terhadap kunci 5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: susunlah soal cerita untuk kalimat 15 + 4x3. Pengerjaan: contoh soal buatan: "Raka membeli 4 kantong berisi 3 biji saga dan 15 biji saga lepas. Berapa biji saga Raka seluruhnya?" Jawabannya 15 + 12 = 27. — lalu mengulangi langkah yang sama pada latihan "susunlah soal cerita untuk kalimat 18 + 4x3" dan memeriksa jawaban akhir terhadap kunci soal buatan sendiri yang jawabannya 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 6×2. Pengerjaan: tandai kali lebih dulu, 6×2 = 12; lalu jumlahkan, 3 + 12 = 15. Latihan: hitung 17 − 6×2. Kunci: 5.</p>
+  <p>Contoh: susunlah soal cerita untuk kalimat 15 + 4x3. Pengerjaan: contoh soal buatan: "Raka membeli 4 kantong berisi 3 biji saga dan 15 biji saga lepas. Berapa biji saga Raka seluruhnya?" Jawabannya 15 + 12 = 27. Latihan: susunlah soal cerita untuk kalimat 18 + 4x3. Kunci: soal buatan sendiri yang jawabannya 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menyusun soal dua langkah saja; begitu pembahasan menyentuh memastikan jawaban tunggal, wilayahnya berpindah ke subbab berikutnya dalam menyusun soal sendiri.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah mengubah soal yang ada, pembahasan bergerak ke menyusun soal dua langkah dan hasilnya menjadi modal memasuki memastikan jawaban tunggal. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab menyusun soal dua langkah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada menyusun soal dua langkah karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 17 − 6×2" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 5.</p>
+  <p>Kesalahan umum Pembaca kerap tergelincir pada menyusun soal dua langkah karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 17 − 15 + 12" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 5.</p>
   </details>
 
   <details>
@@ -3074,11 +3036,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Pada subbab ini tekanan diberikan pada memastikan jawaban tunggal: Ilustrasinya, pada 3 + 5×6 perkalian dimenangkan lebih dulu sehingga hasilnya 33.</p>
+  <p>Pada menyusun soal sendiri, pokok memastikan jawaban tunggal tampak pada pengerjaan contoh subbab ini: susunlah soal cerita untuk kalimat 9 + 3x7. Pengerjaan: contoh soal buatan: "Andi membeli 3 kantong berisi 7 telur dan 9 telur lepas. Berapa telur Andi seluruhnya?" Jawabannya 9 +  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 5×3. Pengerjaan: tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 5 + 15 = 20. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 24 − 5×3" dan cocokkan hasilnya dengan kunci 9.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: susunlah soal cerita untuk kalimat 9 + 3x7. Pengerjaan: contoh soal buatan: "Andi membeli 3 kantong berisi 7 telur dan 9 telur lepas. Berapa telur Andi seluruhnya?" Jawabannya 9 + 21 = 30. Sesudah langkah itu dikuasai, terapkan pada latihan "susunlah soal cerita untuk kalimat 12 + 3x7" dan cocokkan hasilnya dengan kunci soal buatan sendiri yang jawabannya 33.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 5×3. Pengerjaan: tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 5 + 15 = 20. Latihan: hitung 24 − 5×3. Kunci: 9.</p>
+  <p>Contoh: susunlah soal cerita untuk kalimat 9 + 3x7. Pengerjaan: contoh soal buatan: "Andi membeli 3 kantong berisi 7 telur dan 9 telur lepas. Berapa telur Andi seluruhnya?" Jawabannya 9 + 21 = 30. Latihan: susunlah soal cerita untuk kalimat 12 + 3x7. Kunci: soal buatan sendiri yang jawabannya 33.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memastikan jawaban tunggal. Materi "Menukar soal dengan teman" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -3108,11 +3070,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Pada subbab ini tekanan diberikan pada menukar soal dengan teman: Ilustrasinya, pada 8 + 7×3 perkalian dimenangkan lebih dulu sehingga hasilnya 29.</p>
+  <p>Pada menyusun soal sendiri, pokok menukar soal dengan teman tampak pada pengerjaan contoh subbab ini: susunlah soal cerita untuk kalimat 7 + 4x5. Pengerjaan: contoh soal buatan: "Sari membeli 4 kantong berisi 5 apel dan 7 apel lepas. Berapa apel Sari seluruhnya?" Jawabannya 7 + 20  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 3×5. Pengerjaan: tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 3 + 15 = 18. — lalu mengulangi langkah yang sama pada latihan "hitung 23 − 3×5" dan memeriksa jawaban akhir terhadap kunci 8.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: susunlah soal cerita untuk kalimat 7 + 4x5. Pengerjaan: contoh soal buatan: "Sari membeli 4 kantong berisi 5 apel dan 7 apel lepas. Berapa apel Sari seluruhnya?" Jawabannya 7 + 20 = 27. — lalu mengulangi langkah yang sama pada latihan "susunlah soal cerita untuk kalimat 10 + 4x5" dan memeriksa jawaban akhir terhadap kunci soal buatan sendiri yang jawabannya 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 3×5. Pengerjaan: tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 3 + 15 = 18. Latihan: hitung 23 − 3×5. Kunci: 8.</p>
+  <p>Contoh: susunlah soal cerita untuk kalimat 7 + 4x5. Pengerjaan: contoh soal buatan: "Sari membeli 4 kantong berisi 5 apel dan 7 apel lepas. Berapa apel Sari seluruhnya?" Jawabannya 7 + 20 = 27. Latihan: susunlah soal cerita untuk kalimat 10 + 4x5. Kunci: soal buatan sendiri yang jawabannya 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menukar soal dengan teman; pokok "Menilai kualitas soal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3144,17 +3106,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud menilai kualitas soal di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 7 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 7 + 21 = 28. Latihan: hitung 30 − 7×3. Kunci: 9. — dan pengertian itu tidak dicampur dengan pokok penerapan mengubah soal yang ada pada soal sehari-hari maupun menukar soal dengan teman.</p>
+  <p>Pada menyusun soal sendiri, pokok menilai kualitas soal tampak pada pengerjaan contoh subbab ini: susunlah soal cerita untuk kalimat 4 + 5x7. Pengerjaan: contoh soal buatan: "Budi membeli 5 kantong berisi 7 biji saga dan 4 biji saga lepas. Berapa biji saga Budi seluruhnya?" Jaw Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 7 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 7 + 21 = 28. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 30 − 7×3" dan cocokkan hasilnya dengan kunci 9.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: susunlah soal cerita untuk kalimat 4 + 5x7. Pengerjaan: contoh soal buatan: "Budi membeli 5 kantong berisi 7 biji saga dan 4 biji saga lepas. Berapa biji saga Budi seluruhnya?" Jawabannya 4 + 35 = 39. Sesudah langkah itu dikuasai, terapkan pada latihan "susunlah soal cerita untuk kalimat 7 + 5x7" dan cocokkan hasilnya dengan kunci soal buatan sendiri yang jawabannya 42.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 7 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 7 + 21 = 28. Latihan: hitung 30 − 7×3. Kunci: 9.</p>
+  <p>Contoh: susunlah soal cerita untuk kalimat 4 + 5x7. Pengerjaan: contoh soal buatan: "Budi membeli 5 kantong berisi 7 biji saga dan 4 biji saga lepas. Berapa biji saga Budi seluruhnya?" Jawabannya 4 + 35 = 39. Latihan: susunlah soal cerita untuk kalimat 7 + 5x7. Kunci: soal buatan sendiri yang jawabannya 42.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup menilai kualitas soal pada menyusun soal sendiri dibatasi sampai latihan berkunci 9; bahasan penerapan mengubah soal yang ada pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil menilai kualitas soal dipakai lagi pada penerapan mengubah soal yang ada pada soal sehari-hari dan berdiri di atas bekal menukar soal dengan teman. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab menilai kualitas soal.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas menilai kualitas soal adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 30 − 7×3" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 9.</p>
+  <p>Kesalahan umum Jebakan khas menilai kualitas soal adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 30 − 4 + 35" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 9.</p>
   </details>
 
   <details>
@@ -3179,17 +3141,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada menyusun soal sendiri, penerapan mengubah soal yang ada pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10.</p>
+  <p>Pada menyusun soal sendiri, pokok penerapan mengubah soal yang ada pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: susunlah soal cerita untuk kalimat 8 + 5x8. Pengerjaan: contoh soal buatan: "Eko membeli 5 kantong berisi 8 kartu gambar dan 8 kartu gambar lepas. Berapa kartu gambar Eko seluruhny Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. — lalu mengulangi langkah yang sama pada latihan "hitung 30 − 4×5" dan memeriksa jawaban akhir terhadap kunci 10.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: susunlah soal cerita untuk kalimat 8 + 5x8. Pengerjaan: contoh soal buatan: "Eko membeli 5 kantong berisi 8 kartu gambar dan 8 kartu gambar lepas. Berapa kartu gambar Eko seluruhnya?" Jawabannya 8 + 40 = 48. — lalu mengulangi langkah yang sama pada latihan "susunlah soal cerita untuk kalimat 11 + 5x8" dan memeriksa jawaban akhir terhadap kunci soal buatan sendiri yang jawabannya 51.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10.</p>
+  <p>Contoh: susunlah soal cerita untuk kalimat 8 + 5x8. Pengerjaan: contoh soal buatan: "Eko membeli 5 kantong berisi 8 kartu gambar dan 8 kartu gambar lepas. Berapa kartu gambar Eko seluruhnya?" Jawabannya 8 + 40 = 48. Latihan: susunlah soal cerita untuk kalimat 11 + 5x8. Kunci: soal buatan sendiri yang jawabannya 51.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada penerapan mengubah soal yang ada pada soal sehari-hari dalam menyusun soal sendiri; pokok hitung cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung menilai kualitas soal yang sudah dikuasai pembaca, lalu mengarah pada hitung cepat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab penerapan mengubah soal yang ada pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada penerapan mengubah soal yang ada pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 30 − 4×5" dari syaratnya, lalu cocokkan dengan kunci 10.</p>
+  <p>Kesalahan umum Kesalahan yang kerap muncul pada penerapan mengubah soal yang ada pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 30 − 8 + 40" dari syaratnya, lalu cocokkan dengan kunci 10.</p>
   </details>
 
 </details>
@@ -3213,19 +3175,17 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Pada subbab ini tekanan diberikan pada hitung cepat: Ilustrasinya, jawaban 123 + 6 = 129 dibuktikan dengan 129 − 6 yang kembali ke 123.</p>
+  <p>Pada menguji operasi campuran, pokok hitung cepat tampak pada pengerjaan contoh subbab ini: hitung 52x3 - 8. Pengerjaan: x dikerjakan lebih dulu: 52x3 = 156; lalu 156 - 8 = 148. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan hitung cepat mengikuti urutan tetap. Langkah awalnya baca pengertian menguji operasi campuran dan perhatikan pengerjaan 108 + 37 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 145; pengerjaan balik 145 − 37 = 108 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 52x3 - 8. Pengerjaan: x dikerjakan lebih dulu: 52x3 = 156; lalu 156 - 8 = 148. — lalu mengulangi langkah yang sama pada latihan "hitung 54x3 - 8" dan memeriksa jawaban akhir terhadap kunci 154.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 6 + 3×5 tentang hitung cepat. Pengerjaan: kali lebih dulu, 3×5 = 15; lalu jumlahkan, 6 + 15 = 21; mengerjakan dari kiri mentah-mentah memberi (6+3)×5 = 45 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 8 + 3×5. Kunci: 23.</p>
+  <p>Contoh: hitung 52x3 - 8. Pengerjaan: x dikerjakan lebih dulu: 52x3 = 156; lalu 156 - 8 = 148. Latihan: hitung 54x3 - 8. Kunci: 154.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya hitung cepat. Materi "Soal berkurung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal berkurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab hitung cepat., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 108 + 37 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 52x3 - 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -3246,11 +3206,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal berkurung berarti pokok yang dikerjakan pada contoh berikut dalam menguji operasi campuran: Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada menguji operasi campuran, pokok soal berkurung tampak pada pengerjaan contoh subbab ini: hitung (6 + 14)x2. Pengerjaan: isi kurung lebih dulu: 6 + 14 = 20; lalu 20x2 = 40. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal berkurung: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m), terapkan langkah yang sama pada latihan "periksa 65 + 46", lalu cocokkan hasilnya dengan kunci 111.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung (6 + 14)x2. Pengerjaan: isi kurung lebih dulu: 6 + 14 = 20; lalu 20x2 = 40. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung (8 + 14)x2" dan cocokkan hasilnya dengan kunci 44.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 2 + 3×6 tentang soal berkurung. Pengerjaan: kali lebih dulu, 3×6 = 18; lalu jumlahkan, 2 + 18 = 20; mengerjakan dari kiri mentah-mentah memberi (2+3)×6 = 30 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 4 + 3×6. Kunci: 22.</p>
+  <p>Contoh: hitung (6 + 14)x2. Pengerjaan: isi kurung lebih dulu: 6 + 14 = 20; lalu 20x2 = 40. Latihan: hitung (8 + 14)x2. Kunci: 44.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah soal berkurung saja; begitu pembahasan menyentuh soal cerita, wilayahnya berpindah ke subbab berikutnya dalam menguji operasi campuran.</p>
   <h4>Keterkaitan</h4>
@@ -3268,11 +3228,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Tekanan subbab ini ada pada soal cerita: Ilustrasinya, jawaban 46 + 8 = 54 dibuktikan dengan 54 − 8 yang kembali ke 46.</p>
+  <p>Pada menguji operasi campuran, pokok soal cerita tampak pada pengerjaan contoh subbab ini: hitung 46 + 4x25. Pengerjaan: x dikerjakan lebih dulu: 4x25 = 100; lalu 46 + 100 = 146. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab soal cerita berjalan sebagai berikut. Mula-mula baca pengertian menguji operasi campuran dan perhatikan pengerjaan 95 + 52 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 147; pengerjaan balik 147 − 52 = 95 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 46 + 4x25. Pengerjaan: x dikerjakan lebih dulu: 4x25 = 100; lalu 46 + 100 = 146. — lalu mengulangi langkah yang sama pada latihan "hitung 48 + 4x25" dan memeriksa jawaban akhir terhadap kunci 148.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 9 + 3×4 tentang soal cerita. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 9 + 12 = 21; mengerjakan dari kiri mentah-mentah memberi (9+3)×4 = 48 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 11 + 3×4. Kunci: 23.</p>
+  <p>Contoh: hitung 46 + 4x25. Pengerjaan: x dikerjakan lebih dulu: 4x25 = 100; lalu 46 + 100 = 146. Latihan: hitung 48 + 4x25. Kunci: 148.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3302,11 +3262,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa jawaban, pengertian pokok menguji operasi campuran perlu ditegaskan lebih dulu. Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Ilustrasinya, jawaban 66 + 2 = 68 dibuktikan dengan 68 − 2 yang kembali ke 66.</p>
+  <p>Pada menguji operasi campuran, pokok memeriksa jawaban tampak pada pengerjaan contoh subbab ini: hitung 31x9 + 21. Pengerjaan: x dikerjakan lebih dulu: 31x9 = 279; lalu 279 + 21 = 300. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa jawaban, urutan pengerjaannya begini. Mula-mula baca pengertian menguji operasi campuran dan perhatikan pengerjaan 126 + 47 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 173; pengerjaan balik 173 − 47 = 126 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 31x9 + 21. Pengerjaan: x dikerjakan lebih dulu: 31x9 = 279; lalu 279 + 21 = 300. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 33x9 + 21" dan cocokkan hasilnya dengan kunci 318.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 8 + 3×7 tentang memeriksa jawaban. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 8 + 21 = 29; mengerjakan dari kiri mentah-mentah memberi (8+3)×7 = 77 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 10 + 3×7. Kunci: 31.</p>
+  <p>Contoh: hitung 31x9 + 21. Pengerjaan: x dikerjakan lebih dulu: 31x9 = 279; lalu 279 + 21 = 300. Latihan: hitung 33x9 + 21. Kunci: 318.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan strategi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3336,11 +3296,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menjelaskan strategi: Ilustrasinya, jawaban 129 + 6 = 135 dibuktikan dengan 135 − 6 yang kembali ke 129.</p>
+  <p>Pada menguji operasi campuran, pokok menjelaskan strategi tampak pada pengerjaan contoh subbab ini: hitung 10x2 + 9. Pengerjaan: x dikerjakan lebih dulu: 10x2 = 20; lalu 20 + 9 = 29. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menjelaskan strategi, urutan pengerjaannya begini. Pertama-tama baca pengertian menguji operasi campuran dan perhatikan pengerjaan 116 + 36 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 152; pengerjaan balik 152 − 36 = 116 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 10x2 + 9. Pengerjaan: x dikerjakan lebih dulu: 10x2 = 20; lalu 20 + 9 = 29. — lalu mengulangi langkah yang sama pada latihan "hitung 12x2 + 9" dan memeriksa jawaban akhir terhadap kunci 33.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 6 + 3×4 tentang menjelaskan strategi. Pengerjaan: kali lebih dulu, 3×4 = 12; lalu jumlahkan, 6 + 12 = 18; mengerjakan dari kiri mentah-mentah memberi (6+3)×4 = 36 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 8 + 3×4. Kunci: 20.</p>
+  <p>Contoh: hitung 10x2 + 9. Pengerjaan: x dikerjakan lebih dulu: 10x2 = 20; lalu 20 + 9 = 29. Latihan: hitung 12x2 + 9. Kunci: 33.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan strategi; pokok "penerapan Hitung cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3382,17 +3342,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud penerapan hitung cepat pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 6 + 3×7 tentang penerapan hitung cepat pada soal sehari-hari. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 6 + 21 = 27; mengerjakan dari kiri mentah-mentah memberi — dan pengertian itu tidak dicampur dengan pokok pemeriksaan hasil pekerjaan tentang hitung cepat maupun menjelaskan strategi.</p>
+  <p>Pada menguji operasi campuran, pokok penerapan hitung cepat pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 44x8 + 7. Pengerjaan: x dikerjakan lebih dulu: 44x8 = 352; lalu 352 + 7 = 359. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok penerapan hitung cepat pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 6 + 3×7 tentang penerapan hitung cepat pada soal sehari-hari. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 6 + 21 = 27; mengerjakan dari kiri m), mengulangi langkah yang sama pada "periksa 8 + 3×7", dan memeriksa jawaban akhir terhadap kunci 29.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 44x8 + 7. Pengerjaan: x dikerjakan lebih dulu: 44x8 = 352; lalu 352 + 7 = 359. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 46x8 + 7" dan cocokkan hasilnya dengan kunci 375.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 6 + 3×7 tentang penerapan hitung cepat pada soal sehari-hari. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 6 + 21 = 27; mengerjakan dari kiri mentah-mentah memberi (6+3)×7 = 63 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 8 + 3×7. Kunci: 29.</p>
+  <p>Contoh: hitung 44x8 + 7. Pengerjaan: x dikerjakan lebih dulu: 44x8 = 352; lalu 352 + 7 = 359. Latihan: hitung 46x8 + 7. Kunci: 375.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan hitung cepat pada soal sehari-hari pada menguji operasi campuran dibatasi sampai latihan berkunci 29; bahasan pemeriksaan hasil pekerjaan tentang hitung cepat dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil penerapan hitung cepat pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang hitung cepat dan berdiri di atas bekal menjelaskan strategi. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab penerapan hitung cepat pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan hitung cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 8 + 3×7" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 29.</p>
+  <p>Kesalahan umum Jebakan khas penerapan hitung cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 44x8 + 7" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 29.</p>
   </details>
 
   <details>
@@ -3421,17 +3381,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud pemeriksaan hasil pekerjaan tentang hitung cepat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117, dan cek baliknya m — dan pengertian itu tidak dicampur dengan pokok bab berikutnya maupun penerapan hitung cepat pada soal sehari-hari.</p>
+  <p>Pada menguji operasi campuran, pokok pemeriksaan hasil pekerjaan tentang hitung cepat tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 22x2 + 2 tentang hitung cepat. Pengerjaan: x dikerjakan lebih dulu: 22x2 = 44; lalu 44 + 2 = 46; diperiksa dengan mengerjakan ulang 22x2 + 2 memberi 46, jadi pen Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok pemeriksaan hasil pekerjaan tentang hitung cepat ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117), mengulangi langkah yang sama pada "periksa 75 + 42", dan memeriksa jawaban akhir terhadap kunci 117.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 22x2 + 2 tentang hitung cepat. Pengerjaan: x dikerjakan lebih dulu: 22x2 = 44; lalu 44 + 2 = 46; diperiksa dengan mengerjakan ulang 22x2 + 2 memberi 46, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 24x2 + 2" dan memeriksa jawaban akhir terhadap kunci 50.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 4 + 3×6 tentang hitung cepat. Pengerjaan: kali lebih dulu, 3×6 = 18; lalu jumlahkan, 4 + 18 = 22; mengerjakan dari kiri mentah-mentah memberi (4+3)×6 = 42 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 6 + 3×6. Kunci: 24.</p>
+  <p>Contoh: periksa pengerjaan 22x2 + 2 tentang hitung cepat. Pengerjaan: x dikerjakan lebih dulu: 22x2 = 44; lalu 44 + 2 = 46; diperiksa dengan mengerjakan ulang 22x2 + 2 memberi 46, jadi pengerjaan benar. Latihan: periksa 24x2 + 2. Kunci: 50, dan cek baliknya memberi 50.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji operasi campuran dibatasi sampai latihan berkunci 117; bahasan bab berikutnya dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil pemeriksaan hasil pekerjaan tentang hitung cepat dipakai lagi pada bab berikutnya dan berdiri di atas bekal penerapan hitung cepat pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang hitung cepat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 75 + 42" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 117.</p>
+  <p>Kesalahan umum Jebakan khas pemeriksaan hasil pekerjaan tentang hitung cepat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 22x2 + 2 tentang hitung cepat" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 117.</p>
   </details>
 
 </details>
