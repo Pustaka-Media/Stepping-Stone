@@ -59,7 +59,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri kesepakatan yang dipakai bersama pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kesepakatan yang dipakai bersama, urutan pengerjaannya begini. Langkah awalnya baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan kesepakatan yang dipakai bersama pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. — lalu mengulangi langkah yang sama pada latihan "urutkan 16, 5, 12 dari yang terbesar" dan memeriksa jawaban akhir terhadap kunci 16.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, 12, 5.</p>
   <h4>Batas Cakupan</h4>
@@ -93,7 +93,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mengurutkan berarti menyusun sekumpulan bilangan dari yang terkecil ke yang terbesar atau sebaliknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh dari kehidupan, urutan pengerjaannya begini. Mula-mula baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan contoh dari kehidupan pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 11 diambil lebih dulu, disusul 14, kemudian 18, dan terakhir 22.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: urutkan 18, 11, 22, 14 dari yang terkecil. Pengerjaan: bilangan terkecil 11 diambil lebih dulu, disusul 14, kemudian 18, dan terakhir 22. Sesudah langkah itu dikuasai, terapkan pada latihan "urutkan 23, 12, 19 dari yang terbesar" dan cocokkan hasilnya dengan kunci 23.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 18, 11, 22, 14 dari yang terkecil. Pengerjaan: bilangan terkecil 11 diambil lebih dulu, disusul 14, kemudian 18, dan terakhir 22. Latihan: urutkan 23, 12, 19 dari yang terbesar. Kunci: 23, 19, 12.</p>
   <h4>Batas Cakupan</h4>
@@ -127,7 +127,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami aturan dasar urutan, pengertian pokok mengapa perlu urutan operasi perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk aturan dasar urutan, urutan pengerjaannya begini. Mula-mula baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan aturan dasar urutan pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: urutkan 15, 8, 19, 11 dari yang terkecil. Pengerjaan: bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19. — lalu mengulangi langkah yang sama pada latihan "urutkan 20, 9, 16 dari yang terbesar" dan memeriksa jawaban akhir terhadap kunci 20.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 15, 8, 19, 11 dari yang terkecil. Pengerjaan: bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19. Latihan: urutkan 20, 9, 16 dari yang terbesar. Kunci: 20, 16, 9.</p>
   <h4>Batas Cakupan</h4>
@@ -391,7 +391,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tanda kurung memaksa pengerjaan di dalam kurung didahulukan mengalahkan urutan pengerjaan biasa. Pada subbab ini tekanan diberikan pada arti tanda kurung: Ilustrasinya, pada 4 + 8×6 perkalian dimenangkan lebih dulu sehingga hasilnya 52.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan arti tanda kurung mengikuti urutan tetap. Mula-mula baca pengertian tanda kurung mengubah urutan dan perhatikan pengerjaan 4+8 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat isi kurung 4+8 = 12; kemudian 12×6 = 72.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung (4+8)×6. Pengerjaan: isi kurung 4+8 = 12; kemudian 12×6 = 72. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung (17−8)×6" dan cocokkan hasilnya dengan kunci 54.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung (4+8)×6. Pengerjaan: isi kurung 4+8 = 12; kemudian 12×6 = 72. Latihan: hitung (17−8)×6. Kunci: 54.</p>
   <h4>Batas Cakupan</h4>
@@ -425,7 +425,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Isi tanda kurung selalu dikerjakan paling awal, sebelum operasi lain di luar kurung. Pada subbab ini tekanan diberikan pada contoh berkurung: Ilustrasinya, pada 4 + 6×3 perkalian dimenangkan lebih dulu sehingga hasilnya 22.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan contoh berkurung mengikuti urutan tetap. Langkah awalnya baca pengertian tanda kurung mengubah urutan dan perhatikan pengerjaan 8+6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat isi kurung 8+6 = 14; kemudian 14×3 = 42.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung (8+6)×3. Pengerjaan: isi kurung 8+6 = 14; kemudian 14×3 = 42. — lalu mengulangi langkah yang sama pada latihan "hitung (10−6)×3" dan memeriksa jawaban akhir terhadap kunci 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung (8+6)×3. Pengerjaan: isi kurung 8+6 = 14; kemudian 14×3 = 42. Latihan: hitung (10−6)×3. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
@@ -454,7 +454,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda kurung memaksa pengerjaan di dalam kurung didahulukan mengalahkan urutan pengerjaan biasa. Tekanan subbab ini ada pada kurung di dalam kurung: Ilustrasinya, pada 4 + 7×6 perkalian dimenangkan lebih dulu sehingga hasilnya 46.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab kurung di dalam kurung berjalan sebagai berikut. Mula-mula baca pengertian tanda kurung mengubah urutan dan perhatikan pengerjaan 8+4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan isi kurung 8+4 = 12; kemudian 12×6 = 72.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung (8+4)×6. Pengerjaan: isi kurung 8+4 = 12; kemudian 12×6 = 72. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung (9−4)×6" dan cocokkan hasilnya dengan kunci 30.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung (8+4)×6. Pengerjaan: isi kurung 8+4 = 12; kemudian 12×6 = 72. Latihan: hitung (9−4)×6. Kunci: 30.</p>
   <h4>Batas Cakupan</h4>
@@ -488,7 +488,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memeriksa hasil, pengertian pokok tanda kurung mengubah urutan perlu ditegaskan lebih dulu. Tanda kurung memaksa pengerjaan di dalam kurung didahulukan mengalahkan urutan pengerjaan biasa. Ilustrasinya, pada 7 + 6×6 perkalian dimenangkan lebih dulu sehingga hasilnya 43.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, urutan pengerjaannya begini. Mula-mula baca pengertian tanda kurung mengubah urutan dan perhatikan pengerjaan 7+6 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat isi kurung 7+6 = 13; kemudian 13×6 = 78.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung (7+6)×6. Pengerjaan: isi kurung 7+6 = 13; kemudian 13×6 = 78. — lalu mengulangi langkah yang sama pada latihan "hitung (14−6)×6" dan memeriksa jawaban akhir terhadap kunci 48.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung (7+6)×6. Pengerjaan: isi kurung 7+6 = 13; kemudian 13×6 = 78. Latihan: hitung (14−6)×6. Kunci: 48.</p>
   <h4>Batas Cakupan</h4>
@@ -522,7 +522,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Isi tanda kurung selalu dikerjakan paling awal, sebelum operasi lain di luar kurung. Dalam subbab ini pengertian tersebut difokuskan pada cerita berkurung: Ilustrasinya, pada 5 + 4×5 perkalian dimenangkan lebih dulu sehingga hasilnya 25.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab cerita berkurung berjalan sebagai berikut. Mula-mula baca pengertian tanda kurung mengubah urutan dan perhatikan pengerjaan 9+8 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan isi kurung 9+8 = 17; kemudian 17×3 = 51.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung (9+8)×3. Pengerjaan: isi kurung 9+8 = 17; kemudian 17×3 = 51. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung (14−8)×3" dan cocokkan hasilnya dengan kunci 18.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung (9+8)×3. Pengerjaan: isi kurung 9+8 = 17; kemudian 17×3 = 51. Latihan: hitung (14−8)×3. Kunci: 18.</p>
   <h4>Batas Cakupan</h4>
@@ -583,7 +583,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Isi tanda kurung selalu dikerjakan paling awal, sebelum operasi lain di luar kurung. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Arti tanda kurung: Ilustrasinya, pada 4 + 8×6 perkalian dimenangkan lebih dulu sehingga hasilnya 52. Satu gambaran yang hanya dibahas di sini: jawaban 83 + 4 = 87 dibuktikan dengan 87 − 4 yang kembali ke 83. Dari gambaran itu pembaca melihat wujud nyata pemeriksaan hasil pekerjaan tentang Arti tanda kurung dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab pemeriksaan hasil pekerjaan tentang Arti tanda kurung berjalan sebagai berikut. Langkah awalnya baca pengertian tanda kurung mengubah urutan dan perhatikan pengerjaan 127 + 43 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 170; pengerjaan balik 170 − 43 = 127 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 9 + 3×7 tentang arti tanda kurung. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 9 + 21 = 30; mengerjakan dari kiri mentah-mentah memberi (9+3)×7 = 84 yang berbeda, jadi urutan operasi menentukan hasil. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 11 + 3×7" dan cocokkan hasilnya dengan kunci 32.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 9 + 3×7 tentang arti tanda kurung. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 9 + 21 = 30; mengerjakan dari kiri mentah-mentah memberi (9+3)×7 = 84 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 11 + 3×7. Kunci: 32.</p>
   <h4>Batas Cakupan</h4>
@@ -648,7 +648,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Pada subbab ini tekanan diberikan pada campuran tambah dan kurang: Ilustrasinya, pada 7 + 6×4 perkalian dimenangkan lebih dulu sehingga hasilnya 31.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan campuran tambah dan kurang mengikuti urutan tetap. Mula-mula baca pengertian rantai operasi dan perhatikan pengerjaan 95 − 62 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 5 − 2 = 3; puluhan 9 − 6 = 3; hasilnya 33.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 95 − 62. Pengerjaan: satuan 5 − 2 = 3; puluhan 9 − 6 = 3; hasilnya 33. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 110 − 64" dan cocokkan hasilnya dengan kunci 46.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 95 − 62. Pengerjaan: satuan 5 − 2 = 3; puluhan 9 − 6 = 3; hasilnya 33. Latihan: hitung 110 − 64. Kunci: 46.</p>
   <h4>Batas Cakupan</h4>
@@ -975,7 +975,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami pertukaran, pengertian pokok sifat operasi untuk memudahkan perlu ditegaskan lebih dulu. Sifat operasi menyatakan dua susunan pengerjaan yang berbeda tetapi selalu menghasilkan nilai yang sama. Ilustrasinya, 7×2 dan 2×7 sama-sama bernilai 14 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab pertukaran berjalan sebagai berikut. Pertama-tama baca pengertian sifat operasi untuk memudahkan dan perhatikan pengerjaan 7×4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 7×4 = 28 dan 4×7 = 28; kedua urutan memberi hasil yang sama.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa sifat pertukaran pada 7×4. Pengerjaan: 7×4 = 28 dan 4×7 = 28; kedua urutan memberi hasil yang sama. — lalu mengulangi langkah yang sama pada latihan "periksa 11×6 dan 6×11" dan memeriksa jawaban akhir terhadap kunci keduanya 66.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 7×4. Pengerjaan: 7×4 = 28 dan 4×7 = 28; kedua urutan memberi hasil yang sama. Latihan: periksa 11×6 dan 6×11. Kunci: keduanya 66.</p>
   <h4>Batas Cakupan</h4>
@@ -1087,7 +1087,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Beberapa pengerjaan boleh ditukar atau dikelompokkan ulang tanpa mengubah hasil akhirnya. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 6×2 dan 2×6 sama-sama bernilai 12 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, urutan pengerjaannya begini. Mula-mula baca pengertian sifat operasi untuk memudahkan dan perhatikan pengerjaan 9×3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 9×3 = 27 dan 3×9 = 27; kedua urutan memberi hasil yang sama.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa sifat pertukaran pada 9×3. Pengerjaan: 9×3 = 27 dan 3×9 = 27; kedua urutan memberi hasil yang sama. — lalu mengulangi langkah yang sama pada latihan "periksa 4×5 dan 5×4" dan memeriksa jawaban akhir terhadap kunci keduanya 20.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 9×3. Pengerjaan: 9×3 = 27 dan 3×9 = 27; kedua urutan memberi hasil yang sama. Latihan: periksa 4×5 dan 5×4. Kunci: keduanya 20.</p>
   <h4>Batas Cakupan</h4>
@@ -1128,7 +1128,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Tekanan subbab ini ada pada menambah nol: Ilustrasinya, 8×1 tetap bernilai 8, sedangkan 8×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menambah nol berjalan sebagai berikut. Langkah awalnya baca pengertian operasi campuran dengan nol dan perhatikan pengerjaan 11×1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satu tidak mengubah bilangan, jadi 11×1 = 11 dan 11÷1 = 11; nol menghapus hasil kali, jadi 11×0 = 0.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 11×1, 11×0, dan 11÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 11×1 = 11 dan 11÷1 = 11; nol menghapus hasil kali, jadi 11×0 = 0. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 16×0 dan 16×1" dan cocokkan hasilnya dengan kunci 0 dan 16.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 11×1, 11×0, dan 11÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 11×1 = 11 dan 11÷1 = 11; nol menghapus hasil kali, jadi 11×0 = 0. Latihan: hitung 16×0 dan 16×1. Kunci: 0 dan 16.</p>
   <h4>Batas Cakupan</h4>
@@ -1186,7 +1186,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Tekanan subbab ini ada pada membagi dengan nol: Ilustrasinya, 7×1 tetap bernilai 7, sedangkan 7×0 langsung runtuh menjadi 0. Sisi khas membagi dengan nol tampak ketika 5×1 tetap bernilai 5, sedangkan 5×0 langsung runtuh menjadi 0. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 9×1 tetap bernilai 9, sedangkan 9×0 langsung runtuh menjadi 0. Dari gambaran itu pembaca melihat wujud nyata membagi dengan nol dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membagi dengan nol, urutan pengerjaannya begini. Pertama-tama baca pengertian operasi campuran dengan nol dan perhatikan pengerjaan 12×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 17×0 dan 17×1" dan cocokkan hasilnya dengan kunci 0 dan 17.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17.</p>
   <h4>Batas Cakupan</h4>
@@ -1215,7 +1215,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Pada subbab ini tekanan diberikan pada kesalahan lazim: Ilustrasinya, 10×1 tetap bernilai 10, sedangkan 10×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kesalahan lazim mengikuti urutan tetap. Pertama-tama baca pengertian operasi campuran dengan nol dan perhatikan pengerjaan 78 + 65 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 143; pengerjaan balik 143 − 65 = 78 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 8 + 3×5 tentang kesalahan lazim. Pengerjaan: kali lebih dulu, 3×5 = 15; lalu jumlahkan, 8 + 15 = 23; mengerjakan dari kiri mentah-mentah memberi (8+3)×5 = 55 yang berbeda, jadi urutan operasi menentukan hasil. — lalu mengulangi langkah yang sama pada latihan "periksa 10 + 3×5" dan memeriksa jawaban akhir terhadap kunci 25.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 8 + 3×5 tentang kesalahan lazim. Pengerjaan: kali lebih dulu, 3×5 = 15; lalu jumlahkan, 8 + 15 = 23; mengerjakan dari kiri mentah-mentah memberi (8+3)×5 = 55 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 10 + 3×5. Kunci: 25.</p>
   <h4>Batas Cakupan</h4>
@@ -1249,7 +1249,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memeriksa hasil, pengertian pokok operasi campuran dengan nol perlu ditegaskan lebih dulu. Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Ilustrasinya, 10×1 tetap bernilai 10, sedangkan 10×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, urutan pengerjaannya begini. Langkah awalnya baca pengertian operasi campuran dengan nol dan perhatikan pengerjaan 4×1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satu tidak mengubah bilangan, jadi 4×1 = 4 dan 4÷1 = 4; nol menghapus hasil kali, jadi 4×0 = 0.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 4×1, 4×0, dan 4÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 4×1 = 4 dan 4÷1 = 4; nol menghapus hasil kali, jadi 4×0 = 0. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 9×0 dan 9×1" dan cocokkan hasilnya dengan kunci 0 dan 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 4×1, 4×0, dan 4÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 4×1 = 4 dan 4÷1 = 4; nol menghapus hasil kali, jadi 4×0 = 0. Latihan: hitung 9×0 dan 9×1. Kunci: 0 dan 9.</p>
   <h4>Batas Cakupan</h4>
@@ -1305,7 +1305,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Menambah nol: Ilustrasinya, 7×1 tetap bernilai 7, sedangkan 7×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Menambah nol, urutan pengerjaannya begini. Langkah awalnya baca pengertian operasi campuran dengan nol dan perhatikan pengerjaan 76 + 43 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 119; pengerjaan balik 119 − 43 = 76 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 6 + 3×7 tentang menambah nol. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 6 + 21 = 27; mengerjakan dari kiri mentah-mentah memberi (6+3)×7 = 63 yang berbeda, jadi urutan operasi menentukan hasil. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 8 + 3×7" dan cocokkan hasilnya dengan kunci 29.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 6 + 3×7 tentang menambah nol. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 6 + 21 = 27; mengerjakan dari kiri mentah-mentah memberi (6+3)×7 = 63 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 8 + 3×7. Kunci: 29.</p>
   <h4>Batas Cakupan</h4>
@@ -1708,7 +1708,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menulis kalimat matematika, pengertian pokok soal dua langkah bertingkat perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 4 + 2×3 perkalian dimenangkan lebih dulu sehingga hasilnya 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menulis kalimat matematika berjalan sebagai berikut. Mula-mula baca pengertian soal dua langkah bertingkat dan perhatikan pengerjaan menulis kalimat matematika pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 86 dibaca "delapan puluh enam" karena angka 8 menempati puluhan dan 6 menempati satuan; sebutan "sembilan puluh tiga" ditulis 93.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: bacalah lambang 86 lalu tuliskan sebutan "sembilan puluh tiga" menjadi lambang. Pengerjaan: 86 dibaca "delapan puluh enam" karena angka 8 menempati puluhan dan 6 menempati satuan; sebutan "sembilan puluh tiga" ditulis 93. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan "seratus tiga" sebagai lambang" dan cocokkan hasilnya dengan kunci 103.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 86 lalu tuliskan sebutan "sembilan puluh tiga" menjadi lambang. Pengerjaan: 86 dibaca "delapan puluh enam" karena angka 8 menempati puluhan dan 6 menempati satuan; sebutan "sembilan puluh tiga" ditulis 93. Latihan: tuliskan "seratus tiga" sebagai lambang. Kunci: 103.</p>
   <h4>Batas Cakupan</h4>
@@ -1856,7 +1856,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Memecah langkah: Ilustrasinya, pada 9 + 2×5 perkalian dimenangkan lebih dulu sehingga hasilnya 19.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Memecah langkah mengikuti urutan tetap. Mula-mula baca pengertian soal dua langkah bertingkat dan perhatikan pengerjaan 128 + 63 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 191; pengerjaan balik 191 − 63 = 128 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 2 + 3×7 tentang memecah langkah. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 2 + 21 = 23; mengerjakan dari kiri mentah-mentah memberi (2+3)×7 = 35 yang berbeda, jadi urutan operasi menentukan hasil. — lalu mengulangi langkah yang sama pada latihan "periksa 4 + 3×7" dan memeriksa jawaban akhir terhadap kunci 25.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 2 + 3×7 tentang memecah langkah. Pengerjaan: kali lebih dulu, 3×7 = 21; lalu jumlahkan, 2 + 21 = 23; mengerjakan dari kiri mentah-mentah memberi (2+3)×7 = 35 yang berbeda, jadi urutan operasi menentukan hasil. Latihan: periksa 4 + 3×7. Kunci: 25.</p>
   <h4>Batas Cakupan</h4>
@@ -2081,7 +2081,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memakai penyebaran, pengertian pokok memilih strategi menghitung perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 9 + 5×3 perkalian dimenangkan lebih dulu sehingga hasilnya 24.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memakai penyebaran mengikuti urutan tetap. Pertama-tama baca pengertian memilih strategi menghitung dan perhatikan pengerjaan 5×5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 5×5 = 25 dan 5×5 = 25; kedua urutan memberi hasil yang sama.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 5×5. Pengerjaan: 5×5 = 25 dan 5×5 = 25; kedua urutan memberi hasil yang sama. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 12×8 dan 8×12" dan cocokkan hasilnya dengan kunci keduanya 96.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 5×5. Pengerjaan: 5×5 = 25 dan 5×5 = 25; kedua urutan memberi hasil yang sama. Latihan: periksa 12×8 dan 8×12. Kunci: keduanya 96.</p>
   <h4>Batas Cakupan</h4>
@@ -2149,7 +2149,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menaksir, pengertian pokok memilih strategi menghitung perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 4 + 7×6 perkalian dimenangkan lebih dulu sehingga hasilnya 46.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir, urutan pengerjaannya begini. Pertama-tama baca pengertian memilih strategi menghitung dan perhatikan pengerjaan 57 + 68 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 57 dibulatkan menjadi 60 dan 68 menjadi 70, sehingga taksiran jumlahnya 60 + 70 = 130, dekat dengan hasil tepat 125.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 57 + 68. Pengerjaan: 57 dibulatkan menjadi 60 dan 68 menjadi 70, sehingga taksiran jumlahnya 60 + 70 = 130, dekat dengan hasil tepat 125. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 62 + 68" dan cocokkan hasilnya dengan kunci sekitar 130.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah jumlah 57 + 68. Pengerjaan: 57 dibulatkan menjadi 60 dan 68 menjadi 70, sehingga taksiran jumlahnya 60 + 70 = 130, dekat dengan hasil tepat 125. Latihan: taksirlah 62 + 68. Kunci: sekitar 130.</p>
   <h4>Batas Cakupan</h4>
@@ -2178,7 +2178,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Pada subbab ini tekanan diberikan pada membandingkan strategi: Ilustrasinya, pada 3 + 8×3 perkalian dimenangkan lebih dulu sehingga hasilnya 27.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membandingkan strategi, urutan pengerjaannya begini. Langkah awalnya baca pengertian memilih strategi menghitung dan perhatikan pengerjaan membandingkan strategi pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 7 melawan 5, sehingga 47 yang lebih besar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bandingkan 47 dengan 45. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 7 melawan 5, sehingga 47 yang lebih besar. — lalu mengulangi langkah yang sama pada latihan "bandingkan 57 dengan 55" dan memeriksa jawaban akhir terhadap kunci 57 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bandingkan 47 dengan 45. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 7 melawan 5, sehingga 47 yang lebih besar. Latihan: bandingkan 57 dengan 55. Kunci: 57 lebih besar.</p>
   <h4>Batas Cakupan</h4>

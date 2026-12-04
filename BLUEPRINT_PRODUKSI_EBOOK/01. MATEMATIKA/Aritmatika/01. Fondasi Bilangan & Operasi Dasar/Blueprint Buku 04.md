@@ -54,7 +54,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Dalam subbab ini pengertian tersebut difokuskan pada lambang bagi: Ilustrasinya, 18 buku gambar yang dibagi rata ke 3 anak memberi 6 buku gambar kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk lambang bagi, urutan pengerjaannya begini. Pertama-tama baca pengertian arti pembagian dan perhatikan pengerjaan lambang bagi pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 88 dibaca "delapan puluh delapan" karena angka 8 menempati puluhan dan 8 menempati satuan; sebutan "sembilan puluh lima" ditulis 95.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bacalah lambang 88 lalu tuliskan sebutan "sembilan puluh lima" menjadi lambang. Pengerjaan: 88 dibaca "delapan puluh delapan" karena angka 8 menempati puluhan dan 8 menempati satuan; sebutan "sembilan puluh lima" ditulis 95. — lalu mengulangi langkah yang sama pada latihan "tuliskan "seratus lima" sebagai lambang" dan memeriksa jawaban akhir terhadap kunci 105.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 88 lalu tuliskan sebutan "sembilan puluh lima" menjadi lambang. Pengerjaan: 88 dibaca "delapan puluh delapan" karena angka 8 menempati puluhan dan 8 menempati satuan; sebutan "sembilan puluh lima" ditulis 95. Latihan: tuliskan "seratus lima" sebagai lambang. Kunci: 105.</p>
   <h4>Batas Cakupan</h4>
@@ -88,7 +88,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada banyak kelompok: Ilustrasinya, 36 permen yang dibagi rata ke 4 anak memberi 9 permen kepada setiap anak. Sisi khas banyak kelompok tampak ketika 15 pensil yang dibagi rata ke 5 anak memberi 3 pensil kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 12 buku gambar yang dibagi rata ke 3 anak memberi 4 buku gambar kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk banyak kelompok, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti pembagian dan perhatikan pengerjaan 16÷4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 16÷4.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 16÷4. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 20÷4" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
@@ -122,7 +122,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami isi tiap kelompok, pengertian pokok arti pembagian perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 18 jeruk yang dibagi rata ke 6 anak memberi 3 jeruk kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk isi tiap kelompok, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti pembagian dan perhatikan pengerjaan 6÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6÷2.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 6÷2. — lalu mengulangi langkah yang sama pada latihan "hitung 8÷2" dan memeriksa jawaban akhir terhadap kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Latihan: hitung 8÷2. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
@@ -156,7 +156,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami cerita pembagian, pengertian pokok arti pembagian perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 20 permen yang dibagi rata ke 5 anak memberi 4 permen kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita pembagian, urutan pengerjaannya begini. Pertama-tama baca pengertian arti pembagian dan perhatikan pengerjaan 15÷3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 15÷3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 15÷3. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 18÷3" dan cocokkan hasilnya dengan kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 15÷3 dengan pengurangan berulang: 15 − 3 − 3 − 3 − 3 − 3 berhenti setelah 5 kali pengurangan, jadi 15÷3 = 5. Latihan: hitung 18÷3. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
@@ -226,7 +226,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada mengurangi berulang: Ilustrasinya, 16 kelereng yang dibagi rata ke 2 anak memberi 8 kelereng kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengurangi berulang mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 32÷4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 32÷4.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 32÷4. — lalu mengulangi langkah yang sama pada latihan "hitung 36÷4" dan memeriksa jawaban akhir terhadap kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 32÷4 dengan pengurangan berulang: 32 − 4 − 4 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 8 kali pengurangan, jadi 32÷4 = 8. Latihan: hitung 36÷4. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
@@ -255,7 +255,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menghitung banyak langkah, pengertian pokok pembagian sebagai pengurangan berulang perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 16 permen yang dibagi rata ke 4 anak memberi 4 permen kepada setiap anak. Pembeda nyatanya terletak pada keadaan berikut: 10 buku gambar yang dibagi rata ke 2 anak memberi 5 buku gambar kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud menghitung banyak langkah secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menghitung banyak langkah berjalan sebagai berikut. Mula-mula baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 30÷5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 30÷5.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 30÷5. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 35÷5" dan cocokkan hasilnya dengan kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
@@ -284,7 +284,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada sisa pengurangan: Ilustrasinya, 10 buku gambar yang dibagi rata ke 2 anak memberi 5 buku gambar kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab sisa pengurangan berjalan sebagai berikut. Mula-mula baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 31÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kelipatan 6 yang paling dekat tanpa melebihi 31 ialah 6×5 = 30; sisanya 31 − 30 = 1; jadi hasil bagi 5 sisa 1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 31÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 31 ialah 6×5 = 30; sisanya 31 − 30 = 1; jadi hasil bagi 5 sisa 1. — lalu mengulangi langkah yang sama pada latihan "hitung 37÷6" dan memeriksa jawaban akhir terhadap kunci hasil bagi 6 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 31÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 31 ialah 6×5 = 30; sisanya 31 − 30 = 1; jadi hasil bagi 5 sisa 1. Latihan: hitung 37÷6. Kunci: hasil bagi 6 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -340,7 +340,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Dalam subbab ini pengertian tersebut difokuskan pada cerita pembagian: Ilustrasinya, 15 buku gambar yang dibagi rata ke 3 anak memberi 5 buku gambar kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita pembagian, urutan pengerjaannya begini. Pertama-tama baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 16÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 16÷2.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 16÷2. — lalu mengulangi langkah yang sama pada latihan "hitung 18÷2" dan memeriksa jawaban akhir terhadap kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 16÷2 dengan pengurangan berulang: 16 − 2 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8. Latihan: hitung 18÷2. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
@@ -756,7 +756,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Tekanan subbab ini ada pada arti sisa: Ilustrasinya, 28 jeruk yang dibagi rata ke 4 anak memberi 7 jeruk kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk arti sisa, urutan pengerjaannya begini. Pertama-tama baca pengertian pembagian dengan sisa dan perhatikan pengerjaan 15÷4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kelipatan 4 yang paling dekat tanpa melebihi 15 ialah 4×3 = 12; sisanya 15 − 12 = 3; jadi hasil bagi 3 sisa 3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 15÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 15 ialah 4×3 = 12; sisanya 15 − 12 = 3; jadi hasil bagi 3 sisa 3. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19÷4" dan cocokkan hasilnya dengan kunci hasil bagi 4 sisa 3.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 15÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 15 ialah 4×3 = 12; sisanya 15 − 12 = 3; jadi hasil bagi 3 sisa 3. Latihan: hitung 19÷4. Kunci: hasil bagi 4 sisa 3.</p>
   <h4>Batas Cakupan</h4>
@@ -785,7 +785,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian bersisa menuliskan a = b×q + r dengan sisa r yang selalu lebih kecil daripada pembagi b. Pada subbab ini tekanan diberikan pada sisa lebih kecil dari pembagi: Ilustrasinya, 48 permen yang dibagi rata ke 6 anak memberi 8 permen kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk sisa lebih kecil dari pembagi, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian dengan sisa dan perhatikan pengerjaan 13÷4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kelipatan 4 yang paling dekat tanpa melebihi 13 ialah 4×3 = 12; sisanya 13 − 12 = 1; jadi hasil bagi 3 sisa 1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 13÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 13 ialah 4×3 = 12; sisanya 13 − 12 = 1; jadi hasil bagi 3 sisa 1. — lalu mengulangi langkah yang sama pada latihan "hitung 17÷4" dan memeriksa jawaban akhir terhadap kunci hasil bagi 4 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 13÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 13 ialah 4×3 = 12; sisanya 13 − 12 = 1; jadi hasil bagi 3 sisa 1. Latihan: hitung 17÷4. Kunci: hasil bagi 4 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -819,7 +819,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menulis hasil bagi dan sisa, pengertian pokok pembagian dengan sisa perlu ditegaskan lebih dulu. Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Ilustrasinya, 54 pensil yang dibagi rata ke 6 anak memberi 9 pensil kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis hasil bagi dan sisa mengikuti urutan tetap. Mula-mula baca pengertian pembagian dengan sisa dan perhatikan pengerjaan 7÷2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kelipatan 2 yang paling dekat tanpa melebihi 7 ialah 2×3 = 6; sisanya 7 − 6 = 1; jadi hasil bagi 3 sisa 1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 7÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 7 ialah 2×3 = 6; sisanya 7 − 6 = 1; jadi hasil bagi 3 sisa 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 9÷2" dan cocokkan hasilnya dengan kunci hasil bagi 4 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 7÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 7 ialah 2×3 = 6; sisanya 7 − 6 = 1; jadi hasil bagi 3 sisa 1. Latihan: hitung 9÷2. Kunci: hasil bagi 4 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -853,7 +853,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Pada subbab ini tekanan diberikan pada memeriksa dengan perkalian: Ilustrasinya, 18 jeruk yang dibagi rata ke 2 anak memberi 9 jeruk kepada setiap anak. Sisi khas memeriksa dengan perkalian tampak ketika 16 telur yang dibagi rata ke 2 anak memberi 8 telur kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan perkalian, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian dengan sisa dan perhatikan pengerjaan 19÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kelipatan 2 yang paling dekat tanpa melebihi 19 ialah 2×9 = 18; sisanya 19 − 18 = 1; jadi hasil bagi 9 sisa 1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 19÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 19 ialah 2×9 = 18; sisanya 19 − 18 = 1; jadi hasil bagi 9 sisa 1. — lalu mengulangi langkah yang sama pada latihan "hitung 21÷2" dan memeriksa jawaban akhir terhadap kunci hasil bagi 10 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 19÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 19 ialah 2×9 = 18; sisanya 19 − 18 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 21÷2. Kunci: hasil bagi 10 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -887,7 +887,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami cerita sisa barang, pengertian pokok pembagian dengan sisa perlu ditegaskan lebih dulu. Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Ilustrasinya, 18 apel yang dibagi rata ke 6 anak memberi 3 apel kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita sisa barang, urutan pengerjaannya begini. Pertama-tama baca pengertian pembagian dengan sisa dan perhatikan pengerjaan 11÷2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kelipatan 2 yang paling dekat tanpa melebihi 11 ialah 2×5 = 10; sisanya 11 − 10 = 1; jadi hasil bagi 5 sisa 1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 11÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 11 ialah 2×5 = 10; sisanya 11 − 10 = 1; jadi hasil bagi 5 sisa 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 13÷2" dan cocokkan hasilnya dengan kunci hasil bagi 6 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 11÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 11 ialah 2×5 = 10; sisanya 11 − 10 = 1; jadi hasil bagi 5 sisa 1. Latihan: hitung 13÷2. Kunci: hasil bagi 6 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -950,7 +950,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membaca tabel pembagian, pengertian pokok fakta dasar pembagian perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 36 stiker yang dibagi rata ke 4 anak memberi 9 stiker kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membaca tabel pembagian mengikuti urutan tetap. Mula-mula baca pengertian fakta dasar pembagian dan perhatikan pengerjaan membaca tabel pembagian pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 75 dibaca "tujuh puluh lima" karena angka 7 menempati puluhan dan 5 menempati satuan; sebutan "delapan puluh dua" ditulis 82.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bacalah lambang 75 lalu tuliskan sebutan "delapan puluh dua" menjadi lambang. Pengerjaan: 75 dibaca "tujuh puluh lima" karena angka 7 menempati puluhan dan 5 menempati satuan; sebutan "delapan puluh dua" ditulis 82. — lalu mengulangi langkah yang sama pada latihan "tuliskan "sembilan puluh dua" sebagai lambang" dan memeriksa jawaban akhir terhadap kunci 92.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 75 lalu tuliskan sebutan "delapan puluh dua" menjadi lambang. Pengerjaan: 75 dibaca "tujuh puluh lima" karena angka 7 menempati puluhan dan 5 menempati satuan; sebutan "delapan puluh dua" ditulis 82. Latihan: tuliskan "sembilan puluh dua" sebagai lambang. Kunci: 92.</p>
   <h4>Batas Cakupan</h4>
@@ -984,7 +984,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada menghafal fakta dasar: Ilustrasinya, 48 permen yang dibagi rata ke 6 anak memberi 8 permen kepada setiap anak. Pembeda nyatanya terletak pada keadaan berikut: 36 apel yang dibagi rata ke 6 anak memberi 6 apel kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud menghafal fakta dasar secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 30 pensil yang dibagi rata ke 5 anak memberi 6 pensil kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud menghafal fakta dasar secara khusus. Sisi khas menghafal fakta dasar tampak ketika 40 permen yang dibagi rata ke 5 anak memberi 8 permen kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghafal fakta dasar, urutan pengerjaannya begini. Pertama-tama baca pengertian fakta dasar pembagian dan perhatikan pengerjaan 12÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 12÷3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 12÷3. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 15÷3" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
@@ -1018,7 +1018,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada cara cepat: Ilustrasinya, 45 stiker yang dibagi rata ke 5 anak memberi 9 stiker kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan cara cepat mengikuti urutan tetap. Mula-mula baca pengertian fakta dasar pembagian dan perhatikan pengerjaan 27÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 27÷3.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 27÷3. — lalu mengulangi langkah yang sama pada latihan "hitung 30÷3" dan memeriksa jawaban akhir terhadap kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
@@ -1047,7 +1047,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Dalam subbab ini pengertian tersebut difokuskan pada mengingat lewat perkalian: Ilustrasinya, 21 telur yang dibagi rata ke 3 anak memberi 7 telur kepada setiap anak. Sisi khas mengingat lewat perkalian tampak ketika 24 stiker yang dibagi rata ke 4 anak memberi 6 stiker kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 35 jeruk yang dibagi rata ke 5 anak memberi 7 jeruk kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata mengingat lewat perkalian dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 24 apel yang dibagi rata ke 4 anak memberi 6 apel kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud mengingat lewat perkalian secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab mengingat lewat perkalian berjalan sebagai berikut. Langkah awalnya baca pengertian fakta dasar pembagian dan perhatikan pengerjaan 42÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 42÷6.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 42÷6. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 48÷6" dan cocokkan hasilnya dengan kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 42÷6 dengan pengurangan berulang: 42 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 7 kali pengurangan, jadi 42÷6 = 7. Latihan: hitung 48÷6. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
@@ -1114,7 +1114,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada menulis pembagian bersusun: Ilustrasinya, 21 stiker yang dibagi rata ke 3 anak memberi 7 stiker kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis pembagian bersusun mengikuti urutan tetap. Pertama-tama baca pengertian pembagian dua angka dan perhatikan pengerjaan menulis pembagian bersusun pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 64 dibaca "enam puluh empat" karena angka 6 menempati puluhan dan 4 menempati satuan; sebutan "tujuh puluh satu" ditulis 71.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: bacalah lambang 64 lalu tuliskan sebutan "tujuh puluh satu" menjadi lambang. Pengerjaan: 64 dibaca "enam puluh empat" karena angka 6 menempati puluhan dan 4 menempati satuan; sebutan "tujuh puluh satu" ditulis 71. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan "delapan puluh satu" sebagai lambang" dan cocokkan hasilnya dengan kunci 81.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 64 lalu tuliskan sebutan "tujuh puluh satu" menjadi lambang. Pengerjaan: 64 dibaca "enam puluh empat" karena angka 6 menempati puluhan dan 4 menempati satuan; sebutan "tujuh puluh satu" ditulis 71. Latihan: tuliskan "delapan puluh satu" sebagai lambang. Kunci: 81.</p>
   <h4>Batas Cakupan</h4>
@@ -1175,7 +1175,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menulis sisa, pengertian pokok pembagian dua angka perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 24 jeruk yang dibagi rata ke 3 anak memberi 8 jeruk kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis sisa, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian dua angka dan perhatikan pengerjaan 44÷5 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kelipatan 5 yang paling dekat tanpa melebihi 44 ialah 5×8 = 40; sisanya 44 − 40 = 4; jadi hasil bagi 8 sisa 4.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 44÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 44 ialah 5×8 = 40; sisanya 44 − 40 = 4; jadi hasil bagi 8 sisa 4. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 49÷5" dan cocokkan hasilnya dengan kunci hasil bagi 9 sisa 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 44÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 44 ialah 5×8 = 40; sisanya 44 − 40 = 4; jadi hasil bagi 8 sisa 4. Latihan: hitung 49÷5. Kunci: hasil bagi 9 sisa 4.</p>
   <h4>Batas Cakupan</h4>
@@ -1238,7 +1238,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami kesalahan lazim, pengertian pokok pembagian dua angka perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 28 stiker yang dibagi rata ke 4 anak memberi 7 stiker kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kesalahan lazim, urutan pengerjaannya begini. Pertama-tama baca pengertian pembagian dua angka dan perhatikan pengerjaan 117 + 26 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 143; pengerjaan balik 143 − 26 = 117 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 30÷5 tentang kesalahan lazim. Pengerjaan: kali balik 5×6 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 35÷5" dan cocokkan hasilnya dengan kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 30÷5 tentang kesalahan lazim. Pengerjaan: kali balik 5×6 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 35÷5. Kunci: 7, dan kali baliknya 5×7 = 35.</p>
   <h4>Batas Cakupan</h4>
@@ -1301,7 +1301,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun: Ilustrasinya, 54 stiker yang dibagi rata ke 6 anak memberi 9 stiker kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun mengikuti urutan tetap. Pertama-tama baca pengertian pembagian dua angka dan perhatikan pengerjaan 49 + 35 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 84; pengerjaan balik 84 − 35 = 49 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 63÷7 tentang menulis pembagian bersusun. Pengerjaan: kali balik 7×9 = 63 sama dengan bilangan yang dibagi, jadi hasil bagi 9 benar. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 70÷7" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 63÷7 tentang menulis pembagian bersusun. Pengerjaan: kali balik 7×9 = 63 sama dengan bilangan yang dibagi, jadi hasil bagi 9 benar. Latihan: periksa 70÷7. Kunci: 10, dan kali baliknya 7×10 = 70.</p>
   <h4>Batas Cakupan</h4>
@@ -1683,7 +1683,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil bagi a÷b yang tidak habis dapat ditulis sebagai pecahan a/b, yakni a bagian dari b bagian sama besar. Tekanan subbab ini ada pada hasil bagi sebagai pecahan: Ilustrasinya, 6÷10 ditulis 6/10 karena yang dibagi lebih kecil daripada pembaginya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk hasil bagi sebagai pecahan, urutan pengerjaannya begini. Langkah awalnya baca pengertian pembagian dan pecahan dan perhatikan pengerjaan 6÷11 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat pembagian itu berarti 6 bagian dari 11 bagian sama besar, ditulis 6/11.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tuliskan 6÷11 sebagai pecahan. Pengerjaan: pembagian itu berarti 6 bagian dari 11 bagian sama besar, ditulis 6/11. — lalu mengulangi langkah yang sama pada latihan "tuliskan 7÷11" dan memeriksa jawaban akhir terhadap kunci 7/11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tuliskan 6÷11 sebagai pecahan. Pengerjaan: pembagian itu berarti 6 bagian dari 11 bagian sama besar, ditulis 6/11. Latihan: tuliskan 7÷11. Kunci: 7/11.</p>
   <h4>Batas Cakupan</h4>
@@ -1712,7 +1712,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b menyatakan a bagian dari suatu keseluruhan yang dibagi menjadi b bagian sama besar. Tekanan subbab ini ada pada sisa sebagai bagian pecahan: Ilustrasinya, 5÷10 ditulis 5/10 karena yang dibagi lebih kecil daripada pembaginya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab sisa sebagai bagian pecahan berjalan sebagai berikut. Mula-mula baca pengertian pembagian dan pecahan dan perhatikan pengerjaan 16÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kelipatan 3 yang paling dekat tanpa melebihi 16 ialah 3×5 = 15; sisanya 16 − 15 = 1; jadi hasil bagi 5 sisa 1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 16÷3. Pengerjaan: kelipatan 3 yang paling dekat tanpa melebihi 16 ialah 3×5 = 15; sisanya 16 − 15 = 1; jadi hasil bagi 5 sisa 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19÷3" dan cocokkan hasilnya dengan kunci hasil bagi 6 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 16÷3. Pengerjaan: kelipatan 3 yang paling dekat tanpa melebihi 16 ialah 3×5 = 15; sisanya 16 − 15 = 1; jadi hasil bagi 5 sisa 1. Latihan: hitung 19÷3. Kunci: hasil bagi 6 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -1746,7 +1746,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membagi kue, pengertian pokok pembagian dan pecahan perlu ditegaskan lebih dulu. Hasil bagi a÷b yang tidak habis dapat ditulis sebagai pecahan a/b, yakni a bagian dari b bagian sama besar. Ilustrasinya, 7÷12 ditulis 7/12 karena yang dibagi lebih kecil daripada pembaginya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membagi kue berjalan sebagai berikut. Pertama-tama baca pengertian pembagian dan pecahan dan perhatikan pengerjaan 10÷16 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan pembagian itu berarti 10 bagian dari 16 bagian sama besar, ditulis 10/16, disederhanakan dengan membagi 2: 5/8.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tuliskan 10÷16 sebagai pecahan. Pengerjaan: pembagian itu berarti 10 bagian dari 16 bagian sama besar, ditulis 10/16, disederhanakan dengan membagi 2: 5/8. — lalu mengulangi langkah yang sama pada latihan "tuliskan 11÷16" dan memeriksa jawaban akhir terhadap kunci 11/16.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tuliskan 10÷16 sebagai pecahan. Pengerjaan: pembagian itu berarti 10 bagian dari 16 bagian sama besar, ditulis 10/16, disederhanakan dengan membagi 2: 5/8. Latihan: tuliskan 11÷16. Kunci: 11/16.</p>
   <h4>Batas Cakupan</h4>
@@ -1775,7 +1775,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pecahan a/b menyatakan a bagian dari suatu keseluruhan yang dibagi menjadi b bagian sama besar. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan dua bentuk jawaban: Ilustrasinya, 5÷7 ditulis 5/7 karena yang dibagi lebih kecil daripada pembaginya. Sisi khas membandingkan dua bentuk jawaban tampak ketika 7÷10 ditulis 7/10 karena yang dibagi lebih kecil daripada pembaginya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 4÷7 ditulis 4/7 karena yang dibagi lebih kecil daripada pembaginya. Dari gambaran itu pembaca melihat wujud nyata membandingkan dua bentuk jawaban dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 2÷5 ditulis 2/5 karena yang dibagi lebih kecil daripada pembaginya; keadaan tersebut menjadi ciri membandingkan dua bentuk jawaban pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membandingkan dua bentuk jawaban, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian dan pecahan dan perhatikan pengerjaan 7÷11 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat pembagian itu berarti 7 bagian dari 11 bagian sama besar, ditulis 7/11.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan 7÷11 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 11 bagian sama besar, ditulis 7/11. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan 8÷11" dan cocokkan hasilnya dengan kunci 8/11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tuliskan 7÷11 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 11 bagian sama besar, ditulis 7/11. Latihan: tuliskan 8÷11. Kunci: 8/11.</p>
   <h4>Batas Cakupan</h4>
@@ -1860,7 +1860,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pecahan a/b menyatakan a bagian dari suatu keseluruhan yang dibagi menjadi b bagian sama besar. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Hasil bagi sebagai pecahan: Ilustrasinya, 6÷9 ditulis 6/9 karena yang dibagi lebih kecil daripada pembaginya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Hasil bagi sebagai pecahan mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian dan pecahan dan perhatikan pengerjaan 124 + 44 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 168; pengerjaan balik 168 − 44 = 124 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 42÷7 tentang hasil bagi sebagai pecahan. Pengerjaan: kali balik 7×6 = 42 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. — lalu mengulangi langkah yang sama pada latihan "periksa 49÷7" dan memeriksa jawaban akhir terhadap kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 42÷7 tentang hasil bagi sebagai pecahan. Pengerjaan: kali balik 7×6 = 42 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 49÷7. Kunci: 7, dan kali baliknya 7×7 = 49.</p>
   <h4>Batas Cakupan</h4>
@@ -2064,7 +2064,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membulatkan bilangan, pengertian pokok taksiran hasil pembagian perlu ditegaskan lebih dulu. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Ilustrasinya, 123 dibulatkan menjadi 120 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membulatkan bilangan berjalan sebagai berikut. Langkah awalnya baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 87÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 87 dibulatkan menjadi 88, kelipatan 4 terdekat yang mudah dibagi 4, sehingga taksirannya 88÷4 = 22.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 87÷4. Pengerjaan: 87 dibulatkan menjadi 90 yang mudah dibagi 4, sehingga taksirannya 22. — lalu mengulangi langkah yang sama pada latihan "taksirlah 42÷4" dan memeriksa jawaban akhir terhadap kunci sekitar 10.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 87÷4. Pengerjaan: 87 dibulatkan menjadi 90 yang mudah dibagi 4, sehingga taksirannya 22. Latihan: taksirlah 42÷4. Kunci: sekitar 10.</p>
   <h4>Batas Cakupan</h4>
@@ -2098,7 +2098,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Tekanan subbab ini ada pada menaksir hasil bagi: Ilustrasinya, 86 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir hasil bagi, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 53÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 53 dibulatkan menjadi 54, kelipatan 3 terdekat yang mudah dibagi 3, sehingga taksirannya 54÷3 = 18.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah hasil 53÷3. Pengerjaan: 53 dibulatkan menjadi 50 yang mudah dibagi 3, sehingga taksirannya 17. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 35÷3" dan cocokkan hasilnya dengan kunci sekitar 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 53÷3. Pengerjaan: 53 dibulatkan menjadi 50 yang mudah dibagi 3, sehingga taksirannya 17. Latihan: taksirlah 35÷3. Kunci: sekitar 12.</p>
   <h4>Batas Cakupan</h4>
@@ -2127,7 +2127,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Dalam subbab ini pengertian tersebut difokuskan pada menilai kewajaran: Ilustrasinya, 67 dibulatkan menjadi 70 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menilai kewajaran, urutan pengerjaannya begini. Pertama-tama baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 129÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 129 sudah habis dibagi 3, sehingga taksirannya tepat 129÷3 = 43.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 129÷3. Pengerjaan: 129 dibulatkan menjadi 130 yang mudah dibagi 3, sehingga taksirannya 43. — lalu mengulangi langkah yang sama pada latihan "taksirlah 37÷3" dan memeriksa jawaban akhir terhadap kunci sekitar 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 129÷3. Pengerjaan: 129 dibulatkan menjadi 130 yang mudah dibagi 3, sehingga taksirannya 43. Latihan: taksirlah 37÷3. Kunci: sekitar 12.</p>
   <h4>Batas Cakupan</h4>
@@ -2156,7 +2156,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Dalam subbab ini pengertian tersebut difokuskan pada memilih taksiran: Ilustrasinya, 106 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memilih taksiran berjalan sebagai berikut. Langkah awalnya baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 47÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 47 dibulatkan menjadi 48, kelipatan 6 terdekat yang mudah dibagi 6, sehingga taksirannya 48÷6 = 8.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah hasil 47÷6. Pengerjaan: 47 dibulatkan menjadi 50 yang mudah dibagi 6, sehingga taksirannya 8. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 67÷6" dan cocokkan hasilnya dengan kunci sekitar 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 47÷6. Pengerjaan: 47 dibulatkan menjadi 50 yang mudah dibagi 6, sehingga taksirannya 8. Latihan: taksirlah 67÷6. Kunci: sekitar 11.</p>
   <h4>Batas Cakupan</h4>
@@ -2185,7 +2185,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memeriksa dengan perkalian, pengertian pokok taksiran hasil pembagian perlu ditegaskan lebih dulu. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Ilustrasinya, 114 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan perkalian, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 96÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 96 sudah habis dibagi 3, sehingga taksirannya tepat 96÷3 = 32.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 96÷3. Pengerjaan: 96 dibulatkan menjadi 100 yang mudah dibagi 3, sehingga taksirannya 33. — lalu mengulangi langkah yang sama pada latihan "taksirlah 35÷3" dan memeriksa jawaban akhir terhadap kunci sekitar 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 96÷3. Pengerjaan: 96 dibulatkan menjadi 100 yang mudah dibagi 3, sehingga taksirannya 33. Latihan: taksirlah 35÷3. Kunci: sekitar 12.</p>
   <h4>Batas Cakupan</h4>
@@ -2411,7 +2411,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami sisa barang, pengertian pokok masalah pembagian bersisa perlu ditegaskan lebih dulu. Pembagian bersisa menuliskan a = b×q + r dengan sisa r yang selalu lebih kecil daripada pembagi b. Ilustrasinya, 18 buku gambar yang dibagi rata ke 2 anak memberi 9 buku gambar kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan sisa barang mengikuti urutan tetap. Langkah awalnya baca pengertian masalah pembagian bersisa dan perhatikan pengerjaan 48÷5 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kelipatan 5 yang paling dekat tanpa melebihi 48 ialah 5×9 = 45; sisanya 48 − 45 = 3; jadi hasil bagi 9 sisa 3.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 48÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 48 ialah 5×9 = 45; sisanya 48 − 45 = 3; jadi hasil bagi 9 sisa 3. — lalu mengulangi langkah yang sama pada latihan "hitung 53÷5" dan memeriksa jawaban akhir terhadap kunci hasil bagi 10 sisa 3.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 48÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 48 ialah 5×9 = 45; sisanya 48 − 45 = 3; jadi hasil bagi 9 sisa 3. Latihan: hitung 53÷5. Kunci: hasil bagi 10 sisa 3.</p>
   <h4>Batas Cakupan</h4>
@@ -2440,7 +2440,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Tekanan subbab ini ada pada butuh berapa kotak: Ilustrasinya, 32 buku gambar yang dibagi rata ke 4 anak memberi 8 buku gambar kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan butuh berapa kotak mengikuti urutan tetap. Mula-mula baca pengertian masalah pembagian bersisa dan perhatikan pengerjaan 17÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kelipatan 4 yang paling dekat tanpa melebihi 17 ialah 4×4 = 16; sisanya 17 − 16 = 1; jadi hasil bagi 4 sisa 1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 17÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 17 ialah 4×4 = 16; sisanya 17 − 16 = 1; jadi hasil bagi 4 sisa 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 21÷4" dan cocokkan hasilnya dengan kunci hasil bagi 5 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 17÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 17 ialah 4×4 = 16; sisanya 17 − 16 = 1; jadi hasil bagi 4 sisa 1. Latihan: hitung 21÷4. Kunci: hasil bagi 5 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -2507,7 +2507,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memutuskan pembulatan ke atas, pengertian pokok masalah pembagian bersisa perlu ditegaskan lebih dulu. Pembagian bersisa menuliskan a = b×q + r dengan sisa r yang selalu lebih kecil daripada pembagi b. Ilustrasinya, 36 apel yang dibagi rata ke 4 anak memberi 9 apel kepada setiap anak. Satu gambaran yang hanya dibahas di sini: 12 kelereng yang dibagi rata ke 2 anak memberi 6 kelereng kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata memutuskan pembulatan ke atas dalam bab ini. Sisi khas memutuskan pembulatan ke atas tampak ketika 35 kelereng yang dibagi rata ke 5 anak memberi 7 kelereng kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 28 apel yang dibagi rata ke 4 anak memberi 7 apel kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memutuskan pembulatan ke atas, urutan pengerjaannya begini. Mula-mula baca pengertian masalah pembagian bersisa dan perhatikan pengerjaan 49÷6 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kelipatan 6 yang paling dekat tanpa melebihi 49 ialah 6×8 = 48; sisanya 49 − 48 = 1; jadi hasil bagi 8 sisa 1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 49÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 49 ialah 6×8 = 48; sisanya 49 − 48 = 1; jadi hasil bagi 8 sisa 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 55÷6" dan cocokkan hasilnya dengan kunci hasil bagi 9 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 49÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 49 ialah 6×8 = 48; sisanya 49 − 48 = 1; jadi hasil bagi 8 sisa 1. Latihan: hitung 55÷6. Kunci: hasil bagi 9 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -2536,7 +2536,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa keputusan: Ilustrasinya, 14 jeruk yang dibagi rata ke 2 anak memberi 7 jeruk kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa keputusan berjalan sebagai berikut. Pertama-tama baca pengertian masalah pembagian bersisa dan perhatikan pengerjaan 11÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kelipatan 2 yang paling dekat tanpa melebihi 11 ialah 2×5 = 10; sisanya 11 − 10 = 1; jadi hasil bagi 5 sisa 1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 11÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 11 ialah 2×5 = 10; sisanya 11 − 10 = 1; jadi hasil bagi 5 sisa 1. — lalu mengulangi langkah yang sama pada latihan "hitung 13÷2" dan memeriksa jawaban akhir terhadap kunci hasil bagi 6 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 11÷2. Pengerjaan: kelipatan 2 yang paling dekat tanpa melebihi 11 ialah 2×5 = 10; sisanya 11 − 10 = 1; jadi hasil bagi 5 sisa 1. Latihan: hitung 13÷2. Kunci: hasil bagi 6 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -2599,7 +2599,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Sisa barang, pengertian pokok masalah pembagian bersisa perlu ditegaskan lebih dulu. Pembagian bersisa menuliskan a = b×q + r dengan sisa r yang selalu lebih kecil daripada pembagi b. Ilustrasinya, 10 stiker yang dibagi rata ke 2 anak memberi 5 stiker kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab pemeriksaan hasil pekerjaan tentang Sisa barang berjalan sebagai berikut. Pertama-tama baca pengertian masalah pembagian bersisa dan perhatikan pengerjaan 73 + 43 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 116; pengerjaan balik 116 − 43 = 73 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 30÷6 tentang sisa barang. Pengerjaan: kali balik 6×5 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. — lalu mengulangi langkah yang sama pada latihan "periksa 36÷6" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 30÷6 tentang sisa barang. Pengerjaan: kali balik 6×5 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. Latihan: periksa 36÷6. Kunci: 6, dan kali baliknya 6×6 = 36.</p>
   <h4>Batas Cakupan</h4>
@@ -2674,7 +2674,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan yang dapat membagi suatu bilangan sampai habis disebut faktor dari bilangan itu. Pada subbab ini tekanan diberikan pada kelipatan sebagai hasil bagi: Ilustrasinya, 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab kelipatan sebagai hasil bagi berjalan sebagai berikut. Mula-mula baca pengertian pembagian dan faktor dan perhatikan pengerjaan 16÷1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 16÷1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 16÷1. — lalu mengulangi langkah yang sama pada latihan "cari faktor dari 22" dan memeriksa jawaban akhir terhadap kunci 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: cari faktor dari 16. Pengerjaan sebagian: 16÷1=16, 16÷2=8, 16÷3 bersisa, 16÷4=4, 16÷5 bersisa, 16÷6 bersisa; faktor lengkapnya 1, 2, 4, 8, 16. Latihan: cari faktor dari 22. Kunci: 1, 2, 11, 22.</p>
   <h4>Batas Cakupan</h4>
@@ -2708,7 +2708,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan yang dapat membagi suatu bilangan sampai habis disebut faktor dari bilangan itu. Pada subbab ini tekanan diberikan pada hubungan faktor dan kelipatan: Ilustrasinya, 12 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk hubungan faktor dan kelipatan, urutan pengerjaannya begini. Langkah awalnya baca pengertian pembagian dan faktor dan perhatikan pengerjaan 12÷1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 12÷1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 12÷1. Sesudah langkah itu dikuasai, terapkan pada latihan "cari faktor dari 18" dan cocokkan hasilnya dengan kunci 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: cari faktor dari 12. Pengerjaan sebagian: 12÷1=12, 12÷2=6, 12÷3=4, 12÷4=3, 12÷5 bersisa, 12÷6=2; faktor lengkapnya 1, 2, 3, 4, 6, 12. Latihan: cari faktor dari 18. Kunci: 1, 2, 3, 6, 9, 18.</p>
   <h4>Batas Cakupan</h4>

@@ -59,7 +59,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Dalam subbab ini pengertian tersebut difokuskan pada lambang kali: Ilustrasinya, 6 kelompok yang masing-masing berisi 3 jeruk memuat 18 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk lambang kali, urutan pengerjaannya begini. Pertama-tama baca pengertian arti perkalian dan perhatikan pengerjaan lambang kali pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 64 dibaca "enam puluh empat" karena angka 6 menempati puluhan dan 4 menempati satuan; sebutan "tujuh puluh satu" ditulis 71.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bacalah lambang 64 lalu tuliskan sebutan "tujuh puluh satu" menjadi lambang. Pengerjaan: 64 dibaca "enam puluh empat" karena angka 6 menempati puluhan dan 4 menempati satuan; sebutan "tujuh puluh satu" ditulis 71. — lalu mengulangi langkah yang sama pada latihan "tuliskan "delapan puluh satu" sebagai lambang" dan memeriksa jawaban akhir terhadap kunci 81.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 64 lalu tuliskan sebutan "tujuh puluh satu" menjadi lambang. Pengerjaan: 64 dibaca "enam puluh empat" karena angka 6 menempati puluhan dan 4 menempati satuan; sebutan "tujuh puluh satu" ditulis 71. Latihan: tuliskan "delapan puluh satu" sebagai lambang. Kunci: 81.</p>
   <h4>Batas Cakupan</h4>
@@ -127,7 +127,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami susunan baris dan kolom, pengertian pokok arti perkalian perlu ditegaskan lebih dulu. Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Ilustrasinya, 3 kelompok yang masing-masing berisi 3 buku gambar memuat 9 buku gambar seluruhnya. Catatan pembeda subbab ini: 2 kelompok yang masing-masing berisi 9 permen memuat 18 permen seluruhnya; gambaran itu menegaskan sisi susunan baris dan kolom yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab susunan baris dan kolom berjalan sebagai berikut. Mula-mula baca pengertian arti perkalian dan perhatikan pengerjaan 5×4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satu baris berisi 4, maka 5 baris berisi 5×4 = 20.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: susunan 5 baris dengan 4 telur tiap baris. Pengerjaan: satu baris berisi 4, maka 5 baris berisi 5×4 = 20. — lalu mengulangi langkah yang sama pada latihan "7 baris dengan 4 tiap baris" dan memeriksa jawaban akhir terhadap kunci 28.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: susunan 5 baris dengan 4 telur tiap baris. Pengerjaan: satu baris berisi 4, maka 5 baris berisi 5×4 = 20. Latihan: 7 baris dengan 4 tiap baris. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
@@ -161,7 +161,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami cerita perkalian, pengertian pokok arti perkalian perlu ditegaskan lebih dulu. Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Ilustrasinya, 4 kelompok yang masing-masing berisi 6 buku gambar memuat 24 buku gambar seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan cerita perkalian mengikuti urutan tetap. Langkah awalnya baca pengertian arti perkalian dan perhatikan pengerjaan 5×4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 5×4.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 5×4. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 6×6" dan cocokkan hasilnya dengan kunci 36.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5×4. Pengerjaan sebagai penjumlahan berulang: 4 + 4 + 4 + 4 + 4 = 20. Latihan: hitung 6×6. Kunci: 36.</p>
   <h4>Batas Cakupan</h4>
@@ -229,7 +229,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Tekanan subbab ini ada pada hasil kali dengan nol: Ilustrasinya, 10×1 tetap bernilai 10, sedangkan 10×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk hasil kali dengan nol, urutan pengerjaannya begini. Mula-mula baca pengertian perkalian dengan nol dan satu dan perhatikan pengerjaan 6×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. — lalu mengulangi langkah yang sama pada latihan "hitung 11×0 dan 11×1" dan memeriksa jawaban akhir terhadap kunci 0 dan 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11.</p>
   <h4>Batas Cakupan</h4>
@@ -263,7 +263,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Dalam subbab ini pengertian tersebut difokuskan pada hasil kali dengan satu: Ilustrasinya, 8×1 tetap bernilai 8, sedangkan 8×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan hasil kali dengan satu mengikuti urutan tetap. Mula-mula baca pengertian perkalian dengan nol dan satu dan perhatikan pengerjaan 10×1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satu tidak mengubah bilangan, jadi 10×1 = 10 dan 10÷1 = 10; nol menghapus hasil kali, jadi 10×0 = 0.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 10×1, 10×0, dan 10÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 10×1 = 10 dan 10÷1 = 10; nol menghapus hasil kali, jadi 10×0 = 0. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 15×0 dan 15×1" dan cocokkan hasilnya dengan kunci 0 dan 15.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 10×1, 10×0, dan 10÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 10×1 = 10 dan 10÷1 = 10; nol menghapus hasil kali, jadi 10×0 = 0. Latihan: hitung 15×0 dan 15×1. Kunci: 0 dan 15.</p>
   <h4>Batas Cakupan</h4>
@@ -297,7 +297,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Dalam subbab ini pengertian tersebut difokuskan pada pola hasil: Ilustrasinya, 10×1 tetap bernilai 10, sedangkan 10×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab pola hasil berjalan sebagai berikut. Pertama-tama baca pengertian perkalian dengan nol dan satu dan perhatikan pengerjaan 12×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. — lalu mengulangi langkah yang sama pada latihan "hitung 17×0 dan 17×1" dan memeriksa jawaban akhir terhadap kunci 0 dan 17.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17.</p>
   <h4>Batas Cakupan</h4>
@@ -331,7 +331,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Dalam subbab ini pengertian tersebut difokuskan pada kesalahan lazim: Ilustrasinya, 6×1 tetap bernilai 6, sedangkan 6×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab kesalahan lazim berjalan sebagai berikut. Pertama-tama baca pengertian perkalian dengan nol dan satu dan perhatikan pengerjaan 93 + 34 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 127; pengerjaan balik 127 − 34 = 93 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 5×8 tentang kesalahan lazim. Pengerjaan: sebagai penjumlahan berulang 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 = 40; cek balik 40÷8 = 5 sama dengan faktor awal, jadi pengerjaan benar. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 5×9" dan cocokkan hasilnya dengan kunci 45.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 5×8 tentang kesalahan lazim. Pengerjaan: sebagai penjumlahan berulang 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 = 40; cek balik 40÷8 = 5 sama dengan faktor awal, jadi pengerjaan benar. Latihan: periksa 5×9. Kunci: 45, dan cek baliknya memberi 5.</p>
   <h4>Batas Cakupan</h4>
@@ -791,7 +791,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Tekanan subbab ini ada pada tabel perkalian tiga: Ilustrasinya, 3 kelompok yang masing-masing berisi 7 telur memuat 21 telur seluruhnya. Pembeda nyatanya terletak pada keadaan berikut: 6 kelompok yang masing-masing berisi 7 telur memuat 42 telur seluruhnya. Keadaan itu dipakai untuk menunjukkan maksud tabel perkalian tiga secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk tabel perkalian tiga, urutan pengerjaannya begini. Pertama-tama baca pengertian perkalian dengan tiga dan empat dan perhatikan pengerjaan 3×8 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 3×8.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 3×8. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 4×5" dan cocokkan hasilnya dengan kunci 20.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3×8. Pengerjaan sebagai penjumlahan berulang: 8 + 8 + 8 = 24. Latihan: hitung 4×5. Kunci: 20.</p>
   <h4>Batas Cakupan</h4>
@@ -825,7 +825,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami tabel perkalian empat, pengertian pokok perkalian dengan tiga dan empat perlu ditegaskan lebih dulu. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Ilustrasinya, 5 kelompok yang masing-masing berisi 6 buku gambar memuat 30 buku gambar seluruhnya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 5 kelompok yang masing-masing berisi 4 permen memuat 20 permen seluruhnya; keadaan tersebut menjadi ciri tabel perkalian empat pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab tabel perkalian empat berjalan sebagai berikut. Mula-mula baca pengertian perkalian dengan tiga dan empat dan perhatikan pengerjaan 3×4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 3×4.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 3×4. — lalu mengulangi langkah yang sama pada latihan "hitung 4×2" dan memeriksa jawaban akhir terhadap kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3×4. Pengerjaan sebagai penjumlahan berulang: 4 + 4 + 4 = 12. Latihan: hitung 4×2. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
@@ -886,7 +886,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami cara cepat, pengertian pokok perkalian dengan tiga dan empat perlu ditegaskan lebih dulu. Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Ilustrasinya, 5 kelompok yang masing-masing berisi 3 kelereng memuat 15 kelereng seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan cara cepat mengikuti urutan tetap. Pertama-tama baca pengertian perkalian dengan tiga dan empat dan perhatikan pengerjaan 6×3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 6×3.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 6×3. — lalu mengulangi langkah yang sama pada latihan "hitung 7×4" dan memeriksa jawaban akhir terhadap kunci 28.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 + 3 + 3 = 18. Latihan: hitung 7×4. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
@@ -920,7 +920,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Dalam subbab ini pengertian tersebut difokuskan pada latihan bertingkat: Ilustrasinya, 3 kelompok yang masing-masing berisi 7 telur memuat 21 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab latihan bertingkat berjalan sebagai berikut. Langkah awalnya baca pengertian perkalian dengan tiga dan empat dan perhatikan pengerjaan 5×3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 5×3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 5×3. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 6×3" dan cocokkan hasilnya dengan kunci 18.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 + 3 = 15. Latihan: hitung 6×3. Kunci: 18.</p>
   <h4>Batas Cakupan</h4>
@@ -992,7 +992,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Dalam subbab ini pengertian tersebut difokuskan pada tabel perkalian enam: Ilustrasinya, 5 kelompok yang masing-masing berisi 3 permen memuat 15 permen seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan tabel perkalian enam mengikuti urutan tetap. Langkah awalnya baca pengertian perkalian dengan enam dan tujuh dan perhatikan pengerjaan 2×4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 2×4.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 2×4. — lalu mengulangi langkah yang sama pada latihan "hitung 3×5" dan memeriksa jawaban akhir terhadap kunci 15.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 2×4. Pengerjaan sebagai penjumlahan berulang: 4 + 4 = 8. Latihan: hitung 3×5. Kunci: 15.</p>
   <h4>Batas Cakupan</h4>
@@ -1026,7 +1026,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami tabel perkalian tujuh, pengertian pokok perkalian dengan enam dan tujuh perlu ditegaskan lebih dulu. Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Ilustrasinya, 4 kelompok yang masing-masing berisi 4 pensil memuat 16 pensil seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk tabel perkalian tujuh, urutan pengerjaannya begini. Pertama-tama baca pengertian perkalian dengan enam dan tujuh dan perhatikan pengerjaan 6×7 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6×7.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 6×7. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 7×3" dan cocokkan hasilnya dengan kunci 21.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6×7. Pengerjaan sebagai penjumlahan berulang: 7 + 7 + 7 + 7 + 7 + 7 = 42. Latihan: hitung 7×3. Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
@@ -1055,7 +1055,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Pada subbab ini tekanan diberikan pada memakai hasil yang sudah dikenal: Ilustrasinya, 6 kelompok yang masing-masing berisi 7 pensil memuat 42 pensil seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memakai hasil yang sudah dikenal, urutan pengerjaannya begini. Pertama-tama baca pengertian perkalian dengan enam dan tujuh dan perhatikan pengerjaan 6×9 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6×9.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 6×9. — lalu mengulangi langkah yang sama pada latihan "hitung 7×4" dan memeriksa jawaban akhir terhadap kunci 28.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6×9. Pengerjaan sebagai penjumlahan berulang: 9 + 9 + 9 + 9 + 9 + 9 = 54. Latihan: hitung 7×4. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
@@ -1089,7 +1089,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perkalian adalah penjumlahan berulang dari bilangan yang sama, misalnya 3×4 berarti 4+4+4. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, 3 kelompok yang masing-masing berisi 7 stiker memuat 21 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk latihan bertingkat, urutan pengerjaannya begini. Pertama-tama baca pengertian perkalian dengan enam dan tujuh dan perhatikan pengerjaan 6×5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6×5.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 6×5. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 7×6" dan cocokkan hasilnya dengan kunci 42.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6×5. Pengerjaan sebagai penjumlahan berulang: 5 + 5 + 5 + 5 + 5 + 5 = 30. Latihan: hitung 7×6. Kunci: 42.</p>
   <h4>Batas Cakupan</h4>
@@ -1123,7 +1123,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Tekanan subbab ini ada pada memeriksa jawaban: Ilustrasinya, 6 kelompok yang masing-masing berisi 9 permen memuat 54 permen seluruhnya. Sisi khas memeriksa jawaban tampak ketika 2 kelompok yang masing-masing berisi 4 permen memuat 8 permen seluruhnya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 4 kelompok yang masing-masing berisi 3 kelereng memuat 12 kelereng seluruhnya. Dari gambaran itu pembaca melihat wujud nyata memeriksa jawaban dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 4 kelompok yang masing-masing berisi 7 permen memuat 28 permen seluruhnya. Keadaan itu dipakai untuk menunjukkan maksud memeriksa jawaban secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa jawaban mengikuti urutan tetap. Langkah awalnya baca pengertian perkalian dengan enam dan tujuh dan perhatikan pengerjaan 5×5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 5×5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 5×5. — lalu mengulangi langkah yang sama pada latihan "hitung 6×2" dan memeriksa jawaban akhir terhadap kunci 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5×5. Pengerjaan sebagai penjumlahan berulang: 5 + 5 + 5 + 5 + 5 = 25. Latihan: hitung 6×2. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
@@ -1366,7 +1366,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Beberapa pengerjaan boleh ditukar atau dikelompokkan ulang tanpa mengubah hasil akhirnya. Tekanan subbab ini ada pada tiga kali empat sama dengan empat kali tiga: Ilustrasinya, 9×5 dan 5×9 sama-sama bernilai 45 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan tiga kali empat sama dengan empat kali tiga mengikuti urutan tetap. Langkah awalnya baca pengertian sifat pertukaran perkalian dan perhatikan pengerjaan 6×5 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 6×5 = 30 dan 5×6 = 30; kedua urutan memberi hasil yang sama.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa sifat pertukaran pada 6×5. Pengerjaan: 6×5 = 30 dan 5×6 = 30; kedua urutan memberi hasil yang sama. — lalu mengulangi langkah yang sama pada latihan "periksa 7×2 dan 2×7" dan memeriksa jawaban akhir terhadap kunci keduanya 14.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 6×5. Pengerjaan: 6×5 = 30 dan 5×6 = 30; kedua urutan memberi hasil yang sama. Latihan: periksa 7×2 dan 2×7. Kunci: keduanya 14.</p>
   <h4>Batas Cakupan</h4>
@@ -1400,7 +1400,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Beberapa pengerjaan boleh ditukar atau dikelompokkan ulang tanpa mengubah hasil akhirnya. Pada subbab ini tekanan diberikan pada susunan baris dan kolom: Ilustrasinya, 4×4 dan 4×4 sama-sama bernilai 16 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan susunan baris dan kolom mengikuti urutan tetap. Pertama-tama baca pengertian sifat pertukaran perkalian dan perhatikan pengerjaan 4×4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 4×4 = 16 dan 4×4 = 16; kedua urutan memberi hasil yang sama.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 4×4. Pengerjaan: 4×4 = 16 dan 4×4 = 16; kedua urutan memberi hasil yang sama. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 4×3 dan 3×4" dan cocokkan hasilnya dengan kunci keduanya 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 4×4. Pengerjaan: 4×4 = 16 dan 4×4 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12.</p>
   <h4>Batas Cakupan</h4>
@@ -1434,7 +1434,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memilih urutan yang mudah, pengertian pokok sifat pertukaran perkalian perlu ditegaskan lebih dulu. Beberapa pengerjaan boleh ditukar atau dikelompokkan ulang tanpa mengubah hasil akhirnya. Ilustrasinya, 9×4 dan 4×9 sama-sama bernilai 36 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memilih urutan yang mudah berjalan sebagai berikut. Langkah awalnya baca pengertian sifat pertukaran perkalian dan perhatikan pengerjaan 8×2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. — lalu mengulangi langkah yang sama pada latihan "periksa 10×7 dan 7×10" dan memeriksa jawaban akhir terhadap kunci keduanya 70.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 10×7 dan 7×10. Kunci: keduanya 70.</p>
   <h4>Batas Cakupan</h4>
@@ -1468,7 +1468,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat operasi menyatakan dua susunan pengerjaan yang berbeda tetapi selalu menghasilkan nilai yang sama. Pada subbab ini tekanan diberikan pada mengisi tabel setengah: Ilustrasinya, 8×2 dan 2×8 sama-sama bernilai 16 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengisi tabel setengah mengikuti urutan tetap. Langkah awalnya baca pengertian sifat pertukaran perkalian dan perhatikan pengerjaan 7×3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 7×3 = 21 dan 3×7 = 21; kedua urutan memberi hasil yang sama.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 7×3. Pengerjaan: 7×3 = 21 dan 3×7 = 21; kedua urutan memberi hasil yang sama. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 12×6 dan 6×12" dan cocokkan hasilnya dengan kunci keduanya 72.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 7×3. Pengerjaan: 7×3 = 21 dan 3×7 = 21; kedua urutan memberi hasil yang sama. Latihan: periksa 12×6 dan 6×12. Kunci: keduanya 72.</p>
   <h4>Batas Cakupan</h4>
@@ -1497,7 +1497,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat operasi menyatakan dua susunan pengerjaan yang berbeda tetapi selalu menghasilkan nilai yang sama. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 7×5 dan 5×7 sama-sama bernilai 35 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa hasil berjalan sebagai berikut. Langkah awalnya baca pengertian sifat pertukaran perkalian dan perhatikan pengerjaan 5×3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 5×3 = 15 dan 3×5 = 15; kedua urutan memberi hasil yang sama.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa sifat pertukaran pada 5×3. Pengerjaan: 5×3 = 15 dan 3×5 = 15; kedua urutan memberi hasil yang sama. — lalu mengulangi langkah yang sama pada latihan "periksa 8×7 dan 7×8" dan memeriksa jawaban akhir terhadap kunci keduanya 56.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 5×3. Pengerjaan: 5×3 = 15 dan 3×5 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 8×7 dan 7×8. Kunci: keduanya 56.</p>
   <h4>Batas Cakupan</h4>
@@ -1730,7 +1730,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Susunan persegi mengatur benda dalam baris dan kolom; banyak benda seluruhnya adalah baris dikali kolom. Tekanan subbab ini ada pada baris dan kolom titik: Ilustrasinya, 2 kelompok yang masing-masing berisi 3 kelereng memuat 6 kelereng seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk baris dan kolom titik, urutan pengerjaannya begini. Mula-mula baca pengertian perkalian sebagai susunan persegi dan perhatikan pengerjaan 6×9 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satu baris berisi 9, maka 6 baris berisi 6×9 = 54.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: susunan 6 baris dengan 9 apel tiap baris. Pengerjaan: satu baris berisi 9, maka 6 baris berisi 6×9 = 54. — lalu mengulangi langkah yang sama pada latihan "8 baris dengan 5 tiap baris" dan memeriksa jawaban akhir terhadap kunci 40.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: susunan 6 baris dengan 9 apel tiap baris. Pengerjaan: satu baris berisi 9, maka 6 baris berisi 6×9 = 54. Latihan: 8 baris dengan 5 tiap baris. Kunci: 40.</p>
   <h4>Batas Cakupan</h4>
@@ -1764,7 +1764,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami banyak titik seluruhnya, pengertian pokok perkalian sebagai susunan persegi perlu ditegaskan lebih dulu. Susunan persegi mengatur benda dalam baris dan kolom; banyak benda seluruhnya adalah baris dikali kolom. Ilustrasinya, 3 kelompok yang masing-masing berisi 7 telur memuat 21 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab banyak titik seluruhnya berjalan sebagai berikut. Pertama-tama baca pengertian perkalian sebagai susunan persegi dan perhatikan pengerjaan 4×3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satu baris berisi 3, maka 4 baris berisi 4×3 = 12.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: susunan 4 baris dengan 3 stiker tiap baris. Pengerjaan: satu baris berisi 3, maka 4 baris berisi 4×3 = 12. Sesudah langkah itu dikuasai, terapkan pada latihan "6 baris dengan 6 tiap baris" dan cocokkan hasilnya dengan kunci 36.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: susunan 4 baris dengan 3 stiker tiap baris. Pengerjaan: satu baris berisi 3, maka 4 baris berisi 4×3 = 12. Latihan: 6 baris dengan 6 tiap baris. Kunci: 36.</p>
   <h4>Batas Cakupan</h4>
@@ -1832,7 +1832,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Susunan persegi mengatur benda dalam baris dan kolom; banyak benda seluruhnya adalah baris dikali kolom. Tekanan subbab ini ada pada pasangan faktor: Ilustrasinya, 4 kelompok yang masing-masing berisi 4 telur memuat 16 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pasangan faktor mengikuti urutan tetap. Pertama-tama baca pengertian perkalian sebagai susunan persegi dan perhatikan pengerjaan 20÷1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 20÷1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 20÷1. Sesudah langkah itu dikuasai, terapkan pada latihan "cari faktor dari 26" dan cocokkan hasilnya dengan kunci 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: cari faktor dari 20. Pengerjaan sebagian: 20÷1=20, 20÷2=10, 20÷3 bersisa, 20÷4=5, 20÷5=4, 20÷6 bersisa; faktor lengkapnya 1, 2, 4, 5, 10, 20. Latihan: cari faktor dari 26. Kunci: 1, 2, 13, 26.</p>
   <h4>Batas Cakupan</h4>
@@ -1866,7 +1866,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik atau benda yang tersusun rapi dalam baris dan kolom dihitung dengan perkalian baris dan kolom. Pada subbab ini tekanan diberikan pada cerita susunan kursi: Ilustrasinya, 5 kelompok yang masing-masing berisi 7 stiker memuat 35 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita susunan kursi, urutan pengerjaannya begini. Langkah awalnya baca pengertian perkalian sebagai susunan persegi dan perhatikan pengerjaan 2×9 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satu baris berisi 9, maka 2 baris berisi 2×9 = 18.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: susunan 2 baris dengan 9 pensil tiap baris. Pengerjaan: satu baris berisi 9, maka 2 baris berisi 2×9 = 18. — lalu mengulangi langkah yang sama pada latihan "4 baris dengan 7 tiap baris" dan memeriksa jawaban akhir terhadap kunci 28.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: susunan 2 baris dengan 9 pensil tiap baris. Pengerjaan: satu baris berisi 9, maka 2 baris berisi 2×9 = 18. Latihan: 4 baris dengan 7 tiap baris. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
@@ -1895,7 +1895,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik atau benda yang tersusun rapi dalam baris dan kolom dihitung dengan perkalian baris dan kolom. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Baris dan kolom titik pada soal sehari-hari: Ilustrasinya, 4 kelompok yang masing-masing berisi 6 buku gambar memuat 24 buku gambar seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Baris dan kolom titik pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian perkalian sebagai susunan persegi dan perhatikan pengerjaan 6×3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satu baris berisi 3, maka 6 baris berisi 6×3 = 18.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: susunan 6 baris dengan 3 telur tiap baris. Pengerjaan: satu baris berisi 3, maka 6 baris berisi 6×3 = 18. Sesudah langkah itu dikuasai, terapkan pada latihan "8 baris dengan 2 tiap baris" dan cocokkan hasilnya dengan kunci 16.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: susunan 6 baris dengan 3 telur tiap baris. Pengerjaan: satu baris berisi 3, maka 6 baris berisi 6×3 = 18. Latihan: 8 baris dengan 2 tiap baris. Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
@@ -1924,7 +1924,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Susunan persegi mengatur benda dalam baris dan kolom; banyak benda seluruhnya adalah baris dikali kolom. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Baris dan kolom titik: Ilustrasinya, 5 kelompok yang masing-masing berisi 4 buku gambar memuat 20 buku gambar seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Baris dan kolom titik, urutan pengerjaannya begini. Pertama-tama baca pengertian perkalian sebagai susunan persegi dan perhatikan pengerjaan 73 + 56 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 129; pengerjaan balik 129 − 56 = 73 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 6×6 tentang baris dan kolom titik. Pengerjaan: sebagai penjumlahan berulang 6 + 6 + 6 + 6 + 6 + 6 = 36; cek balik 36÷6 = 6 sama dengan faktor awal, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 6×7" dan memeriksa jawaban akhir terhadap kunci 42.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 6×6 tentang baris dan kolom titik. Pengerjaan: sebagai penjumlahan berulang 6 + 6 + 6 + 6 + 6 + 6 = 36; cek balik 36÷6 = 6 sama dengan faktor awal, jadi pengerjaan benar. Latihan: periksa 6×7. Kunci: 42, dan cek baliknya memberi 6.</p>
   <h4>Batas Cakupan</h4>
@@ -2130,7 +2130,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mengalikan puluhan dengan satuan cukup dilakukan dengan mengalahkan satuannya lalu menempelkan kembali angka nol. Pada subbab ini tekanan diberikan pada dua puluh kali tiga: Ilustrasinya, 5 kelompok yang masing-masing berisi 6 apel memuat 30 apel seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab dua puluh kali tiga berjalan sebagai berikut. Pertama-tama baca pengertian perkalian puluhan dengan satuan dan perhatikan pengerjaan 60×8 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan abaikan nolnya, 6×8 = 48, lalu kembalikan nol: 480.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 60×8. Pengerjaan: abaikan nolnya, 6×8 = 48, lalu kembalikan nol: 480. — lalu mengulangi langkah yang sama pada latihan "hitung 70×3" dan memeriksa jawaban akhir terhadap kunci 210.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 60×8. Pengerjaan: abaikan nolnya, 6×8 = 48, lalu kembalikan nol: 480. Latihan: hitung 70×3. Kunci: 210.</p>
   <h4>Batas Cakupan</h4>
@@ -2159,7 +2159,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memecah puluhan dan satuan, pengertian pokok perkalian puluhan dengan satuan perlu ditegaskan lebih dulu. Mengalikan puluhan dengan satuan cukup dilakukan dengan mengalahkan satuannya lalu menempelkan kembali angka nol. Ilustrasinya, 3 kelompok yang masing-masing berisi 6 buku gambar memuat 18 buku gambar seluruhnya. Catatan pembeda subbab ini: 6 kelompok yang masing-masing berisi 8 kelereng memuat 48 kelereng seluruhnya; gambaran itu menegaskan sisi memecah puluhan dan satuan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memecah puluhan dan satuan berjalan sebagai berikut. Pertama-tama baca pengertian perkalian puluhan dengan satuan dan perhatikan pengerjaan 20×3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan abaikan nolnya, 2×3 = 6, lalu kembalikan nol: 60.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 20×3. Pengerjaan: abaikan nolnya, 2×3 = 6, lalu kembalikan nol: 60. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 30×8" dan cocokkan hasilnya dengan kunci 240.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 20×3. Pengerjaan: abaikan nolnya, 2×3 = 6, lalu kembalikan nol: 60. Latihan: hitung 30×8. Kunci: 240.</p>
   <h4>Batas Cakupan</h4>
@@ -2220,7 +2220,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Puluhan yang dikalikan satuan menghasilkan puluhan pula, tinggal dihitung dari angka bukan nolnya. Tekanan subbab ini ada pada perkalian bilangan tiga angka: Ilustrasinya, 4 kelompok yang masing-masing berisi 4 buku gambar memuat 16 buku gambar seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab perkalian bilangan tiga angka berjalan sebagai berikut. Langkah awalnya baca pengertian perkalian puluhan dengan satuan dan perhatikan pengerjaan 30×8 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan abaikan nolnya, 3×8 = 24, lalu kembalikan nol: 240.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 30×8. Pengerjaan: abaikan nolnya, 3×8 = 24, lalu kembalikan nol: 240. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 40×6" dan cocokkan hasilnya dengan kunci 240.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 30×8. Pengerjaan: abaikan nolnya, 3×8 = 24, lalu kembalikan nol: 240. Latihan: hitung 40×6. Kunci: 240.</p>
   <h4>Batas Cakupan</h4>
@@ -2254,7 +2254,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mengalikan puluhan dengan satuan cukup dilakukan dengan mengalahkan satuannya lalu menempelkan kembali angka nol. Pada subbab ini tekanan diberikan pada memeriksa dengan taksiran: Ilustrasinya, 3 kelompok yang masing-masing berisi 9 telur memuat 27 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa dengan taksiran berjalan sebagai berikut. Mula-mula baca pengertian perkalian puluhan dengan satuan dan perhatikan pengerjaan 114×5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 114 dibulatkan ke puluhan terdekat menjadi 110, lalu 110×5 = 550 dipakai sebagai taksiran.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 114×5. Pengerjaan: 114 dibulatkan ke puluhan terdekat menjadi 110, lalu 110×5 = 550 dipakai sebagai taksiran. — lalu mengulangi langkah yang sama pada latihan "taksirlah 54×5" dan memeriksa jawaban akhir terhadap kunci sekitar 250.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 114×5. Pengerjaan: 114 dibulatkan ke puluhan terdekat menjadi 110, lalu 110×5 = 550 dipakai sebagai taksiran. Latihan: taksirlah 54×5. Kunci: sekitar 250.</p>
   <h4>Batas Cakupan</h4>
@@ -2714,7 +2714,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami hubungan kelipatan dan perkalian, pengertian pokok kelipatan dan perkalian perlu ditegaskan lebih dulu. Mengalikan suatu bilangan dengan bilangan cacah berurutan menghasilkan barisan kelipatannya. Ilustrasinya, kelipatan 4 berjalan 4, 8, 12, 16 dengan langkah tetap sebesar 4. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kelipatan 9 berjalan 9, 18, 27, 36 dengan langkah tetap sebesar 9; keadaan tersebut menjadi ciri hubungan kelipatan dan perkalian pada bab ini. Catatan pembeda subbab ini: kelipatan 9 berjalan 9, 18, 27, 36 dengan langkah tetap sebesar 9; gambaran itu menegaskan sisi hubungan kelipatan dan perkalian yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: kelipatan 5 berjalan 5, 10, 15, 20 dengan langkah tetap sebesar 5. Keadaan itu dipakai untuk menunjukkan maksud hubungan kelipatan dan perkalian secara khusus. Pembeda nyatanya terletak pada keadaan berikut: kelipatan 7 berjalan 7, 14, 21, 28 dengan langkah tetap sebesar 7. Keadaan itu dipakai untuk menunjukkan maksud hubungan kelipatan dan perkalian secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab hubungan kelipatan dan perkalian berjalan sebagai berikut. Pertama-tama baca pengertian kelipatan dan perkalian dan perhatikan pengerjaan hubungan kelipatan dan perkalian pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan mulai dari 4, tambah 4 terus: 4, 8, 12, 16, 20, 24.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tuliskan kelipatan 4. Pengerjaan: mulai dari 4, tambah 4 terus: 4, 8, 12, 16, 20, 24. — lalu mengulangi langkah yang sama pada latihan "kelipatan ke-7 dari 4" dan memeriksa jawaban akhir terhadap kunci 28.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tuliskan kelipatan 4. Pengerjaan: mulai dari 4, tambah 4 terus: 4, 8, 12, 16, 20, 24. Latihan: kelipatan ke-7 dari 4. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
@@ -2748,7 +2748,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mendaftar kelipatan suatu bilangan berarti menuliskan hasil perkalian bilangan itu dengan 1, 2, 3, dan seterusnya secara berurutan dalam satu daftar. Setiap anggota daftar diperoleh dengan menambahkan bilangan itu sendiri kepada anggota sebelumnya, sehingga daftar berjalan naik dengan langkah yang selalu tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis hasil kali pertama sebagai anggota awal, tambahkan bilangan pengali secara berulang untuk anggota berikutnya, dan berhenti ketika batas yang diminta terlewati. Periksa daftar dengan membagi anggota terakhir terhadap bilangan asalnya; hasilnya harus bilangan cacah.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: daftarkan kelipatan 4 dari yang terkecil sampai melewati 30. Pengerjaan: mulai dari 4 lalu tambah 4 berulang kali diperoleh 4, 8, 12, 16, 20, 24, 28, 32; pendaftaran berhenti sesudah 32 karena batas 30 sudah terlewati. Sesudah langkah itu dikuasai, terapkan pada latihan "daftarkan kelipatan 6 sampai melewati 40" dan cocokkan hasilnya dengan kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: daftarkan kelipatan 4 dari yang terkecil sampai melewati 30. Pengerjaan: mulai dari 4 lalu tambah 4 berulang kali diperoleh 4, 8, 12, 16, 20, 24, 28, 32; pendaftaran berhenti sesudah 32 karena batas 30 sudah terlewati. Latihan: daftarkan kelipatan 6 sampai melewati 40. Kunci: 6, 12, 18, 24, 30, 36, 42.</p>
   <h4>Batas Cakupan</h4>
@@ -2782,7 +2782,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pola kelipatan adalah keteraturan yang tampak pada daftar kelipatan, misalnya angka terakhir kelipatan 5 yang berjalan 5, 0, 5, 0 secara bergantian. Keteraturan semacam itu membantu menebak anggota daftar berikutnya dan menangkap kesalahan tulis, karena anggota yang melanggar pola hampir pasti salah hitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daftarkan beberapa kelipatan berurutan, lingkari bagian yang berulang, misalnya angka terakhirnya, lalu rumuskan pengulangan itu dengan kata-kata. Pakai rumusan tersebut untuk menebak anggota berikutnya dan buktikan tebakan dengan perkalian langsung.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: amati pola angka terakhir kelipatan 5 berikut: 5, 10, 15, 20, 25, 30. Pengerjaan: angka terakhirnya berjalan 5, 0, 5, 0 secara bergantian; kelipatan berurutan ganjil berakhir 5 dan yang genap berakhir 0, sehingga kelipatan sesudah 3 — lalu mengulangi langkah yang sama pada latihan "kelipatan 5 sesudah 45 berakhir angka berapa?" dan memeriksa jawaban akhir terhadap kunci 0.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: amati pola angka terakhir kelipatan 5 berikut: 5, 10, 15, 20, 25, 30. Pengerjaan: angka terakhirnya berjalan 5, 0, 5, 0 secara bergantian; kelipatan berurutan ganjil berakhir 5 dan yang genap berakhir 0, sehingga kelipatan sesudah 30 pasti berakhir 5, yaitu 35. Latihan: kelipatan 5 sesudah 45 berakhir angka berapa? Kunci: 0, sebab bilangannya 50.</p>
   <h4>Batas Cakupan</h4>
@@ -2816,7 +2816,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami cerita kelipatan, pengertian pokok kelipatan dan perkalian perlu ditegaskan lebih dulu. Kelipatan suatu bilangan adalah hasil perkalian bilangan itu dengan 1, 2, 3, dan seterusnya. Ilustrasinya, kelipatan 9 berjalan 9, 18, 27, 36 dengan langkah tetap sebesar 9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita kelipatan, urutan pengerjaannya begini. Langkah awalnya baca pengertian kelipatan dan perkalian dan perhatikan pengerjaan cerita kelipatan pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat mulai dari 6, tambah 6 terus: 6, 12, 18, 24, 30, 36.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan kelipatan 6. Pengerjaan: mulai dari 6, tambah 6 terus: 6, 12, 18, 24, 30, 36. Sesudah langkah itu dikuasai, terapkan pada latihan "kelipatan ke-7 dari 6" dan cocokkan hasilnya dengan kunci 42.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tuliskan kelipatan 6. Pengerjaan: mulai dari 6, tambah 6 terus: 6, 12, 18, 24, 30, 36. Latihan: kelipatan ke-7 dari 6. Kunci: 42.</p>
   <h4>Batas Cakupan</h4>
@@ -2881,7 +2881,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Tekanan subbab ini ada pada membulatkan faktor: Ilustrasinya, 115 dibulatkan menjadi 120 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membulatkan faktor mengikuti urutan tetap. Pertama-tama baca pengertian taksiran hasil perkalian dan perhatikan pengerjaan 30÷1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 30÷1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 30÷1. — lalu mengulangi langkah yang sama pada latihan "cari faktor dari 36" dan memeriksa jawaban akhir terhadap kunci 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: cari faktor dari 30. Pengerjaan sebagian: 30÷1=30, 30÷2=15, 30÷3=10, 30÷4 bersisa, 30÷5=6, 30÷6=5; faktor lengkapnya 1, 2, 3, 5, 6, 10, 15, 30. Latihan: cari faktor dari 36. Kunci: 1, 2, 3, 4, 6, 9, 12, 18, 36.</p>
   <h4>Batas Cakupan</h4>
@@ -2915,7 +2915,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Tekanan subbab ini ada pada menaksir hasil: Ilustrasinya, 46 dibulatkan menjadi 50 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir hasil, urutan pengerjaannya begini. Pertama-tama baca pengertian taksiran hasil perkalian dan perhatikan pengerjaan 88×6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 88 dibulatkan ke puluhan terdekat menjadi 90, lalu 90×6 = 540 dipakai sebagai taksiran.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah hasil 88×6. Pengerjaan: 88 dibulatkan ke puluhan terdekat menjadi 90, lalu 90×6 = 540 dipakai sebagai taksiran. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 63×6" dan cocokkan hasilnya dengan kunci sekitar 360.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 88×6. Pengerjaan: 88 dibulatkan ke puluhan terdekat menjadi 90, lalu 90×6 = 540 dipakai sebagai taksiran. Latihan: taksirlah 63×6. Kunci: sekitar 360.</p>
   <h4>Batas Cakupan</h4>
@@ -2944,7 +2944,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menilai kewajaran, pengertian pokok taksiran hasil perkalian perlu ditegaskan lebih dulu. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Ilustrasinya, 75 dibulatkan menjadi 80 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menilai kewajaran, urutan pengerjaannya begini. Langkah awalnya baca pengertian taksiran hasil perkalian dan perhatikan pengerjaan 129×2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 129 dibulatkan ke puluhan terdekat menjadi 130, lalu 130×2 = 260 dipakai sebagai taksiran.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 129×2. Pengerjaan: 129 dibulatkan ke puluhan terdekat menjadi 130, lalu 130×2 = 260 dipakai sebagai taksiran. — lalu mengulangi langkah yang sama pada latihan "taksirlah 27×2" dan memeriksa jawaban akhir terhadap kunci sekitar 60.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 129×2. Pengerjaan: 129 dibulatkan ke puluhan terdekat menjadi 130, lalu 130×2 = 260 dipakai sebagai taksiran. Latihan: taksirlah 27×2. Kunci: sekitar 60.</p>
   <h4>Batas Cakupan</h4>
@@ -3007,7 +3007,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membandingkan dengan hasil tepat, pengertian pokok taksiran hasil perkalian perlu ditegaskan lebih dulu. Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Ilustrasinya, 93 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membandingkan dengan hasil tepat berjalan sebagai berikut. Pertama-tama baca pengertian taksiran hasil perkalian dan perhatikan pengerjaan 56×3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 56 dibulatkan ke puluhan terdekat menjadi 60, lalu 60×3 = 180 dipakai sebagai taksiran.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah hasil 56×3. Pengerjaan: 56 dibulatkan ke puluhan terdekat menjadi 60, lalu 60×3 = 180 dipakai sebagai taksiran. — lalu mengulangi langkah yang sama pada latihan "taksirlah 33×3" dan memeriksa jawaban akhir terhadap kunci sekitar 90.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 56×3. Pengerjaan: 56 dibulatkan ke puluhan terdekat menjadi 60, lalu 60×3 = 180 dipakai sebagai taksiran. Latihan: taksirlah 33×3. Kunci: sekitar 90.</p>
   <h4>Batas Cakupan</h4>

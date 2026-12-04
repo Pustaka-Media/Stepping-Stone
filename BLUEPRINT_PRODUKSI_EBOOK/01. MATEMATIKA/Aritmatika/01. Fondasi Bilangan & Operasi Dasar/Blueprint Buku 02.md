@@ -59,7 +59,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menambah sebagai melangkah maju: Ilustrasinya, kumpulan 4 stiker digabung dengan 8 stiker menghasilkan 12 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menambah sebagai melangkah maju, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti penjumlahan dan perhatikan pengerjaan 83 + 24 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 83 + 24. Pengerjaan: satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107. — lalu mengulangi langkah yang sama pada latihan "hitung 96 + 20" dan memeriksa jawaban akhir terhadap kunci 116.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 83 + 24. Pengerjaan: satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107. Latihan: hitung 96 + 20. Kunci: 116.</p>
   <h4>Batas Cakupan</h4>
@@ -88,7 +88,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami lambang tambah, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 4 jeruk digabung dengan 6 jeruk menghasilkan 10 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab lambang tambah berjalan sebagai berikut. Langkah awalnya baca pengertian arti penjumlahan dan perhatikan pengerjaan lambang tambah pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: bacalah lambang 84 lalu tuliskan sebutan "sembilan puluh satu" menjadi lambang. Pengerjaan: 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan "seratus satu" sebagai lambang" dan cocokkan hasilnya dengan kunci 101.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 84 lalu tuliskan sebutan "sembilan puluh satu" menjadi lambang. Pengerjaan: 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91. Latihan: tuliskan "seratus satu" sebagai lambang. Kunci: 101.</p>
   <h4>Batas Cakupan</h4>
@@ -122,7 +122,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami jumlah lebih banyak, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 7 permen digabung dengan 3 permen menghasilkan 10 permen seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk jumlah lebih banyak, urutan pengerjaannya begini. Mula-mula baca pengertian arti penjumlahan dan perhatikan pengerjaan jumlah lebih banyak pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 61 yang lebih besar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bandingkan 58 dengan 51. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 58 yang lebih besar. — lalu mengulangi langkah yang sama pada latihan "bandingkan 68 dengan 61" dan memeriksa jawaban akhir terhadap kunci 68 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bandingkan 58 dengan 51. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 58 yang lebih besar. Latihan: bandingkan 68 dengan 61. Kunci: 68 lebih besar.</p>
   <h4>Batas Cakupan</h4>
@@ -151,7 +151,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Pada subbab ini tekanan diberikan pada cerita penggabungan: Ilustrasinya, kumpulan 9 apel digabung dengan 8 apel menghasilkan 17 apel seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab cerita penggabungan berjalan sebagai berikut. Pertama-tama baca pengertian arti penjumlahan dan perhatikan pengerjaan 44 + 21 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 44 + 21. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 57 + 17" dan cocokkan hasilnya dengan kunci 74.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 44 + 21. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Latihan: hitung 57 + 17. Kunci: 74.</p>
   <h4>Batas Cakupan</h4>
@@ -221,7 +221,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Dalam subbab ini pengertian tersebut difokuskan pada mengambil sebagian: Ilustrasinya, dari 13 telur diambil 6, maka yang tersisa tinggal 7 telur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengambil sebagian mengikuti urutan tetap. Mula-mula baca pengertian arti pengurangan dan perhatikan pengerjaan 36÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 36÷6.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 36÷6. — lalu mengulangi langkah yang sama pada latihan "hitung 42÷6" dan memeriksa jawaban akhir terhadap kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
@@ -250,7 +250,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Pada subbab ini tekanan diberikan pada mencari selisih: Ilustrasinya, dari 12 pensil diambil 4, maka yang tersisa tinggal 8 pensil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mencari selisih, urutan pengerjaannya begini. Mula-mula baca pengertian arti pengurangan dan perhatikan pengerjaan 98 − 64 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 98 − 64. Pengerjaan: satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 113 − 66" dan cocokkan hasilnya dengan kunci 47.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 98 − 64. Pengerjaan: satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34. Latihan: hitung 113 − 66. Kunci: 47.</p>
   <h4>Batas Cakupan</h4>
@@ -279,7 +279,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Tekanan subbab ini ada pada lambang kurang: Ilustrasinya, dari 14 apel diambil 6, maka yang tersisa tinggal 8 apel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab lambang kurang berjalan sebagai berikut. Pertama-tama baca pengertian arti pengurangan dan perhatikan pengerjaan lambang kurang pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bacalah lambang 66 lalu tuliskan sebutan "tujuh puluh tiga" menjadi lambang. Pengerjaan: 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73. — lalu mengulangi langkah yang sama pada latihan "tuliskan "delapan puluh tiga" sebagai lambang" dan memeriksa jawaban akhir terhadap kunci 83.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 66 lalu tuliskan sebutan "tujuh puluh tiga" menjadi lambang. Pengerjaan: 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73. Latihan: tuliskan "delapan puluh tiga" sebagai lambang. Kunci: 83.</p>
   <h4>Batas Cakupan</h4>
@@ -308,7 +308,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Dalam subbab ini pengertian tersebut difokuskan pada sisa setelah diambil: Ilustrasinya, dari 11 kelereng diambil 3, maka yang tersisa tinggal 8 kelereng.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan sisa setelah diambil mengikuti urutan tetap. Langkah awalnya baca pengertian arti pengurangan dan perhatikan pengerjaan 55÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 55÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 61÷6" dan cocokkan hasilnya dengan kunci hasil bagi 10 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 55÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 61÷6. Kunci: hasil bagi 10 sisa 1.</p>
   <h4>Batas Cakupan</h4>
@@ -342,7 +342,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membandingkan dua kumpulan, pengertian pokok arti pengurangan perlu ditegaskan lebih dulu. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Ilustrasinya, dari 15 buku gambar diambil 6, maka yang tersisa tinggal 9 buku gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membandingkan dua kumpulan berjalan sebagai berikut. Pertama-tama baca pengertian arti pengurangan dan perhatikan pengerjaan membandingkan dua kumpulan pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bandingkan 48 dengan 43. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar. — lalu mengulangi langkah yang sama pada latihan "bandingkan 58 dengan 53" dan memeriksa jawaban akhir terhadap kunci 58 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bandingkan 48 dengan 43. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar. Latihan: bandingkan 58 dengan 53. Kunci: 58 lebih besar.</p>
   <h4>Batas Cakupan</h4>
@@ -769,7 +769,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Saat jumlah satuan mencapai sepuluh, satu puluhan diselipkan ke tempat puluhan sebagai simpanan. Pada subbab ini tekanan diberikan pada satuan yang melampaui sembilan: Ilustrasinya, kumpulan 4 apel digabung dengan 6 apel menghasilkan 10 apel seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan satuan yang melampaui sembilan mengikuti urutan tetap. Pertama-tama baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 107 + 47 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 107 + 47 bersusun. Pengerjaan: satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 127 + 42" dan cocokkan hasilnya dengan kunci 169.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 107 + 47 bersusun. Pengerjaan: satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154. Latihan: hitung 127 + 42. Kunci: 169.</p>
   <h4>Batas Cakupan</h4>
@@ -803,7 +803,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Tekanan subbab ini ada pada menyimpan satu ke puluhan: Ilustrasinya, kumpulan 6 stiker digabung dengan 4 stiker menghasilkan 10 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyimpan satu ke puluhan, urutan pengerjaannya begini. Mula-mula baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 45 + 29 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 45 + 29 bersusun. Pengerjaan: satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74. — lalu mengulangi langkah yang sama pada latihan "hitung 65 + 24" dan memeriksa jawaban akhir terhadap kunci 89.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 45 + 29 bersusun. Pengerjaan: satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74. Latihan: hitung 65 + 24. Kunci: 89.</p>
   <h4>Batas Cakupan</h4>
@@ -837,7 +837,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menjumlah dua baris, pengertian pokok penjumlahan dengan menyimpan perlu ditegaskan lebih dulu. Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Ilustrasinya, kumpulan 8 jeruk digabung dengan 6 jeruk menghasilkan 14 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menjumlah dua baris berjalan sebagai berikut. Langkah awalnya baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 69 + 26 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 69 + 26 bersusun. Pengerjaan: satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 89 + 21" dan cocokkan hasilnya dengan kunci 110.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 69 + 26 bersusun. Pengerjaan: satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95. Latihan: hitung 89 + 21. Kunci: 110.</p>
   <h4>Batas Cakupan</h4>
@@ -866,7 +866,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan menukar urutan: Ilustrasinya, kumpulan 8 telur digabung dengan 5 telur menghasilkan 13 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan menukar urutan, urutan pengerjaannya begini. Mula-mula baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 48 + 66 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 48 + 66 bersusun. Pengerjaan: satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114. — lalu mengulangi langkah yang sama pada latihan "hitung 68 + 61" dan memeriksa jawaban akhir terhadap kunci 129.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 48 + 66 bersusun. Pengerjaan: satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114. Latihan: hitung 68 + 61. Kunci: 129.</p>
   <h4>Batas Cakupan</h4>
@@ -1120,7 +1120,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Pada subbab ini tekanan diberikan pada meminjam satu puluhan: Ilustrasinya, pengerjaan pada bilangan 88 memperlihatkan pengertian itu secara nyata. Sisi khas meminjam satu puluhan tampak ketika pengerjaan pada bilangan 55 memperlihatkan pengertian itu secara nyata. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan meminjam satu puluhan mengikuti urutan tetap. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 124 − 68 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 124 − 68 bersusun. Pengerjaan: satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 134 − 68" dan cocokkan hasilnya dengan kunci 66.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 124 − 68 bersusun. Pengerjaan: satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56. Latihan: hitung 134 − 68. Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
@@ -1205,7 +1205,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan penjumlahan: Ilustrasinya, pengerjaan pada bilangan 97 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan penjumlahan, urutan pengerjaannya begini. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 91 − 66 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 91 − 66 bersusun. Pengerjaan: satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25. — lalu mengulangi langkah yang sama pada latihan "hitung 101 − 66" dan memeriksa jawaban akhir terhadap kunci 35.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 91 − 66 bersusun. Pengerjaan: satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25. Latihan: hitung 101 − 66. Kunci: 35.</p>
   <h4>Batas Cakupan</h4>
@@ -1234,7 +1234,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika satuan tidak cukup dikurangi, satu puluhan dipecah menjadi sepuluh satuan terlebih dahulu. Pada subbab ini tekanan diberikan pada cerita pengurangan: Ilustrasinya, pengerjaan pada bilangan 65 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab cerita pengurangan berjalan sebagai berikut. Mula-mula baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 71 − 38 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 71 − 38 bersusun. Pengerjaan: satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 81 − 38" dan cocokkan hasilnya dengan kunci 43.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 71 − 38 bersusun. Pengerjaan: satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33. Latihan: hitung 81 − 38. Kunci: 43.</p>
   <h4>Batas Cakupan</h4>
@@ -1297,7 +1297,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan, pengertian pokok pengurangan dengan meminjam perlu ditegaskan lebih dulu. Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Ilustrasinya, pengerjaan pada bilangan 126 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan, urutan pengerjaannya begini. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 45 + 36 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 45 + 36 tentang meminjam satu puluhan. Pengerjaan: satuan 5 + 6 = 11, tulis 1 simpan 1; puluhan 4 + 3 + simpanan 1 = 8; gabungkan menjadi 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaa Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 54 + 36" dan cocokkan hasilnya dengan kunci 90.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 45 + 36 tentang meminjam satu puluhan. Pengerjaan: satuan 5 + 6 = 11, tulis 1 simpan 1; puluhan 4 + 3 + simpanan 1 = 8; gabungkan menjadi 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 54 + 36. Kunci: 90, dan cek baliknya memberi 54.</p>
   <h4>Batas Cakupan</h4>
@@ -1546,7 +1546,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Pada subbab ini tekanan diberikan pada menyimpan dua kali: Ilustrasinya, kumpulan 8 stiker digabung dengan 3 stiker menghasilkan 11 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyimpan dua kali mengikuti urutan tetap. Pertama-tama baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 56 + 46 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 56 + 46 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102. — lalu mengulangi langkah yang sama pada latihan "hitung 76 + 41" dan memeriksa jawaban akhir terhadap kunci 117.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 56 + 46 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102. Latihan: hitung 76 + 41. Kunci: 117.</p>
   <h4>Batas Cakupan</h4>
@@ -1575,7 +1575,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah tiga baris: Ilustrasinya, kumpulan 5 kelereng digabung dengan 4 kelereng menghasilkan 9 kelereng seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menjumlah tiga baris mengikuti urutan tetap. Pertama-tama baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 113 + 61 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 113 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 126 + 57" dan cocokkan hasilnya dengan kunci 183.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 113 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174. Latihan: hitung 126 + 57. Kunci: 183.</p>
   <h4>Batas Cakupan</h4>
@@ -1604,7 +1604,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Tekanan subbab ini ada pada memeriksa dengan taksiran: Ilustrasinya, kumpulan 9 jeruk digabung dengan 6 jeruk menghasilkan 15 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan taksiran, urutan pengerjaannya begini. Langkah awalnya baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 55 + 26 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah jumlah 55 + 26. Pengerjaan: 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81. — lalu mengulangi langkah yang sama pada latihan "taksirlah 60 + 26" dan memeriksa jawaban akhir terhadap kunci sekitar 90.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah jumlah 55 + 26. Pengerjaan: 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81. Latihan: taksirlah 60 + 26. Kunci: sekitar 90.</p>
   <h4>Batas Cakupan</h4>
@@ -1633,7 +1633,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Pada subbab ini tekanan diberikan pada hasil lebih dari seribu: Ilustrasinya, kumpulan 3 telur digabung dengan 2 telur menghasilkan 5 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk hasil lebih dari seribu, urutan pengerjaannya begini. Mula-mula baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 104 + 42 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 104 + 42. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 117 + 38" dan cocokkan hasilnya dengan kunci 155.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 104 + 42. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146. Latihan: hitung 117 + 38. Kunci: 155.</p>
   <h4>Batas Cakupan</h4>
@@ -1674,7 +1674,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Tekanan subbab ini ada pada meminjam dua kali: Ilustrasinya, dari 15 buku gambar diambil 8, maka yang tersisa tinggal 7 buku gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan meminjam dua kali mengikuti urutan tetap. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 102 − 28 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 102 − 28 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74. — lalu mengulangi langkah yang sama pada latihan "hitung 112 − 28" dan memeriksa jawaban akhir terhadap kunci 84.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 102 − 28 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74. Latihan: hitung 112 − 28. Kunci: 84.</p>
   <h4>Batas Cakupan</h4>
@@ -1703,7 +1703,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Dalam subbab ini pengertian tersebut difokuskan pada nol di tengah bilangan: Ilustrasinya, dari 16 telur diambil 8, maka yang tersisa tinggal 8 telur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab nol di tengah bilangan berjalan sebagai berikut. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 118 − 32 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 118 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 133 − 34" dan cocokkan hasilnya dengan kunci 99.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 118 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86. Latihan: hitung 133 − 34. Kunci: 99.</p>
   <h4>Batas Cakupan</h4>
@@ -1737,7 +1737,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Pada subbab ini tekanan diberikan pada memeriksa dengan penjumlahan: Ilustrasinya, dari 8 telur diambil 5, maka yang tersisa tinggal 3 telur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan penjumlahan, urutan pengerjaannya begini. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 56 − 22 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 56 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34. — lalu mengulangi langkah yang sama pada latihan "hitung 71 − 24" dan memeriksa jawaban akhir terhadap kunci 47.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 56 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34. Latihan: hitung 71 − 24. Kunci: 47.</p>
   <h4>Batas Cakupan</h4>
@@ -1771,7 +1771,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami soal uang, pengertian pokok pengurangan bersusun tiga angka perlu ditegaskan lebih dulu. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Ilustrasinya, dari 5 apel diambil 2, maka yang tersisa tinggal 3 apel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk soal uang, urutan pengerjaannya begini. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 4500 − 3500 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kembalian = 4500 − 3500 = Rp1000.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: harga belanjaan Rp3500, dibayar dengan Rp4500. Pengerjaan: kembalian = 4500 − 3500 = Rp1000. Sesudah langkah itu dikuasai, terapkan pada latihan "harga Rp4500, dibayar Rp5500" dan cocokkan hasilnya dengan kunci Rp1000.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: harga belanjaan Rp3500, dibayar dengan Rp4500. Pengerjaan: kembalian = 4500 − 3500 = Rp1000. Latihan: harga Rp4500, dibayar Rp5500. Kunci: Rp1000.</p>
   <h4>Batas Cakupan</h4>
@@ -1805,7 +1805,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Pada subbab ini tekanan diberikan pada kesalahan yang sering terjadi: Ilustrasinya, dari 6 apel diambil 2, maka yang tersisa tinggal 4 apel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kesalahan yang sering terjadi mengikuti urutan tetap. Pertama-tama baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 86 − 22 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 86 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64. — lalu mengulangi langkah yang sama pada latihan "hitung 101 − 24" dan memeriksa jawaban akhir terhadap kunci 77.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 86 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64. Latihan: hitung 101 − 24. Kunci: 77.</p>
   <h4>Batas Cakupan</h4>
@@ -1868,7 +1868,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Meminjam dua kali, pengertian pokok pengurangan bersusun tiga angka perlu ditegaskan lebih dulu. Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Ilustrasinya, dari 12 pensil diambil 3, maka yang tersisa tinggal 9 pensil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Meminjam dua kali mengikuti urutan tetap. Langkah awalnya baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 124 + 22 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 124 + 22 tentang meminjam dua kali. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 2 = 14; gabungkan menjadi 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 133 + 22" dan memeriksa jawaban akhir terhadap kunci 155.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 124 + 22 tentang meminjam dua kali. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 2 = 14; gabungkan menjadi 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 22. Kunci: 155, dan cek baliknya memberi 133.</p>
   <h4>Batas Cakupan</h4>
@@ -2251,7 +2251,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Pada subbab ini tekanan diberikan pada membulatkan ke puluhan: Ilustrasinya, 64 dibulatkan menjadi 60 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membulatkan ke puluhan berjalan sebagai berikut. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 65 + 43 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 65 + 43. Pengerjaan: 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 70 + 43" dan cocokkan hasilnya dengan kunci sekitar 110.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah jumlah 65 + 43. Pengerjaan: 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108. Latihan: taksirlah 70 + 43. Kunci: sekitar 110.</p>
   <h4>Batas Cakupan</h4>
@@ -2285,7 +2285,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Dalam subbab ini pengertian tersebut difokuskan pada membulatkan ke ratusan: Ilustrasinya, 85 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan. Satu gambaran yang hanya dibahas di sini: 79 dibulatkan menjadi 80 sebelum hasil akhirnya diperkirakan. Dari gambaran itu pembaca melihat wujud nyata membulatkan ke ratusan dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 126 dibulatkan menjadi 130 sebelum hasil akhirnya diperkirakan. Keadaan itu dipakai untuk menunjukkan maksud membulatkan ke ratusan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membulatkan ke ratusan, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 123 + 54 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. — lalu mengulangi langkah yang sama pada latihan "taksirlah 128 + 54" dan memeriksa jawaban akhir terhadap kunci sekitar 180.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. Latihan: taksirlah 128 + 54. Kunci: sekitar 180.</p>
   <h4>Batas Cakupan</h4>
@@ -2314,7 +2314,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Tekanan subbab ini ada pada menaksir jumlah: Ilustrasinya, 57 dibulatkan menjadi 60 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menaksir jumlah mengikuti urutan tetap. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 55 + 25 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 55 + 25. Pengerjaan: 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 60 + 25" dan cocokkan hasilnya dengan kunci sekitar 90.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah jumlah 55 + 25. Pengerjaan: 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80. Latihan: taksirlah 60 + 25. Kunci: sekitar 90.</p>
   <h4>Batas Cakupan</h4>
@@ -2374,7 +2374,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Dalam subbab ini pengertian tersebut difokuskan pada memutuskan taksiran cukup: Ilustrasinya, 114 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memutuskan taksiran cukup mengikuti urutan tetap. Langkah awalnya baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 69 + 56 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 69 + 56. Pengerjaan: 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 74 + 56" dan cocokkan hasilnya dengan kunci sekitar 130.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah jumlah 69 + 56. Pengerjaan: 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125. Latihan: taksirlah 74 + 56. Kunci: sekitar 130.</p>
   <h4>Batas Cakupan</h4>
@@ -2792,7 +2792,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Pada subbab ini tekanan diberikan pada menjumlah belanja: Ilustrasinya, membayar Rp4000 dengan uang Rp6500 menyisakan kembalian Rp2500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menjumlah belanja mengikuti urutan tetap. Pertama-tama baca pengertian uang dan kembalian dan perhatikan pengerjaan 7500 − 4500 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kembalian = 7500 − 4500 = Rp3000.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: harga belanjaan Rp4500, dibayar dengan Rp7500. Pengerjaan: kembalian = 7500 − 4500 = Rp3000. — lalu mengulangi langkah yang sama pada latihan "harga Rp5500, dibayar Rp8500" dan memeriksa jawaban akhir terhadap kunci Rp3000.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp7500. Pengerjaan: kembalian = 7500 − 4500 = Rp3000. Latihan: harga Rp5500, dibayar Rp8500. Kunci: Rp3000.</p>
   <h4>Batas Cakupan</h4>
@@ -2821,7 +2821,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Pada subbab ini tekanan diberikan pada menghitung kembalian: Ilustrasinya, membayar Rp7500 dengan uang Rp8500 menyisakan kembalian Rp1000. Pembeda nyatanya terletak pada keadaan berikut: membayar Rp6500 dengan uang Rp9500 menyisakan kembalian Rp3000. Keadaan itu dipakai untuk menunjukkan maksud menghitung kembalian secara khusus. Sisi khas menghitung kembalian tampak ketika membayar Rp5000 dengan uang Rp6000 menyisakan kembalian Rp1000. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu membayar Rp3500 dengan uang Rp5000 menyisakan kembalian Rp1500; keadaan tersebut menjadi ciri menghitung kembalian pada bab ini. Satu gambaran yang hanya dibahas di sini: membayar Rp4500 dengan uang Rp7000 menyisakan kembalian Rp2500. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Sisi khas menghitung kembalian tampak ketika membayar Rp3500 dengan uang Rp5500 menyisakan kembalian Rp2000. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: membayar Rp6000 dengan uang Rp8500 menyisakan kembalian Rp2500. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Satu gambaran yang hanya dibahas di sini: membayar Rp6000 dengan uang Rp8500 menyisakan kembalian Rp2500. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: membayar Rp5500 dengan uang Rp8000 menyisakan kembalian Rp2500. Keadaan itu dipakai untuk menunjukkan maksud menghitung kembalian secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menghitung kembalian, urutan pengerjaannya begini. Pertama-tama baca pengertian uang dan kembalian dan perhatikan pengerjaan 10000 − 7500 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kembalian = 10000 − 7500 = Rp2500.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Sesudah langkah itu dikuasai, terapkan pada latihan "harga Rp8500, dibayar Rp11000" dan cocokkan hasilnya dengan kunci Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Wujud lain persoalan yang sama dialami Eko di warung ibu: harga belanjaan Rp7000, dibayar dengan Rp8500. Pengerjaan: kembalian = 8500 − 7000 = Rp1500. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung kembalian tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
@@ -2850,7 +2850,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa uang cukup: Ilustrasinya, membayar Rp4500 dengan uang Rp6500 menyisakan kembalian Rp2000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa uang cukup berjalan sebagai berikut. Mula-mula baca pengertian uang dan kembalian dan perhatikan pengerjaan 6500 − 4000 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kembalian = 6500 − 4000 = Rp2500.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: harga belanjaan Rp4000, dibayar dengan Rp6500. Pengerjaan: kembalian = 6500 − 4000 = Rp2500. — lalu mengulangi langkah yang sama pada latihan "harga Rp5000, dibayar Rp7500" dan memeriksa jawaban akhir terhadap kunci Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: harga belanjaan Rp4000, dibayar dengan Rp6500. Pengerjaan: kembalian = 6500 − 4000 = Rp2500. Latihan: harga Rp5000, dibayar Rp7500. Kunci: Rp2500.</p>
   <h4>Batas Cakupan</h4>
@@ -2884,7 +2884,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Dalam subbab ini pengertian tersebut difokuskan pada selisih harga: Ilustrasinya, membayar Rp6500 dengan uang Rp7500 menyisakan kembalian Rp1000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab selisih harga berjalan sebagai berikut. Pertama-tama baca pengertian uang dan kembalian dan perhatikan pengerjaan 5500 − 4500 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kembalian = 5500 − 4500 = Rp1000.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: harga belanjaan Rp4500, dibayar dengan Rp5500. Pengerjaan: kembalian = 5500 − 4500 = Rp1000. Sesudah langkah itu dikuasai, terapkan pada latihan "harga Rp5500, dibayar Rp6500" dan cocokkan hasilnya dengan kunci Rp1000.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp5500. Pengerjaan: kembalian = 5500 − 4500 = Rp1000. Latihan: harga Rp5500, dibayar Rp6500. Kunci: Rp1000.</p>
   <h4>Batas Cakupan</h4>
