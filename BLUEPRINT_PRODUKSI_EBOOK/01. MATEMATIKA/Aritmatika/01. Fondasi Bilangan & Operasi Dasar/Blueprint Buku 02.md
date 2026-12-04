@@ -61,7 +61,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menambah sebagai melangkah maju, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti penjumlahan dan perhatikan pengerjaan 83 + 24 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 83 + 24. Pengerjaan: satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107. Latihan: hitung 96 + 20. Kunci: 116. Angka 6 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 83 + 24. Pengerjaan: satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107. Latihan: hitung 96 + 20. Kunci: 116.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menambah sebagai melangkah maju. Materi "Lambang tambah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -82,15 +82,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama arti penjumlahan dibedah dari sisi lambang tambah</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
+    <li>Keterampilan menuntaskan "tuliskan "seratus satu" sebagai lambang." dalam konteks arti penjumlahan sampai memperoleh kunci 101</li>
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami lambang tambah, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 4 jeruk digabung dengan 6 jeruk menghasilkan 10 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab lambang tambah berjalan sebagai berikut. Langkah awalnya baca pengertian arti penjumlahan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91.</p>
+  <p>Prosedur pada subbab lambang tambah berjalan sebagai berikut. Langkah awalnya baca pengertian arti penjumlahan dan perhatikan pengerjaan lambang tambah pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 84 lalu tuliskan sebutan "sembilan puluh satu" menjadi lambang. Pengerjaan: 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91. Latihan: tuliskan "seratus satu" sebagai lambang. Kunci: 101. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah lambang 84 lalu tuliskan sebutan "sembilan puluh satu" menjadi lambang. Pengerjaan: 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91. Latihan: tuliskan "seratus satu" sebagai lambang. Kunci: 101.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lambang tambah; kelanjutannya pada "Jumlah lebih banyak" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -116,21 +116,21 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama arti penjumlahan dibedah dari sisi jumlah lebih banyak</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Keterampilan menuntaskan "bandingkan 68 dengan 61." dalam konteks arti penjumlahan sampai memperoleh kunci 68 lebih besar</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami jumlah lebih banyak, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 7 permen digabung dengan 3 permen menghasilkan 10 permen seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk jumlah lebih banyak, urutan pengerjaannya begini. Mula-mula baca pengertian arti penjumlahan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 61 yang lebih besar.</p>
+  <p>Untuk jumlah lebih banyak, urutan pengerjaannya begini. Mula-mula baca pengertian arti penjumlahan dan perhatikan pengerjaan jumlah lebih banyak pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 61 yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 58 dengan 51. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 58 yang lebih besar. Latihan: bandingkan 68 dengan 61. Kunci: 68 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bandingkan 58 dengan 51. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 58 yang lebih besar. Latihan: bandingkan 68 dengan 61. Kunci: 68 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas jumlah lebih banyak; kelanjutannya pada "Cerita penggabungan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Lambang tambah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita penggabungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab jumlah lebih banyak., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab ini adalah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
@@ -153,7 +153,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab cerita penggabungan berjalan sebagai berikut. Pertama-tama baca pengertian arti penjumlahan dan perhatikan pengerjaan 44 + 21 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 44 + 21. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Latihan: hitung 57 + 17. Kunci: 74. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 44 + 21. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Latihan: hitung 57 + 17. Kunci: 74.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya cerita penggabungan. Materi "penerapan Menggabungkan dua kumpulan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -187,7 +187,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Menggabungkan dua kumpulan pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian arti penjumlahan dan perhatikan pengerjaan 124 + 62 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 4 + 2 = 6; puluhan 12 + 6 = 18; gabungkan menjadi 186.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 124 + 62. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 6 = 18; gabungkan menjadi 186. Latihan: hitung 137 + 58. Kunci: 195. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 124 + 62. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 6 = 18; gabungkan menjadi 186. Latihan: hitung 137 + 58. Kunci: 195.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Arti pengurangan".</p>
   <h4>Keterkaitan</h4>
@@ -223,7 +223,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan mengambil sebagian mengikuti urutan tetap. Mula-mula baca pengertian arti pengurangan dan perhatikan pengerjaan 36÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 36÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7. Angka 6 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengambil sebagian. Materi "Mencari selisih" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -252,7 +252,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mencari selisih, urutan pengerjaannya begini. Mula-mula baca pengertian arti pengurangan dan perhatikan pengerjaan 98 − 64 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 98 − 64. Pengerjaan: satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34. Latihan: hitung 113 − 66. Kunci: 47. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 98 − 64. Pengerjaan: satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34. Latihan: hitung 113 − 66. Kunci: 47.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mencari selisih. Materi "Lambang kurang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -273,21 +273,21 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti arti pengurangan yang menjadi perhatian di sini ialah lambang kurang</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
+    <li>Keterampilan menuntaskan "tuliskan "delapan puluh tiga" sebagai lambang." dalam konteks arti pengurangan sampai memperoleh kunci 83</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Tekanan subbab ini ada pada lambang kurang: Ilustrasinya, dari 14 apel diambil 6, maka yang tersisa tinggal 8 apel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab lambang kurang berjalan sebagai berikut. Pertama-tama baca pengertian arti pengurangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73.</p>
+  <p>Prosedur pada subbab lambang kurang berjalan sebagai berikut. Pertama-tama baca pengertian arti pengurangan dan perhatikan pengerjaan lambang kurang pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 66 lalu tuliskan sebutan "tujuh puluh tiga" menjadi lambang. Pengerjaan: 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73. Latihan: tuliskan "delapan puluh tiga" sebagai lambang. Kunci: 83. Latihan memakai bilangan lain, antara lain 6 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah lambang 66 lalu tuliskan sebutan "tujuh puluh tiga" menjadi lambang. Pengerjaan: 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73. Latihan: tuliskan "delapan puluh tiga" sebagai lambang. Kunci: 83.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lambang kurang. Materi "Sisa setelah diambil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Mencari selisih", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Sisa setelah diambil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab lambang kurang., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab ini adalah tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
@@ -310,7 +310,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan sisa setelah diambil mengikuti urutan tetap. Langkah awalnya baca pengertian arti pengurangan dan perhatikan pengerjaan 55÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 55÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 61÷6. Kunci: hasil bagi 10 sisa 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 55÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 61÷6. Kunci: hasil bagi 10 sisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas sisa setelah diambil; kelanjutannya pada "Membandingkan dua kumpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -336,21 +336,21 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok arti pengurangan ditinjau khusus lewat membandingkan dua kumpulan</li>
-    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Keterampilan menuntaskan "bandingkan 58 dengan 53." dalam konteks arti pengurangan sampai memperoleh kunci 58 lebih besar</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membandingkan dua kumpulan, pengertian pokok arti pengurangan perlu ditegaskan lebih dulu. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Ilustrasinya, dari 15 buku gambar diambil 6, maka yang tersisa tinggal 9 buku gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membandingkan dua kumpulan berjalan sebagai berikut. Pertama-tama baca pengertian arti pengurangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar.</p>
+  <p>Prosedur pada subbab membandingkan dua kumpulan berjalan sebagai berikut. Pertama-tama baca pengertian arti pengurangan dan perhatikan pengerjaan membandingkan dua kumpulan pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 48 dengan 43. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar. Latihan: bandingkan 58 dengan 53. Kunci: 58 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bandingkan 48 dengan 43. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar. Latihan: bandingkan 58 dengan 53. Kunci: 58 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membandingkan dua kumpulan; sambungan materinya diteruskan pada bab berikutnya, "Fakta dasar sampai sepuluh".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Sisa setelah diambil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Fakta dasar sampai sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab membandingkan dua kumpulan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dua kumpulan ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada membandingkan dua kumpulan ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
@@ -380,7 +380,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pasangan bilangan sepuluh, urutan pengerjaannya begini. Langkah awalnya baca pengertian fakta dasar sampai sepuluh dan perhatikan pengerjaan 72 + 34 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 2 + 4 = 6; puluhan 7 + 3 = 10; gabungkan menjadi 106.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 72 + 34. Pengerjaan: satuan 2 + 4 = 6; puluhan 7 + 3 = 10; gabungkan menjadi 106. Latihan: hitung 85 + 30. Kunci: 115. Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 72 + 34. Pengerjaan: satuan 2 + 4 = 6; puluhan 7 + 3 = 10; gabungkan menjadi 106. Latihan: hitung 85 + 30. Kunci: 115.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pasangan bilangan sepuluh; pokok "Penjumlahan cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -414,7 +414,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab penjumlahan cepat berjalan sebagai berikut. Langkah awalnya baca pengertian fakta dasar sampai sepuluh dan perhatikan pengerjaan 63 + 44 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 3 + 4 = 7; puluhan 6 + 4 = 10; gabungkan menjadi 107.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 63 + 44. Pengerjaan: satuan 3 + 4 = 7; puluhan 6 + 4 = 10; gabungkan menjadi 107. Latihan: hitung 76 + 40. Kunci: 116. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 63 + 44. Pengerjaan: satuan 3 + 4 = 7; puluhan 6 + 4 = 10; gabungkan menjadi 107. Latihan: hitung 76 + 40. Kunci: 116.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penjumlahan cepat; pokok "Pengurangan cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -448,7 +448,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab pengurangan cepat berjalan sebagai berikut. Mula-mula baca pengertian fakta dasar sampai sepuluh dan perhatikan pengerjaan 56 − 21 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 6 − 1 = 5; puluhan 5 − 2 = 3; hasilnya 35.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 56 − 21. Pengerjaan: satuan 6 − 1 = 5; puluhan 5 − 2 = 3; hasilnya 35. Latihan: hitung 71 − 23. Kunci: 48. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 56 − 21. Pengerjaan: satuan 6 − 1 = 5; puluhan 5 − 2 = 3; hasilnya 35. Latihan: hitung 71 − 23. Kunci: 48.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pengurangan cepat; kelanjutannya pada "Keluarga fakta" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -477,7 +477,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab keluarga fakta berjalan sebagai berikut. Mula-mula baca pengertian fakta dasar sampai sepuluh dan perhatikan pengerjaan 102 + 53 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 2 + 3 = 5; puluhan 10 + 5 = 15; gabungkan menjadi 155.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 102 + 53. Pengerjaan: satuan 2 + 3 = 5; puluhan 10 + 5 = 15; gabungkan menjadi 155. Latihan: hitung 115 + 49. Kunci: 164. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 102 + 53. Pengerjaan: satuan 2 + 3 = 5; puluhan 10 + 5 = 15; gabungkan menjadi 155. Latihan: hitung 115 + 49. Kunci: 164.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada keluarga fakta; pokok "Latihan bermakna" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -511,7 +511,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan latihan bermakna mengikuti urutan tetap. Mula-mula baca pengertian fakta dasar sampai sepuluh dan perhatikan pengerjaan 101 + 33 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 1 + 3 = 4; puluhan 10 + 3 = 13; gabungkan menjadi 134.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 101 + 33. Pengerjaan: satuan 1 + 3 = 4; puluhan 10 + 3 = 13; gabungkan menjadi 134. Latihan: hitung 114 + 29. Kunci: 143. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 101 + 33. Pengerjaan: satuan 1 + 3 = 4; puluhan 10 + 3 = 13; gabungkan menjadi 134. Latihan: hitung 114 + 29. Kunci: 143.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas latihan bermakna; kelanjutannya pada "penerapan Pasangan bilangan sepuluh pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -545,7 +545,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab penerapan Pasangan bilangan sepuluh pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian fakta dasar sampai sepuluh dan perhatikan pengerjaan 112 + 63 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 2 + 3 = 5; puluhan 11 + 6 = 17; gabungkan menjadi 175.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 112 + 63. Pengerjaan: satuan 2 + 3 = 5; puluhan 11 + 6 = 17; gabungkan menjadi 175. Latihan: hitung 125 + 59. Kunci: 184. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 112 + 63. Pengerjaan: satuan 2 + 3 = 5; puluhan 11 + 6 = 17; gabungkan menjadi 175. Latihan: hitung 125 + 59. Kunci: 184.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Pasangan bilangan sepuluh pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -574,7 +574,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh mengikuti urutan tetap. Mula-mula baca pengertian fakta dasar sampai sepuluh dan perhatikan pengerjaan 104 + 55 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 159; pengerjaan balik 159 − 55 = 104 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 104 + 55. Pengerjaan: jumlahnya 159; pengerjaan balik 159 − 55 = 104 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 113 + 55. Kunci: 168, dan cek baliknya memberi 113. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: periksa pengerjaan 104 + 55 tentang pasangan bilangan sepuluh. Pengerjaan: satuan 4 + 5 = 9; puluhan 10 + 5 = 15; gabungkan menjadi 159; pengerjaan balik 159 − 55 = 104 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 113 + 55. Kunci: 168, dan cek baliknya memberi 113.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan tanpa menyimpan".</p>
   <h4>Keterkaitan</h4>
@@ -615,7 +615,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjumlah satuan dengan satuan mengikuti urutan tetap. Mula-mula baca pengertian penjumlahan tanpa menyimpan dan perhatikan pengerjaan 86 + 66 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 8 + 6 + 1 simpanan = 15; hasilnya 152.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 86 + 66 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 8 + 6 + 1 simpanan = 15; hasilnya 152. Latihan: hitung 106 + 61. Kunci: 167. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 86 + 66 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 8 + 6 + 1 simpanan = 15; hasilnya 152. Latihan: hitung 106 + 61. Kunci: 167.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah satuan dengan satuan; kelanjutannya pada "Menjumlah puluhan dengan puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -644,7 +644,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menjumlah puluhan dengan puluhan, urutan pengerjaannya begini. Mula-mula baca pengertian penjumlahan tanpa menyimpan dan perhatikan pengerjaan 47 + 26 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 73.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 47 + 26 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 73. Latihan: hitung 67 + 21. Kunci: 88. Latihan memakai bilangan lain, antara lain 6 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 47 + 26 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 73. Latihan: hitung 67 + 21. Kunci: 88.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menjumlah puluhan dengan puluhan. Materi "Menulis bersusun rapi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -673,7 +673,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab menulis bersusun rapi berjalan sebagai berikut. Langkah awalnya baca pengertian penjumlahan tanpa menyimpan dan perhatikan pengerjaan 98 + 58 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 8 + 8 = 16, tulis 6 simpan 1; puluhan 9 + 5 + 1 simpanan = 15; hasilnya 156.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 98 + 58 bersusun. Pengerjaan: satuan 8 + 8 = 16, tulis 6 simpan 1; puluhan 9 + 5 + 1 simpanan = 15; hasilnya 156. Latihan: hitung 118 + 53. Kunci: 171. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 98 + 58 bersusun. Pengerjaan: satuan 8 + 8 = 16, tulis 6 simpan 1; puluhan 9 + 5 + 1 simpanan = 15; hasilnya 156. Latihan: hitung 118 + 53. Kunci: 171.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis bersusun rapi. Materi "Menjumlah tiga bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -707,7 +707,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjumlah tiga bilangan mengikuti urutan tetap. Langkah awalnya baca pengertian penjumlahan tanpa menyimpan dan perhatikan pengerjaan 66 + 48 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 6 + 8 = 14, tulis 4 simpan 1; puluhan 6 + 4 + 1 simpanan = 11; hasilnya 114.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 66 + 48 bersusun. Pengerjaan: satuan 6 + 8 = 14, tulis 4 simpan 1; puluhan 6 + 4 + 1 simpanan = 11; hasilnya 114. Latihan: hitung 86 + 43. Kunci: 129. Latihan memakai bilangan lain, antara lain 9 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 66 + 48 bersusun. Pengerjaan: satuan 6 + 8 = 14, tulis 4 simpan 1; puluhan 6 + 4 + 1 simpanan = 11; hasilnya 114. Latihan: hitung 86 + 43. Kunci: 129.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah tiga bilangan; kelanjutannya pada "Peran angka nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -736,7 +736,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab peran angka nol berjalan sebagai berikut. Pertama-tama baca pengertian penjumlahan tanpa menyimpan dan perhatikan pengerjaan 129 + 27 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 9 + 7 = 16, tulis 6 simpan 1; puluhan 12 + 2 + 1 simpanan = 15; hasilnya 156.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 129 + 27 bersusun. Pengerjaan: satuan 9 + 7 = 16, tulis 6 simpan 1; puluhan 12 + 2 + 1 simpanan = 15; hasilnya 156. Latihan: hitung 149 + 22. Kunci: 171. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 129 + 27 bersusun. Pengerjaan: satuan 9 + 7 = 16, tulis 6 simpan 1; puluhan 12 + 2 + 1 simpanan = 15; hasilnya 156. Latihan: hitung 149 + 22. Kunci: 171.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada peran angka nol; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan dengan menyimpan".</p>
   <h4>Keterkaitan</h4>
@@ -777,7 +777,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan satuan yang melampaui sembilan mengikuti urutan tetap. Pertama-tama baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 107 + 47 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 107 + 47 bersusun. Pengerjaan: satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154. Latihan: hitung 127 + 42. Kunci: 169. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 107 + 47 bersusun. Pengerjaan: satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154. Latihan: hitung 127 + 42. Kunci: 169.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya satuan yang melampaui sembilan. Materi "Menyimpan satu ke puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -811,7 +811,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menyimpan satu ke puluhan, urutan pengerjaannya begini. Mula-mula baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 45 + 29 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 45 + 29 bersusun. Pengerjaan: satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74. Latihan: hitung 65 + 24. Kunci: 89. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 45 + 29 bersusun. Pengerjaan: satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74. Latihan: hitung 65 + 24. Kunci: 89.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan satu ke puluhan; pokok "Menjumlah dua baris" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -845,7 +845,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab menjumlah dua baris berjalan sebagai berikut. Langkah awalnya baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 69 + 26 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 69 + 26 bersusun. Pengerjaan: satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95. Latihan: hitung 89 + 21. Kunci: 110. Angka 6 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 69 + 26 bersusun. Pengerjaan: satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95. Latihan: hitung 89 + 21. Kunci: 110.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah dua baris; kelanjutannya pada "Memeriksa dengan menukar urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -874,7 +874,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa dengan menukar urutan, urutan pengerjaannya begini. Mula-mula baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 48 + 66 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 48 + 66 bersusun. Pengerjaan: satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114. Latihan: hitung 68 + 61. Kunci: 129. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 48 + 66 bersusun. Pengerjaan: satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114. Latihan: hitung 68 + 61. Kunci: 129.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan menukar urutan; pokok "Penjumlahan tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -908,9 +908,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada penjumlahan dengan menyimpan, penjumlahan tiga angka dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108. Angka 3 dan 4 pada latihan sengaja d</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan penjumlahan tiga angka mengikuti alur contoh subbab ini: Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari  Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 67 + 41" dan berhenti hanya bila kunci 108 tercapai.</p>
+  <p>Kerjakan penjumlahan tiga angka mengikuti alur contoh subbab ini: Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada penjumlahan tiga angka dalam penjumlahan dengan menyimpan; pokok penerapan satuan yang melampaui sembilan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -937,7 +937,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Satuan yang melampaui sembilan pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 77 + 26 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 7 + 2 + 1 simpanan = 10; hasilnya 103.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 77 + 26 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 7 + 2 + 1 simpanan = 10; hasilnya 103. Latihan: hitung 97 + 21. Kunci: 118. Latihan memakai bilangan lain, antara lain 6 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 77 + 26 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 7 + 2 + 1 simpanan = 10; hasilnya 103. Latihan: hitung 97 + 21. Kunci: 118.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan tanpa meminjam".</p>
   <h4>Keterkaitan</h4>
@@ -973,7 +973,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengurangi satuan, urutan pengerjaannya begini. Pertama-tama baca pengertian pengurangan tanpa meminjam dan perhatikan pengerjaan 114 − 47 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 10 − 4 = 6; hasilnya 67.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 114 − 47 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 10 − 4 = 6; hasilnya 67. Latihan: hitung 124 − 47. Kunci: 77. Latihan memakai bilangan lain, antara lain 6 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 114 − 47 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 10 − 4 = 6; hasilnya 67. Latihan: hitung 124 − 47. Kunci: 77.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengurangi satuan. Materi "Mengurangi puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1002,7 +1002,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengurangi puluhan, urutan pengerjaannya begini. Mula-mula baca pengertian pengurangan tanpa meminjam dan perhatikan pengerjaan 83 − 58 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 7 − 5 = 2; hasilnya 25.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 83 − 58 bersusun. Pengerjaan: satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 7 − 5 = 2; hasilnya 25. Latihan: hitung 93 − 58. Kunci: 35. Angka 7 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 83 − 58 bersusun. Pengerjaan: satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 7 − 5 = 2; hasilnya 25. Latihan: hitung 93 − 58. Kunci: 35.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengurangi puluhan; kelanjutannya pada "Menulis pengurangan bersusun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1031,7 +1031,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab menulis pengurangan bersusun berjalan sebagai berikut. Mula-mula baca pengertian pengurangan tanpa meminjam dan perhatikan pengerjaan 84 − 46 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 4 lebih kecil dari 6, pinjam satu puluhan: 14 − 6 = 8; puluhan tersisa 7 − 4 = 3; hasilnya 38.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 84 − 46 bersusun. Pengerjaan: satuan 4 lebih kecil dari 6, pinjam satu puluhan: 14 − 6 = 8; puluhan tersisa 7 − 4 = 3; hasilnya 38. Latihan: hitung 94 − 46. Kunci: 48. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 84 − 46 bersusun. Pengerjaan: satuan 4 lebih kecil dari 6, pinjam satu puluhan: 14 − 6 = 8; puluhan tersisa 7 − 4 = 3; hasilnya 38. Latihan: hitung 94 − 46. Kunci: 48.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis pengurangan bersusun. Materi "Mengurangi dengan nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1053,27 +1053,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengurangi dengan nol secara berurutan dan tidak melompat langkah.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil mengurangi dengan nol dalam rangkaian pengurangan tanpa meminjam tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 93 − 26" berkunci 67 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian pengurangan tanpa meminjam, lalu menyempit ke mengurangi dengan nol</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah mengurangi dengan nol: pengertian, pengerjaan, dan pemeriksaannya di dalam pengurangan tanpa meminjam.</li>
     <li>Latihan berjenjang memakai pengerjaan 83 − 26 dan soal-soal setara dengannya</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Kebiasaan memeriksa kembali jawaban mengurangi dengan nol dengan jalan balik, terutama sesudah mengerjakan "hitung 93 − 26" yang berkunci 67.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Dalam subbab ini pengertian tersebut difokuskan pada mengurangi dengan nol: Ilustrasinya, pengerjaan pada bilangan 114 memperlihatkan pengertian itu secara nyata.</p>
+  <p>Mengurangi dengan nol berarti pokok yang dikerjakan pada contoh berikut dalam pengurangan tanpa meminjam: Contoh: hitung 83 − 26 bersusun. Pengerjaan: satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 7 − 2 = 5; hasilnya 57. Latihan: hitung 93 − 26. Kunci: 67. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengurangi dengan nol mengikuti urutan tetap. Pertama-tama baca pengertian pengurangan tanpa meminjam dan perhatikan pengerjaan 83 − 26 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 7 − 2 = 5; hasilnya 57.</p>
+  <p>Prosedur mengurangi dengan nol: tiru pengerjaan contohnya (Contoh: hitung 83 − 26 bersusun. Pengerjaan: satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 7 − 2 = 5; hasilnya 57. Latihan: hitung 93 − 26. Kunci: 67.), terapkan langkah yang sama pada latihan "hitung 93 − 26", lalu cocokkan hasilnya dengan kunci 67.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 83 − 26 bersusun. Pengerjaan: satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 7 − 2 = 5; hasilnya 57. Latihan: hitung 93 − 26. Kunci: 67. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 83 − 26 bersusun. Pengerjaan: satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 7 − 2 = 5; hasilnya 57. Latihan: hitung 93 − 26. Kunci: 67.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mengurangi dengan nol. Materi "Hasil nol" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Yang diselesaikan di sini ialah mengurangi dengan nol saja; begitu pembahasan menyentuh hasil nol, wilayahnya berpindah ke subbab berikutnya dalam pengurangan tanpa meminjam.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis pengurangan bersusun" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Hasil nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi dengan nol., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah menulis pengurangan bersusun, pembahasan bergerak ke mengurangi dengan nol dan hasilnya menjadi modal memasuki hasil nol. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi dengan nol.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat mengurangi dengan nol ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Karena itu hasil pengerjaan 83 − 26 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada mengurangi dengan nol karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 93 − 26" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 67.</p>
   </details>
 
   <details>
@@ -1094,7 +1094,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk hasil nol, urutan pengerjaannya begini. Mula-mula baca pengertian pengurangan tanpa meminjam dan perhatikan pengerjaan 43 − 36 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 3 − 3 = 0; hasilnya 7.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 43 − 36 bersusun. Pengerjaan: satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 3 − 3 = 0; hasilnya 7. Latihan: hitung 53 − 36. Kunci: 17. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 43 − 36 bersusun. Pengerjaan: satuan 3 lebih kecil dari 6, pinjam satu puluhan: 13 − 6 = 7; puluhan tersisa 3 − 3 = 0; hasilnya 7. Latihan: hitung 53 − 36. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hasil nol; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan dengan meminjam".</p>
   <h4>Keterkaitan</h4>
@@ -1135,7 +1135,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan meminjam satu puluhan mengikuti urutan tetap. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 124 − 68 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 124 − 68 bersusun. Pengerjaan: satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56. Latihan: hitung 134 − 68. Kunci: 66. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 124 − 68 bersusun. Pengerjaan: satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56. Latihan: hitung 134 − 68. Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada meminjam satu puluhan; pokok "Ketika satuan lebih kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1157,32 +1157,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil ketika satuan lebih kecil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca yang menuntaskan ketika satuan lebih kecil diharapkan sanggup bekerja sendiri pada pengurangan dengan meminjam: ia menyelesaikan "hitung 104 − 37" dan mencocokkannya dengan kunci 67.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian pengurangan dengan meminjam, lalu menyempit ke ketika satuan lebih kecil</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah ketika satuan lebih kecil pada pengurangan dengan meminjam, dibedah dari pengerjaan contohnya sendiri.</li>
     <li>Latihan berjenjang memakai pengerjaan 94 − 37 dan soal-soal setara dengannya</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Ketelitian membedakan contoh dan latihan pada ketika satuan lebih kecil: contoh memberi jalan, sedangkan "hitung 104 − 37" menuntut hitungan baru berkunci 67.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Pada subbab ini tekanan diberikan pada ketika satuan lebih kecil: Ilustrasinya, pengerjaan pada bilangan 106 memperlihatkan pengertian itu secara nyata. Satu gambaran yang hanya dibahas di sini: pengerjaan pada bilangan 65 memperlihatkan pengertian itu secara nyata. Dari gambaran itu pembaca melihat wujud nyata ketika satuan lebih kecil dalam bab ini.</p>
+  <p>Yang dimaksud ketika satuan lebih kecil di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 94 − 37 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57. Latihan: hitung 104 − 37. Kunci: 67. — dan pengertian itu tidak dicampur dengan pokok meminjam berantai maupun meminjam satu puluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan ketika satuan lebih kecil mengikuti urutan tetap. Langkah awalnya baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 94 − 37 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57.</p>
+  <p>Langkah pokok ketika satuan lebih kecil ialah membaca contohnya sampai tuntas (Contoh: hitung 94 − 37 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57. Latihan: hitung 104 − 37. Kunci: ), mengulangi langkah yang sama pada "hitung 104 − 37", dan memeriksa jawaban akhir terhadap kunci 67.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 94 − 37 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57. Latihan: hitung 104 − 37. Kunci: 67. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 94 − 37 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57. Latihan: hitung 104 − 37. Kunci: 67.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada ketika satuan lebih kecil; pokok "Meminjam berantai" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Ruang lingkup ketika satuan lebih kecil pada pengurangan dengan meminjam dibatasi sampai latihan berkunci 67; bahasan meminjam berantai dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Meminjam satu puluhan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Meminjam berantai". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab ketika satuan lebih kecil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Hasil ketika satuan lebih kecil dipakai lagi pada meminjam berantai dan berdiri di atas bekal meminjam satu puluhan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab ketika satuan lebih kecil.</p>
   </details>
 
   <details>
@@ -1203,9 +1196,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada pengurangan dengan meminjam, meminjam berantai dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27. Angka 7 dan 8 pad</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan meminjam berantai mengikuti alur contoh subbab ini: Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27. Angka 7 dan 8 pada latihan sengaja di Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 84 − 57" dan berhenti hanya bila kunci 27 tercapai.</p>
+  <p>Kerjakan meminjam berantai mengikuti alur contoh subbab ini: Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada meminjam berantai dalam pengurangan dengan meminjam; pokok memeriksa dengan penjumlahan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1227,7 +1220,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa dengan penjumlahan, urutan pengerjaannya begini. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 91 − 66 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 91 − 66 bersusun. Pengerjaan: satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25. Latihan: hitung 101 − 66. Kunci: 35. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 91 − 66 bersusun. Pengerjaan: satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25. Latihan: hitung 101 − 66. Kunci: 35.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa dengan penjumlahan. Materi "Cerita pengurangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1256,7 +1249,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab cerita pengurangan berjalan sebagai berikut. Mula-mula baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 71 − 38 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 71 − 38 bersusun. Pengerjaan: satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33. Latihan: hitung 81 − 38. Kunci: 43. Angka 7 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 71 − 38 bersusun. Pengerjaan: satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33. Latihan: hitung 81 − 38. Kunci: 43.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita pengurangan; pokok "penerapan Meminjam satu puluhan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1290,7 +1283,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Meminjam satu puluhan pada soal sehari-hari, urutan pengerjaannya begini. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 63 − 28 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 5 − 2 = 3; hasilnya 35.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 63 − 28 bersusun. Pengerjaan: satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 5 − 2 = 3; hasilnya 35. Latihan: hitung 73 − 28. Kunci: 45. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 63 − 28 bersusun. Pengerjaan: satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 5 − 2 = 3; hasilnya 35. Latihan: hitung 73 − 28. Kunci: 45.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Meminjam satu puluhan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1319,7 +1312,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan, urutan pengerjaannya begini. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 45 + 36 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 45 + 36. Pengerjaan: jumlahnya 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 54 + 36. Kunci: 90, dan cek baliknya memberi 54. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: periksa pengerjaan 45 + 36 tentang meminjam satu puluhan. Pengerjaan: satuan 5 + 6 = 11, tulis 1 simpan 1; puluhan 4 + 3 + simpanan 1 = 8; gabungkan menjadi 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 54 + 36. Kunci: 90, dan cek baliknya memberi 54.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan; sambungan materinya diteruskan pada bab berikutnya, "Hubungan tambah dan kurang".</p>
   <h4>Keterkaitan</h4>
@@ -1355,7 +1348,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk keluarga fakta dua operasi, urutan pengerjaannya begini. Langkah awalnya baca pengertian hubungan tambah dan kurang dan perhatikan pengerjaan 119 − 44 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 9 − 4 = 5; puluhan 11 − 4 = 7; hasilnya 75.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 119 − 44. Pengerjaan: satuan 9 − 4 = 5; puluhan 11 − 4 = 7; hasilnya 75. Latihan: hitung 134 − 46. Kunci: 88. Angka 4 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 119 − 44. Pengerjaan: satuan 9 − 4 = 5; puluhan 11 − 4 = 7; hasilnya 75. Latihan: hitung 134 − 46. Kunci: 88.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada keluarga fakta dua operasi; pokok "Memeriksa hasil dengan kebalikannya" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1384,7 +1377,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa hasil dengan kebalikannya, urutan pengerjaannya begini. Langkah awalnya baca pengertian hubungan tambah dan kurang dan perhatikan pengerjaan 105 − 31 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 5 − 1 = 4; puluhan 10 − 3 = 7; hasilnya 74.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 105 − 31. Pengerjaan: satuan 5 − 1 = 4; puluhan 10 − 3 = 7; hasilnya 74. Latihan: hitung 120 − 33. Kunci: 87. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 105 − 31. Pengerjaan: satuan 5 − 1 = 4; puluhan 10 − 3 = 7; hasilnya 74. Latihan: hitung 120 − 33. Kunci: 87.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil dengan kebalikannya. Materi "Mengisi bilangan yang hilang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1413,7 +1406,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengisi bilangan yang hilang, urutan pengerjaannya begini. Mula-mula baca pengertian hubungan tambah dan kurang dan perhatikan pengerjaan 65 − 62 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 5 − 2 = 3; puluhan 6 − 6 = 0; hasilnya 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 65 − 62. Pengerjaan: satuan 5 − 2 = 3; puluhan 6 − 6 = 0; hasilnya 3. Latihan: hitung 80 − 64. Kunci: 16. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 65 − 62. Pengerjaan: satuan 5 − 2 = 3; puluhan 6 − 6 = 0; hasilnya 3. Latihan: hitung 80 − 64. Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengisi bilangan yang hilang. Materi "Memilih operasi yang tepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1447,7 +1440,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab memilih operasi yang tepat berjalan sebagai berikut. Pertama-tama baca pengertian hubungan tambah dan kurang dan perhatikan pengerjaan 48 − 32 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 8 − 2 = 6; puluhan 4 − 3 = 1; hasilnya 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 48 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 4 − 3 = 1; hasilnya 16. Latihan: hitung 63 − 34. Kunci: 29. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 48 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 4 − 3 = 1; hasilnya 16. Latihan: hitung 63 − 34. Kunci: 29.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih operasi yang tepat; kelanjutannya pada "Soal dua arah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1476,7 +1469,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab soal dua arah berjalan sebagai berikut. Mula-mula baca pengertian hubungan tambah dan kurang dan perhatikan pengerjaan 59 − 23 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 9 − 3 = 6; puluhan 5 − 2 = 3; hasilnya 36.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 59 − 23. Pengerjaan: satuan 9 − 3 = 6; puluhan 5 − 2 = 3; hasilnya 36. Latihan: hitung 74 − 25. Kunci: 49. Latihan memakai bilangan lain, antara lain 3 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 59 − 23. Pengerjaan: satuan 9 − 3 = 6; puluhan 5 − 2 = 3; hasilnya 36. Latihan: hitung 74 − 25. Kunci: 49.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal dua arah; pokok "penerapan Keluarga fakta dua operasi pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1510,7 +1503,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Keluarga fakta dua operasi pada soal sehari-hari, urutan pengerjaannya begini. Mula-mula baca pengertian hubungan tambah dan kurang dan perhatikan pengerjaan 97 − 42 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 7 − 2 = 5; puluhan 9 − 4 = 5; hasilnya 55.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 97 − 42. Pengerjaan: satuan 7 − 2 = 5; puluhan 9 − 4 = 5; hasilnya 55. Latihan: hitung 112 − 44. Kunci: 68. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 97 − 42. Pengerjaan: satuan 7 − 2 = 5; puluhan 9 − 4 = 5; hasilnya 55. Latihan: hitung 112 − 44. Kunci: 68.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Keluarga fakta dua operasi pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan bersusun tiga angka".</p>
   <h4>Keterkaitan</h4>
@@ -1546,7 +1539,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menjumlah ratusan, urutan pengerjaannya begini. Pertama-tama baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 200 + 60 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan lambang 267 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267. Latihan: uraikan 378. Kunci: 300 + 70 + 8. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: uraikan lambang 267 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267. Latihan: uraikan 378. Kunci: 300 + 70 + 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah ratusan; kelanjutannya pada "Menyimpan dua kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1575,7 +1568,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menyimpan dua kali mengikuti urutan tetap. Pertama-tama baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 56 + 46 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 56 + 46 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102. Latihan: hitung 76 + 41. Kunci: 117. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 56 + 46 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102. Latihan: hitung 76 + 41. Kunci: 117.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan dua kali; pokok "Menjumlah tiga baris" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1604,7 +1597,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjumlah tiga baris mengikuti urutan tetap. Pertama-tama baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 113 + 61 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 113 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174. Latihan: hitung 126 + 57. Kunci: 183. Latihan memakai bilangan lain, antara lain 9 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 113 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174. Latihan: hitung 126 + 57. Kunci: 183.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah tiga baris; kelanjutannya pada "Memeriksa dengan taksiran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1633,7 +1626,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa dengan taksiran, urutan pengerjaannya begini. Langkah awalnya baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 55 + 26 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 55 + 26. Pengerjaan: 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81. Latihan: taksirlah 60 + 26. Kunci: sekitar 90. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: taksirlah jumlah 55 + 26. Pengerjaan: 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81. Latihan: taksirlah 60 + 26. Kunci: sekitar 90.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa dengan taksiran. Materi "Hasil lebih dari seribu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1662,7 +1655,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk hasil lebih dari seribu, urutan pengerjaannya begini. Mula-mula baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 104 + 42 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 104 + 42. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146. Latihan: hitung 117 + 38. Kunci: 155. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 104 + 42. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146. Latihan: hitung 117 + 38. Kunci: 155.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hasil lebih dari seribu; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan bersusun tiga angka".</p>
   <h4>Keterkaitan</h4>
@@ -1703,7 +1696,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan meminjam dua kali mengikuti urutan tetap. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 102 − 28 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 102 − 28 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74. Latihan: hitung 112 − 28. Kunci: 84. Angka 5 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 102 − 28 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74. Latihan: hitung 112 − 28. Kunci: 84.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas meminjam dua kali; kelanjutannya pada "Nol di tengah bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1732,7 +1725,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab nol di tengah bilangan berjalan sebagai berikut. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 118 − 32 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 118 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86. Latihan: hitung 133 − 34. Kunci: 99. Angka 4 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 118 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86. Latihan: hitung 133 − 34. Kunci: 99.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada nol di tengah bilangan; pokok "Memeriksa dengan penjumlahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1766,7 +1759,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa dengan penjumlahan, urutan pengerjaannya begini. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 56 − 22 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 56 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34. Latihan: hitung 71 − 24. Kunci: 47. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 56 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34. Latihan: hitung 71 − 24. Kunci: 47.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan penjumlahan; pokok "Soal uang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1800,7 +1793,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk soal uang, urutan pengerjaannya begini. Mula-mula baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 4500 − 3500 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kembalian = 4500 − 3500 = Rp1000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga belanjaan Rp3500, dibayar dengan Rp4500. Pengerjaan: kembalian = 4500 − 3500 = Rp1000. Latihan: harga Rp4500, dibayar Rp5500. Kunci: Rp1000. Angka 7 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: harga belanjaan Rp3500, dibayar dengan Rp4500. Pengerjaan: kembalian = 4500 − 3500 = Rp1000. Latihan: harga Rp4500, dibayar Rp5500. Kunci: Rp1000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal uang; pokok "Kesalahan yang sering terjadi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1834,7 +1827,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan kesalahan yang sering terjadi mengikuti urutan tetap. Pertama-tama baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 86 − 22 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 86 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64. Latihan: hitung 101 − 24. Kunci: 77. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 86 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64. Latihan: hitung 101 − 24. Kunci: 77.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kesalahan yang sering terjadi; pokok "penerapan Meminjam dua kali pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1868,7 +1861,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Meminjam dua kali pada soal sehari-hari mengikuti urutan tetap. Langkah awalnya baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 72 − 48 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 6 − 4 = 2; hasilnya 24.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 72 − 48 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 6 − 4 = 2; hasilnya 24. Latihan: hitung 82 − 48. Kunci: 34. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 72 − 48 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 6 − 4 = 2; hasilnya 24. Latihan: hitung 82 − 48. Kunci: 34.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Meminjam dua kali pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Meminjam dua kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1897,7 +1890,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Meminjam dua kali mengikuti urutan tetap. Langkah awalnya baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 124 + 22 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 124 + 22. Pengerjaan: jumlahnya 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 22. Kunci: 155, dan cek baliknya memberi 133. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: periksa pengerjaan 124 + 22 tentang meminjam dua kali. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 2 = 14; gabungkan menjadi 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 22. Kunci: 155, dan cek baliknya memberi 133.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Meminjam dua kali; sambungan materinya diteruskan pada bab berikutnya, "Sifat pertukaran dan pengelompokan".</p>
   <h4>Keterkaitan</h4>
@@ -1938,7 +1931,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menukar urutan penjumlahan, urutan pengerjaannya begini. Langkah awalnya baca pengertian sifat pertukaran dan pengelompokan dan perhatikan pengerjaan 8×2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 8×5 dan 5×8. Kunci: keduanya 40. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 8×5 dan 5×8. Kunci: keduanya 40.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menukar urutan penjumlahan; pokok "Mengelompokkan tiga bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1972,7 +1965,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab mengelompokkan tiga bilangan berjalan sebagai berikut. Langkah awalnya baca pengertian sifat pertukaran dan pengelompokan dan perhatikan pengerjaan 4×4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 4×4 = 16 dan 4×4 = 16; kedua urutan memberi hasil yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa sifat pertukaran pada 4×4. Pengerjaan: 4×4 = 16 dan 4×4 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 10×3 dan 3×10. Kunci: keduanya 30. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: periksa sifat pertukaran pada 4×4. Pengerjaan: 4×4 = 16 dan 4×4 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 10×3 dan 3×10. Kunci: keduanya 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengelompokkan tiga bilangan; pokok "Memilih kelompok yang mudah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2006,9 +1999,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada sifat pertukaran dan pengelompokan, memilih kelompok yang mudah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25. Angka 8 dan 5 pada latihan sengaja</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan memilih kelompok yang mudah mengikuti alur contoh subbab ini: Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dar Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 5×5 dan 5×5" dan berhenti hanya bila kunci keduanya 25 tercapai.</p>
+  <p>Kerjakan memilih kelompok yang mudah mengikuti alur contoh subbab ini: Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada memilih kelompok yang mudah dalam sifat pertukaran dan pengelompokan; pokok memeriksa hasil sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -2030,7 +2023,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memeriksa hasil mengikuti urutan tetap. Mula-mula baca pengertian sifat pertukaran dan pengelompokan dan perhatikan pengerjaan 6×6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 6×6 = 36 dan 6×6 = 36; kedua urutan memberi hasil yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa sifat pertukaran pada 6×6. Pengerjaan: 6×6 = 36 dan 6×6 = 36; kedua urutan memberi hasil yang sama. Latihan: periksa 10×5 dan 5×10. Kunci: keduanya 50. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: periksa sifat pertukaran pada 6×6. Pengerjaan: 6×6 = 36 dan 6×6 = 36; kedua urutan memberi hasil yang sama. Latihan: periksa 10×5 dan 5×10. Kunci: keduanya 50.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menjelaskan alasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2059,7 +2052,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menjelaskan alasan, urutan pengerjaannya begini. Mula-mula baca pengertian sifat pertukaran dan pengelompokan dan perhatikan pengerjaan 8×2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 11×8 dan 8×11. Kunci: keduanya 88. Latihan memakai bilangan lain, antara lain 8 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 11×8 dan 8×11. Kunci: keduanya 88.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan alasan; sambungan materinya diteruskan pada bab berikutnya, "Menjumlah banyak bilangan".</p>
   <h4>Keterkaitan</h4>
@@ -2095,7 +2088,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menjumlah dalam kolom, urutan pengerjaannya begini. Mula-mula baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan 44 + 54 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 4 + 4 = 8; puluhan 4 + 5 = 9; gabungkan menjadi 98.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 44 + 54. Pengerjaan: satuan 4 + 4 = 8; puluhan 4 + 5 = 9; gabungkan menjadi 98. Latihan: hitung 57 + 50. Kunci: 107. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 44 + 54. Pengerjaan: satuan 4 + 4 = 8; puluhan 4 + 5 = 9; gabungkan menjadi 98. Latihan: hitung 57 + 50. Kunci: 107.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjumlah dalam kolom; pokok "Menjumlah berurutan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2116,21 +2109,21 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembahasan berangkat dari pengertian menjumlah banyak bilangan, lalu menyempit ke menjumlah berurutan</li>
-    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Keterampilan menuntaskan "urutkan 19, 8, 15 dari yang terbesar." dalam konteks menjumlah banyak bilangan sampai memperoleh kunci 19</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah berurutan: Ilustrasinya, kumpulan 7 permen digabung dengan 5 permen menghasilkan 12 permen seluruhnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Dari gambaran itu pembaca melihat wujud nyata menjumlah berurutan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menjumlah berurutan berjalan sebagai berikut. Pertama-tama baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18.</p>
+  <p>Prosedur pada subbab menjumlah berurutan berjalan sebagai berikut. Pertama-tama baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan menjumlah berurutan pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah berurutan; kelanjutannya pada "Mengelompokkan pasangan sepuluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menjumlah dalam kolom" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan pasangan sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab menjumlah berurutan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah berurutan ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada menjumlah berurutan ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
@@ -2153,7 +2146,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab mengelompokkan pasangan sepuluh berjalan sebagai berikut. Langkah awalnya baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan 104 + 22 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 4 + 2 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 104 + 22. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 117 + 18. Kunci: 135. Latihan memakai bilangan lain, antara lain 9 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 104 + 22. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 117 + 18. Kunci: 135.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengelompokkan pasangan sepuluh; pokok "Memeriksa total" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2182,7 +2175,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memeriksa total mengikuti urutan tetap. Langkah awalnya baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan 103 + 53 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 3 + 3 = 6; puluhan 10 + 5 = 15; gabungkan menjadi 156.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 103 + 53. Pengerjaan: satuan 3 + 3 = 6; puluhan 10 + 5 = 15; gabungkan menjadi 156. Latihan: hitung 116 + 49. Kunci: 165. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 103 + 53. Pengerjaan: satuan 3 + 3 = 6; puluhan 10 + 5 = 15; gabungkan menjadi 156. Latihan: hitung 116 + 49. Kunci: 165.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa total. Materi "Membaca tabel jumlah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2208,15 +2201,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembahasan berangkat dari pengertian menjumlah banyak bilangan, lalu menyempit ke membaca tabel jumlah</li>
-    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Keterampilan menuntaskan "tuliskan "delapan puluh dua" sebagai lambang." dalam konteks menjumlah banyak bilangan sampai memperoleh kunci 82</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Pada subbab ini tekanan diberikan pada membaca tabel jumlah: Ilustrasinya, kumpulan 5 telur digabung dengan 8 telur menghasilkan 13 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membaca tabel jumlah, urutan pengerjaannya begini. Pertama-tama baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 65 dibaca "enam puluh lima" karena angka 6 menempati puluhan dan 5 menempati satuan; sebutan "tujuh puluh dua" ditulis 72.</p>
+  <p>Untuk membaca tabel jumlah, urutan pengerjaannya begini. Pertama-tama baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan membaca tabel jumlah pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 65 dibaca "enam puluh lima" karena angka 6 menempati puluhan dan 5 menempati satuan; sebutan "tujuh puluh dua" ditulis 72.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 65 lalu tuliskan sebutan "tujuh puluh dua" menjadi lambang. Pengerjaan: 65 dibaca "enam puluh lima" karena angka 6 menempati puluhan dan 5 menempati satuan; sebutan "tujuh puluh dua" ditulis 72. Latihan: tuliskan "delapan puluh dua" sebagai lambang. Kunci: 82. Latihan memakai bilangan lain, antara lain 5 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah lambang 65 lalu tuliskan sebutan "tujuh puluh dua" menjadi lambang. Pengerjaan: 65 dibaca "enam puluh lima" karena angka 6 menempati puluhan dan 5 menempati satuan; sebutan "tujuh puluh dua" ditulis 72. Latihan: tuliskan "delapan puluh dua" sebagai lambang. Kunci: 82.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membaca tabel jumlah. Materi "penerapan Menjumlah dalam kolom pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2250,9 +2243,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada menjumlah banyak bilangan, penerapan menjumlah dalam kolom pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka s</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan penerapan menjumlah dalam kolom pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menun Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 114 + 37" dan berhenti hanya bila kunci 151 tercapai.</p>
+  <p>Kerjakan penerapan menjumlah dalam kolom pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada penerapan menjumlah dalam kolom pada soal sehari-hari dalam menjumlah banyak bilangan; pokok membulatkan ke puluhan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -2286,7 +2279,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab membulatkan ke puluhan berjalan sebagai berikut. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 65 + 43 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 65 + 43. Pengerjaan: 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108. Latihan: taksirlah 70 + 43. Kunci: sekitar 110. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: taksirlah jumlah 65 + 43. Pengerjaan: 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108. Latihan: taksirlah 70 + 43. Kunci: sekitar 110.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membulatkan ke puluhan. Materi "Membulatkan ke ratusan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2320,7 +2313,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membulatkan ke ratusan, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 123 + 54 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. Latihan: taksirlah 128 + 54. Kunci: sekitar 180. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. Latihan: taksirlah 128 + 54. Kunci: sekitar 180.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membulatkan ke ratusan; kelanjutannya pada "Menaksir jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2349,7 +2342,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menaksir jumlah mengikuti urutan tetap. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 55 + 25 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 55 + 25. Pengerjaan: 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80. Latihan: taksirlah 60 + 25. Kunci: sekitar 90. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: taksirlah jumlah 55 + 25. Pengerjaan: 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80. Latihan: taksirlah 60 + 25. Kunci: sekitar 90.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir jumlah; pokok "Menaksir selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2382,7 +2375,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menaksir selisih: tiru pengerjaan contohnya (Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunc), terapkan langkah yang sama pada latihan "taksirlah 118 + 54", lalu cocokkan hasilnya dengan kunci sekitar 170.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunci: sekitar 170. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunci: sekitar 170.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menaksir selisih saja; begitu pembahasan menyentuh memutuskan taksiran cukup, wilayahnya berpindah ke subbab berikutnya dalam taksiran hasil penjumlahan.</p>
   <h4>Keterkaitan</h4>
@@ -2409,7 +2402,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memutuskan taksiran cukup mengikuti urutan tetap. Langkah awalnya baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 69 + 56 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 69 + 56. Pengerjaan: 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125. Latihan: taksirlah 74 + 56. Kunci: sekitar 130. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: taksirlah jumlah 69 + 56. Pengerjaan: 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125. Latihan: taksirlah 74 + 56. Kunci: sekitar 130.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memutuskan taksiran cukup; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita satu langkah".</p>
   <h4>Keterkaitan</h4>
@@ -2445,7 +2438,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memilih operasi, urutan pengerjaannya begini. Langkah awalnya baca pengertian soal cerita satu langkah dan perhatikan pengerjaan 93 + 22 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 + 2 = 5; puluhan 9 + 2 = 11; gabungkan menjadi 115.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 93 + 22. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 2 = 11; gabungkan menjadi 115. Latihan: hitung 106 + 18. Kunci: 124. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 93 + 22. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 2 = 11; gabungkan menjadi 115. Latihan: hitung 106 + 18. Kunci: 124.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih operasi; pokok "Kata kunci yang menyesatkan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2474,7 +2467,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kata kunci yang menyesatkan, urutan pengerjaannya begini. Mula-mula baca pengertian soal cerita satu langkah dan perhatikan pengerjaan 121 + 51 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 1 + 1 = 2; puluhan 12 + 5 = 17; gabungkan menjadi 172.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 121 + 51. Pengerjaan: satuan 1 + 1 = 2; puluhan 12 + 5 = 17; gabungkan menjadi 172. Latihan: hitung 134 + 47. Kunci: 181. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 121 + 51. Pengerjaan: satuan 1 + 1 = 2; puluhan 12 + 5 = 17; gabungkan menjadi 172. Latihan: hitung 134 + 47. Kunci: 181.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kata kunci yang menyesatkan; kelanjutannya pada "Menulis kalimat matematika" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2501,7 +2494,7 @@
   <ul>
     <ul>
     <li>Pokok yang dibahas di sini ialah menulis kalimat matematika sebagaimana dipakai dalam soal cerita satu langkah, bukan kedudukan subbab ini di antara tetangganya.</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Keterampilan menuntaskan "tuliskan "enam puluh satu" sebagai lambang." dalam konteks soal cerita satu langkah sampai memperoleh kunci 61</li>
     <li>Kewaspadaan terhadap meniru hasil contoh pada menulis kalimat matematika — latihan "tuliskan "enam puluh satu" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 61.</li>
   </ul>
   </ul>
@@ -2510,7 +2503,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kerjakan menulis kalimat matematika mengikuti alur contoh subbab ini: Contoh: bacalah lambang 44 lalu tuliskan sebutan "lima puluh satu" menjadi lambang. Pengerjaan: 44 dibaca "empat puluh empat" karena angka 4 menempati puluhan dan 4 menempati satuan; sebutan "lima puluh satu" ditulis 51. Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan "enam puluh satu" sebagai lambang" dan berhenti hanya bila kunci 61 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 44 lalu tuliskan sebutan "lima puluh satu" menjadi lambang. Pengerjaan: 44 dibaca "empat puluh empat" karena angka 4 menempati puluhan dan 4 menempati satuan; sebutan "lima puluh satu" ditulis 51. Latihan: tuliskan "enam puluh satu" sebagai lambang. Kunci: 61. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bacalah lambang 44 lalu tuliskan sebutan "lima puluh satu" menjadi lambang. Pengerjaan: 44 dibaca "empat puluh empat" karena angka 4 menempati puluhan dan 4 menempati satuan; sebutan "lima puluh satu" ditulis 51. Latihan: tuliskan "enam puluh satu" sebagai lambang. Kunci: 61.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada menulis kalimat matematika dalam soal cerita satu langkah; pokok memeriksa kewajaran jawaban sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -2532,7 +2525,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa kewajaran jawaban, urutan pengerjaannya begini. Mula-mula baca pengertian soal cerita satu langkah dan perhatikan pengerjaan 111 + 33 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 1 + 3 = 4; puluhan 11 + 3 = 14; gabungkan menjadi 144.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 111 + 33. Pengerjaan: satuan 1 + 3 = 4; puluhan 11 + 3 = 14; gabungkan menjadi 144. Latihan: hitung 124 + 29. Kunci: 153. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 111 + 33. Pengerjaan: satuan 1 + 3 = 4; puluhan 11 + 3 = 14; gabungkan menjadi 144. Latihan: hitung 124 + 29. Kunci: 153.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa kewajaran jawaban; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2553,15 +2546,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok soal cerita satu langkah ditinjau khusus lewat menulis kesimpulan</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Keterampilan menuntaskan "tuliskan "sembilan puluh satu" sebagai lambang." dalam konteks soal cerita satu langkah sampai memperoleh kunci 91</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, kumpulan 5 stiker digabung dengan 8 stiker menghasilkan 13 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kesimpulan, urutan pengerjaannya begini. Mula-mula baca pengertian soal cerita satu langkah dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81.</p>
+  <p>Untuk menulis kesimpulan, urutan pengerjaannya begini. Mula-mula baca pengertian soal cerita satu langkah dan perhatikan pengerjaan menulis kesimpulan pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 74 lalu tuliskan sebutan "delapan puluh satu" menjadi lambang. Pengerjaan: 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81. Latihan: tuliskan "sembilan puluh satu" sebagai lambang. Kunci: 91. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah lambang 74 lalu tuliskan sebutan "delapan puluh satu" menjadi lambang. Pengerjaan: 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81. Latihan: tuliskan "sembilan puluh satu" sebagai lambang. Kunci: 91.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Memilih operasi pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2595,7 +2588,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Memilih operasi pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian soal cerita satu langkah dan perhatikan pengerjaan 52 + 51 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 2 + 1 = 3; puluhan 5 + 5 = 10; gabungkan menjadi 103.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 52 + 51. Pengerjaan: satuan 2 + 1 = 3; puluhan 5 + 5 = 10; gabungkan menjadi 103. Latihan: hitung 65 + 47. Kunci: 112. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 52 + 51. Pengerjaan: satuan 2 + 1 = 3; puluhan 5 + 5 = 10; gabungkan menjadi 103. Latihan: hitung 65 + 47. Kunci: 112.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Memilih operasi pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Memilih operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2624,7 +2617,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Memilih operasi mengikuti urutan tetap. Pertama-tama baca pengertian soal cerita satu langkah dan perhatikan pengerjaan 95 + 37 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 132; pengerjaan balik 132 − 37 = 95 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 95 + 37. Pengerjaan: jumlahnya 132; pengerjaan balik 132 − 37 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 37. Kunci: 141, dan cek baliknya memberi 104. Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: periksa pengerjaan 95 + 37 tentang memilih operasi. Pengerjaan: satuan 5 + 7 = 12, tulis 2 simpan 1; puluhan 9 + 3 + simpanan 1 = 13; gabungkan menjadi 132; pengerjaan balik 132 − 37 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 37. Kunci: 141, dan cek baliknya memberi 104.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Memilih operasi; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita dua langkah".</p>
   <h4>Keterkaitan</h4>
@@ -2660,9 +2653,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada soal cerita dua langkah, memecah masalah menjadi dua langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135. Soal latihan mengganti bilangan contoh dengan angka baru, misal</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan memecah masalah menjadi dua langkah mengikuti alur contoh subbab ini: Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ke Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 115 + 20" dan berhenti hanya bila kunci 135 tercapai.</p>
+  <p>Kerjakan memecah masalah menjadi dua langkah mengikuti alur contoh subbab ini: Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada memecah masalah menjadi dua langkah dalam soal cerita dua langkah; pokok menentukan urutan langkah sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -2683,7 +2676,7 @@
     <ul>
     <ul>
     <li>Inti bahasan subbab ini adalah menentukan urutan langkah: pengertian, pengerjaan, dan pemeriksaannya di dalam soal cerita dua langkah.</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
+    <li>Keterampilan menuntaskan "urutkan 19, 8, 15 dari yang terbesar." dalam konteks soal cerita dua langkah sampai memperoleh kunci 19</li>
     <li>Kebiasaan memeriksa kembali jawaban menentukan urutan langkah dengan jalan balik, terutama sesudah mengerjakan "urutkan 19, 8, 15 dari yang terbesar" yang berkunci 19.</li>
   </ul>
   </ul>
@@ -2693,7 +2686,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menentukan urutan langkah: tiru pengerjaan contohnya (Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19), terapkan langkah yang sama pada latihan "urutkan 19, 8, 15 dari yang terbesar", lalu cocokkan hasilnya dengan kunci 19.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menentukan urutan langkah saja; begitu pembahasan menyentuh menyimpan hasil antara, wilayahnya berpindah ke subbab berikutnya dalam soal cerita dua langkah.</p>
   <h4>Keterkaitan</h4>
@@ -2720,7 +2713,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menyimpan hasil antara, urutan pengerjaannya begini. Langkah awalnya baca pengertian soal cerita dua langkah dan perhatikan pengerjaan 77 + 59 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 7 + 9 = 16, tulis 6 simpan 1; puluhan 7 + 5 + 1 simpanan = 13; hasilnya 136.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 77 + 59 bersusun. Pengerjaan: satuan 7 + 9 = 16, tulis 6 simpan 1; puluhan 7 + 5 + 1 simpanan = 13; hasilnya 136. Latihan: hitung 97 + 54. Kunci: 151. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 77 + 59 bersusun. Pengerjaan: satuan 7 + 9 = 16, tulis 6 simpan 1; puluhan 7 + 5 + 1 simpanan = 13; hasilnya 136. Latihan: hitung 97 + 54. Kunci: 151.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan hasil antara; pokok "Memeriksa setiap langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2754,7 +2747,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab memeriksa setiap langkah berjalan sebagai berikut. Pertama-tama baca pengertian soal cerita dua langkah dan perhatikan pengerjaan 53 + 61 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 3 + 1 = 4; puluhan 5 + 6 = 11; gabungkan menjadi 114.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 53 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 5 + 6 = 11; gabungkan menjadi 114. Latihan: hitung 66 + 57. Kunci: 123. Latihan memakai bilangan lain, antara lain 7 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 53 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 5 + 6 = 11; gabungkan menjadi 114. Latihan: hitung 66 + 57. Kunci: 123.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa setiap langkah; pokok "Menyusun soal serupa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2783,7 +2776,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menyusun soal serupa, urutan pengerjaannya begini. Pertama-tama baca pengertian soal cerita dua langkah dan perhatikan pengerjaan 63 + 52 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 + 2 = 5; puluhan 6 + 5 = 11; gabungkan menjadi 115.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 63 + 52. Pengerjaan: satuan 3 + 2 = 5; puluhan 6 + 5 = 11; gabungkan menjadi 115. Latihan: hitung 76 + 48. Kunci: 124. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 63 + 52. Pengerjaan: satuan 3 + 2 = 5; puluhan 6 + 5 = 11; gabungkan menjadi 115. Latihan: hitung 76 + 48. Kunci: 124.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyusun soal serupa; pokok "penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2812,7 +2805,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari berjalan sebagai berikut. Pertama-tama baca pengertian soal cerita dua langkah dan perhatikan pengerjaan 71 + 33 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 1 + 3 = 4; puluhan 7 + 3 = 10; gabungkan menjadi 104.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 71 + 33. Pengerjaan: satuan 1 + 3 = 4; puluhan 7 + 3 = 10; gabungkan menjadi 104. Latihan: hitung 84 + 29. Kunci: 113. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 71 + 33. Pengerjaan: satuan 1 + 3 = 4; puluhan 7 + 3 = 10; gabungkan menjadi 104. Latihan: hitung 84 + 29. Kunci: 113.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Uang dan kembalian".</p>
   <h4>Keterkaitan</h4>
@@ -2848,7 +2841,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjumlah belanja mengikuti urutan tetap. Pertama-tama baca pengertian uang dan kembalian dan perhatikan pengerjaan 7500 − 4500 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kembalian = 7500 − 4500 = Rp3000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp7500. Pengerjaan: kembalian = 7500 − 4500 = Rp3000. Latihan: harga Rp5500, dibayar Rp8500. Kunci: Rp3000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp7500. Pengerjaan: kembalian = 7500 − 4500 = Rp3000. Latihan: harga Rp5500, dibayar Rp8500. Kunci: Rp3000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah belanja; kelanjutannya pada "Menghitung kembalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2877,7 +2870,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menghitung kembalian, urutan pengerjaannya begini. Pertama-tama baca pengertian uang dan kembalian dan perhatikan pengerjaan 10000 − 7500 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kembalian = 10000 − 7500 = Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Eko di warung ibu: harga belanjaan Rp7000, dibayar dengan Rp8500. Pengerjaan: kembalian = 8500 − 7000 = Rp1500. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung kembalian tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Wujud lain persoalan yang sama dialami Eko di warung ibu: harga belanjaan Rp7000, dibayar dengan Rp8500. Pengerjaan: kembalian = 8500 − 7000 = Rp1500. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung kembalian tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung kembalian; kelanjutannya pada "Memeriksa uang cukup" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2906,7 +2899,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab memeriksa uang cukup berjalan sebagai berikut. Mula-mula baca pengertian uang dan kembalian dan perhatikan pengerjaan 6500 − 4000 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kembalian = 6500 − 4000 = Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga belanjaan Rp4000, dibayar dengan Rp6500. Pengerjaan: kembalian = 6500 − 4000 = Rp2500. Latihan: harga Rp5000, dibayar Rp7500. Kunci: Rp2500. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: harga belanjaan Rp4000, dibayar dengan Rp6500. Pengerjaan: kembalian = 6500 − 4000 = Rp2500. Latihan: harga Rp5000, dibayar Rp7500. Kunci: Rp2500.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa uang cukup. Materi "Selisih harga" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2940,7 +2933,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab selisih harga berjalan sebagai berikut. Pertama-tama baca pengertian uang dan kembalian dan perhatikan pengerjaan 5500 − 4500 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kembalian = 5500 − 4500 = Rp1000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp5500. Pengerjaan: kembalian = 5500 − 4500 = Rp1000. Latihan: harga Rp5500, dibayar Rp6500. Kunci: Rp1000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp5500. Pengerjaan: kembalian = 5500 − 4500 = Rp1000. Latihan: harga Rp5500, dibayar Rp6500. Kunci: Rp1000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada selisih harga; pokok "Membaca struk belanja" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2962,32 +2955,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca struk belanja tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pembaca yang menuntaskan membaca struk belanja diharapkan sanggup bekerja sendiri pada uang dan kembalian: ia menyelesaikan "harga Rp8500, dibayar Rp11000" dan mencocokkannya dengan kunci Rp2500.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok uang dan kembalian ditinjau khusus lewat membaca struk belanja</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah membaca struk belanja pada uang dan kembalian, dibedah dari pengerjaan contohnya sendiri.</li>
     <li>Kemampuan menerapkan langkah pada 10000 − 7500 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Ketelitian membedakan contoh dan latihan pada membaca struk belanja: contoh memberi jalan, sedangkan "harga Rp8500, dibayar Rp11000" menuntut hitungan baru berkunci Rp2500.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Dalam subbab ini pengertian tersebut difokuskan pada membaca struk belanja: Ilustrasinya, membayar Rp6500 dengan uang Rp7500 menyisakan kembalian Rp1000. Sisi khas membaca struk belanja tampak ketika membayar Rp4500 dengan uang Rp6000 menyisakan kembalian Rp1500. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: membayar Rp4500 dengan uang Rp6000 menyisakan kembalian Rp1500. Keadaan itu dipakai untuk menunjukkan maksud membaca struk belanja secara khusus. Sisi khas membaca struk belanja tampak ketika membayar Rp6000 dengan uang Rp9000 menyisakan kembalian Rp3000. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: membayar Rp4000 dengan uang Rp6000 menyisakan kembalian Rp2000, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu membayar Rp6000 dengan uang Rp7500 menyisakan kembalian Rp1500; keadaan tersebut menjadi ciri membaca struk belanja pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: membayar Rp5500 dengan uang Rp6500 menyisakan kembalian Rp1000. Keadaan itu dipakai untuk menunjukkan maksud membaca struk belanja secara khusus. Pembeda nyatanya terletak pada keadaan berikut: membayar Rp6500 dengan uang Rp7500 menyisakan kembalian Rp1000. Keadaan itu dipakai untuk menunjukkan maksud membaca struk belanja secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu membayar Rp7500 dengan uang Rp9000 menyisakan kembalian Rp1500; keadaan tersebut menjadi ciri membaca struk belanja pada bab ini.</p>
+  <p>Yang dimaksud membaca struk belanja di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Di kelas seusai pelajaran, Andi menjumpai  — dan pengertian itu tidak dicampur dengan pokok salah menjajarkan angka maupun selisih harga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membaca struk belanja berjalan sebagai berikut. Pertama-tama baca pengertian uang dan kembalian dan perhatikan pengerjaan 10000 − 7500 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kembalian = 10000 − 7500 = Rp2500.</p>
+  <p>Langkah pokok membaca struk belanja ialah membaca contohnya sampai tuntas (Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Di kelas seusai pelaja), mengulangi langkah yang sama pada "harga Rp8500, dibayar Rp11000", dan memeriksa jawaban akhir terhadap kunci Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di kelas seusai pelajaran, Andi menjumpai persoalan berikut: harga belanjaan Rp6000, dibayar dengan Rp8500. Pengerjaan: kembalian = 8500 − 6000 = Rp2500. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Di kelas seusai pelajaran, Andi menjumpai persoalan berikut: harga belanjaan Rp6000, dibayar dengan Rp8500. Pengerjaan: kembalian = 8500 − 6000 = Rp2500. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membaca struk belanja; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim bersusun".</p>
+  <p>Ruang lingkup membaca struk belanja pada uang dan kembalian dibatasi sampai latihan berkunci Rp2500; bahasan salah menjajarkan angka dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Selisih harga" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim bersusun". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab membaca struk belanja., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Hasil membaca struk belanja dipakai lagi pada salah menjajarkan angka dan berdiri di atas bekal selisih harga. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab membaca struk belanja.</p>
   </details>
 
 </details>
@@ -3015,7 +3001,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk salah menjajarkan angka, urutan pengerjaannya begini. Pertama-tama baca pengertian kesalahan lazim bersusun dan perhatikan pengerjaan 88 + 32 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 120; pengerjaan balik 120 − 32 = 88 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 88 + 32. Pengerjaan: jumlahnya 120; pengerjaan balik 120 − 32 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 32. Kunci: 129, dan cek baliknya memberi 97. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: periksa pengerjaan 88 + 32 tentang salah menjajarkan angka. Pengerjaan: satuan 8 + 2 = 10, tulis 0 simpan 1; puluhan 8 + 3 + simpanan 1 = 12; gabungkan menjadi 120; pengerjaan balik 120 − 32 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 32. Kunci: 129, dan cek baliknya memberi 97.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah menjajarkan angka; pokok "Lupa menyimpan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3049,7 +3035,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab lupa menyimpan berjalan sebagai berikut. Pertama-tama baca pengertian kesalahan lazim bersusun dan perhatikan pengerjaan 69 + 32 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 101; pengerjaan balik 101 − 32 = 69 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 69 + 32. Pengerjaan: jumlahnya 101; pengerjaan balik 101 − 32 = 69 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 78 + 32. Kunci: 110, dan cek baliknya memberi 78. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: periksa pengerjaan 69 + 32 tentang lupa menyimpan. Pengerjaan: satuan 9 + 2 = 11, tulis 1 simpan 1; puluhan 6 + 3 + simpanan 1 = 10; gabungkan menjadi 101; pengerjaan balik 101 − 32 = 69 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 78 + 32. Kunci: 110, dan cek baliknya memberi 78.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada lupa menyimpan; pokok "Salah meminjam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3085,7 +3071,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kerjakan salah meminjam mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 95 + 33. Pengerjaan: jumlahnya 128; pengerjaan balik 128 − 33 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 33. Kunci: 137, dan cek baliknya memberi 104. Latihan Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 104 + 33" dan berhenti hanya bila kunci 137 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 95 + 33. Pengerjaan: jumlahnya 128; pengerjaan balik 128 − 33 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 33. Kunci: 137, dan cek baliknya memberi 104. Latihan memakai bilangan lain, antara lain 5 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: periksa pengerjaan 95 + 33 tentang salah meminjam. Pengerjaan: satuan 5 + 3 = 8; puluhan 9 + 3 = 12; gabungkan menjadi 128; pengerjaan balik 128 − 33 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 33. Kunci: 137, dan cek baliknya memberi 104.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada salah meminjam dalam kesalahan lazim bersusun; pokok salah tanda sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -3107,7 +3093,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab salah tanda berjalan sebagai berikut. Pertama-tama baca pengertian kesalahan lazim bersusun dan perhatikan pengerjaan 128 + 52 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 180; pengerjaan balik 180 − 52 = 128 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 128 + 52. Pengerjaan: jumlahnya 180; pengerjaan balik 180 − 52 = 128 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 137 + 52. Kunci: 189, dan cek baliknya memberi 137. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: periksa pengerjaan 128 + 52 tentang salah tanda. Pengerjaan: satuan 8 + 2 = 10, tulis 0 simpan 1; puluhan 12 + 5 + simpanan 1 = 18; gabungkan menjadi 180; pengerjaan balik 180 − 52 = 128 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 137 + 52. Kunci: 189, dan cek baliknya memberi 137.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah tanda; kelanjutannya pada "Cara memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3141,7 +3127,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan cara memeriksa hasil mengikuti urutan tetap. Mula-mula baca pengertian kesalahan lazim bersusun dan perhatikan pengerjaan 63 + 58 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 121; pengerjaan balik 121 − 58 = 63 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 63 + 58. Pengerjaan: jumlahnya 121; pengerjaan balik 121 − 58 = 63 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 72 + 58. Kunci: 130, dan cek baliknya memberi 72. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: periksa pengerjaan 63 + 58 tentang cara memeriksa hasil. Pengerjaan: satuan 3 + 8 = 11, tulis 1 simpan 1; puluhan 6 + 5 + simpanan 1 = 12; gabungkan menjadi 121; pengerjaan balik 121 − 58 = 63 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 72 + 58. Kunci: 130, dan cek baliknya memberi 72.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara memeriksa hasil; kelanjutannya pada "penerapan Salah menjajarkan angka pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3175,7 +3161,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab penerapan Salah menjajarkan angka pada soal sehari-hari berjalan sebagai berikut. Mula-mula baca pengertian kesalahan lazim bersusun dan perhatikan pengerjaan 126 + 48 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 174; pengerjaan balik 174 − 48 = 126 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 126 + 48. Pengerjaan: jumlahnya 174; pengerjaan balik 174 − 48 = 126 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 135 + 48. Kunci: 183, dan cek baliknya memberi 135. Latihan memakai bilangan lain, antara lain 6 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: periksa pengerjaan 126 + 48 tentang penerapan salah menjajarkan angka pada soal sehari-hari. Pengerjaan: satuan 6 + 8 = 14, tulis 4 simpan 1; puluhan 12 + 4 + simpanan 1 = 17; gabungkan menjadi 174; pengerjaan balik 174 − 48 = 126 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 135 + 48. Kunci: 183, dan cek baliknya memberi 135.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Salah menjajarkan angka pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji penjumlahan dan pengurangan".</p>
   <h4>Keterkaitan</h4>
@@ -3211,7 +3197,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan hitung cepat mengikuti urutan tetap. Pertama-tama baca pengertian menguji penjumlahan dan pengurangan dan perhatikan pengerjaan 108 + 35 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 143; pengerjaan balik 143 − 35 = 108 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 108 + 35. Pengerjaan: jumlahnya 143; pengerjaan balik 143 − 35 = 108 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 117 + 35. Kunci: 152, dan cek baliknya memberi 117. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: periksa pengerjaan 108 + 35 tentang hitung cepat. Pengerjaan: satuan 8 + 5 = 13, tulis 3 simpan 1; puluhan 10 + 3 + simpanan 1 = 14; gabungkan menjadi 143; pengerjaan balik 143 − 35 = 108 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 117 + 35. Kunci: 152, dan cek baliknya memberi 117.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya hitung cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -3240,7 +3226,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab soal campuran berjalan sebagai berikut. Mula-mula baca pengertian menguji penjumlahan dan pengurangan dan perhatikan pengerjaan 55 + 28 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 83; pengerjaan balik 83 − 28 = 55 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 55 + 28. Pengerjaan: jumlahnya 83; pengerjaan balik 83 − 28 = 55 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 64 + 28. Kunci: 92, dan cek baliknya memberi 64. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: periksa pengerjaan 55 + 28 tentang soal campuran. Pengerjaan: satuan 5 + 8 = 13, tulis 3 simpan 1; puluhan 5 + 2 + simpanan 1 = 8; gabungkan menjadi 83; pengerjaan balik 83 − 28 = 55 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 64 + 28. Kunci: 92, dan cek baliknya memberi 64.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -3269,7 +3255,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan soal cerita mengikuti urutan tetap. Pertama-tama baca pengertian menguji penjumlahan dan pengurangan dan perhatikan pengerjaan 66 + 68 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 134; pengerjaan balik 134 − 68 = 66 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 66 + 68. Pengerjaan: jumlahnya 134; pengerjaan balik 134 − 68 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 68. Kunci: 143, dan cek baliknya memberi 75. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: periksa pengerjaan 66 + 68 tentang soal cerita. Pengerjaan: satuan 6 + 8 = 14, tulis 4 simpan 1; puluhan 6 + 6 + simpanan 1 = 13; gabungkan menjadi 134; pengerjaan balik 134 − 68 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 68. Kunci: 143, dan cek baliknya memberi 75.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3303,7 +3289,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa jawaban, urutan pengerjaannya begini. Pertama-tama baca pengertian menguji penjumlahan dan pengurangan dan perhatikan pengerjaan 123 + 26 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 149; pengerjaan balik 149 − 26 = 123 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 123 + 26. Pengerjaan: jumlahnya 149; pengerjaan balik 149 − 26 = 123 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 132 + 26. Kunci: 158, dan cek baliknya memberi 132. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: periksa pengerjaan 123 + 26 tentang memeriksa jawaban. Pengerjaan: satuan 3 + 6 = 9; puluhan 12 + 2 = 14; gabungkan menjadi 149; pengerjaan balik 149 − 26 = 123 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 132 + 26. Kunci: 158, dan cek baliknya memberi 132.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -3337,7 +3323,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjelaskan strategi mengikuti urutan tetap. Langkah awalnya baca pengertian menguji penjumlahan dan pengurangan dan perhatikan pengerjaan 109 + 66 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 175; pengerjaan balik 175 − 66 = 109 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 109 + 66. Pengerjaan: jumlahnya 175; pengerjaan balik 175 − 66 = 109 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 118 + 66. Kunci: 184, dan cek baliknya memberi 118. Latihan memakai bilangan lain, antara lain 9 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: periksa pengerjaan 109 + 66 tentang menjelaskan strategi. Pengerjaan: satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 10 + 6 + simpanan 1 = 17; gabungkan menjadi 175; pengerjaan balik 175 − 66 = 109 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 118 + 66. Kunci: 184, dan cek baliknya memberi 118.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Hitung cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3366,7 +3352,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Hitung cepat pada soal sehari-hari, urutan pengerjaannya begini. Pertama-tama baca pengertian menguji penjumlahan dan pengurangan dan perhatikan pengerjaan 95 + 66 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 161; pengerjaan balik 161 − 66 = 95 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 95 + 66. Pengerjaan: jumlahnya 161; pengerjaan balik 161 − 66 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 66. Kunci: 170, dan cek baliknya memberi 104. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: periksa pengerjaan 95 + 66 tentang penerapan hitung cepat pada soal sehari-hari. Pengerjaan: satuan 5 + 6 = 11, tulis 1 simpan 1; puluhan 9 + 6 + simpanan 1 = 16; gabungkan menjadi 161; pengerjaan balik 161 − 66 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 66. Kunci: 170, dan cek baliknya memberi 104.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Hitung cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Hitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3399,7 +3385,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pemeriksaan hasil pekerjaan tentang hitung cepat: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 124 + 58. Pengerjaan: jumlahnya 182; pengerjaan balik 182 − 58 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 58. Kunci: 191, dan cek balikny), terapkan langkah yang sama pada latihan "periksa 133 + 58", lalu cocokkan hasilnya dengan kunci 191.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 124 + 58. Pengerjaan: jumlahnya 182; pengerjaan balik 182 − 58 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 58. Kunci: 191, dan cek baliknya memberi 133. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: periksa pengerjaan 124 + 58 tentang hitung cepat. Pengerjaan: satuan 4 + 8 = 12, tulis 2 simpan 1; puluhan 12 + 5 + simpanan 1 = 18; gabungkan menjadi 182; pengerjaan balik 182 − 58 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 58. Kunci: 191, dan cek baliknya memberi 133.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang hitung cepat saja; begitu pembahasan menyentuh bab berikutnya, wilayahnya berpindah ke subbab berikutnya dalam menguji penjumlahan dan pengurangan.</p>
   <h4>Keterkaitan</h4>
