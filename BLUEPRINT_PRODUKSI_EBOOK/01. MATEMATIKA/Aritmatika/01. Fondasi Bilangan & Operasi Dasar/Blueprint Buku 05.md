@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 05</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Operasi Campuran dan Urutannya" menguraikan rangkaian bab berikut: mengapa perlu urutan operasi; kali dan bagi dikerjakan lebih dahulu; tanda kurung mengubah urutan; rantai operasi; menyusun kalimat matematika; sifat operasi untuk memudahkan; operasi campuran dengan nol; operasi campuran bilangan besar — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 02 ("Penjumlahan dan Pengurangan Bersusun") — membahas pokoknya masing-masing dan tidak diulang di sini. Bahasan di luar daftar bab itu bukan bagian dari buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Operasi Campuran dan Urutannya" menguraikan 18 bab berikut: Bab 1 Mengapa perlu urutan operasi; Bab 2 Kali dan bagi dikerjakan lebih dahulu; Bab 3 Tanda kurung mengubah urutan; Bab 4 Rantai operasi; Bab 5 Menyusun kalimat matematika; Bab 6 Sifat operasi untuk memudahkan; Bab 7 Operasi campuran dengan nol; Bab 8 Operasi campuran bilangan besar; Bab 9 Membaca soal dua operasi; Bab 10 Soal dua langkah bertingkat; Bab 11 Soal tiga langkah; Bab 12 Memilih strategi menghitung; Bab 13 Taksiran pada operasi campuran; Bab 14 Kesalahan lazim urutan operasi; Bab 15 Operasi campuran dalam kehidupan; Bab 16 Permainan dan teka-teki operasi; Bab 17 Menyusun soal sendiri; Bab 18 Menguji operasi campuran — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 02 ("Penjumlahan dan Pengurangan Bersusun"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang"); Buku 04 ("Pembagian dan Kebalikan Perkalian") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Mengapa perlu urutan operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui dua orang dua hasil berbeda; Kesepakatan yang dipakai bersama; Contoh dari kehidupan; Aturan dasar urutan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengapa perlu urutan operasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Dua orang dua hasil berbeda; Kesepakatan yang dipakai bersama; Contoh dari kehidupan; Aturan dasar urutan; Latihan mengenali; penerapan Dua orang dua hasil berbeda pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengapa perlu urutan operasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dua orang dua hasil berbeda</h3></summary>
@@ -23,7 +23,7 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Tekanan subbab ini ada pada dua orang dua hasil berbeda: Ilustrasinya, 53 jelas lebih besar daripada 50 + 2 sebab angka puluhannya telah berbeda. Pembeda nyatanya terletak pada keadaan berikut: 53 jelas lebih besar daripada 50 + 3 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud dua orang dua hasil berbeda secara khusus.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Keadaan itu dipakai untuk menunjukkan maksud dua orang dua hasil berbeda secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab dua orang dua hasil berbeda berjalan sebagai berikut. Langkah awalnya baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 6 diambil lebih dulu, disusul 9, kemudian 13, dan terakhir 17.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -31,7 +31,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas dua orang dua hasil berbeda; kelanjutannya pada "Kesepakatan yang dipakai bersama" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Kesepakatan yang dipakai bersama". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Kesepakatan yang dipakai bersama". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab dua orang dua hasil berbeda., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -57,7 +57,7 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Tekanan subbab ini ada pada kesepakatan yang dipakai bersama: Ilustrasinya, 33 jelas lebih besar daripada 30 + 5 sebab angka puluhannya telah berbeda. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 55 jelas lebih besar daripada 50 + 4 sebab angka puluhannya telah berbeda; keadaan tersebut menjadi ciri kesepakatan yang dipakai bersama pada bab ini.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri kesepakatan yang dipakai bersama pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kesepakatan yang dipakai bersama, urutan pengerjaannya begini. Langkah awalnya baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -65,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kesepakatan yang dipakai bersama; pokok "Contoh dari kehidupan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Dua orang dua hasil berbeda", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh dari kehidupan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Dua orang dua hasil berbeda", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh dari kehidupan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab kesepakatan yang dipakai bersama., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -91,7 +91,7 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengurutkan berarti menyusun sekumpulan bilangan dari yang terkecil ke yang terbesar atau sebaliknya. Pada subbab ini tekanan diberikan pada contoh dari kehidupan: Ilustrasinya, 34 jelas lebih besar daripada 30 + 5 sebab angka puluhannya telah berbeda.</p>
+  <p>Mengurutkan berarti menyusun sekumpulan bilangan dari yang terkecil ke yang terbesar atau sebaliknya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk contoh dari kehidupan, urutan pengerjaannya begini. Mula-mula baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 11 diambil lebih dulu, disusul 14, kemudian 18, dan terakhir 22.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -99,7 +99,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas contoh dari kehidupan; kelanjutannya pada "Aturan dasar urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kesepakatan yang dipakai bersama" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Aturan dasar urutan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Kesepakatan yang dipakai bersama" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Aturan dasar urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab contoh dari kehidupan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -125,7 +125,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami aturan dasar urutan, pengertian pokok mengapa perlu urutan operasi perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Ilustrasinya, 45 jelas lebih besar daripada 40 + 3 sebab angka puluhannya telah berbeda.</p>
+  <p>Untuk memahami aturan dasar urutan, pengertian pokok mengapa perlu urutan operasi perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk aturan dasar urutan, urutan pengerjaannya begini. Mula-mula baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -133,7 +133,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya aturan dasar urutan. Materi "Latihan mengenali" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh dari kehidupan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan mengenali". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Contoh dari kehidupan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan mengenali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab aturan dasar urutan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -150,37 +150,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa latihan mengenali dengan tepat, sebagai bagian dari penguasaan mengapa perlu urutan operasi.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab latihan mengenali pada mengapa perlu urutan operasi, pembaca mampu menangani pokok latihan mengenali secara mandiri, dibuktikan dengan menuntaskan latihan "urutkan 24, 13, 20 dari yang terbesar" sampai memperoleh kunci 24.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti mengapa perlu urutan operasi yang menjadi perhatian di sini ialah latihan mengenali</li>
-    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah latihan mengenali sebagaimana dipakai dalam mengapa perlu urutan operasi, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada latihan mengenali — latihan "urutkan 24, 13, 20 dari yang terbesar" wajib dihitung sendiri sebelum dicocokkan dengan kunci 24.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Tekanan subbab ini ada pada latihan mengenali: Ilustrasinya, 39 jelas lebih besar daripada 30 + 8 sebab angka puluhannya telah berbeda. Satu gambaran yang hanya dibahas di sini: 59 jelas lebih besar daripada 50 + 6 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata latihan mengenali dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab latihan mengenali berjalan sebagai berikut. Langkah awalnya baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengapa perlu urutan operasi, latihan mengenali dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci:</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan latihan mengenali mengikuti alur contoh subbab ini: Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci: 24, 20, 13. Latihan Sesudah langkah itu dikuasai, uji diri pada latihan "urutkan 24, 13, 20 dari yang terbesar" dan berhenti hanya bila kunci 24 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci: 24, 20, 13. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya latihan mengenali. Materi "penerapan Dua orang dua hasil berbeda pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Aturan dasar urutan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Dua orang dua hasil berbeda pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Dua orang dua hasil berbeda pada soal sehari-hari</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada latihan mengenali dalam mengapa perlu urutan operasi; pokok penerapan dua orang dua hasil berbeda pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung aturan dasar urutan yang sudah dikuasai pembaca, lalu mengarah pada penerapan dua orang dua hasil berbeda pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab latihan mengenali.</p>\n  <summary><h3>F. penerapan Dua orang dua hasil berbeda pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -193,7 +169,7 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Pada subbab ini tekanan diberikan pada penerapan Dua orang dua hasil berbeda pada soal sehari-hari: Ilustrasinya, 35 jelas lebih besar daripada 30 + 7 sebab angka puluhannya telah berbeda.</p>
+  <p>Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab penerapan Dua orang dua hasil berbeda pada soal sehari-hari berjalan sebagai berikut. Pertama-tama baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 6 diambil lebih dulu, disusul 9, kemudian 13, dan terakhir 17.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -201,7 +177,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dua orang dua hasil berbeda pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kali dan bagi dikerjakan lebih dahulu".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Latihan mengenali" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kali dan bagi dikerjakan lebih dahulu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Latihan mengenali" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kali dan bagi dikerjakan lebih dahulu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab penerapan dua orang dua hasil berbeda pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Dua orang dua hasil berbeda pada soal sehari-hari ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -213,7 +189,7 @@
 <details>
 <summary><h2>Bab 2: Kali dan bagi dikerjakan lebih dahulu</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui aturan dasar; Contoh dengan dua operasi; Kesalahan lazim; Memeriksa dengan cara lain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kali dan bagi dikerjakan lebih dahulu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Aturan dasar; Contoh dengan dua operasi; Kesalahan lazim; Memeriksa dengan cara lain; Cerita belanja — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kali dan bagi dikerjakan lebih dahulu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan dasar</h3></summary>
@@ -233,11 +209,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan aturan dasar mengikuti urutan tetap. Mula-mula baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 14÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 14÷2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 14÷2 dengan pengurangan berulang: 14 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 7 kali pengurangan, jadi 14÷2 = 7. Latihan: hitung 16÷2. Kunci: 8. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 14÷2 dengan pengurangan berulang: 14 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 7 kali pengurangan, jadi 14÷2 = 7. Latihan: hitung 16÷2. Kunci: 8. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas aturan dasar; kelanjutannya pada "Contoh dengan dua operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh dengan dua operasi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh dengan dua operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kali dan bagi dikerjakan lebih dahulu pada subbab aturan dasar., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -267,11 +243,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan contoh dengan dua operasi mengikuti urutan tetap. Langkah awalnya baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 36÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 36÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya contoh dengan dua operasi. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Aturan dasar", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Aturan dasar", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kali dan bagi dikerjakan lebih dahulu pada subbab contoh dengan dua operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 36÷6 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -300,7 +276,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kesalahan lazim; kelanjutannya pada "Memeriksa dengan cara lain" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh dengan dua operasi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan cara lain". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Contoh dengan dua operasi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan cara lain". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kali dan bagi dikerjakan lebih dahulu pada subbab kesalahan lazim., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -330,11 +306,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab memeriksa dengan cara lain berjalan sebagai berikut. Pertama-tama baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 12÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 12÷2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷2 dengan pengurangan berulang: 12 − 2 − 2 − 2 − 2 − 2 berhenti setelah 6 kali pengurangan, jadi 12÷2 = 6. Latihan: hitung 14÷2. Kunci: 7. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 12÷2 dengan pengurangan berulang: 12 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 6 kali pengurangan, jadi 12÷2 = 6. Latihan: hitung 14÷2. Kunci: 7. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa dengan cara lain. Materi "Cerita belanja" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita belanja". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita belanja". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kali dan bagi dikerjakan lebih dahulu pada subbab memeriksa dengan cara lain., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -364,11 +340,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan cerita belanja mengikuti urutan tetap. Pertama-tama baca pengertian kali dan bagi dikerjakan lebih dahulu dan perhatikan pengerjaan 30÷5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 30÷5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita belanja; sambungan materinya diteruskan pada bab berikutnya, "Tanda kurung mengubah urutan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa dengan cara lain" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Tanda kurung mengubah urutan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan cara lain" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Tanda kurung mengubah urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kali dan bagi dikerjakan lebih dahulu pada subbab cerita belanja., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -385,7 +361,7 @@
 <details>
 <summary><h2>Bab 3: Tanda kurung mengubah urutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui arti tanda kurung; Contoh berkurung; Kurung di dalam kurung; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tanda kurung mengubah urutan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Arti tanda kurung; Contoh berkurung; Kurung di dalam kurung; Memeriksa hasil; Cerita berkurung; penerapan Arti tanda kurung pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Arti tanda kurung — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tanda kurung mengubah urutan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti tanda kurung</h3></summary>
@@ -409,7 +385,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya arti tanda kurung. Materi "Contoh berkurung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh berkurung". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh berkurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab arti tanda kurung., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -443,7 +419,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada contoh berkurung; pokok "Kurung di dalam kurung" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Arti tanda kurung", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kurung di dalam kurung". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Arti tanda kurung", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Kurung di dalam kurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab contoh berkurung., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat contoh berkurung ialah mengabaikan tanda kurung dan mengerjakan dari kiri seperti tanpa kurung. Karena itu hasil pengerjaan 8+6 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -472,7 +448,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kurung di dalam kurung; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh berkurung", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Contoh berkurung", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab kurung di dalam kurung., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -506,7 +482,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "Cerita berkurung" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kurung di dalam kurung" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita berkurung". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Kurung di dalam kurung" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita berkurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -540,7 +516,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cerita berkurung; kelanjutannya pada "penerapan Arti tanda kurung pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Arti tanda kurung pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Arti tanda kurung pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab cerita berkurung., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -574,7 +550,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Arti tanda kurung pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Arti tanda kurung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Cerita berkurung", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Arti tanda kurung". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Cerita berkurung", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Arti tanda kurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab penerapan arti tanda kurung pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Arti tanda kurung pada soal sehari-hari ialah mengabaikan tanda kurung dan mengerjakan dari kiri seperti tanpa kurung. Obatnya, pengerjaan 5+2 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -603,7 +579,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Arti tanda kurung; sambungan materinya diteruskan pada bab berikutnya, "Rantai operasi".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Arti tanda kurung pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Rantai operasi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "penerapan Arti tanda kurung pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Rantai operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab pemeriksaan hasil pekerjaan tentang arti tanda kurung., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 127 + 43 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -615,7 +591,7 @@
 <details>
 <summary><h2>Bab 4: Rantai operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengerjakan dari kiri ke kanan; Campuran tambah dan kurang; Menyusun langkah rapi; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rantai operasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengerjakan dari kiri ke kanan; Campuran tambah dan kurang; Menyusun langkah rapi; Memeriksa hasil; Cerita rantai operasi — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rantai operasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengerjakan dari kiri ke kanan</h3></summary>
@@ -639,7 +615,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengerjakan dari kiri ke kanan; pokok "Campuran tambah dan kurang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Campuran tambah dan kurang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Campuran tambah dan kurang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok rantai operasi pada subbab mengerjakan dari kiri ke kanan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat mengerjakan dari kiri ke kanan ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 6 + 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -668,7 +644,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas campuran tambah dan kurang; kelanjutannya pada "Menyusun langkah rapi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengerjakan dari kiri ke kanan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menyusun langkah rapi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Mengerjakan dari kiri ke kanan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menyusun langkah rapi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok rantai operasi pada subbab campuran tambah dan kurang., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -702,7 +678,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyusun langkah rapi; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Campuran tambah dan kurang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Campuran tambah dan kurang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok rantai operasi pada subbab menyusun langkah rapi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menyusun langkah rapi ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 9 + 2 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -731,7 +707,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Cerita rantai operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun langkah rapi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita rantai operasi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menyusun langkah rapi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita rantai operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok rantai operasi pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa hasil ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 3 + 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -760,7 +736,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita rantai operasi; sambungan materinya diteruskan pada bab berikutnya, "Menyusun kalimat matematika".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun kalimat matematika". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun kalimat matematika". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok rantai operasi pada subbab cerita rantai operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada cerita rantai operasi ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 7 + 3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -772,7 +748,7 @@
 <details>
 <summary><h2>Bab 5: Menyusun kalimat matematika</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui dari cerita ke lambang; Dari gambar ke lambang; Memilih operasi; Memeriksa kesesuaian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun kalimat matematika sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Dari cerita ke lambang; Dari gambar ke lambang; Memilih operasi; Memeriksa kesesuaian; Menulis kesimpulan; penerapan Dari cerita ke lambang pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun kalimat matematika sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dari cerita ke lambang</h3></summary>
@@ -796,7 +772,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas dari cerita ke lambang; kelanjutannya pada "Dari gambar ke lambang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Dari gambar ke lambang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Dari gambar ke lambang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun kalimat matematika pada subbab dari cerita ke lambang., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -830,7 +806,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada dari gambar ke lambang; pokok "Memilih operasi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Dari cerita ke lambang", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih operasi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Dari cerita ke lambang", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun kalimat matematika pada subbab dari gambar ke lambang., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -864,7 +840,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih operasi; pokok "Memeriksa kesesuaian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Dari gambar ke lambang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa kesesuaian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Dari gambar ke lambang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa kesesuaian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun kalimat matematika pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×6 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -893,7 +869,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa kesesuaian; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun kalimat matematika pada subbab memeriksa kesesuaian., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -927,7 +903,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Dari cerita ke lambang pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa kesesuaian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Dari cerita ke lambang pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Memeriksa kesesuaian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Dari cerita ke lambang pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun kalimat matematika pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -961,7 +937,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dari cerita ke lambang pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Sifat operasi untuk memudahkan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat operasi untuk memudahkan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat operasi untuk memudahkan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun kalimat matematika pada subbab penerapan dari cerita ke lambang pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -973,7 +949,7 @@
 <details>
 <summary><h2>Bab 6: Sifat operasi untuk memudahkan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui pertukaran; Pengelompokan; Penyebaran; Memilih sifat yang membantu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat operasi untuk memudahkan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Pertukaran; Pengelompokan; Penyebaran; Memilih sifat yang membantu; Memeriksa hasil — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat operasi untuk memudahkan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pertukaran</h3></summary>
@@ -997,7 +973,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pertukaran; kelanjutannya pada "Pengelompokan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Pengelompokan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Pengelompokan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab pertukaran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1014,105 +990,33 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pengelompokan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab pengelompokan pada sifat operasi untuk memudahkan, pembaca mampu menangani pokok pengelompokan secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 9×6 dan 6×9" sampai memperoleh kunci keduanya 54.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok sifat operasi untuk memudahkan ditinjau khusus lewat pengelompokan</li>
-    <li>Latihan berjenjang memakai pengerjaan 9×2 dan soal-soal setara dengannya</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah pengelompokan sebagaimana dipakai dalam sifat operasi untuk memudahkan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan 9×2 dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada pengelompokan — latihan "periksa 9×6 dan 6×9" wajib dihitung sendiri sebelum dicocokkan dengan kunci keduanya 54.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sifat operasi menyatakan dua susunan pengerjaan yang berbeda tetapi selalu menghasilkan nilai yang sama. Tekanan subbab ini ada pada pengelompokan: Ilustrasinya, 8×2 dan 2×8 sama-sama bernilai 16 walaupun urutan faktornya ditukar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pengelompokan mengikuti urutan tetap. Langkah awalnya baca pengertian sifat operasi untuk memudahkan dan perhatikan pengerjaan 9×2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada sifat operasi untuk memudahkan, pengelompokan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan co</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan pengelompokan mengikuti alur contoh subbab ini: Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan contoh dengan angka ba Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 9×6 dan 6×9" dan berhenti hanya bila kunci keduanya 54 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pengelompokan; pokok "Penyebaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pertukaran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Penyebaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penyebaran</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada pengelompokan dalam sifat operasi untuk memudahkan; pokok penyebaran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung pertukaran yang sudah dikuasai pembaca, lalu mengarah pada penyebaran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab pengelompokan.</p>\n  <summary><h3>C. Penyebaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penyebaran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penyebaran dalam rangkaian sifat operasi untuk memudahkan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 4×3 dan 3×4" berkunci keduanya 12 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama sifat operasi untuk memudahkan dibedah dari sisi penyebaran</li>
-    <li>Latihan berjenjang memakai pengerjaan 9×6 dan soal-soal setara dengannya</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penyebaran: pengertian, pengerjaan, dan pemeriksaannya di dalam sifat operasi untuk memudahkan.</li>\n    <li>Latihan berjenjang memakai pengerjaan 9×6 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban penyebaran dengan jalan balik, terutama sesudah mengerjakan "periksa 4×3 dan 3×4" yang berkunci keduanya 12.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sifat operasi menyatakan dua susunan pengerjaan yang berbeda tetapi selalu menghasilkan nilai yang sama. Pada subbab ini tekanan diberikan pada penyebaran: Ilustrasinya, 8×4 dan 4×8 sama-sama bernilai 32 walaupun urutan faktornya ditukar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penyebaran, urutan pengerjaannya begini. Mula-mula baca pengertian sifat operasi untuk memudahkan dan perhatikan pengerjaan 9×6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Penyebaran berarti pokok yang dikerjakan pada contoh berikut dalam sifat operasi untuk memudahkan: Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan co Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penyebaran: tiru pengerjaan contohnya (Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan co), terapkan langkah yang sama pada latihan "periksa 4×3 dan 3×4", lalu cocokkan hasilnya dengan kunci keduanya 12.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penyebaran; pokok "Memilih sifat yang membantu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Pengelompokan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih sifat yang membantu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memilih sifat yang membantu</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penyebaran saja; begitu pembahasan menyentuh memilih sifat yang membantu, wilayahnya berpindah ke subbab berikutnya dalam sifat operasi untuk memudahkan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah pengelompokan, pembahasan bergerak ke penyebaran dan hasilnya menjadi modal memasuki memilih sifat yang membantu. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab penyebaran.</p>\n  <summary><h3>D. Memilih sifat yang membantu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memilih sifat yang membantu sebagai bekal menguasai sifat operasi untuk memudahkan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan memilih sifat yang membantu diharapkan sanggup bekerja sendiri pada sifat operasi untuk memudahkan: ia menyelesaikan "periksa 12×2 dan 2×12" dan mencocokkannya dengan kunci keduanya 24.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti sifat operasi untuk memudahkan yang menjadi perhatian di sini ialah memilih sifat yang membantu</li>
-    <li>Pengerjaan 3×5 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah memilih sifat yang membantu pada sifat operasi untuk memudahkan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Pengerjaan 3×5 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Ketelitian membedakan contoh dan latihan pada memilih sifat yang membantu: contoh memberi jalan, sedangkan "periksa 12×2 dan 2×12" menuntut hitungan baru berkunci keduanya 24.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sifat operasi menyatakan dua susunan pengerjaan yang berbeda tetapi selalu menghasilkan nilai yang sama. Dalam subbab ini pengertian tersebut difokuskan pada memilih sifat yang membantu: Ilustrasinya, 7×5 dan 5×7 sama-sama bernilai 35 walaupun urutan faktornya ditukar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memilih sifat yang membantu berjalan sebagai berikut. Mula-mula baca pengertian sifat operasi untuk memudahkan dan perhatikan pengerjaan 3×5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud memilih sifat yang membantu di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan memakai bilangan lain, a — dan pengertian itu tidak dicampur dengan pokok memeriksa hasil maupun penyebaran.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok memilih sifat yang membantu ialah membaca contohnya sampai tuntas (Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan mema), mengulangi langkah yang sama pada "periksa 12×2 dan 2×12", dan memeriksa jawaban akhir terhadap kunci keduanya 24.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memilih sifat yang membantu; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Penyebaran", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup memilih sifat yang membantu pada sifat operasi untuk memudahkan dibatasi sampai latihan berkunci keduanya 24; bahasan memeriksa hasil dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil memilih sifat yang membantu dipakai lagi pada memeriksa hasil dan berdiri di atas bekal penyebaran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab memilih sifat yang membantu.</p>\n  <summary><h3>E. Memeriksa hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1133,7 +1037,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Operasi campuran dengan nol".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memilih sifat yang membantu" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Operasi campuran dengan nol". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Memilih sifat yang membantu" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Operasi campuran dengan nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1150,7 +1054,7 @@
 <details>
 <summary><h2>Bab 7: Operasi campuran dengan nol</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menambah nol; Mengalikan dengan nol; Membagi dengan nol; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi campuran dengan nol sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menambah nol; Mengalikan dengan nol; Membagi dengan nol; Kesalahan lazim; Memeriksa hasil; penerapan Menambah nol pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menambah nol — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi campuran dengan nol sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menambah nol</h3></summary>
@@ -1174,7 +1078,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menambah nol; pokok "Mengalikan dengan nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mengalikan dengan nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mengalikan dengan nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab menambah nol., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menambah nol ialah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Karena itu hasil pengerjaan 11×1 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1186,29 +1090,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengalikan dengan nol tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab mengalikan dengan nol pada operasi campuran dengan nol, pembaca mampu menangani pokok mengalikan dengan nol secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 17×0 dan 17×1" sampai memperoleh kunci 0 dan 17.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian operasi campuran dengan nol, lalu menyempit ke mengalikan dengan nol</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 12×1 beserta variasinya yang sejenis</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah mengalikan dengan nol sebagaimana dipakai dalam operasi campuran dengan nol, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 12×1 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada mengalikan dengan nol — latihan "hitung 17×0 dan 17×1" wajib dihitung sendiri sebelum dicocokkan dengan kunci 0 dan 17.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengalikan dengan nol, pengertian pokok operasi campuran dengan nol perlu ditegaskan lebih dulu. Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Ilustrasinya, 12×1 tetap bernilai 12, sedangkan 12×0 langsung runtuh menjadi 0. Catatan pembeda subbab ini: 6×1 tetap bernilai 6, sedangkan 6×0 langsung runtuh menjadi 0; gambaran itu menegaskan sisi mengalikan dengan nol yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 8×1 tetap bernilai 8, sedangkan 8×0 langsung runtuh menjadi 0. Keadaan itu dipakai untuk menunjukkan maksud mengalikan dengan nol secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengalikan dengan nol, urutan pengerjaannya begini. Mula-mula baca pengertian operasi campuran dengan nol dan perhatikan pengerjaan 12×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada operasi campuran dengan nol, mengalikan dengan nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. La</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan mengalikan dengan nol mengikuti alur contoh subbab ini: Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. Latihan memakai bilang Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 17×0 dan 17×1" dan berhenti hanya bila kunci 0 dan 17 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengalikan dengan nol; pokok "Membagi dengan nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menambah nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membagi dengan nol". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat mengalikan dengan nol ialah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Karena itu hasil pengerjaan 12×1 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada mengalikan dengan nol dalam operasi campuran dengan nol; pokok membagi dengan nol sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menambah nol yang sudah dikuasai pembaca, lalu mengarah pada membagi dengan nol. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab mengalikan dengan nol.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada mengalikan dengan nol ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 17×0 dan 17×1" dari syaratnya, lalu cocokkan dengan kunci 0 dan 17.</p>\n  </details>
 
   <details>
   <summary><h3>C. Membagi dengan nol</h3></summary>
@@ -1232,7 +1120,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membagi dengan nol. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengalikan dengan nol" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Mengalikan dengan nol" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab membagi dengan nol., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Pada pengerjaan 12×1 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1261,7 +1149,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membagi dengan nol" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Membagi dengan nol" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab kesalahan lazim., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1295,7 +1183,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Menambah nol pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Menambah nol pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Kesalahan lazim" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Menambah nol pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Obatnya, pengerjaan 4×1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1324,7 +1212,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Menambah nol pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Menambah nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Menambah nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Menambah nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab penerapan menambah nol pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Menambah nol pada soal sehari-hari ialah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Obatnya, pengerjaan 12×1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1353,7 +1241,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menambah nol; sambungan materinya diteruskan pada bab berikutnya, "Operasi campuran bilangan besar".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Menambah nol pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Operasi campuran bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "penerapan Menambah nol pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Operasi campuran bilangan besar". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab pemeriksaan hasil pekerjaan tentang menambah nol., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1370,7 +1258,7 @@
 <details>
 <summary><h2>Bab 8: Operasi campuran bilangan besar</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui langkah bersusun; Menyimpan dan meminjam; Memeriksa dengan taksiran; Menyusun langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi campuran bilangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Langkah bersusun; Menyimpan dan meminjam; Memeriksa dengan taksiran; Menyusun langkah; Cerita bilangan besar; penerapan Langkah bersusun pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi campuran bilangan besar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Langkah bersusun</h3></summary>
@@ -1394,7 +1282,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada langkah bersusun; pokok "Menyimpan dan meminjam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyimpan dan meminjam". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyimpan dan meminjam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab langkah bersusun., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada langkah bersusun ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 8 + 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1423,7 +1311,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan dan meminjam; pokok "Memeriksa dengan taksiran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Langkah bersusun" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan taksiran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Langkah bersusun" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan taksiran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab menyimpan dan meminjam., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1457,7 +1345,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan taksiran; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyimpan dan meminjam", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Menyimpan dan meminjam", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab memeriksa dengan taksiran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa dengan taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 68 + 48 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1469,29 +1357,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menyusun langkah dengan tepat, sebagai bagian dari penguasaan operasi campuran bilangan besar.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menyusun langkah pada operasi campuran bilangan besar, pembaca mampu menangani pokok menyusun langkah secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 19 − 7×2" sampai memperoleh kunci 5.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama operasi campuran bilangan besar dibedah dari sisi menyusun langkah</li>
-    <li>Kemampuan menerapkan langkah pada 5 + 7 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menyusun langkah sebagaimana dipakai dalam operasi campuran bilangan besar, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada 5 + 7 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menyusun langkah — latihan "hitung 19 − 7×2" wajib dihitung sendiri sebelum dicocokkan dengan kunci 5.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyusun langkah, pengertian pokok operasi campuran bilangan besar perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 4 + 5×2 perkalian dimenangkan lebih dulu sehingga hasilnya 14. Pembeda nyatanya terletak pada keadaan berikut: pada 3 + 7×6 perkalian dimenangkan lebih dulu sehingga hasilnya 45. Keadaan itu dipakai untuk menunjukkan maksud menyusun langkah secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun langkah mengikuti urutan tetap. Langkah awalnya baca pengertian operasi campuran bilangan besar dan perhatikan pengerjaan 5 + 7 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada operasi campuran bilangan besar, menyusun langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalny</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menyusun langkah mengikuti alur contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar kete Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 19 − 7×2" dan berhenti hanya bila kunci 5 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menyusun langkah. Materi "Cerita bilangan besar" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa dengan taksiran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Cerita bilangan besar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menyusun langkah ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 5 + 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menyusun langkah dalam operasi campuran bilangan besar; pokok cerita bilangan besar sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memeriksa dengan taksiran yang sudah dikuasai pembaca, lalu mengarah pada cerita bilangan besar. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab menyusun langkah.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada menyusun langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 19 − 7×2" dari syaratnya, lalu cocokkan dengan kunci 5.</p>\n  </details>
 
   <details>
   <summary><h3>E. Cerita bilangan besar</h3></summary>
@@ -1515,7 +1387,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita bilangan besar; pokok "penerapan Langkah bersusun pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun langkah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Langkah bersusun pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menyusun langkah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Langkah bersusun pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab cerita bilangan besar., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1549,7 +1421,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Langkah bersusun pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membaca soal dua operasi".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Cerita bilangan besar" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca soal dua operasi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Cerita bilangan besar" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca soal dua operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab penerapan langkah bersusun pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 3 + 2 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1561,7 +1433,7 @@
 <details>
 <summary><h2>Bab 9: Membaca soal dua operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui penanda operasi pada soal; Menentukan urutan; Memilih operasi; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca soal dua operasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Penanda operasi pada soal; Menentukan urutan; Memilih operasi; Memeriksa jawaban; Menulis kesimpulan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca soal dua operasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Penanda operasi pada soal</h3></summary>
@@ -1585,7 +1457,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penanda operasi pada soal; kelanjutannya pada "Menentukan urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menentukan urutan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menentukan urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab penanda operasi pada soal., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1614,7 +1486,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menentukan urutan; pokok "Memilih operasi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Penanda operasi pada soal", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih operasi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Penanda operasi pada soal", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab menentukan urutan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menentukan urutan ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1643,7 +1515,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih operasi. Materi "Memeriksa jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menentukan urutan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Menentukan urutan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1672,7 +1544,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1706,7 +1578,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Soal dua langkah bertingkat".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal dua langkah bertingkat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal dua langkah bertingkat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok membaca soal dua operasi pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1723,7 +1595,7 @@
 <details>
 <summary><h2>Bab 10: Soal dua langkah bertingkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memecah langkah; Menulis kalimat matematika; Memeriksa tiap langkah; Menilai kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal dua langkah bertingkat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memecah langkah; Menulis kalimat matematika; Memeriksa tiap langkah; Menilai kewajaran; Menyusun soal serupa; penerapan Memecah langkah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Memecah langkah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal dua langkah bertingkat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memecah langkah</h3></summary>
@@ -1747,7 +1619,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memecah langkah. Materi "Menulis kalimat matematika" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menulis kalimat matematika". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menulis kalimat matematika". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab memecah langkah., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 4 + 3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1776,7 +1648,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis kalimat matematika; kelanjutannya pada "Memeriksa tiap langkah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memecah langkah" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa tiap langkah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Memecah langkah" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa tiap langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab menulis kalimat matematika., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -1810,7 +1682,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa tiap langkah. Materi "Menilai kewajaran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis kalimat matematika" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai kewajaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menulis kalimat matematika" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai kewajaran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab memeriksa tiap langkah., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 8 + 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1839,7 +1711,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menilai kewajaran; pokok "Menyusun soal serupa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa tiap langkah", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menyusun soal serupa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Memeriksa tiap langkah", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menyusun soal serupa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab menilai kewajaran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menilai kewajaran ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 6 + 5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1868,7 +1740,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyusun soal serupa; kelanjutannya pada "penerapan Memecah langkah pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menilai kewajaran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memecah langkah pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Menilai kewajaran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memecah langkah pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab menyusun soal serupa., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menyusun soal serupa ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 7 + 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1897,7 +1769,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Memecah langkah pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Memecah langkah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun soal serupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Memecah langkah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Menyusun soal serupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Memecah langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab penerapan memecah langkah pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Memecah langkah pada soal sehari-hari ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 6 + 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1926,7 +1798,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Memecah langkah; sambungan materinya diteruskan pada bab berikutnya, "Soal tiga langkah".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Memecah langkah pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal tiga langkah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "penerapan Memecah langkah pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal tiga langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab pemeriksaan hasil pekerjaan tentang memecah langkah., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Memecah langkah ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Karena itu hasil pengerjaan 128 + 63 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1938,7 +1810,7 @@
 <details>
 <summary><h2>Bab 11: Soal tiga langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menyusun rencana; Menentukan urutan; Menyimpan hasil antara; Memeriksa hasil akhir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal tiga langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menyusun rencana; Menentukan urutan; Menyimpan hasil antara; Memeriksa hasil akhir; Menulis kesimpulan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal tiga langkah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun rencana</h3></summary>
@@ -1962,7 +1834,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyusun rencana; pokok "Menentukan urutan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menentukan urutan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menentukan urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal tiga langkah pada subbab menyusun rencana., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menyusun rencana ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 3 + 2 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1991,7 +1863,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menentukan urutan; pokok "Menyimpan hasil antara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun rencana" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menyimpan hasil antara". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menyusun rencana" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menyimpan hasil antara". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal tiga langkah pada subbab menentukan urutan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2020,7 +1892,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menyimpan hasil antara. Materi "Memeriksa hasil akhir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menentukan urutan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil akhir". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Menentukan urutan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil akhir". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal tiga langkah pada subbab menyimpan hasil antara., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Pada pengerjaan 129 + 35 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2049,7 +1921,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil akhir. Materi "Menulis kesimpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyimpan hasil antara" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menyimpan hasil antara" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal tiga langkah pada subbab memeriksa hasil akhir., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2083,7 +1955,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Memilih strategi menghitung".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil akhir" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Memilih strategi menghitung". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Memeriksa hasil akhir" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Memilih strategi menghitung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal tiga langkah pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2100,7 +1972,7 @@
 <details>
 <summary><h2>Bab 12: Memilih strategi menghitung</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hitung langsung; Memakai penyebaran; Mengelompokkan; Menaksir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih strategi menghitung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hitung langsung; Memakai penyebaran; Mengelompokkan; Menaksir; Membandingkan strategi; penerapan Hitung langsung pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih strategi menghitung sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hitung langsung</h3></summary>
@@ -2124,7 +1996,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas hitung langsung; kelanjutannya pada "Memakai penyebaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memakai penyebaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memakai penyebaran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok memilih strategi menghitung pada subbab hitung langsung., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada hitung langsung ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 4 + 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2153,7 +2025,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memakai penyebaran. Materi "Mengelompokkan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Hitung langsung" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Hitung langsung" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok memilih strategi menghitung pada subbab memakai penyebaran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2187,7 +2059,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengelompokkan. Materi "Menaksir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memakai penyebaran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menaksir". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Memakai penyebaran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menaksir". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok memilih strategi menghitung pada subbab mengelompokkan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2221,7 +2093,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menaksir; kelanjutannya pada "Membandingkan strategi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengelompokkan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan strategi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Mengelompokkan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan strategi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok memilih strategi menghitung pada subbab menaksir., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 57 + 68 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2250,7 +2122,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membandingkan strategi. Materi "penerapan Hitung langsung pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menaksir" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung langsung pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Menaksir" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung langsung pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok memilih strategi menghitung pada subbab membandingkan strategi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat membandingkan strategi ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2279,7 +2151,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Hitung langsung pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Taksiran pada operasi campuran".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membandingkan strategi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran pada operasi campuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Membandingkan strategi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran pada operasi campuran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok memilih strategi menghitung pada subbab penerapan hitung langsung pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 + 4 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2291,7 +2163,7 @@
 <details>
 <summary><h2>Bab 13: Taksiran pada operasi campuran</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membulatkan bilangan; Menaksir hasil; Menilai kewajaran; Memilih taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran pada operasi campuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membulatkan bilangan; Menaksir hasil; Menilai kewajaran; Memilih taksiran; Memeriksa dengan hasil tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran pada operasi campuran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membulatkan bilangan</h3></summary>
@@ -2311,11 +2183,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan membulatkan bilangan mengikuti urutan tetap. Pertama-tama baca pengertian taksiran pada operasi campuran dan perhatikan pengerjaan 54 + 58 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 54 dibulatkan menjadi 50 dan 58 menjadi 60, sehingga taksiran jumlahnya 50 + 60 = 110, dekat dengan hasil tepat 112.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 54 + 58. Pengerjaan: 54 dibulatkan menjadi 50 dan 58 menjadi 60, sehingga taksiran jumlahnya 50 + 60 = 110, dekat dengan hasil tepat 112. Latihan: taksirlah 59 + 58. Kunci: sekitar 110. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: taksirlah jumlah 54 + 58. Pengerjaan: 54 dibulatkan menjadi 50 dan 58 menjadi 60, sehingga taksiran jumlahnya 50 + 60 = 110, dekat dengan hasil tepat 112. Latihan: taksirlah 59 + 58. Kunci: sekitar 120. Latihan memakai bilangan lain, antara lain 4 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membulatkan bilangan. Materi "Menaksir hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menaksir hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menaksir hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok taksiran pada operasi campuran pada subbab membulatkan bilangan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2349,7 +2221,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menaksir hasil; kelanjutannya pada "Menilai kewajaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membulatkan bilangan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menilai kewajaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Membulatkan bilangan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menilai kewajaran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok taksiran pada operasi campuran pada subbab menaksir hasil., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 75 + 63 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2374,11 +2246,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menilai kewajaran mengikuti urutan tetap. Langkah awalnya baca pengertian taksiran pada operasi campuran dan perhatikan pengerjaan 113 + 38 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 113 dibulatkan menjadi 110 dan 38 menjadi 40, sehingga taksiran jumlahnya 110 + 40 = 150, dekat dengan hasil tepat 151.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 113 + 38. Pengerjaan: 113 dibulatkan menjadi 110 dan 38 menjadi 40, sehingga taksiran jumlahnya 110 + 40 = 150, dekat dengan hasil tepat 151. Latihan: taksirlah 118 + 38. Kunci: sekitar 150. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: taksirlah jumlah 113 + 38. Pengerjaan: 113 dibulatkan menjadi 110 dan 38 menjadi 40, sehingga taksiran jumlahnya 110 + 40 = 150, dekat dengan hasil tepat 151. Latihan: taksirlah 118 + 38. Kunci: sekitar 160. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Memilih taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menaksir hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih taksiran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Menaksir hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih taksiran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok taksiran pada operasi campuran pada subbab menilai kewajaran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2412,7 +2284,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih taksiran. Materi "Memeriksa dengan hasil tepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menilai kewajaran" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan hasil tepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menilai kewajaran" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan hasil tepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok taksiran pada operasi campuran pada subbab memilih taksiran., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memilih taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 105 + 24 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2441,7 +2313,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan hasil tepat; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim urutan operasi".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih taksiran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim urutan operasi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Memilih taksiran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim urutan operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok taksiran pada operasi campuran pada subbab memeriksa dengan hasil tepat., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2458,7 +2330,7 @@
 <details>
 <summary><h2>Bab 14: Kesalahan lazim urutan operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengerjakan dari kiri tanpa aturan; Lupa tanda kurung; Salah tanda; Salah memilih operasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim urutan operasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengerjakan dari kiri tanpa aturan; Lupa tanda kurung; Salah tanda; Salah memilih operasi; Cara memeriksa; penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim urutan operasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengerjakan dari kiri tanpa aturan</h3></summary>
@@ -2482,7 +2354,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengerjakan dari kiri tanpa aturan; kelanjutannya pada "Lupa tanda kurung" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Lupa tanda kurung". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Lupa tanda kurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab mengerjakan dari kiri tanpa aturan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2516,7 +2388,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lupa tanda kurung; kelanjutannya pada "Salah tanda" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengerjakan dari kiri tanpa aturan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Salah tanda". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Mengerjakan dari kiri tanpa aturan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Salah tanda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab lupa tanda kurung., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2550,7 +2422,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah tanda; kelanjutannya pada "Salah memilih operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Lupa tanda kurung" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Salah memilih operasi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Lupa tanda kurung" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Salah memilih operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab salah tanda., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2584,7 +2456,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah memilih operasi; pokok "Cara memeriksa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah tanda" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Salah tanda" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab salah memilih operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 98 + 53 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2613,7 +2485,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah memilih operasi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Salah memilih operasi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab cara memeriksa., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2647,7 +2519,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Cara memeriksa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Cara memeriksa", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab penerapan mengerjakan dari kiri tanpa aturan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 76 + 55 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2676,7 +2548,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan; sambungan materinya diteruskan pada bab berikutnya, "Operasi campuran dalam kehidupan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Operasi campuran dalam kehidupan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Operasi campuran dalam kehidupan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok kesalahan lazim urutan operasi pada subbab pemeriksaan hasil pekerjaan tentang mengerjakan dari kiri tanpa aturan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2693,7 +2565,7 @@
 <details>
 <summary><h2>Bab 15: Operasi campuran dalam kehidupan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui belanja harian; Mengikuti resep; Menghitung waktu perjalanan; Mengatur uang jajan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi campuran dalam kehidupan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Belanja harian; Mengikuti resep; Menghitung waktu perjalanan; Mengatur uang jajan; Menulis kesimpulan; penerapan Belanja harian pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi campuran dalam kehidupan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Belanja harian</h3></summary>
@@ -2717,7 +2589,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya belanja harian. Materi "Mengikuti resep" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mengikuti resep". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mengikuti resep". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab belanja harian., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2751,7 +2623,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengikuti resep. Materi "Menghitung waktu perjalanan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Belanja harian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menghitung waktu perjalanan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Belanja harian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menghitung waktu perjalanan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab mengikuti resep., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2785,7 +2657,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung waktu perjalanan; kelanjutannya pada "Mengatur uang jajan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengikuti resep" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Mengatur uang jajan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Mengikuti resep" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Mengatur uang jajan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab menghitung waktu perjalanan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menghitung waktu perjalanan ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 6 + 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2814,7 +2686,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengatur uang jajan; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menghitung waktu perjalanan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Menghitung waktu perjalanan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab mengatur uang jajan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2848,7 +2720,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Belanja harian pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengatur uang jajan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Belanja harian pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Mengatur uang jajan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Belanja harian pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2865,36 +2737,20 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Belanja harian pada soal sehari-hari sebagai bekal menguasai operasi campuran dalam kehidupan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan belanja harian pada soal sehari-hari dalam rangkaian operasi campuran dalam kehidupan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 21 − 5×2" berkunci 11 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama operasi campuran dalam kehidupan dibedah dari sisi penerapan Belanja harian pada soal sehari-hari</li>
-    <li>Latihan berjenjang memakai pengerjaan 5 + 5 dan soal-soal setara dengannya</li>
-    <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan belanja harian pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam operasi campuran dalam kehidupan.</li>\n    <li>Latihan berjenjang memakai pengerjaan 5 + 5 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan belanja harian pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 21 − 5×2" yang berkunci 11.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Belanja harian pada soal sehari-hari: Ilustrasinya, pada 4 + 2×4 perkalian dimenangkan lebih dulu sehingga hasilnya 12.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Belanja harian pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian operasi campuran dalam kehidupan dan perhatikan pengerjaan 5 + 5 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Belanja harian pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam operasi campuran dalam kehidupan: Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misaln Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan belanja harian pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misaln), terapkan langkah yang sama pada latihan "hitung 21 − 5×2", lalu cocokkan hasilnya dengan kunci 11.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Belanja harian pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Permainan dan teka-teki operasi".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Permainan dan teka-teki operasi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Belanja harian pada soal sehari-hari ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 5 + 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan belanja harian pada soal sehari-hari saja; begitu pembahasan menyentuh mengisi tanda operasi, wilayahnya berpindah ke subbab berikutnya dalam operasi campuran dalam kehidupan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah menulis kesimpulan, pembahasan bergerak ke penerapan belanja harian pada soal sehari-hari dan hasilnya menjadi modal memasuki mengisi tanda operasi. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab penerapan belanja harian pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan belanja harian pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 21 − 5×2" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 11.</p>\n  </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Permainan dan teka-teki operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengisi tanda operasi; Membuat hasil tertentu; Menebak operasi yang hilang; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan permainan dan teka-teki operasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengisi tanda operasi; Membuat hasil tertentu; Menebak operasi yang hilang; Memeriksa jawaban; Menjelaskan alasan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan permainan dan teka-teki operasi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengisi tanda operasi</h3></summary>
@@ -2918,7 +2774,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengisi tanda operasi; kelanjutannya pada "Membuat hasil tertentu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Membuat hasil tertentu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Membuat hasil tertentu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab mengisi tanda operasi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 + 4 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2947,7 +2803,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membuat hasil tertentu; pokok "Menebak operasi yang hilang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengisi tanda operasi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menebak operasi yang hilang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Mengisi tanda operasi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menebak operasi yang hilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab membuat hasil tertentu., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -2981,7 +2837,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menebak operasi yang hilang; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membuat hasil tertentu" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Membuat hasil tertentu" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab menebak operasi yang hilang., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 + 7 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3010,7 +2866,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan alasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menebak operasi yang hilang", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menjelaskan alasan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Menebak operasi yang hilang", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menjelaskan alasan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 3 + 5 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3039,7 +2895,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan alasan; sambungan materinya diteruskan pada bab berikutnya, "Menyusun soal sendiri".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun soal sendiri". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun soal sendiri". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok permainan dan teka-teki operasi pada subbab menjelaskan alasan., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menjelaskan alasan ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 7 + 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -3051,7 +2907,7 @@
 <details>
 <summary><h2>Bab 17: Menyusun soal sendiri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengubah soal yang ada; Menyusun soal dua langkah; Memastikan jawaban tunggal; Menukar soal dengan teman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun soal sendiri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengubah soal yang ada; Menyusun soal dua langkah; Memastikan jawaban tunggal; Menukar soal dengan teman; Menilai kualitas soal; penerapan Mengubah soal yang ada pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun soal sendiri sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengubah soal yang ada</h3></summary>
@@ -3075,7 +2931,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengubah soal yang ada; kelanjutannya pada "Menyusun soal dua langkah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal dua langkah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal dua langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab mengubah soal yang ada., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat mengubah soal yang ada ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 6 + 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -3104,7 +2960,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyusun soal dua langkah; kelanjutannya pada "Memastikan jawaban tunggal" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengubah soal yang ada", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memastikan jawaban tunggal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Sesudah "Mengubah soal yang ada", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memastikan jawaban tunggal". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab menyusun soal dua langkah., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menyusun soal dua langkah ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Obatnya, pengerjaan 3 + 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -3133,7 +2989,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memastikan jawaban tunggal. Materi "Menukar soal dengan teman" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun soal dua langkah" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menukar soal dengan teman". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Menyusun soal dua langkah" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menukar soal dengan teman". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab memastikan jawaban tunggal., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -3167,7 +3023,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menukar soal dengan teman; pokok "Menilai kualitas soal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memastikan jawaban tunggal" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menilai kualitas soal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Memastikan jawaban tunggal" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menilai kualitas soal". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab menukar soal dengan teman., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -3201,7 +3057,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menilai kualitas soal. Materi "penerapan Mengubah soal yang ada pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menukar soal dengan teman" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Mengubah soal yang ada pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Menukar soal dengan teman" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Mengubah soal yang ada pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab menilai kualitas soal., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menilai kualitas soal ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 7 + 7 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -3213,36 +3069,20 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Mengubah soal yang ada pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan mengubah soal yang ada pada soal sehari-hari diharapkan sanggup bekerja sendiri pada menyusun soal sendiri: ia menyelesaikan "hitung 30 − 4×5" dan mencocokkannya dengan kunci 10.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama menyusun soal sendiri dibedah dari sisi penerapan Mengubah soal yang ada pada soal sehari-hari</li>
-    <li>Latihan berjenjang memakai pengerjaan 3 + 4 dan soal-soal setara dengannya</li>
-    <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan mengubah soal yang ada pada soal sehari-hari pada menyusun soal sendiri, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Latihan berjenjang memakai pengerjaan 3 + 4 dan soal-soal setara dengannya</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan mengubah soal yang ada pada soal sehari-hari: contoh memberi jalan, sedangkan "hitung 30 − 4×5" menuntut hitungan baru berkunci 10.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Mengubah soal yang ada pada soal sehari-hari, pengertian pokok menyusun soal sendiri perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 7 + 8×6 perkalian dimenangkan lebih dulu sehingga hasilnya 55.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Mengubah soal yang ada pada soal sehari-hari berjalan sebagai berikut. Pertama-tama baca pengertian menyusun soal sendiri dan perhatikan pengerjaan 3 + 4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan mengubah soal yang ada pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh,  — dan pengertian itu tidak dicampur dengan pokok hitung cepat maupun menilai kualitas soal.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan mengubah soal yang ada pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih b), mengulangi langkah yang sama pada "hitung 30 − 4×5", dan memeriksa jawaban akhir terhadap kunci 10.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Mengubah soal yang ada pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji operasi campuran".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menilai kualitas soal", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji operasi campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 3 + 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan mengubah soal yang ada pada soal sehari-hari pada menyusun soal sendiri dibatasi sampai latihan berkunci 10; bahasan hitung cepat dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan mengubah soal yang ada pada soal sehari-hari dipakai lagi pada hitung cepat dan berdiri di atas bekal menilai kualitas soal. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab penerapan mengubah soal yang ada pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan mengubah soal yang ada pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 30 − 4×5" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 10.</p>\n  </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Menguji operasi campuran</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hitung cepat; Soal berkurung; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji operasi campuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Operasi Campuran dan Urutannya" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hitung cepat; Soal berkurung; Soal cerita; Memeriksa jawaban; Menjelaskan strategi; penerapan Hitung cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Hitung cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji operasi campuran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hitung cepat</h3></summary>
@@ -3266,7 +3106,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya hitung cepat. Materi "Soal berkurung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal berkurung". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal berkurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab hitung cepat., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 108 + 37 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -3278,37 +3118,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa soal berkurung dengan tepat, sebagai bagian dari penguasaan menguji operasi campuran.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil soal berkurung dalam rangkaian menguji operasi campuran tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 65 + 46" berkunci 111 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian menguji operasi campuran, lalu menyempit ke soal berkurung</li>
-    <li>Pengerjaan 56 + 46 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah soal berkurung: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji operasi campuran.</li>\n    <li>Pengerjaan 56 + 46 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kebiasaan memeriksa kembali jawaban soal berkurung dengan jalan balik, terutama sesudah mengerjakan "periksa 65 + 46" yang berkunci 111.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Tekanan subbab ini ada pada soal berkurung: Ilustrasinya, jawaban 77 + 8 = 85 dibuktikan dengan 85 − 8 yang kembali ke 77. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: jawaban 58 + 7 = 65 dibuktikan dengan 65 − 7 yang kembali ke 58, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab soal berkurung berjalan sebagai berikut. Pertama-tama baca pengertian menguji operasi campuran dan perhatikan pengerjaan 56 + 46 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Soal berkurung berarti pokok yang dikerjakan pada contoh berikut dalam menguji operasi campuran: Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur soal berkurung: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m), terapkan langkah yang sama pada latihan "periksa 65 + 46", lalu cocokkan hasilnya dengan kunci 111.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya memberi 65. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas soal berkurung; kelanjutannya pada "Soal cerita" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Hitung cepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal cerita</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah soal berkurung saja; begitu pembahasan menyentuh soal cerita, wilayahnya berpindah ke subbab berikutnya dalam menguji operasi campuran.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah hitung cepat, pembahasan bergerak ke soal berkurung dan hasilnya menjadi modal memasuki soal cerita. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab soal berkurung.</p>\n  <summary><h3>C. Soal cerita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3329,7 +3145,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal berkurung" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Bekal dari "Soal berkurung" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab soal cerita., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -3363,7 +3179,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan strategi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -3397,7 +3213,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan strategi; pokok "penerapan Hitung cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Hitung cepat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Hitung cepat pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab menjelaskan strategi., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   
   
   
@@ -3414,57 +3230,25 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Hitung cepat pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan hitung cepat pada soal sehari-hari pada menguji operasi campuran, pembaca mampu menangani pokok penerapan hitung cepat pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 53 + 47" sampai memperoleh kunci 100.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian menguji operasi campuran, lalu menyempit ke penerapan Hitung cepat pada soal sehari-hari</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 44 + 47 beserta variasinya yang sejenis</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan hitung cepat pada soal sehari-hari sebagaimana dipakai dalam menguji operasi campuran, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 44 + 47 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan hitung cepat pada soal sehari-hari — latihan "periksa 53 + 47" wajib dihitung sendiri sebelum dicocokkan dengan kunci 100.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Pada subbab ini tekanan diberikan pada penerapan Hitung cepat pada soal sehari-hari: Ilustrasinya, jawaban 127 + 8 = 135 dibuktikan dengan 135 − 8 yang kembali ke 127. Pembeda nyatanya terletak pada keadaan berikut: jawaban 55 + 7 = 62 dibuktikan dengan 62 − 7 yang kembali ke 55. Keadaan itu dipakai untuk menunjukkan maksud penerapan Hitung cepat pada soal sehari-hari secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Hitung cepat pada soal sehari-hari, urutan pengerjaannya begini. Langkah awalnya baca pengertian menguji operasi campuran dan perhatikan pengerjaan 44 + 47 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada menguji operasi campuran, penerapan hitung cepat pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya mem</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan hitung cepat pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya memberi 53. Angka 4 dan Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 53 + 47" dan berhenti hanya bila kunci 100 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya memberi 53. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Hitung cepat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Hitung cepat" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Hitung cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Hitung cepat pada soal sehari-hari ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 44 + 47 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan hitung cepat pada soal sehari-hari dalam menguji operasi campuran; pokok pemeriksaan hasil pekerjaan tentang hitung cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menjelaskan strategi yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang hitung cepat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab penerapan hitung cepat pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan hitung cepat pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "periksa 53 + 47" dari syaratnya, lalu cocokkan dengan kunci 100.</p>\n  </details>
 
   <details>
   <summary><h3>G. pemeriksaan hasil pekerjaan tentang Hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Hitung cepat secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan pemeriksaan hasil pekerjaan tentang hitung cepat diharapkan sanggup bekerja sendiri pada menguji operasi campuran: ia menyelesaikan "periksa 75 + 42" dan mencocokkannya dengan kunci 117.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti menguji operasi campuran yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Hitung cepat</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 66 + 42 beserta variasinya yang sejenis</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji operasi campuran, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 66 + 42 beserta variasinya yang sejenis</li>\n    <li>Ketelitian membedakan contoh dan latihan pada pemeriksaan hasil pekerjaan tentang hitung cepat: contoh memberi jalan, sedangkan "periksa 75 + 42" menuntut hitungan baru berkunci 117.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Hitung cepat: Ilustrasinya, jawaban 43 + 3 = 46 dibuktikan dengan 46 − 3 yang kembali ke 43. Pembeda nyatanya terletak pada keadaan berikut: jawaban 88 + 6 = 94 dibuktikan dengan 94 − 6 yang kembali ke 88. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Hitung cepat secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab pemeriksaan hasil pekerjaan tentang Hitung cepat berjalan sebagai berikut. Pertama-tama baca pengertian menguji operasi campuran dan perhatikan pengerjaan 66 + 42 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud pemeriksaan hasil pekerjaan tentang hitung cepat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117, dan cek baliknya m — dan pengertian itu tidak dicampur dengan pokok bab berikutnya maupun penerapan hitung cepat pada soal sehari-hari.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok pemeriksaan hasil pekerjaan tentang hitung cepat ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117), mengulangi langkah yang sama pada "periksa 75 + 42", dan memeriksa jawaban akhir terhadap kunci 117.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117, dan cek baliknya memberi 75. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Hitung cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Hitung cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 66 + 42 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji operasi campuran dibatasi sampai latihan berkunci 117; bahasan bab berikutnya dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil pemeriksaan hasil pekerjaan tentang hitung cepat dipakai lagi pada bab berikutnya dan berdiri di atas bekal penerapan hitung cepat pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang hitung cepat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 75 + 42" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 117.</p>\n  </details>
 
 </details>

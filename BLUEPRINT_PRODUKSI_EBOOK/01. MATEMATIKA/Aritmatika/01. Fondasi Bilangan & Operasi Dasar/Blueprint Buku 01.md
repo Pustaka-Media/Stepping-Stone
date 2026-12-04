@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Bilangan Cacah dan Membilang" menguraikan rangkaian bab berikut: membilang benda 1 sampai 10; membilang 11 sampai 20; membilang puluhan sampai 99; lambang dan nama bilangan; nilai tempat satuan dan puluhan; membandingkan dua bilangan; mengurutkan sekumpulan bilangan; garis bilangan sebagai peta — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 02 ("Penjumlahan dan Pengurangan Bersusun"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang") — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian itu tetap berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Bilangan Cacah dan Membilang" menguraikan 18 bab berikut: Bab 1 Membilang benda 1 sampai 10; Bab 2 Membilang 11 sampai 20; Bab 3 Membilang puluhan sampai 99; Bab 4 Lambang dan nama bilangan; Bab 5 Nilai tempat satuan dan puluhan; Bab 6 Membandingkan dua bilangan; Bab 7 Mengurutkan sekumpulan bilangan; Bab 8 Garis bilangan sebagai peta; Bab 9 Bilangan genap dan ganjil; Bab 10 Membilang lompat; Bab 11 Menaksir banyak benda; Bab 12 Mengenal ratusan dan ribuan; Bab 13 Pola bilangan sederhana; Bab 14 Bilangan di sekitar kita; Bab 15 Membilang dengan alat bantu; Bab 16 Kesalahan lazim saat membilang; Bab 17 Membilang dalam cerita; Bab 18 Menguji pemahaman membilang — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 02 ("Penjumlahan dan Pengurangan Bersusun"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang"); Buku 04 ("Pembagian dan Kebalikan Perkalian"); Buku 05 ("Operasi Campuran dan Urutannya") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Membilang benda 1 sampai 10</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menyebut urutan bilangan; Memasangkan benda dan lambang; Membilang mundur dari sepuluh; Nol untuk kumpulan kosong. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang benda 1 sampai 10 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menyebut urutan bilangan; Memasangkan benda dan lambang; Membilang mundur dari sepuluh; Nol untuk kumpulan kosong; Membilang dengan jari; penerapan Menyebut urutan bilangan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang benda 1 sampai 10 sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyebut urutan bilangan</h3></summary>
@@ -31,7 +31,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyebut urutan bilangan; kelanjutannya pada "Memasangkan benda dan lambang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Memasangkan benda dan lambang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Memasangkan benda dan lambang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab menyebut urutan bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -65,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memasangkan benda dan lambang; kelanjutannya pada "Membilang mundur dari sepuluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyebut urutan bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membilang mundur dari sepuluh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menyebut urutan bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membilang mundur dari sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab memasangkan benda dan lambang., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -99,7 +99,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membilang mundur dari sepuluh. Materi "Nol untuk kumpulan kosong" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memasangkan benda dan lambang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Nol untuk kumpulan kosong". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Memasangkan benda dan lambang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Nol untuk kumpulan kosong". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab membilang mundur dari sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -133,7 +133,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada nol untuk kumpulan kosong; pokok "Membilang dengan jari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membilang mundur dari sepuluh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membilang dengan jari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Membilang mundur dari sepuluh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membilang dengan jari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab nol untuk kumpulan kosong., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -150,37 +150,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membilang dengan jari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab membilang dengan jari pada membilang benda 1 sampai 10, pembaca mampu menangani pokok membilang dengan jari secara mandiri, dibuktikan dengan menuntaskan latihan "membilang maju lima sebutan mulai dari 9" sampai memperoleh kunci 9.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama membilang benda 1 sampai 10 dibedah dari sisi membilang dengan jari</li>
-    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membilang dengan jari sebagaimana dipakai dalam membilang benda 1 sampai 10, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membilang dengan jari — latihan "membilang maju lima sebutan mulai dari 9" wajib dihitung sendiri sebelum dicocokkan dengan kunci 9.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Pada subbab ini tekanan diberikan pada membilang dengan jari: Ilustrasinya, sesudah menyebut 14 pembaca melanjutkan ke 15, lalu 16, tanpa ada yang terloncat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membilang dengan jari mengikuti urutan tetap. Langkah awalnya baca pengertian membilang benda 1 sampai 10 dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang benda 1 sampai 10, membilang dengan jari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai da</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membilang dengan jari mengikuti alur contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 9. Kunci: 9, 10,  Sesudah langkah itu dikuasai, uji diri pada latihan "membilang maju lima sebutan mulai dari 9" dan berhenti hanya bila kunci 9 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 9. Kunci: 9, 10, 11, 12, 13. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membilang dengan jari; pokok "penerapan Menyebut urutan bilangan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Nol untuk kumpulan kosong" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Menyebut urutan bilangan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menyebut urutan bilangan pada soal sehari-hari</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membilang dengan jari dalam membilang benda 1 sampai 10; pokok penerapan menyebut urutan bilangan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nol untuk kumpulan kosong yang sudah dikuasai pembaca, lalu mengarah pada penerapan menyebut urutan bilangan pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab membilang dengan jari.</p>\n  <summary><h3>F. penerapan Menyebut urutan bilangan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -201,7 +177,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menyebut urutan bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membilang 11 sampai 20".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membilang dengan jari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang 11 sampai 20". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Membilang dengan jari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang 11 sampai 20". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab penerapan menyebut urutan bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Menyebut urutan bilangan pada soal sehari-hari ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -213,7 +189,7 @@
 <details>
 <summary><h2>Bab 2: Membilang 11 sampai 20</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengelompokkan sepuluh lebih dulu; Lambang bilangan belasan; Membilang dua kelompok benda; Urutan 11 sampai 20. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang 11 sampai 20 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengelompokkan sepuluh lebih dulu; Lambang bilangan belasan; Membilang dua kelompok benda; Urutan 11 sampai 20; Menghitung mundur dari dua puluh — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang 11 sampai 20 sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengelompokkan sepuluh lebih dulu</h3></summary>
@@ -237,7 +213,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengelompokkan sepuluh lebih dulu; kelanjutannya pada "Lambang bilangan belasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Lambang bilangan belasan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Lambang bilangan belasan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab mengelompokkan sepuluh lebih dulu., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -271,7 +247,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lambang bilangan belasan. Materi "Membilang dua kelompok benda" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengelompokkan sepuluh lebih dulu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membilang dua kelompok benda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Mengelompokkan sepuluh lebih dulu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membilang dua kelompok benda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab lambang bilangan belasan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -305,7 +281,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membilang dua kelompok benda; kelanjutannya pada "Urutan 11 sampai 20" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Lambang bilangan belasan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan 11 sampai 20". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Lambang bilangan belasan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan 11 sampai 20". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab membilang dua kelompok benda., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan 6×4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -334,7 +310,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas urutan 11 sampai 20; kelanjutannya pada "Menghitung mundur dari dua puluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membilang dua kelompok benda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menghitung mundur dari dua puluh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Membilang dua kelompok benda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menghitung mundur dari dua puluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab urutan 11 sampai 20., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -363,7 +339,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menghitung mundur dari dua puluh; sambungan materinya diteruskan pada bab berikutnya, "Membilang puluhan sampai 99".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Urutan 11 sampai 20" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang puluhan sampai 99". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Urutan 11 sampai 20" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang puluhan sampai 99". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab menghitung mundur dari dua puluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena kembali menambah satu padahal sedang membilang mundur, sehingga urutannya kacau. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -375,7 +351,7 @@
 <details>
 <summary><h2>Bab 3: Membilang puluhan sampai 99</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menyusun kelompok sepuluh; Menulis lambang puluhan; Nilai tempat pada bilangan muda; Membandingkan dua puluhan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang puluhan sampai 99 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menyusun kelompok sepuluh; Menulis lambang puluhan; Nilai tempat pada bilangan muda; Membandingkan dua puluhan; Membilang lompat sepuluh; penerapan Menyusun kelompok sepuluh pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang puluhan sampai 99 sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun kelompok sepuluh</h3></summary>
@@ -399,7 +375,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyusun kelompok sepuluh; kelanjutannya pada "Menulis lambang puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menulis lambang puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menulis lambang puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab menyusun kelompok sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 3×5 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -428,7 +404,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis lambang puluhan; pokok "Nilai tempat pada bilangan muda" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyusun kelompok sepuluh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Nilai tempat pada bilangan muda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menyusun kelompok sepuluh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Nilai tempat pada bilangan muda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab menulis lambang puluhan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -462,7 +438,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nilai tempat pada bilangan muda. Materi "Membandingkan dua puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis lambang puluhan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membandingkan dua puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menulis lambang puluhan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membandingkan dua puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab nilai tempat pada bilangan muda., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -479,66 +455,26 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua puluhan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab membandingkan dua puluhan pada membilang puluhan sampai 99, pembaca mampu menangani pokok membandingkan dua puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 33 dengan 32" sampai memperoleh kunci 33 lebih besar.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membilang puluhan sampai 99 ditinjau khusus lewat membandingkan dua puluhan</li>
-    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membandingkan dua puluhan sebagaimana dipakai dalam membilang puluhan sampai 99, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan dua puluhan — latihan "bandingkan 33 dengan 32" wajib dihitung sendiri sebelum dicocokkan dengan kunci 33 lebih besar.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Tekanan subbab ini ada pada membandingkan dua puluhan: Ilustrasinya, sesudah menyebut 14 pembaca melanjutkan ke 15, lalu 16, tanpa ada yang terloncat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membandingkan dua puluhan mengikuti urutan tetap. Mula-mula baca pengertian membilang puluhan sampai 99 dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang puluhan sampai 99, membandingkan dua puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 le</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membandingkan dua puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 lebih besar. Latihan m Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 33 dengan 32" dan berhenti hanya bila kunci 33 lebih besar tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 lebih besar. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membandingkan dua puluhan; pokok "Membilang lompat sepuluh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Nilai tempat pada bilangan muda" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membilang lompat sepuluh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membandingkan dua puluhan dalam membilang puluhan sampai 99; pokok membilang lompat sepuluh sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nilai tempat pada bilangan muda yang sudah dikuasai pembaca, lalu mengarah pada membilang lompat sepuluh. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membandingkan dua puluhan.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada membandingkan dua puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 33 dengan 32" dari syaratnya, lalu cocokkan dengan kunci 33 lebih besar.</p>\n  </details>
 
   <details>
   <summary><h3>E. Membilang lompat sepuluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membilang lompat sepuluh sebagai bekal menguasai membilang puluhan sampai 99.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil membilang lompat sepuluh dalam rangkaian membilang puluhan sampai 99 tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "lanjutkan dua sebutan sesudah 18" berkunci 20 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian membilang puluhan sampai 99, lalu menyempit ke membilang lompat sepuluh</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah membilang lompat sepuluh: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang puluhan sampai 99.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban membilang lompat sepuluh dengan jalan balik, terutama sesudah mengerjakan "lanjutkan dua sebutan sesudah 18" yang berkunci 20.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Pada subbab ini tekanan diberikan pada membilang lompat sepuluh: Ilustrasinya, sesudah menyebut 14 pembaca melanjutkan ke 15, lalu 16, tanpa ada yang terloncat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membilang lompat sepuluh berjalan sebagai berikut. Pertama-tama baca pengertian membilang puluhan sampai 99 dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Membilang lompat sepuluh berarti pokok yang dikerjakan pada contoh berikut dalam membilang puluhan sampai 99: Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur membilang lompat sepuluh: tiru pengerjaan contohnya (Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka), terapkan langkah yang sama pada latihan "lanjutkan dua sebutan sesudah 18", lalu cocokkan hasilnya dengan kunci 20.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membilang lompat sepuluh; pokok "penerapan Menyusun kelompok sepuluh pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membandingkan dua puluhan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menyusun kelompok sepuluh pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>F. penerapan Menyusun kelompok sepuluh pada soal sehari-hari</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah membilang lompat sepuluh saja; begitu pembahasan menyentuh penerapan menyusun kelompok sepuluh pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang puluhan sampai 99.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membandingkan dua puluhan, pembahasan bergerak ke membilang lompat sepuluh dan hasilnya menjadi modal memasuki penerapan menyusun kelompok sepuluh pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membilang lompat sepuluh.</p>\n  <summary><h3>F. penerapan Menyusun kelompok sepuluh pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -559,7 +495,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menyusun kelompok sepuluh pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membilang lompat sepuluh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Membilang lompat sepuluh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab penerapan menyusun kelompok sepuluh pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan 3×8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -588,7 +524,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh; sambungan materinya diteruskan pada bab berikutnya, "Lambang dan nama bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Menyusun kelompok sepuluh pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Lambang dan nama bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "penerapan Menyusun kelompok sepuluh pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Lambang dan nama bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab pemeriksaan hasil pekerjaan tentang menyusun kelompok sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Karena itu hasil pengerjaan 95 + 22 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -600,7 +536,7 @@
 <details>
 <summary><h2>Bab 4: Lambang dan nama bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menulis angka 0 sampai 9; Nama bilangan dalam kata; Membaca lambang bilangan; Menulis bilangan dari ucapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lambang dan nama bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menulis angka 0 sampai 9; Nama bilangan dalam kata; Membaca lambang bilangan; Menulis bilangan dari ucapan; Membedakan angka dan bilangan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lambang dan nama bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis angka 0 sampai 9</h3></summary>
@@ -624,7 +560,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis angka 0 sampai 9. Materi "Nama bilangan dalam kata" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Nama bilangan dalam kata". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Nama bilangan dalam kata". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab menulis angka 0 sampai 9., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -653,7 +589,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada nama bilangan dalam kata; pokok "Membaca lambang bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis angka 0 sampai 9" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca lambang bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Menulis angka 0 sampai 9" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca lambang bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab nama bilangan dalam kata., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -670,37 +606,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca lambang bilangan sebagai bekal menguasai lambang dan nama bilangan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab membaca lambang bilangan pada lambang dan nama bilangan, pembaca mampu menangani pokok membaca lambang bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan "seratus empat" sebagai lambang" sampai memperoleh kunci 104.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok lambang dan nama bilangan ditinjau khusus lewat membaca lambang bilangan</li>
-    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membaca lambang bilangan sebagaimana dipakai dalam lambang dan nama bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca lambang bilangan — latihan "tuliskan "seratus empat" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 104.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu bilangan dapat ditulis sebagai lambang angka dan dapat pula dibaca sebagai nama dalam kata. Tekanan subbab ini ada pada membaca lambang bilangan: Ilustrasinya, lambang 34 dibaca "tiga puluh empat" dan sebutan itu ditulis kembali menjadi 34. Catatan pembeda subbab ini: lambang 49 dibaca "empat puluh sembilan" dan sebutan itu ditulis kembali menjadi 49; gambaran itu menegaskan sisi membaca lambang bilangan yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: lambang 63 dibaca "enam puluh tiga" dan sebutan itu ditulis kembali menjadi 63, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas membaca lambang bilangan tampak ketika lambang 35 dibaca "tiga puluh lima" dan sebutan itu ditulis kembali menjadi 35. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membaca lambang bilangan berjalan sebagai berikut. Pertama-tama baca pengertian lambang dan nama bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" ditulis 94.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada lambang dan nama bilangan, membaca lambang bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "s</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membaca lambang bilangan mengikuti alur contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan "seratus empat" sebagai lambang" dan berhenti hanya bila kunci 104 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" ditulis 94. Latihan: tuliskan "seratus empat" sebagai lambang. Kunci: 104. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya membaca lambang bilangan. Materi "Menulis bilangan dari ucapan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Nama bilangan dalam kata" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis bilangan dari ucapan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis bilangan dari ucapan</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membaca lambang bilangan dalam lambang dan nama bilangan; pokok menulis bilangan dari ucapan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nama bilangan dalam kata yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan dari ucapan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab membaca lambang bilangan.</p>\n  <summary><h3>D. Menulis bilangan dari ucapan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -721,7 +633,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis bilangan dari ucapan; pokok "Membedakan angka dan bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Membaca lambang bilangan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membedakan angka dan bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Membaca lambang bilangan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membedakan angka dan bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab menulis bilangan dari ucapan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -755,7 +667,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membedakan angka dan bilangan; sambungan materinya diteruskan pada bab berikutnya, "Nilai tempat satuan dan puluhan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis bilangan dari ucapan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Nilai tempat satuan dan puluhan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Menulis bilangan dari ucapan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Nilai tempat satuan dan puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab membedakan angka dan bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -772,7 +684,7 @@
 <details>
 <summary><h2>Bab 5: Nilai tempat satuan dan puluhan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui arti angka pada satuan; Arti angka pada puluhan; Menguraikan bilangan; Nol sebagai penjaga tempat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat satuan dan puluhan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Arti angka pada satuan; Arti angka pada puluhan; Menguraikan bilangan; Nol sebagai penjaga tempat; Menyusun bilangan dari uraian; penerapan Arti angka pada satuan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat satuan dan puluhan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti angka pada satuan</h3></summary>
@@ -796,7 +708,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas arti angka pada satuan; kelanjutannya pada "Arti angka pada puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Arti angka pada puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Arti angka pada puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab arti angka pada satuan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -830,7 +742,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas arti angka pada puluhan; kelanjutannya pada "Menguraikan bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Arti angka pada satuan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguraikan bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Arti angka pada satuan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menguraikan bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab arti angka pada puluhan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -847,37 +759,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguraikan bilangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menguraikan bilangan dalam rangkaian nilai tempat satuan dan puluhan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 769" berkunci 700 + 60 + 9 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok nilai tempat satuan dan puluhan ditinjau khusus lewat menguraikan bilangan</li>
-    <li>Latihan berjenjang memakai pengerjaan 600 + 50 dan soal-soal setara dengannya</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menguraikan bilangan: pengertian, pengerjaan, dan pemeriksaannya di dalam nilai tempat satuan dan puluhan.</li>\n    <li>Latihan berjenjang memakai pengerjaan 600 + 50 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban menguraikan bilangan dengan jalan balik, terutama sesudah mengerjakan "uraikan 769" yang berkunci 700 + 60 + 9.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Dalam subbab ini pengertian tersebut difokuskan pada menguraikan bilangan: Ilustrasinya, lambang 669 menyimpan nilai 600 + 60 + 9 yang terbaca dari posisinya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menguraikan bilangan berjalan sebagai berikut. Langkah awalnya baca pengertian nilai tempat satuan dan puluhan dan perhatikan pengerjaan 600 + 50 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menguraikan bilangan berarti pokok yang dikerjakan pada contoh berikut dalam nilai tempat satuan dan puluhan: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menguraikan bilangan: tiru pengerjaan contohnya (Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 769", lalu cocokkan hasilnya dengan kunci 700 + 60 + 9.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraikan 769. Kunci: 700 + 60 + 9. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menguraikan bilangan; kelanjutannya pada "Nol sebagai penjaga tempat" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Arti angka pada puluhan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Nol sebagai penjaga tempat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Nol sebagai penjaga tempat</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menguraikan bilangan saja; begitu pembahasan menyentuh nol sebagai penjaga tempat, wilayahnya berpindah ke subbab berikutnya dalam nilai tempat satuan dan puluhan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah arti angka pada puluhan, pembahasan bergerak ke menguraikan bilangan dan hasilnya menjadi modal memasuki nol sebagai penjaga tempat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab menguraikan bilangan.</p>\n  <summary><h3>D. Nol sebagai penjaga tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -898,7 +786,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada nol sebagai penjaga tempat; pokok "Menyusun bilangan dari uraian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menguraikan bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menyusun bilangan dari uraian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menguraikan bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menyusun bilangan dari uraian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab nol sebagai penjaga tempat., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -932,7 +820,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menyusun bilangan dari uraian. Materi "penerapan Arti angka pada satuan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Nol sebagai penjaga tempat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Arti angka pada satuan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Nol sebagai penjaga tempat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Arti angka pada satuan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab menyusun bilangan dari uraian., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menukar arti angka puluhan dengan angka satuan saat membaca lambang bilangan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 800 + 30 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -944,36 +832,20 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Arti angka pada satuan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan nilai tempat satuan dan puluhan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan arti angka pada satuan pada soal sehari-hari diharapkan sanggup bekerja sendiri pada nilai tempat satuan dan puluhan: ia menyelesaikan "uraikan 479" dan mencocokkannya dengan kunci 400 + 70 + 9.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti nilai tempat satuan dan puluhan yang menjadi perhatian di sini ialah penerapan Arti angka pada satuan pada soal sehari-hari</li>
-    <li>Pengerjaan 300 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Pengerjaan 300 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan arti angka pada satuan pada soal sehari-hari: contoh memberi jalan, sedangkan "uraikan 479" menuntut hitungan baru berkunci 400 + 70 + 9.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Posisi angka di dalam lambang menentukan nilainya: satuan, puluhan, ratusan, dan seterusnya. Pada subbab ini tekanan diberikan pada penerapan Arti angka pada satuan pada soal sehari-hari: Ilustrasinya, lambang 633 menyimpan nilai 600 + 30 + 3 yang terbaca dari posisinya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Arti angka pada satuan pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian nilai tempat satuan dan puluhan dan perhatikan pengerjaan 300 + 60 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan arti angka pada satuan pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraik — dan pengertian itu tidak dicampur dengan pokok tanda lebih besar dan lebih kecil maupun menyusun bilangan dari uraian.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan arti angka pada satuan pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 =), mengulangi langkah yang sama pada "uraikan 479", dan memeriksa jawaban akhir terhadap kunci 400 + 70 + 9.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraikan 479. Kunci: 400 + 70 + 9. Latihan memakai bilangan lain, antara lain 8 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Arti angka pada satuan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan dua bilangan".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun bilangan dari uraian" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan dua bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Arti angka pada satuan pada soal sehari-hari ialah menukar arti angka puluhan dengan angka satuan saat membaca lambang bilangan. Obatnya, pengerjaan 300 + 60 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan dibatasi sampai latihan berkunci 400 + 70 + 9; bahasan tanda lebih besar dan lebih kecil dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan arti angka pada satuan pada soal sehari-hari dipakai lagi pada tanda lebih besar dan lebih kecil dan berdiri di atas bekal menyusun bilangan dari uraian. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab penerapan arti angka pada satuan pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan arti angka pada satuan pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "uraikan 479" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 400 + 70 + 9.</p>\n  </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Membandingkan dua bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui tanda lebih besar dan lebih kecil; Membandingkan angka satuan; Membandingkan angka puluhan; Mengurutkan tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Tanda lebih besar dan lebih kecil; Membandingkan angka satuan; Membandingkan angka puluhan; Mengurutkan tiga bilangan; Memakai kata lebih banyak — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tanda lebih besar dan lebih kecil</h3></summary>
@@ -989,7 +861,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan dua bilangan berarti memutuskan mana yang lebih besar dan mana yang lebih kecil. Pada subbab ini tekanan diberikan pada tanda lebih besar dan lebih kecil: Ilustrasinya, 56 jelas lebih besar daripada 50 + 8 sebab angka puluhannya telah berbeda. Pembeda nyatanya terletak pada keadaan berikut: 58 jelas lebih besar daripada 50 + 5 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 27 jelas lebih besar daripada 20 + 2 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 36 jelas lebih besar daripada 30 + 8 sebab angka puluhannya telah berbeda, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: 67 jelas lebih besar daripada 60 + 8 sebab angka puluhannya telah berbeda; gambaran itu menegaskan sisi tanda lebih besar dan lebih kecil yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: 33 jelas lebih besar daripada 30 + 5 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata tanda lebih besar dan lebih kecil dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 46 jelas lebih besar daripada 40 + 3 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 27 jelas lebih besar daripada 20 + 2 sebab angka puluhannya telah berbeda; keadaan tersebut menjadi ciri tanda lebih besar dan lebih kecil pada bab ini. Sisi khas tanda lebih besar dan lebih kecil tampak ketika 26 jelas lebih besar daripada 20 + 5 sebab angka puluhannya telah berbeda. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Membandingkan dua bilangan berarti memutuskan mana yang lebih besar dan mana yang lebih kecil. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini tampak pada pengerjaan subbab ini sendiri; gambaran itu menegaskan sisi tanda lebih besar dan lebih kecil yang tidak ditekankan subbab lain. Dari gambaran itu pembaca melihat wujud nyata tanda lebih besar dan lebih kecil dalam bab ini. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri tanda lebih besar dan lebih kecil pada bab ini. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan tanda lebih besar dan lebih kecil mengikuti urutan tetap. Langkah awalnya baca pengertian membandingkan dua bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 5, sehingga 48 yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -997,7 +869,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya tanda lebih besar dan lebih kecil. Materi "Membandingkan angka satuan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan angka satuan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan angka satuan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab tanda lebih besar dan lebih kecil., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat tanda lebih besar dan lebih kecil ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1018,7 +890,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membandingkan angka satuan, pengertian pokok membandingkan dua bilangan perlu ditegaskan lebih dulu. Membandingkan dua bilangan berarti memutuskan mana yang lebih besar dan mana yang lebih kecil. Ilustrasinya, 54 jelas lebih besar daripada 50 + 2 sebab angka puluhannya telah berbeda. Satu gambaran yang hanya dibahas di sini: 25 jelas lebih besar daripada 20 + 6 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata membandingkan angka satuan dalam bab ini.</p>
+  <p>Untuk memahami membandingkan angka satuan, pengertian pokok membandingkan dua bilangan perlu ditegaskan lebih dulu. Membandingkan dua bilangan berarti memutuskan mana yang lebih besar dan mana yang lebih kecil. Dari gambaran itu pembaca melihat wujud nyata membandingkan angka satuan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan membandingkan angka satuan mengikuti urutan tetap. Pertama-tama baca pengertian membandingkan dua bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 5 melawan 8, sehingga 58 yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1026,7 +898,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membandingkan angka satuan; kelanjutannya pada "Membandingkan angka puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Tanda lebih besar dan lebih kecil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Membandingkan angka puluhan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Tanda lebih besar dan lebih kecil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Membandingkan angka puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab membandingkan angka satuan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada membandingkan angka satuan ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1038,29 +910,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membandingkan angka puluhan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab membandingkan angka puluhan pada membandingkan dua bilangan, pembaca mampu menangani pokok membandingkan angka puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 37 dengan 34" sampai memperoleh kunci 37 lebih besar.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian membandingkan dua bilangan, lalu menyempit ke membandingkan angka puluhan</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membandingkan angka puluhan sebagaimana dipakai dalam membandingkan dua bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan angka puluhan — latihan "bandingkan 37 dengan 34" wajib dihitung sendiri sebelum dicocokkan dengan kunci 37 lebih besar.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan dua bilangan berarti memutuskan mana yang lebih besar dan mana yang lebih kecil. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan angka puluhan: Ilustrasinya, 63 jelas lebih besar daripada 60 + 7 sebab angka puluhannya telah berbeda. Pembeda nyatanya terletak pada keadaan berikut: 48 jelas lebih besar daripada 40 + 2 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud membandingkan angka puluhan secara khusus. Satu gambaran yang hanya dibahas di sini: 49 jelas lebih besar daripada 40 + 3 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata membandingkan angka puluhan dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 69 jelas lebih besar daripada 60 + 3 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud membandingkan angka puluhan secara khusus. Satu gambaran yang hanya dibahas di sini: 43 jelas lebih besar daripada 40 + 2 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata membandingkan angka puluhan dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 65 jelas lebih besar daripada 60 + 3 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud membandingkan angka puluhan secara khusus. Satu gambaran yang hanya dibahas di sini: 34 jelas lebih besar daripada 30 + 2 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata membandingkan angka puluhan dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 43 jelas lebih besar daripada 40 + 2 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud membandingkan angka puluhan secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 66 jelas lebih besar daripada 60 + 2 sebab angka puluhannya telah berbeda, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membandingkan angka puluhan mengikuti urutan tetap. Mula-mula baca pengertian membandingkan dua bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membandingkan dua bilangan, membandingkan angka puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 le</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membandingkan angka puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 lebih besar. Angka 7 d Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 37 dengan 34" dan berhenti hanya bila kunci 37 lebih besar tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 lebih besar. Angka 7 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Lala: bandingkan 44 dengan 48. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 4 melawan 8, sehingga 48 yang lebih besar. Keadaan tambahan ini memperlihatkan bahwa membandingkan angka puluhan bekerja juga di luar soal bersimbol. Di kelas seusai pelajaran, Bima menjumpai persoalan berikut: bandingkan 24 dengan 26. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 4 melawan 6, sehingga 26 yang lebih besar. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Putri di dapur rumah: bandingkan 54 dengan 57. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 4 melawan 7, sehingga 57 yang lebih besar. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membandingkan angka puluhan tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas membandingkan angka puluhan; kelanjutannya pada "Mengurutkan tiga bilangan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membandingkan angka satuan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengurutkan tiga bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat membandingkan angka puluhan ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membandingkan angka puluhan dalam membandingkan dua bilangan; pokok mengurutkan tiga bilangan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung membandingkan angka satuan yang sudah dikuasai pembaca, lalu mengarah pada mengurutkan tiga bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab membandingkan angka puluhan.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada membandingkan angka puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 37 dengan 34" dari syaratnya, lalu cocokkan dengan kunci 37 lebih besar.</p>\n  </details>
 
   <details>
   <summary><h3>D. Mengurutkan tiga bilangan</h3></summary>
@@ -1076,7 +932,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dua bilangan dibandingkan mulai dari angka pada tempat tertinggi yang nilainya berbeda. Tekanan subbab ini ada pada mengurutkan tiga bilangan: Ilustrasinya, 44 jelas lebih besar daripada 40 + 6 sebab angka puluhannya telah berbeda.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dua bilangan dibandingkan mulai dari angka pada tempat tertinggi yang nilainya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab mengurutkan tiga bilangan berjalan sebagai berikut. Pertama-tama baca pengertian membandingkan dua bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 6 melawan 9, sehingga 69 yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1084,7 +940,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengurutkan tiga bilangan; kelanjutannya pada "Memakai kata lebih banyak" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membandingkan angka puluhan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai kata lebih banyak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Membandingkan angka puluhan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai kata lebih banyak". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab mengurutkan tiga bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1105,15 +961,15 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memakai kata lebih banyak, pengertian pokok membandingkan dua bilangan perlu ditegaskan lebih dulu. Dua bilangan dibandingkan mulai dari angka pada tempat tertinggi yang nilainya berbeda. Ilustrasinya, 29 jelas lebih besar daripada 20 + 2 sebab angka puluhannya telah berbeda.</p>
+  <p>Untuk memahami memakai kata lebih banyak, pengertian pokok membandingkan dua bilangan perlu ditegaskan lebih dulu. Dua bilangan dibandingkan mulai dari angka pada tempat tertinggi yang nilainya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memakai kata lebih banyak mengikuti urutan tetap. Mula-mula baca pengertian membandingkan dua bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 8 melawan 1, sehingga 71 yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 68 dengan 71. Pengerjaan: angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 8 melawan 1, sehingga 71 yang lebih besar. Latihan: bandingkan 78 dengan 81. Kunci: 81 lebih besar. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bandingkan 68 dengan 61. Pengerjaan: angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 8 melawan 1, sehingga 68 yang lebih besar. Latihan: bandingkan 78 dengan 71. Kunci: 78 lebih besar. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memakai kata lebih banyak; sambungan materinya diteruskan pada bab berikutnya, "Mengurutkan sekumpulan bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengurutkan tiga bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Mengurutkan sekumpulan bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Mengurutkan tiga bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Mengurutkan sekumpulan bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab memakai kata lebih banyak., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1130,7 +986,7 @@
 <details>
 <summary><h2>Bab 7: Mengurutkan sekumpulan bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara dua bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan sekumpulan bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara dua bilangan; Urutan pada antrean; penerapan Urutan naik pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Urutan naik — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan sekumpulan bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Urutan naik</h3></summary>
@@ -1146,7 +1002,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Tekanan subbab ini ada pada urutan naik: Ilustrasinya, 53 jelas lebih besar daripada 50 + 6 sebab angka puluhannya telah berbeda. Sisi khas urutan naik tampak ketika 24 jelas lebih besar daripada 20 + 6 sebab angka puluhannya telah berbeda. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 54 jelas lebih besar daripada 50 + 4 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud urutan naik secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 53 jelas lebih besar daripada 50 + 5 sebab angka puluhannya telah berbeda; keadaan tersebut menjadi ciri urutan naik pada bab ini.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Keadaan itu dipakai untuk menunjukkan maksud urutan naik secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri urutan naik pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk urutan naik, urutan pengerjaannya begini. Langkah awalnya baca pengertian mengurutkan sekumpulan bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 9 diambil lebih dulu, disusul 12, kemudian 16, dan terakhir 20.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1154,7 +1010,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas urutan naik; kelanjutannya pada "Urutan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Urutan turun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Urutan turun". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab urutan naik., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1188,7 +1044,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas urutan turun; kelanjutannya pada "Mengurutkan lima bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Urutan naik" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengurutkan lima bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Urutan naik" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengurutkan lima bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab urutan turun., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1214,7 +1070,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengurutkan lima bilangan, pengertian pokok mengurutkan sekumpulan bilangan perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Ilustrasinya, 56 jelas lebih besar daripada 50 + 5 sebab angka puluhannya telah berbeda.</p>
+  <p>Untuk memahami mengurutkan lima bilangan, pengertian pokok mengurutkan sekumpulan bilangan perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan mengurutkan lima bilangan mengikuti urutan tetap. Langkah awalnya baca pengertian mengurutkan sekumpulan bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat bilangan terkecil 10 diambil lebih dulu, disusul 13, kemudian 17, dan terakhir 21.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1222,7 +1078,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengurutkan lima bilangan; kelanjutannya pada "Bilangan di antara dua bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Urutan turun" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Bilangan di antara dua bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Urutan turun" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Bilangan di antara dua bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab mengurutkan lima bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1251,7 +1107,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas bilangan di antara dua bilangan; kelanjutannya pada "Urutan pada antrean" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengurutkan lima bilangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan pada antrean". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Mengurutkan lima bilangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan pada antrean". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab bilangan di antara dua bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1277,7 +1133,7 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami urutan pada antrean, pengertian pokok mengurutkan sekumpulan bilangan perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Ilustrasinya, 53 jelas lebih besar daripada 50 + 6 sebab angka puluhannya telah berbeda.</p>
+  <p>Untuk memahami urutan pada antrean, pengertian pokok mengurutkan sekumpulan bilangan perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk urutan pada antrean, urutan pengerjaannya begini. Mula-mula baca pengertian mengurutkan sekumpulan bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1285,7 +1141,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya urutan pada antrean. Materi "penerapan Urutan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Bilangan di antara dua bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Urutan naik pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Bilangan di antara dua bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Urutan naik pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab urutan pada antrean., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1311,7 +1167,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Urutan naik pada soal sehari-hari: Ilustrasinya, 24 jelas lebih besar daripada 20 + 2 sebab angka puluhannya telah berbeda. Sisi khas penerapan Urutan naik pada soal sehari-hari tampak ketika 47 jelas lebih besar daripada 40 + 5 sebab angka puluhannya telah berbeda. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 43 jelas lebih besar daripada 40 + 2 sebab angka puluhannya telah berbeda, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 66 jelas lebih besar daripada 60 + 5 sebab angka puluhannya telah berbeda, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 63 jelas lebih besar daripada 60 + 5 sebab angka puluhannya telah berbeda; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini. Satu gambaran yang hanya dibahas di sini: 67 jelas lebih besar daripada 60 + 5 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata penerapan Urutan naik pada soal sehari-hari dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 43 jelas lebih besar daripada 40 + 4 sebab angka puluhannya telah berbeda, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 27 jelas lebih besar daripada 20 + 2 sebab angka puluhannya telah berbeda; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 64 jelas lebih besar daripada 60 + 7 sebab angka puluhannya telah berbeda; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini.</p>
+  <p>Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini. Dari gambaran itu pembaca melihat wujud nyata penerapan Urutan naik pada soal sehari-hari dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab penerapan Urutan naik pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian mengurutkan sekumpulan bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1319,7 +1175,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Urutan naik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Urutan naik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Urutan pada antrean" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Urutan naik". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Urutan pada antrean" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Urutan naik". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab penerapan urutan naik pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1340,7 +1196,7 @@
     <li>Pada subbab ini ditekankan bahwa setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengurutkan berarti menyusun sekumpulan bilangan dari yang terkecil ke yang terbesar atau sebaliknya. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Urutan naik: Ilustrasinya, 38 jelas lebih besar daripada 30 + 2 sebab angka puluhannya telah berbeda.</p>
+  <p>Mengurutkan berarti menyusun sekumpulan bilangan dari yang terkecil ke yang terbesar atau sebaliknya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab pemeriksaan hasil pekerjaan tentang Urutan naik berjalan sebagai berikut. Pertama-tama baca pengertian mengurutkan sekumpulan bilangan dan perhatikan pengerjaan 48 + 42 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 90; pengerjaan balik 90 − 42 = 48 sama dengan bilangan awal, jadi pengerjaan benar.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1348,7 +1204,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Urutan naik; sambungan materinya diteruskan pada bab berikutnya, "Garis bilangan sebagai peta".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Urutan naik pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Garis bilangan sebagai peta". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "penerapan Urutan naik pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Garis bilangan sebagai peta". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab pemeriksaan hasil pekerjaan tentang urutan naik., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1365,7 +1221,7 @@
 <details>
 <summary><h2>Bab 8: Garis bilangan sebagai peta</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menggambar garis bilangan; Menandai titik bilangan; Melompat maju; Melompat mundur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis bilangan sebagai peta sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menggambar garis bilangan; Menandai titik bilangan; Melompat maju; Melompat mundur; Menaksir letak bilangan; penerapan Menggambar garis bilangan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis bilangan sebagai peta sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menggambar garis bilangan</h3></summary>
@@ -1389,7 +1245,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menggambar garis bilangan; kelanjutannya pada "Menandai titik bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menandai titik bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menandai titik bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menggambar garis bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menggambar garis bilangan ialah mengira bilangan yang letaknya lebih ke kiri justru lebih besar nilainya. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1401,37 +1257,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menandai titik bilangan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menandai titik bilangan pada garis bilangan sebagai peta, pembaca mampu menangani pokok menandai titik bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" sampai memperoleh kunci 14.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama garis bilangan sebagai peta dibedah dari sisi menandai titik bilangan</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menandai titik bilangan sebagaimana dipakai dalam garis bilangan sebagai peta, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menandai titik bilangan — latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 14.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menandai titik bilangan, pengertian pokok garis bilangan sebagai peta perlu ditegaskan lebih dulu. Garis bilangan memetakan setiap bilangan ke sebuah titik; bilangan yang lebih besar terletak lebih ke kanan. Ilustrasinya, titik 9 berada 5 langkah di sebelah kanan titik 4 pada garis yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menandai titik bilangan mengikuti urutan tetap. Mula-mula baca pengertian garis bilangan sebagai peta dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada garis bilangan sebagai peta, menandai titik bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kan</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menandai titik bilangan mengikuti alur contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan. Latihan: bilanga Sesudah langkah itu dikuasai, uji diri pada latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" dan berhenti hanya bila kunci 14 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan. Latihan: bilangan berapa yang terletak 5 langkah di kiri 19? Kunci: 14. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menandai titik bilangan. Materi "Melompat maju" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menggambar garis bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Melompat maju". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Melompat maju</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menandai titik bilangan dalam garis bilangan sebagai peta; pokok melompat maju sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menggambar garis bilangan yang sudah dikuasai pembaca, lalu mengarah pada melompat maju. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menandai titik bilangan.</p>\n  <summary><h3>C. Melompat maju</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1452,7 +1284,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas melompat maju; kelanjutannya pada "Melompat mundur" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menandai titik bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Melompat mundur". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menandai titik bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Melompat mundur". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab melompat maju., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada melompat maju ialah mengubah besar lompatan di tengah barisan, misalnya dari lompat dua tiba-tiba menjadi lompat tiga. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1464,29 +1296,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa melompat mundur dengan tepat, sebagai bagian dari penguasaan garis bilangan sebagai peta.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil melompat mundur dalam rangkaian garis bilangan sebagai peta tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan empat bilangan membilang mundur dari 12" berkunci 12 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama garis bilangan sebagai peta dibedah dari sisi melompat mundur</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah melompat mundur: pengertian, pengerjaan, dan pemeriksaannya di dalam garis bilangan sebagai peta.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban melompat mundur dengan jalan balik, terutama sesudah mengerjakan "tuliskan empat bilangan membilang mundur dari 12" yang berkunci 12.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada garis bilangan, jarak antar titik berurutan selalu sama dan nilai membesar ke arah kanan. Dalam subbab ini pengertian tersebut difokuskan pada melompat mundur: Ilustrasinya, titik 11 berada 4 langkah di sebelah kanan titik 7 pada garis yang sama. Satu gambaran yang hanya dibahas di sini: sesudah menyebut 9 pembaca melanjutkan ke 10, lalu 11, tanpa ada yang terloncat. Dari gambaran itu pembaca melihat wujud nyata melompat mundur dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk melompat mundur, urutan pengerjaannya begini. Pertama-tama baca pengertian garis bilangan sebagai peta dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Melompat mundur berarti pokok yang dikerjakan pada contoh berikut dalam garis bilangan sebagai peta: Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur melompat mundur: tiru pengerjaan contohnya (Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1), terapkan langkah yang sama pada latihan "tuliskan empat bilangan membilang mundur dari 12", lalu cocokkan hasilnya dengan kunci 12.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 12, 11, 10, 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya melompat mundur. Materi "Menaksir letak bilangan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Melompat maju" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menaksir letak bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada melompat mundur ialah kembali menambah satu padahal sedang membilang mundur, sehingga urutannya kacau. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah melompat mundur saja; begitu pembahasan menyentuh menaksir letak bilangan, wilayahnya berpindah ke subbab berikutnya dalam garis bilangan sebagai peta.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah melompat maju, pembahasan bergerak ke melompat mundur dan hasilnya menjadi modal memasuki menaksir letak bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab melompat mundur.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada melompat mundur karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan empat bilangan membilang mundur dari 12" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 12.</p>\n  </details>
 
   <details>
   <summary><h3>E. Menaksir letak bilangan</h3></summary>
@@ -1510,7 +1326,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menaksir letak bilangan. Materi "penerapan Menggambar garis bilangan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Melompat mundur" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menggambar garis bilangan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Melompat mundur" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menggambar garis bilangan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menaksir letak bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Pada pengerjaan 89 + 68 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1539,7 +1355,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menggambar garis bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Bilangan genap dan ganjil".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menaksir letak bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan genap dan ganjil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menaksir letak bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan genap dan ganjil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab penerapan menggambar garis bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengira bilangan yang letaknya lebih ke kiri justru lebih besar nilainya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1551,7 +1367,7 @@
 <details>
 <summary><h2>Bab 9: Bilangan genap dan ganjil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memasangkan benda; Melihat angka terakhir; Mengelompokkan bilangan; Genap dan ganjil berurutan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan genap dan ganjil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memasangkan benda; Melihat angka terakhir; Mengelompokkan bilangan; Genap dan ganjil berurutan; Memeriksa dengan pasangan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan genap dan ganjil sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memasangkan benda</h3></summary>
@@ -1575,7 +1391,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memasangkan benda. Materi "Melihat angka terakhir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Melihat angka terakhir". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Melihat angka terakhir". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab memasangkan benda., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1609,7 +1425,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada melihat angka terakhir; pokok "Mengelompokkan bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memasangkan benda", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Memasangkan benda", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab melihat angka terakhir., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1643,7 +1459,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengelompokkan bilangan; kelanjutannya pada "Genap dan ganjil berurutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Melihat angka terakhir", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Genap dan ganjil berurutan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Melihat angka terakhir", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Genap dan ganjil berurutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab mengelompokkan bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1677,7 +1493,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas genap dan ganjil berurutan; kelanjutannya pada "Memeriksa dengan pasangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengelompokkan bilangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan pasangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Mengelompokkan bilangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan pasangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab genap dan ganjil berurutan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1711,7 +1527,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan pasangan; sambungan materinya diteruskan pada bab berikutnya, "Membilang lompat".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Genap dan ganjil berurutan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang lompat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Genap dan ganjil berurutan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang lompat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab memeriksa dengan pasangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1728,7 +1544,7 @@
 <details>
 <summary><h2>Bab 10: Membilang lompat</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui lompat dua; Lompat lima; Lompat sepuluh; Pola lompat berubah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang lompat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Lompat dua; Lompat lima; Lompat sepuluh; Pola lompat berubah; Melanjutkan pola lompat; penerapan Lompat dua pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Lompat dua — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang lompat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Lompat dua</h3></summary>
@@ -1752,7 +1568,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lompat dua. Materi "Lompat lima" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Lompat lima". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Lompat lima". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab lompat dua., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1786,7 +1602,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lompat lima; kelanjutannya pada "Lompat sepuluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Lompat dua", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Lompat sepuluh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Lompat dua", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Lompat sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab lompat lima., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1820,7 +1636,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lompat sepuluh; kelanjutannya pada "Pola lompat berubah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Lompat lima" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pola lompat berubah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Lompat lima" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pola lompat berubah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab lompat sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1837,63 +1653,23 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat pola lompat berubah secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab pola lompat berubah pada membilang lompat, pembaca mampu menangani pokok pola lompat berubah secara mandiri, dibuktikan dengan menuntaskan latihan "lanjutkan dua sebutan sesudah 45" sampai memperoleh kunci 50.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membilang lompat ditinjau khusus lewat pola lompat berubah</li>
-    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah pola lompat berubah sebagaimana dipakai dalam membilang lompat, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada pola lompat berubah — latihan "lanjutkan dua sebutan sesudah 45" wajib dihitung sendiri sebelum dicocokkan dengan kunci 50.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membilang lompat memakai langkah tetap, misalnya dua, lima, atau sepuluh, pada setiap sebutan. Dalam subbab ini pengertian tersebut difokuskan pada pola lompat berubah: Ilustrasinya, lompatan dua dari 18 berbunyi 18, 20, 22, 24 secara berurutan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab pola lompat berubah berjalan sebagai berikut. Mula-mula baca pengertian membilang lompat dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang lompat, pola lompat berubah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bah</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan pola lompat berubah mengikuti alur contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bahwa latihan tidak mem Sesudah langkah itu dikuasai, uji diri pada latihan "lanjutkan dua sebutan sesudah 45" dan berhenti hanya bila kunci 50 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pola lompat berubah; pokok "Melanjutkan pola lompat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lompat sepuluh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Melanjutkan pola lompat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Melanjutkan pola lompat</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada pola lompat berubah dalam membilang lompat; pokok melanjutkan pola lompat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung lompat sepuluh yang sudah dikuasai pembaca, lalu mengarah pada melanjutkan pola lompat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab pola lompat berubah.</p>\n  <summary><h3>E. Melanjutkan pola lompat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa melanjutkan pola lompat dengan tepat, sebagai bagian dari penguasaan membilang lompat.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan melanjutkan pola lompat diharapkan sanggup bekerja sendiri pada membilang lompat: ia menyelesaikan "lanjutkan dua sebutan sesudah 110" dan mencocokkannya dengan kunci 120.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian membilang lompat, lalu menyempit ke melanjutkan pola lompat</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah melanjutkan pola lompat pada membilang lompat, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>\n    <li>Ketelitian membedakan contoh dan latihan pada melanjutkan pola lompat: contoh memberi jalan, sedangkan "lanjutkan dua sebutan sesudah 110" menuntut hitungan baru berkunci 120.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Barisan lompat terbentuk dengan menambah langkah yang sama besar pada setiap sebutan. Tekanan subbab ini ada pada melanjutkan pola lompat: Ilustrasinya, lompatan dua dari 24 berbunyi 24, 26, 28, 30 secara berurutan. Catatan pembeda subbab ini: lompatan dua dari 16 berbunyi 16, 18, 20, 22 secara berurutan; gambaran itu menegaskan sisi melanjutkan pola lompat yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: lompatan dua dari 8 berbunyi 8, 10, 12, 14 secara berurutan. Dari gambaran itu pembaca melihat wujud nyata melanjutkan pola lompat dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: lompatan dua dari 22 berbunyi 22, 24, 26, 28 secara berurutan, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan melanjutkan pola lompat mengikuti urutan tetap. Langkah awalnya baca pengertian membilang lompat dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud melanjutkan pola lompat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunci: 120, 130. Perhati — dan pengertian itu tidak dicampur dengan pokok penerapan lompat dua pada soal sehari-hari maupun pola lompat berubah.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok melanjutkan pola lompat ialah membaca contohnya sampai tuntas (Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunc), mengulangi langkah yang sama pada "lanjutkan dua sebutan sesudah 110", dan memeriksa jawaban akhir terhadap kunci 120.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunci: 120, 130. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas melanjutkan pola lompat; kelanjutannya pada "penerapan Lompat dua pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pola lompat berubah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Lompat dua pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada melanjutkan pola lompat ialah mengubah besar lompatan di tengah barisan, misalnya dari lompat dua tiba-tiba menjadi lompat tiga. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup melanjutkan pola lompat pada membilang lompat dibatasi sampai latihan berkunci 120; bahasan penerapan lompat dua pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil melanjutkan pola lompat dipakai lagi pada penerapan lompat dua pada soal sehari-hari dan berdiri di atas bekal pola lompat berubah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab melanjutkan pola lompat.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas melanjutkan pola lompat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "lanjutkan dua sebutan sesudah 110" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 120.</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Lompat dua pada soal sehari-hari</h3></summary>
@@ -1917,7 +1693,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Lompat dua pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Lompat dua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Melanjutkan pola lompat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Lompat dua". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Melanjutkan pola lompat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Lompat dua". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab penerapan lompat dua pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Lompat dua pada soal sehari-hari ialah mengubah besar lompatan di tengah barisan, misalnya dari lompat dua tiba-tiba menjadi lompat tiga. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1946,7 +1722,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Lompat dua; sambungan materinya diteruskan pada bab berikutnya, "Menaksir banyak benda".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Lompat dua pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menaksir banyak benda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "penerapan Lompat dua pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menaksir banyak benda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab pemeriksaan hasil pekerjaan tentang lompat dua., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -1963,7 +1739,7 @@
 <details>
 <summary><h2>Bab 11: Menaksir banyak benda</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menaksir tanpa menghitung; Mengelompokkan sepuluh untuk menaksir; Membandingkan dua taksiran; Memutuskan taksiran cukup. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak benda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menaksir tanpa menghitung; Mengelompokkan sepuluh untuk menaksir; Membandingkan dua taksiran; Memutuskan taksiran cukup; Memeriksa dengan hitungan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak benda sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menaksir tanpa menghitung</h3></summary>
@@ -1987,7 +1763,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir tanpa menghitung; pokok "Mengelompokkan sepuluh untuk menaksir" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengelompokkan sepuluh untuk menaksir". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengelompokkan sepuluh untuk menaksir". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab menaksir tanpa menghitung., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Pada pengerjaan 105 + 46 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1999,29 +1775,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mengelompokkan sepuluh untuk menaksir sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab mengelompokkan sepuluh untuk menaksir pada menaksir banyak benda, pembaca mampu menangani pokok mengelompokkan sepuluh untuk menaksir secara mandiri, dibuktikan dengan menuntaskan latihan "taksirlah 78 + 27" sampai memperoleh kunci sekitar 110.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian menaksir banyak benda, lalu menyempit ke mengelompokkan sepuluh untuk menaksir</li>
-    <li>Pengerjaan 73 + 27 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah mengelompokkan sepuluh untuk menaksir sebagaimana dipakai dalam menaksir banyak benda, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 73 + 27 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada mengelompokkan sepuluh untuk menaksir — latihan "taksirlah 78 + 27" wajib dihitung sendiri sebelum dicocokkan dengan kunci sekitar 110.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Dalam subbab ini pengertian tersebut difokuskan pada mengelompokkan sepuluh untuk menaksir: Ilustrasinya, 109 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengelompokkan sepuluh untuk menaksir, urutan pengerjaannya begini. Mula-mula baca pengertian menaksir banyak benda dan perhatikan pengerjaan 73 + 27 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: sekitar 100. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengelompokkan sepuluh untuk menaksir; pokok "Membandingkan dua taksiran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menaksir tanpa menghitung" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dua taksiran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat mengelompokkan sepuluh untuk menaksir ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 73 + 27 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada menaksir banyak benda, mengelompokkan sepuluh untuk menaksir dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: se</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan mengelompokkan sepuluh untuk menaksir mengikuti alur contoh subbab ini: Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: sekitar 110. Soal lati Sesudah langkah itu dikuasai, uji diri pada latihan "taksirlah 78 + 27" dan berhenti hanya bila kunci sekitar 110 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: sekitar 110. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada mengelompokkan sepuluh untuk menaksir dalam menaksir banyak benda; pokok membandingkan dua taksiran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menaksir tanpa menghitung yang sudah dikuasai pembaca, lalu mengarah pada membandingkan dua taksiran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab mengelompokkan sepuluh untuk menaksir.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada mengelompokkan sepuluh untuk menaksir ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "taksirlah 78 + 27" dari syaratnya, lalu cocokkan dengan kunci sekitar 110.</p>\n  </details>
 
   <details>
   <summary><h3>C. Membandingkan dua taksiran</h3></summary>
@@ -2045,7 +1805,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membandingkan dua taksiran. Materi "Memutuskan taksiran cukup" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengelompokkan sepuluh untuk menaksir", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memutuskan taksiran cukup". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Mengelompokkan sepuluh untuk menaksir", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memutuskan taksiran cukup". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab membandingkan dua taksiran., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 78 + 34 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2074,7 +1834,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memutuskan taksiran cukup. Materi "Memeriksa dengan hitungan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membandingkan dua taksiran" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan hitungan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Membandingkan dua taksiran" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan hitungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab memutuskan taksiran cukup., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 128 + 63 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2103,7 +1863,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan hitungan; sambungan materinya diteruskan pada bab berikutnya, "Mengenal ratusan dan ribuan".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memutuskan taksiran cukup", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengenal ratusan dan ribuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Memutuskan taksiran cukup", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengenal ratusan dan ribuan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab memeriksa dengan hitungan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Pada pengerjaan 85 + 52 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2115,7 +1875,7 @@
 <details>
 <summary><h2>Bab 12: Mengenal ratusan dan ribuan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membilang sampai seratus; Lambang ratusan; Membaca bilangan ratusan; Menulis bilangan ratusan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenal ratusan dan ribuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membilang sampai seratus; Lambang ratusan; Membaca bilangan ratusan; Menulis bilangan ratusan; Nilai tempat ratusan; penerapan Membilang sampai seratus pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenal ratusan dan ribuan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membilang sampai seratus</h3></summary>
@@ -2139,7 +1899,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membilang sampai seratus; pokok "Lambang ratusan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang ratusan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang ratusan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab membilang sampai seratus., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2173,7 +1933,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lambang ratusan. Materi "Membaca bilangan ratusan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Membilang sampai seratus", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Membaca bilangan ratusan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Membilang sampai seratus", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Membaca bilangan ratusan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab lambang ratusan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2190,71 +1950,23 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca bilangan ratusan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab membaca bilangan ratusan pada mengenal ratusan dan ribuan, pembaca mampu menangani pokok membaca bilangan ratusan secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 974" sampai memperoleh kunci 900 + 70 + 4.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti mengenal ratusan dan ribuan yang menjadi perhatian di sini ialah membaca bilangan ratusan</li>
-    <li>Pengerjaan 800 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membaca bilangan ratusan sebagaimana dipakai dalam mengenal ratusan dan ribuan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 800 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca bilangan ratusan — latihan "uraikan 974" wajib dihitung sendiri sebelum dicocokkan dengan kunci 900 + 70 + 4.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Tekanan subbab ini ada pada membaca bilangan ratusan: Ilustrasinya, lambang 567 menyimpan nilai 500 + 60 + 7 yang terbaca dari posisinya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membaca bilangan ratusan berjalan sebagai berikut. Pertama-tama baca pengertian mengenal ratusan dan ribuan dan perhatikan pengerjaan 800 + 60 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengenal ratusan dan ribuan, membaca bilangan ratusan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraik</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membaca bilangan ratusan mengikuti alur contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraikan 974. Kunci: 900 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 974" dan berhenti hanya bila kunci 900 + 70 + 4 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraikan 974. Kunci: 900 + 70 + 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membaca bilangan ratusan; pokok "Menulis bilangan ratusan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Lambang ratusan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis bilangan ratusan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menulis bilangan ratusan</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membaca bilangan ratusan dalam mengenal ratusan dan ribuan; pokok menulis bilangan ratusan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung lambang ratusan yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab membaca bilangan ratusan.</p>\n  <summary><h3>D. Menulis bilangan ratusan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis bilangan ratusan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menulis bilangan ratusan dalam rangkaian mengenal ratusan dan ribuan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 850" berkunci 800 + 50 + 0 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok mengenal ratusan dan ribuan ditinjau khusus lewat menulis bilangan ratusan</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 30 beserta variasinya yang sejenis</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menulis bilangan ratusan: pengertian, pengerjaan, dan pemeriksaannya di dalam mengenal ratusan dan ribuan.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 30 beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban menulis bilangan ratusan dengan jalan balik, terutama sesudah mengerjakan "uraikan 850" yang berkunci 800 + 50 + 0.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Tekanan subbab ini ada pada menulis bilangan ratusan: Ilustrasinya, lambang 546 menyimpan nilai 500 + 40 + 6 yang terbaca dari posisinya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis bilangan ratusan, urutan pengerjaannya begini. Langkah awalnya baca pengertian mengenal ratusan dan ribuan dan perhatikan pengerjaan 700 + 30 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menulis bilangan ratusan berarti pokok yang dikerjakan pada contoh berikut dalam mengenal ratusan dan ribuan: Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menulis bilangan ratusan: tiru pengerjaan contohnya (Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 850", lalu cocokkan hasilnya dengan kunci 800 + 50 + 0.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraikan 850. Kunci: 800 + 50 + 0. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis bilangan ratusan; kelanjutannya pada "Nilai tempat ratusan" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membaca bilangan ratusan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Nilai tempat ratusan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Nilai tempat ratusan</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menulis bilangan ratusan saja; begitu pembahasan menyentuh nilai tempat ratusan, wilayahnya berpindah ke subbab berikutnya dalam mengenal ratusan dan ribuan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membaca bilangan ratusan, pembahasan bergerak ke menulis bilangan ratusan dan hasilnya menjadi modal memasuki nilai tempat ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab menulis bilangan ratusan.</p>\n  <summary><h3>E. Nilai tempat ratusan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2275,7 +1987,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas nilai tempat ratusan; kelanjutannya pada "penerapan Membilang sampai seratus pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis bilangan ratusan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Membilang sampai seratus pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Menulis bilangan ratusan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Membilang sampai seratus pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab nilai tempat ratusan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2292,36 +2004,20 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Membilang sampai seratus pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan mengenal ratusan dan ribuan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan membilang sampai seratus pada soal sehari-hari pada mengenal ratusan dan ribuan, pembaca mampu menangani pokok penerapan membilang sampai seratus pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 855" sampai memperoleh kunci 800 + 50 + 5.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti mengenal ratusan dan ribuan yang menjadi perhatian di sini ialah penerapan Membilang sampai seratus pada soal sehari-hari</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 40 beserta variasinya yang sejenis</li>
-    <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan membilang sampai seratus pada soal sehari-hari sebagaimana dipakai dalam mengenal ratusan dan ribuan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 40 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan membilang sampai seratus pada soal sehari-hari — latihan "uraikan 855" wajib dihitung sendiri sebelum dicocokkan dengan kunci 800 + 50 + 5.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Tekanan subbab ini ada pada penerapan Membilang sampai seratus pada soal sehari-hari: Ilustrasinya, lambang 863 menyimpan nilai 800 + 60 + 3 yang terbaca dari posisinya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Membilang sampai seratus pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian mengenal ratusan dan ribuan dan perhatikan pengerjaan 700 + 40 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengenal ratusan dan ribuan, penerapan membilang sampai seratus pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraik</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan membilang sampai seratus pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraikan 855. Kunci: 800 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 855" dan berhenti hanya bila kunci 800 + 50 + 5 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraikan 855. Kunci: 800 + 50 + 5. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Membilang sampai seratus pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pola bilangan sederhana".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Nilai tempat ratusan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pola bilangan sederhana". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Membilang sampai seratus pada soal sehari-hari ialah menukar arti angka puluhan dengan angka satuan saat membaca lambang bilangan. Karena itu hasil pengerjaan 700 + 40 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan membilang sampai seratus pada soal sehari-hari dalam mengenal ratusan dan ribuan; pokok pola bertambah satu sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nilai tempat ratusan yang sudah dikuasai pembaca, lalu mengarah pada pola bertambah satu. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab penerapan membilang sampai seratus pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan membilang sampai seratus pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "uraikan 855" dari syaratnya, lalu cocokkan dengan kunci 800 + 50 + 5.</p>\n  </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Pola bilangan sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui pola bertambah satu; Pola bertambah dua; Pola bergantian; Melengkapi pola. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola bilangan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Pola bertambah satu; Pola bertambah dua; Pola bergantian; Melengkapi pola; Menjelaskan aturan pola — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola bilangan sederhana sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pola bertambah satu</h3></summary>
@@ -2345,7 +2041,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pola bertambah satu; pokok "Pola bertambah dua" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Pola bertambah dua". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Pola bertambah dua". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab pola bertambah satu., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2379,7 +2075,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pola bertambah dua; kelanjutannya pada "Pola bergantian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pola bertambah satu" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pola bergantian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Pola bertambah satu" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pola bergantian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab pola bertambah dua., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2413,7 +2109,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pola bergantian; kelanjutannya pada "Melengkapi pola" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pola bertambah dua" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Melengkapi pola". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Pola bertambah dua" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Melengkapi pola". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab pola bergantian., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2447,7 +2143,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya melengkapi pola. Materi "Menjelaskan aturan pola" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Pola bergantian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menjelaskan aturan pola". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Pola bergantian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menjelaskan aturan pola". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab melengkapi pola., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2464,41 +2160,15 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menjelaskan aturan pola dengan tepat, sebagai bagian dari penguasaan pola bilangan sederhana.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menjelaskan aturan pola dalam rangkaian pola bilangan sederhana tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "membilang maju lima sebutan mulai dari 13" berkunci 13 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pola bilangan sederhana ditinjau khusus lewat menjelaskan aturan pola</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menjelaskan aturan pola: pengertian, pengerjaan, dan pemeriksaannya di dalam pola bilangan sederhana.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban menjelaskan aturan pola dengan jalan balik, terutama sesudah mengerjakan "membilang maju lima sebutan mulai dari 13" yang berkunci 13.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menjelaskan aturan pola, pengertian pokok pola bilangan sederhana perlu ditegaskan lebih dulu. Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Ilustrasinya, sesudah menyebut 13 pembaca melanjutkan ke 14, lalu 15, tanpa ada yang terloncat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menjelaskan aturan pola berjalan sebagai berikut. Mula-mula baca pengertian pola bilangan sederhana dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menjelaskan aturan pola berarti pokok yang dikerjakan pada contoh berikut dalam pola bilangan sederhana: Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menjelaskan aturan pola: tiru pengerjaan contohnya (Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul), terapkan langkah yang sama pada latihan "membilang maju lima sebutan mulai dari 13", lalu cocokkan hasilnya dengan kunci 13.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 13. Kunci: 13, 14, 15, 16, 17. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menjelaskan aturan pola; sambungan materinya diteruskan pada bab berikutnya, "Bilangan di sekitar kita".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Melengkapi pola" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan di sekitar kita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menjelaskan aturan pola saja; begitu pembahasan menyentuh nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam pola bilangan sederhana.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah melengkapi pola, pembahasan bergerak ke menjelaskan aturan pola dan hasilnya menjadi modal memasuki nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab menjelaskan aturan pola.</p>\n  <summary><h2>Bab 14: Bilangan di sekitar kita</h2></summary>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Bilangan di sekitar kita</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui nomor rumah; Nomor telepon; Angka pada jam; Angka pada harga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan di sekitar kita sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Nomor rumah; Nomor telepon; Angka pada jam; Angka pada harga; Membaca label sederhana; penerapan Nomor rumah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Nomor rumah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan di sekitar kita sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Nomor rumah</h3></summary>
@@ -2522,7 +2192,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nomor rumah. Materi "Nomor telepon" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Nomor telepon". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Nomor telepon". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab nomor rumah., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2556,7 +2226,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas nomor telepon; kelanjutannya pada "Angka pada jam" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Nomor rumah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Angka pada jam". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Nomor rumah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Angka pada jam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab nomor telepon., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat nomor telepon ialah memilih operasi hanya dari satu kata kunci tanpa memahami hubungan banyak dalam cerita. Karena itu hasil pengerjaan 44 + 22 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2585,7 +2255,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada angka pada jam; pokok "Angka pada harga" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Nomor telepon" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Angka pada harga". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Nomor telepon" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Angka pada harga". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab angka pada jam., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2619,7 +2289,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada angka pada harga; pokok "Membaca label sederhana" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Angka pada jam" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca label sederhana". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Angka pada jam" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca label sederhana". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab angka pada harga., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2653,7 +2323,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca label sederhana; pokok "penerapan Nomor rumah pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Angka pada harga", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Nomor rumah pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Angka pada harga", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Nomor rumah pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab membaca label sederhana., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2670,29 +2340,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Nomor rumah pada soal sehari-hari sebagai bekal menguasai bilangan di sekitar kita.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan nomor rumah pada soal sehari-hari dalam rangkaian bilangan di sekitar kita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 106 + 28" berkunci 134 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian bilangan di sekitar kita, lalu menyempit ke penerapan Nomor rumah pada soal sehari-hari</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 93 + 32 beserta variasinya yang sejenis</li>
-    <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan nomor rumah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam bilangan di sekitar kita.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 93 + 32 beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan nomor rumah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 106 + 28" yang berkunci 134.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Soal cerita menuntut operasi hitung dipilih dari hubungan banyak yang dikisahkan, bukan dari kata kunci semata. Pada subbab ini tekanan diberikan pada penerapan Nomor rumah pada soal sehari-hari: Ilustrasinya, pengerjaan pada bilangan 106 memperlihatkan pengertian itu secara nyata.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Nomor rumah pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian bilangan di sekitar kita dan perhatikan pengerjaan 93 + 32 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Nomor rumah pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam bilangan di sekitar kita: Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, j Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan nomor rumah pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, j), terapkan langkah yang sama pada latihan "hitung 106 + 28", lalu cocokkan hasilnya dengan kunci 134.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Nomor rumah pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Nomor rumah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membaca label sederhana", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Nomor rumah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Nomor rumah pada soal sehari-hari ialah memilih operasi hanya dari satu kata kunci tanpa memahami hubungan banyak dalam cerita. Karena itu hasil pengerjaan 93 + 32 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan nomor rumah pada soal sehari-hari saja; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam bilangan di sekitar kita.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membaca label sederhana, pembahasan bergerak ke penerapan nomor rumah pada soal sehari-hari dan hasilnya menjadi modal memasuki pemeriksaan hasil pekerjaan tentang nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab penerapan nomor rumah pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan nomor rumah pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 106 + 28" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 134.</p>\n  </details>
 
   <details>
   <summary><h3>G. pemeriksaan hasil pekerjaan tentang Nomor rumah</h3></summary>
@@ -2716,7 +2370,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Nomor rumah; sambungan materinya diteruskan pada bab berikutnya, "Membilang dengan alat bantu".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Nomor rumah pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang dengan alat bantu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "penerapan Nomor rumah pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang dengan alat bantu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab pemeriksaan hasil pekerjaan tentang nomor rumah., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2733,7 +2387,7 @@
 <details>
 <summary><h2>Bab 15: Membilang dengan alat bantu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui dekak-dekak; Batang lidi; Kartu angka; Sempoa sederhana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dengan alat bantu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Dekak-dekak; Batang lidi; Kartu angka; Sempoa sederhana; Memeriksa hasil hitungan; penerapan Dekak-dekak pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dengan alat bantu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dekak-dekak</h3></summary>
@@ -2757,7 +2411,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada dekak-dekak; pokok "Batang lidi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Batang lidi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Batang lidi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab dekak-dekak., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2791,7 +2445,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya batang lidi. Materi "Kartu angka" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Dekak-dekak" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Kartu angka". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Dekak-dekak" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Kartu angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab batang lidi., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2825,7 +2479,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kartu angka; pokok "Sempoa sederhana" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Batang lidi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Sempoa sederhana". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Batang lidi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Sempoa sederhana". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab kartu angka., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada kartu angka ialah melewatkan satu bilangan atau menyebut bilangan yang sama dua kali saat membilang cepat. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2854,7 +2508,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya sempoa sederhana. Materi "Memeriksa hasil hitungan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Kartu angka", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil hitungan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Kartu angka", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil hitungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab sempoa sederhana., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2888,7 +2542,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa hasil hitungan; kelanjutannya pada "penerapan Dekak-dekak pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Sempoa sederhana" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Dekak-dekak pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Sempoa sederhana" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Dekak-dekak pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab memeriksa hasil hitungan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena melewatkan satu bilangan atau menyebut bilangan yang sama dua kali saat membilang cepat. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2917,7 +2571,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dekak-dekak pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim saat membilang".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil hitungan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim saat membilang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil hitungan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim saat membilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab penerapan dekak-dekak pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Dekak-dekak pada soal sehari-hari ialah memilih operasi hanya dari satu kata kunci tanpa memahami hubungan banyak dalam cerita. Karena itu hasil pengerjaan 44 + 63 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2929,7 +2583,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim saat membilang</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui melewati satu bilangan; Salah urutan; Tertukar lambang 6 dan 9; Salah nilai tempat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim saat membilang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Melewati satu bilangan; Salah urutan; Tertukar lambang 6 dan 9; Salah nilai tempat; Cara memeriksa ulang — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim saat membilang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Melewati satu bilangan</h3></summary>
@@ -2953,7 +2607,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas melewati satu bilangan; kelanjutannya pada "Salah urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Salah urutan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Salah urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab melewati satu bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -2970,37 +2624,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat salah urutan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil salah urutan dalam rangkaian kesalahan lazim saat membilang tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 97 + 65" berkunci 162 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok kesalahan lazim saat membilang ditinjau khusus lewat salah urutan</li>
-    <li>Kemampuan menerapkan langkah pada 88 + 65 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah salah urutan: pengertian, pengerjaan, dan pemeriksaannya di dalam kesalahan lazim saat membilang.</li>\n    <li>Kemampuan menerapkan langkah pada 88 + 65 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban salah urutan dengan jalan balik, terutama sesudah mengerjakan "periksa 97 + 65" yang berkunci 162.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Dalam subbab ini pengertian tersebut difokuskan pada salah urutan: Ilustrasinya, jawaban 104 + 7 = 111 dibuktikan dengan 111 − 7 yang kembali ke 104.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah urutan, urutan pengerjaannya begini. Mula-mula baca pengertian kesalahan lazim saat membilang dan perhatikan pengerjaan 88 + 65 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Salah urutan berarti pokok yang dikerjakan pada contoh berikut dalam kesalahan lazim saat membilang: Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya m Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur salah urutan: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya m), terapkan langkah yang sama pada latihan "periksa 97 + 65", lalu cocokkan hasilnya dengan kunci 162.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya memberi 97. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah urutan; kelanjutannya pada "Tertukar lambang 6 dan 9" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Melewati satu bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Tertukar lambang 6 dan 9". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tertukar lambang 6 dan 9</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah salah urutan saja; begitu pembahasan menyentuh tertukar lambang 6 dan 9, wilayahnya berpindah ke subbab berikutnya dalam kesalahan lazim saat membilang.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah melewati satu bilangan, pembahasan bergerak ke salah urutan dan hasilnya menjadi modal memasuki tertukar lambang 6 dan 9. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab salah urutan.</p>\n  <summary><h3>C. Tertukar lambang 6 dan 9</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3021,7 +2651,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas tertukar lambang 6 dan 9; kelanjutannya pada "Salah nilai tempat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Salah urutan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Salah nilai tempat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Salah urutan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Salah nilai tempat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab tertukar lambang 6 dan 9., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada tertukar lambang 6 dan 9 ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 44 + 27 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -3050,7 +2680,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya salah nilai tempat. Materi "Cara memeriksa ulang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Tertukar lambang 6 dan 9", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa ulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Tertukar lambang 6 dan 9", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa ulang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab salah nilai tempat., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3084,7 +2714,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cara memeriksa ulang; sambungan materinya diteruskan pada bab berikutnya, "Membilang dalam cerita".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Salah nilai tempat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang dalam cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Salah nilai tempat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang dalam cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab cara memeriksa ulang., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3101,7 +2731,7 @@
 <details>
 <summary><h2>Bab 17: Membilang dalam cerita</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membilang anggota kelompok; Menghitung sisa benda; Urutan kejadian; Memilih informasi penting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dalam cerita sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membilang anggota kelompok; Menghitung sisa benda; Urutan kejadian; Memilih informasi penting; Menuliskan jawaban; penerapan Membilang anggota kelompok pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dalam cerita sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membilang anggota kelompok</h3></summary>
@@ -3125,7 +2755,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membilang anggota kelompok; kelanjutannya pada "Menghitung sisa benda" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menghitung sisa benda". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menghitung sisa benda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab membilang anggota kelompok., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3159,7 +2789,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung sisa benda; kelanjutannya pada "Urutan kejadian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Membilang anggota kelompok", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan kejadian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Membilang anggota kelompok", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan kejadian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab menghitung sisa benda., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 25÷4 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3171,37 +2801,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup urutan kejadian sebagai bekal menguasai membilang dalam cerita.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab urutan kejadian pada membilang dalam cerita, pembaca mampu menangani pokok urutan kejadian secara mandiri, dibuktikan dengan menuntaskan latihan "urutkan 16, 5, 12 dari yang terbesar" sampai memperoleh kunci 16.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membilang dalam cerita ditinjau khusus lewat urutan kejadian</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah urutan kejadian sebagaimana dipakai dalam membilang dalam cerita, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada urutan kejadian — latihan "urutkan 16, 5, 12 dari yang terbesar" wajib dihitung sendiri sebelum dicocokkan dengan kunci 16.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami urutan kejadian, pengertian pokok membilang dalam cerita perlu ditegaskan lebih dulu. Cerita soal menyembunyikan operasi; pembaca mencari hubungan banyaknya lebih dulu sebelum menghitung. Ilustrasinya, pengerjaan pada bilangan 117 memperlihatkan pengertian itu secara nyata.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk urutan kejadian, urutan pengerjaannya begini. Pertama-tama baca pengertian membilang dalam cerita dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang dalam cerita, urutan kejadian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, </p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan urutan kejadian mengikuti alur contoh subbab ini: Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, 12, 5. Perhatikan ba Sesudah langkah itu dikuasai, uji diri pada latihan "urutkan 16, 5, 12 dari yang terbesar" dan berhenti hanya bila kunci 16 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, 12, 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada urutan kejadian; pokok "Memilih informasi penting" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menghitung sisa benda", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih informasi penting". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memilih informasi penting</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada urutan kejadian dalam membilang dalam cerita; pokok memilih informasi penting sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menghitung sisa benda yang sudah dikuasai pembaca, lalu mengarah pada memilih informasi penting. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab urutan kejadian.</p>\n  <summary><h3>D. Memilih informasi penting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3222,7 +2828,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih informasi penting. Materi "Menuliskan jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Urutan kejadian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menuliskan jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Urutan kejadian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menuliskan jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab memilih informasi penting., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3239,29 +2845,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menuliskan jawaban dengan tepat, sebagai bagian dari penguasaan membilang dalam cerita.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menuliskan jawaban dalam rangkaian membilang dalam cerita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan "enam puluh enam" sebagai lambang" berkunci 66 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok membilang dalam cerita ditinjau khusus lewat menuliskan jawaban</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menuliskan jawaban: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang dalam cerita.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban menuliskan jawaban dengan jalan balik, terutama sesudah mengerjakan "tuliskan "enam puluh enam" sebagai lambang" yang berkunci 66.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menuliskan jawaban, pengertian pokok membilang dalam cerita perlu ditegaskan lebih dulu. Soal cerita menuntut operasi hitung dipilih dari hubungan banyak yang dikisahkan, bukan dari kata kunci semata. Ilustrasinya, pengerjaan pada bilangan 123 memperlihatkan pengertian itu secara nyata.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menuliskan jawaban mengikuti urutan tetap. Mula-mula baca pengertian membilang dalam cerita dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima puluh enam" ditulis 56.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menuliskan jawaban berarti pokok yang dikerjakan pada contoh berikut dalam membilang dalam cerita: Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menuliskan jawaban: tiru pengerjaan contohnya (Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima ), terapkan langkah yang sama pada latihan "tuliskan "enam puluh enam" sebagai lambang", lalu cocokkan hasilnya dengan kunci 66.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima puluh enam" ditulis 56. Latihan: tuliskan "enam puluh enam" sebagai lambang. Kunci: 66. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menuliskan jawaban; kelanjutannya pada "penerapan Membilang anggota kelompok pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih informasi penting" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Membilang anggota kelompok pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menuliskan jawaban saja; begitu pembahasan menyentuh penerapan membilang anggota kelompok pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang dalam cerita.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah memilih informasi penting, pembahasan bergerak ke menuliskan jawaban dan hasilnya menjadi modal memasuki penerapan membilang anggota kelompok pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab menuliskan jawaban.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada menuliskan jawaban karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan "enam puluh enam" sebagai lambang" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 66.</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Membilang anggota kelompok pada soal sehari-hari</h3></summary>
@@ -3285,7 +2875,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membilang anggota kelompok pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji pemahaman membilang".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menuliskan jawaban" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji pemahaman membilang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Menuliskan jawaban" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji pemahaman membilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab penerapan membilang anggota kelompok pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4×5 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3297,7 +2887,7 @@
 <details>
 <summary><h2>Bab 18: Menguji pemahaman membilang</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui soal cepat; Soal bergambar; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pemahaman membilang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Soal cepat; Soal bergambar; Soal cerita; Memeriksa jawaban; Menjelaskan alasan; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pemahaman membilang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -3321,7 +2911,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas soal cepat; kelanjutannya pada "Soal bergambar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal bergambar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal bergambar". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab soal cepat., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3355,7 +2945,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal bergambar; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab soal bergambar., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3389,7 +2979,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal cerita. Materi "Memeriksa jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal bergambar" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Soal bergambar" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab soal cerita., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3423,7 +3013,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa jawaban; pokok "Menjelaskan alasan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan alasan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan alasan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3457,7 +3047,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan alasan; pokok "penerapan Soal cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab menjelaskan alasan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   
@@ -3491,7 +3081,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Soal cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Soal cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjelaskan alasan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Soal cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Menjelaskan alasan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Soal cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab penerapan soal cepat pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Soal cepat pada soal sehari-hari ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Karena itu hasil pengerjaan 83 + 67 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -3520,7 +3110,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab pemeriksaan hasil pekerjaan tentang soal cepat., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
   
   

@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Penjumlahan dan Pengurangan Bersusun" menguraikan rangkaian bab berikut: arti penjumlahan; arti pengurangan; fakta dasar sampai sepuluh; penjumlahan tanpa menyimpan; penjumlahan dengan menyimpan; pengurangan tanpa meminjam; pengurangan dengan meminjam; hubungan tambah dan kurang — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang") — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian itu tetap berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Penjumlahan dan Pengurangan Bersusun" menguraikan 18 bab berikut: Bab 1 Arti penjumlahan; Bab 2 Arti pengurangan; Bab 3 Fakta dasar sampai sepuluh; Bab 4 Penjumlahan tanpa menyimpan; Bab 5 Penjumlahan dengan menyimpan; Bab 6 Pengurangan tanpa meminjam; Bab 7 Pengurangan dengan meminjam; Bab 8 Hubungan tambah dan kurang; Bab 9 Penjumlahan bersusun tiga angka; Bab 10 Pengurangan bersusun tiga angka; Bab 11 Sifat pertukaran dan pengelompokan; Bab 12 Menjumlah banyak bilangan; Bab 13 Taksiran hasil penjumlahan; Bab 14 Soal cerita satu langkah; Bab 15 Soal cerita dua langkah; Bab 16 Uang dan kembalian; Bab 17 Kesalahan lazim bersusun; Bab 18 Menguji penjumlahan dan pengurangan — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang"); Buku 04 ("Pembagian dan Kebalikan Perkalian"); Buku 05 ("Operasi Campuran dan Urutannya") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Arti penjumlahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menggabungkan dua kumpulan; Menambah sebagai melangkah maju; Lambang tambah; Jumlah lebih banyak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti penjumlahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menggabungkan dua kumpulan; Menambah sebagai melangkah maju; Lambang tambah; Jumlah lebih banyak; Cerita penggabungan; penerapan Menggabungkan dua kumpulan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti penjumlahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menggabungkan dua kumpulan</h3></summary>
@@ -31,7 +31,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menggabungkan dua kumpulan; kelanjutannya pada "Menambah sebagai melangkah maju" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menambah sebagai melangkah maju". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menambah sebagai melangkah maju". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab menggabungkan dua kumpulan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -65,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menambah sebagai melangkah maju. Materi "Lambang tambah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menggabungkan dua kumpulan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang tambah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menggabungkan dua kumpulan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang tambah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab menambah sebagai melangkah maju., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Pada pengerjaan 83 + 24 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -94,7 +94,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lambang tambah; kelanjutannya pada "Jumlah lebih banyak" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menambah sebagai melangkah maju", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Jumlah lebih banyak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Menambah sebagai melangkah maju", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Jumlah lebih banyak". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab lambang tambah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -124,11 +124,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk jumlah lebih banyak, urutan pengerjaannya begini. Mula-mula baca pengertian arti penjumlahan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 61 yang lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 58 dengan 61. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 61 yang lebih besar. Latihan: bandingkan 68 dengan 71. Kunci: 71 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bandingkan 58 dengan 51. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 58 yang lebih besar. Latihan: bandingkan 68 dengan 61. Kunci: 68 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas jumlah lebih banyak; kelanjutannya pada "Cerita penggabungan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lambang tambah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita penggabungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Lambang tambah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita penggabungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab jumlah lebih banyak., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -157,7 +157,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya cerita penggabungan. Materi "penerapan Menggabungkan dua kumpulan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Jumlah lebih banyak" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Menggabungkan dua kumpulan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Jumlah lebih banyak" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Menggabungkan dua kumpulan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab cerita penggabungan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -191,7 +191,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Arti pengurangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Cerita penggabungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Arti pengurangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Cerita penggabungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Arti pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab penerapan menggabungkan dua kumpulan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 124 + 62 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -203,7 +203,7 @@
 <details>
 <summary><h2>Bab 2: Arti pengurangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengambil sebagian; Mencari selisih; Lambang kurang; Sisa setelah diambil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pengurangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengambil sebagian; Mencari selisih; Lambang kurang; Sisa setelah diambil; Membandingkan dua kumpulan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pengurangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengambil sebagian</h3></summary>
@@ -223,11 +223,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan mengambil sebagian mengikuti urutan tetap. Mula-mula baca pengertian arti pengurangan dan perhatikan pengerjaan 36÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 36÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7. Angka 6 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7. Angka 6 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengambil sebagian. Materi "Mencari selisih" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mencari selisih". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mencari selisih". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab mengambil sebagian., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 36÷6 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -256,7 +256,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mencari selisih. Materi "Lambang kurang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengambil sebagian", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Lambang kurang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Mengambil sebagian", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Lambang kurang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab mencari selisih., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 98 − 64 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -285,7 +285,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lambang kurang. Materi "Sisa setelah diambil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mencari selisih", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Sisa setelah diambil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Mencari selisih", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Sisa setelah diambil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab lambang kurang., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -314,7 +314,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas sisa setelah diambil; kelanjutannya pada "Membandingkan dua kumpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Lambang kurang" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membandingkan dua kumpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Lambang kurang" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membandingkan dua kumpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab sisa setelah diambil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -348,7 +348,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membandingkan dua kumpulan; sambungan materinya diteruskan pada bab berikutnya, "Fakta dasar sampai sepuluh".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Sisa setelah diambil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Fakta dasar sampai sepuluh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Sisa setelah diambil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Fakta dasar sampai sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab membandingkan dua kumpulan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada membandingkan dua kumpulan ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -360,7 +360,7 @@
 <details>
 <summary><h2>Bab 3: Fakta dasar sampai sepuluh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui pasangan bilangan sepuluh; Penjumlahan cepat; Pengurangan cepat; Keluarga fakta. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fakta dasar sampai sepuluh sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Pasangan bilangan sepuluh; Penjumlahan cepat; Pengurangan cepat; Keluarga fakta; Latihan bermakna; penerapan Pasangan bilangan sepuluh pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fakta dasar sampai sepuluh sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pasangan bilangan sepuluh</h3></summary>
@@ -384,7 +384,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pasangan bilangan sepuluh; pokok "Penjumlahan cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Penjumlahan cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Penjumlahan cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab pasangan bilangan sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -418,7 +418,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penjumlahan cepat; pokok "Pengurangan cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Pasangan bilangan sepuluh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Pengurangan cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Pasangan bilangan sepuluh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Pengurangan cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab penjumlahan cepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -452,7 +452,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pengurangan cepat; kelanjutannya pada "Keluarga fakta" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Penjumlahan cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Keluarga fakta". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Penjumlahan cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Keluarga fakta". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab pengurangan cepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat pengurangan cepat ialah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Karena itu hasil pengerjaan 56 − 21 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -481,7 +481,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada keluarga fakta; pokok "Latihan bermakna" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pengurangan cepat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Latihan bermakna". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Pengurangan cepat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Latihan bermakna". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab keluarga fakta., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -515,7 +515,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas latihan bermakna; kelanjutannya pada "penerapan Pasangan bilangan sepuluh pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Keluarga fakta" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Pasangan bilangan sepuluh pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Keluarga fakta" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Pasangan bilangan sepuluh pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab latihan bermakna., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -549,7 +549,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Pasangan bilangan sepuluh pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Latihan bermakna", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Latihan bermakna", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab penerapan pasangan bilangan sepuluh pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Pada pengerjaan 112 + 63 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -578,7 +578,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan tanpa menyimpan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Pasangan bilangan sepuluh pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan tanpa menyimpan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "penerapan Pasangan bilangan sepuluh pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan tanpa menyimpan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab pemeriksaan hasil pekerjaan tentang pasangan bilangan sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -595,7 +595,7 @@
 <details>
 <summary><h2>Bab 4: Penjumlahan tanpa menyimpan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah satuan dengan satuan; Menjumlah puluhan dengan puluhan; Menulis bersusun rapi; Menjumlah tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan tanpa menyimpan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah satuan dengan satuan; Menjumlah puluhan dengan puluhan; Menulis bersusun rapi; Menjumlah tiga bilangan; Peran angka nol — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan tanpa menyimpan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah satuan dengan satuan</h3></summary>
@@ -619,7 +619,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah satuan dengan satuan; kelanjutannya pada "Menjumlah puluhan dengan puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menjumlah puluhan dengan puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menjumlah puluhan dengan puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menjumlah satuan dengan satuan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menjumlah satuan dengan satuan ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Karena itu hasil pengerjaan 86 + 66 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -648,7 +648,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menjumlah puluhan dengan puluhan. Materi "Menulis bersusun rapi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjumlah satuan dengan satuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis bersusun rapi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Menjumlah satuan dengan satuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis bersusun rapi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menjumlah puluhan dengan puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menjumlah puluhan dengan puluhan ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Karena itu hasil pengerjaan 47 + 26 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -677,7 +677,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis bersusun rapi. Materi "Menjumlah tiga bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menjumlah puluhan dengan puluhan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjumlah tiga bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Menjumlah puluhan dengan puluhan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjumlah tiga bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menulis bersusun rapi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -711,7 +711,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah tiga bilangan; kelanjutannya pada "Peran angka nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis bersusun rapi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Peran angka nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Menulis bersusun rapi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Peran angka nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menjumlah tiga bilangan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menjumlah tiga bilangan ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Karena itu hasil pengerjaan 66 + 48 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -740,7 +740,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada peran angka nol; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan dengan menyimpan".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjumlah tiga bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan dengan menyimpan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menjumlah tiga bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan dengan menyimpan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab peran angka nol., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -757,7 +757,7 @@
 <details>
 <summary><h2>Bab 5: Penjumlahan dengan menyimpan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui satuan yang melampaui sembilan; Menyimpan satu ke puluhan; Menjumlah dua baris; Memeriksa dengan menukar urutan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan dengan menyimpan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Satuan yang melampaui sembilan; Menyimpan satu ke puluhan; Menjumlah dua baris; Memeriksa dengan menukar urutan; Penjumlahan tiga angka; penerapan Satuan yang melampaui sembilan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan dengan menyimpan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Satuan yang melampaui sembilan</h3></summary>
@@ -781,7 +781,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya satuan yang melampaui sembilan. Materi "Menyimpan satu ke puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyimpan satu ke puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyimpan satu ke puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab satuan yang melampaui sembilan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -815,7 +815,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan satu ke puluhan; pokok "Menjumlah dua baris" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Satuan yang melampaui sembilan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menjumlah dua baris". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Satuan yang melampaui sembilan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menjumlah dua baris". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab menyimpan satu ke puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -849,7 +849,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah dua baris; kelanjutannya pada "Memeriksa dengan menukar urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menyimpan satu ke puluhan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan menukar urutan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Menyimpan satu ke puluhan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan menukar urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab menjumlah dua baris., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menjumlah dua baris ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Obatnya, pengerjaan 69 + 26 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -878,7 +878,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan menukar urutan; pokok "Penjumlahan tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjumlah dua baris" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Penjumlahan tiga angka". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menjumlah dua baris" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Penjumlahan tiga angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab memeriksa dengan menukar urutan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -895,29 +895,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penjumlahan tiga angka sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penjumlahan tiga angka pada penjumlahan dengan menyimpan, pembaca mampu menangani pokok penjumlahan tiga angka secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 67 + 41" sampai memperoleh kunci 108.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti penjumlahan dengan menyimpan yang menjadi perhatian di sini ialah penjumlahan tiga angka</li>
-    <li>Kemampuan menerapkan langkah pada 47 + 46 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah penjumlahan tiga angka sebagaimana dipakai dalam penjumlahan dengan menyimpan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada 47 + 46 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penjumlahan tiga angka — latihan "hitung 67 + 41" wajib dihitung sendiri sebelum dicocokkan dengan kunci 108.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Dalam subbab ini pengertian tersebut difokuskan pada penjumlahan tiga angka: Ilustrasinya, kumpulan 4 stiker digabung dengan 7 stiker menghasilkan 11 stiker seluruhnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penjumlahan tiga angka berjalan sebagai berikut. Mula-mula baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 47 + 46 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada penjumlahan dengan menyimpan, penjumlahan tiga angka dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108. Angka 3 dan 4 pada latihan sengaja d</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penjumlahan tiga angka mengikuti alur contoh subbab ini: Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari  Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 67 + 41" dan berhenti hanya bila kunci 108 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penjumlahan tiga angka; kelanjutannya pada "penerapan Satuan yang melampaui sembilan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa dengan menukar urutan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Satuan yang melampaui sembilan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Pada pengerjaan 47 + 46 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penjumlahan tiga angka dalam penjumlahan dengan menyimpan; pokok penerapan satuan yang melampaui sembilan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memeriksa dengan menukar urutan yang sudah dikuasai pembaca, lalu mengarah pada penerapan satuan yang melampaui sembilan pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab penjumlahan tiga angka.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penjumlahan tiga angka ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 67 + 41" dari syaratnya, lalu cocokkan dengan kunci 108.</p>\n  </details>
 
   <details>
   <summary><h3>F. penerapan Satuan yang melampaui sembilan pada soal sehari-hari</h3></summary>
@@ -941,7 +925,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan tanpa meminjam".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Penjumlahan tiga angka", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan tanpa meminjam". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Penjumlahan tiga angka", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan tanpa meminjam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab penerapan satuan yang melampaui sembilan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Obatnya, pengerjaan 77 + 26 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -953,7 +937,7 @@
 <details>
 <summary><h2>Bab 6: Pengurangan tanpa meminjam</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengurangi satuan; Mengurangi puluhan; Menulis pengurangan bersusun; Mengurangi dengan nol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan tanpa meminjam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengurangi satuan; Mengurangi puluhan; Menulis pengurangan bersusun; Mengurangi dengan nol; Hasil nol — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan tanpa meminjam sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengurangi satuan</h3></summary>
@@ -977,7 +961,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengurangi satuan. Materi "Mengurangi puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mengurangi puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mengurangi puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi satuan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada mengurangi satuan ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Obatnya, pengerjaan 114 − 47 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1006,7 +990,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengurangi puluhan; kelanjutannya pada "Menulis pengurangan bersusun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengurangi satuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis pengurangan bersusun". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Mengurangi satuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis pengurangan bersusun". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat mengurangi puluhan ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Karena itu hasil pengerjaan 83 − 58 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1035,7 +1019,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis pengurangan bersusun. Materi "Mengurangi dengan nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengurangi puluhan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengurangi dengan nol". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Mengurangi puluhan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengurangi dengan nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab menulis pengurangan bersusun., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1069,7 +1053,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengurangi dengan nol. Materi "Hasil nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis pengurangan bersusun" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Hasil nol". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menulis pengurangan bersusun" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Hasil nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi dengan nol., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat mengurangi dengan nol ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Karena itu hasil pengerjaan 83 − 26 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1098,7 +1082,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hasil nol; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan dengan meminjam".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengurangi dengan nol" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan dengan meminjam". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Mengurangi dengan nol" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan dengan meminjam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab hasil nol., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1115,7 +1099,7 @@
 <details>
 <summary><h2>Bab 7: Pengurangan dengan meminjam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui meminjam satu puluhan; Ketika satuan lebih kecil; Meminjam berantai; Memeriksa dengan penjumlahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan dengan meminjam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Meminjam satu puluhan; Ketika satuan lebih kecil; Meminjam berantai; Memeriksa dengan penjumlahan; Cerita pengurangan; penerapan Meminjam satu puluhan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan dengan meminjam sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Meminjam satu puluhan</h3></summary>
@@ -1139,7 +1123,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada meminjam satu puluhan; pokok "Ketika satuan lebih kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Ketika satuan lebih kecil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Ketika satuan lebih kecil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab meminjam satu puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1173,7 +1157,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada ketika satuan lebih kecil; pokok "Meminjam berantai" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Meminjam satu puluhan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Meminjam berantai". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Meminjam satu puluhan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Meminjam berantai". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab ketika satuan lebih kecil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1190,37 +1174,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup meminjam berantai sebagai bekal menguasai pengurangan dengan meminjam.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab meminjam berantai pada pengurangan dengan meminjam, pembaca mampu menangani pokok meminjam berantai secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 84 − 57" sampai memperoleh kunci 27.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pengurangan dengan meminjam ditinjau khusus lewat meminjam berantai</li>
-    <li>Latihan berjenjang memakai pengerjaan 74 − 57 dan soal-soal setara dengannya</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah meminjam berantai sebagaimana dipakai dalam pengurangan dengan meminjam, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan 74 − 57 dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada meminjam berantai — latihan "hitung 84 − 57" wajib dihitung sendiri sebelum dicocokkan dengan kunci 27.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Dalam subbab ini pengertian tersebut difokuskan pada meminjam berantai: Ilustrasinya, pengerjaan pada bilangan 76 memperlihatkan pengertian itu secara nyata. Pembeda nyatanya terletak pada keadaan berikut: pengerjaan pada bilangan 94 memperlihatkan pengertian itu secara nyata. Keadaan itu dipakai untuk menunjukkan maksud meminjam berantai secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan meminjam berantai mengikuti urutan tetap. Langkah awalnya baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 74 − 57 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada pengurangan dengan meminjam, meminjam berantai dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27. Angka 7 dan 8 pad</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan meminjam berantai mengikuti alur contoh subbab ini: Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27. Angka 7 dan 8 pada latihan sengaja di Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 84 − 57" dan berhenti hanya bila kunci 27 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya meminjam berantai. Materi "Memeriksa dengan penjumlahan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Ketika satuan lebih kecil" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan penjumlahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa dengan penjumlahan</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada meminjam berantai dalam pengurangan dengan meminjam; pokok memeriksa dengan penjumlahan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung ketika satuan lebih kecil yang sudah dikuasai pembaca, lalu mengarah pada memeriksa dengan penjumlahan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab meminjam berantai.</p>\n  <summary><h3>D. Memeriksa dengan penjumlahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1241,7 +1201,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa dengan penjumlahan. Materi "Cerita pengurangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Meminjam berantai", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cerita pengurangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Meminjam berantai", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cerita pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab memeriksa dengan penjumlahan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 91 − 66 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1270,7 +1230,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita pengurangan; pokok "penerapan Meminjam satu puluhan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa dengan penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Meminjam satu puluhan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Meminjam satu puluhan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab cerita pengurangan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1304,7 +1264,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Meminjam satu puluhan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cerita pengurangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Cerita pengurangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab penerapan meminjam satu puluhan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Meminjam satu puluhan pada soal sehari-hari ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Obatnya, pengerjaan 63 − 28 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1333,7 +1293,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan; sambungan materinya diteruskan pada bab berikutnya, "Hubungan tambah dan kurang".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Meminjam satu puluhan pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Hubungan tambah dan kurang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "penerapan Meminjam satu puluhan pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Hubungan tambah dan kurang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab pemeriksaan hasil pekerjaan tentang meminjam satu puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 45 + 36 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1345,7 +1305,7 @@
 <details>
 <summary><h2>Bab 8: Hubungan tambah dan kurang</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui keluarga fakta dua operasi; Memeriksa hasil dengan kebalikannya; Mengisi bilangan yang hilang; Memilih operasi yang tepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan tambah dan kurang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Keluarga fakta dua operasi; Memeriksa hasil dengan kebalikannya; Mengisi bilangan yang hilang; Memilih operasi yang tepat; Soal dua arah; penerapan Keluarga fakta dua operasi pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan tambah dan kurang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Keluarga fakta dua operasi</h3></summary>
@@ -1369,7 +1329,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada keluarga fakta dua operasi; pokok "Memeriksa hasil dengan kebalikannya" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil dengan kebalikannya". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil dengan kebalikannya". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab keluarga fakta dua operasi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 119 − 44 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1398,7 +1358,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil dengan kebalikannya. Materi "Mengisi bilangan yang hilang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Keluarga fakta dua operasi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengisi bilangan yang hilang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Keluarga fakta dua operasi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengisi bilangan yang hilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab memeriksa hasil dengan kebalikannya., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Pada pengerjaan 105 − 31 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1427,7 +1387,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengisi bilangan yang hilang. Materi "Memilih operasi yang tepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil dengan kebalikannya" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memilih operasi yang tepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Memeriksa hasil dengan kebalikannya" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memilih operasi yang tepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab mengisi bilangan yang hilang., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1461,7 +1421,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih operasi yang tepat; kelanjutannya pada "Soal dua arah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengisi bilangan yang hilang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal dua arah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Mengisi bilangan yang hilang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal dua arah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab memilih operasi yang tepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 48 − 32 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1490,7 +1450,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal dua arah; pokok "penerapan Keluarga fakta dua operasi pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih operasi yang tepat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Keluarga fakta dua operasi pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Memilih operasi yang tepat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Keluarga fakta dua operasi pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab soal dua arah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1524,7 +1484,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Keluarga fakta dua operasi pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan bersusun tiga angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal dua arah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan bersusun tiga angka". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Soal dua arah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan bersusun tiga angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab penerapan keluarga fakta dua operasi pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Pada pengerjaan 97 − 42 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1536,7 +1496,7 @@
 <details>
 <summary><h2>Bab 9: Penjumlahan bersusun tiga angka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah ratusan; Menyimpan dua kali; Menjumlah tiga baris; Memeriksa dengan taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan bersusun tiga angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah ratusan; Menyimpan dua kali; Menjumlah tiga baris; Memeriksa dengan taksiran; Hasil lebih dari seribu — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan bersusun tiga angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah ratusan</h3></summary>
@@ -1560,7 +1520,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah ratusan; kelanjutannya pada "Menyimpan dua kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyimpan dua kali". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyimpan dua kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab menjumlah ratusan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menjumlah ratusan ialah menukar arti angka puluhan dengan angka satuan saat membaca lambang bilangan. Karena itu hasil pengerjaan 200 + 60 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1589,7 +1549,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan dua kali; pokok "Menjumlah tiga baris" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjumlah ratusan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menjumlah tiga baris". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menjumlah ratusan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menjumlah tiga baris". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab menyimpan dua kali., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 56 + 46 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1618,7 +1578,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah tiga baris; kelanjutannya pada "Memeriksa dengan taksiran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyimpan dua kali" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan taksiran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menyimpan dua kali" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan taksiran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab menjumlah tiga baris., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menjumlah tiga baris ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan 113 + 61 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1647,7 +1607,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa dengan taksiran. Materi "Hasil lebih dari seribu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menjumlah tiga baris", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Hasil lebih dari seribu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Menjumlah tiga baris", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Hasil lebih dari seribu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab memeriksa dengan taksiran., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memeriksa dengan taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 55 + 26 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1676,7 +1636,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hasil lebih dari seribu; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan bersusun tiga angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa dengan taksiran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan bersusun tiga angka". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Memeriksa dengan taksiran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan bersusun tiga angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab hasil lebih dari seribu., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1693,7 +1653,7 @@
 <details>
 <summary><h2>Bab 10: Pengurangan bersusun tiga angka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui meminjam dua kali; Nol di tengah bilangan; Memeriksa dengan penjumlahan; Soal uang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan bersusun tiga angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Meminjam dua kali; Nol di tengah bilangan; Memeriksa dengan penjumlahan; Soal uang; Kesalahan yang sering terjadi; penerapan Meminjam dua kali pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Meminjam dua kali — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan bersusun tiga angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Meminjam dua kali</h3></summary>
@@ -1717,7 +1677,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas meminjam dua kali; kelanjutannya pada "Nol di tengah bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Nol di tengah bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Nol di tengah bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab meminjam dua kali., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Pada pengerjaan 102 − 28 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1746,7 +1706,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada nol di tengah bilangan; pokok "Memeriksa dengan penjumlahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Meminjam dua kali" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan penjumlahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Meminjam dua kali" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan penjumlahan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab nol di tengah bilangan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1780,7 +1740,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan penjumlahan; pokok "Soal uang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Nol di tengah bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Soal uang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Nol di tengah bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Soal uang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab memeriksa dengan penjumlahan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1814,7 +1774,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal uang; pokok "Kesalahan yang sering terjadi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa dengan penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Kesalahan yang sering terjadi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Kesalahan yang sering terjadi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab soal uang., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1848,7 +1808,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kesalahan yang sering terjadi; pokok "penerapan Meminjam dua kali pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal uang" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Meminjam dua kali pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Soal uang" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Meminjam dua kali pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab kesalahan yang sering terjadi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1882,7 +1842,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Meminjam dua kali pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Meminjam dua kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Kesalahan yang sering terjadi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Meminjam dua kali". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Kesalahan yang sering terjadi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Meminjam dua kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab penerapan meminjam dua kali pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Meminjam dua kali pada soal sehari-hari ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Obatnya, pengerjaan 72 − 48 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1911,7 +1871,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Meminjam dua kali; sambungan materinya diteruskan pada bab berikutnya, "Sifat pertukaran dan pengelompokan".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Meminjam dua kali pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pertukaran dan pengelompokan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "penerapan Meminjam dua kali pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pertukaran dan pengelompokan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab pemeriksaan hasil pekerjaan tentang meminjam dua kali., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1928,7 +1888,7 @@
 <details>
 <summary><h2>Bab 11: Sifat pertukaran dan pengelompokan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menukar urutan penjumlahan; Mengelompokkan tiga bilangan; Memilih kelompok yang mudah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pertukaran dan pengelompokan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menukar urutan penjumlahan; Mengelompokkan tiga bilangan; Memilih kelompok yang mudah; Memeriksa hasil; Menjelaskan alasan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pertukaran dan pengelompokan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menukar urutan penjumlahan</h3></summary>
@@ -1952,7 +1912,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menukar urutan penjumlahan; pokok "Mengelompokkan tiga bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengelompokkan tiga bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengelompokkan tiga bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab menukar urutan penjumlahan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -1986,7 +1946,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengelompokkan tiga bilangan; pokok "Memilih kelompok yang mudah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menukar urutan penjumlahan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih kelompok yang mudah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Menukar urutan penjumlahan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih kelompok yang mudah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab mengelompokkan tiga bilangan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2003,37 +1963,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memilih kelompok yang mudah sebagai bekal menguasai sifat pertukaran dan pengelompokan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memilih kelompok yang mudah pada sifat pertukaran dan pengelompokan, pembaca mampu menangani pokok memilih kelompok yang mudah secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 5×5 dan 5×5" sampai memperoleh kunci keduanya 25.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok sifat pertukaran dan pengelompokan ditinjau khusus lewat memilih kelompok yang mudah</li>
-    <li>Pengerjaan 8×2 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memilih kelompok yang mudah sebagaimana dipakai dalam sifat pertukaran dan pengelompokan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 8×2 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memilih kelompok yang mudah — latihan "periksa 5×5 dan 5×5" wajib dihitung sendiri sebelum dicocokkan dengan kunci keduanya 25.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Beberapa pengerjaan boleh ditukar atau dikelompokkan ulang tanpa mengubah hasil akhirnya. Dalam subbab ini pengertian tersebut difokuskan pada memilih kelompok yang mudah: Ilustrasinya, 3×2 dan 2×3 sama-sama bernilai 6 walaupun urutan faktornya ditukar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 4×6 dan 6×4 sama-sama bernilai 24 walaupun urutan faktornya ditukar, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 9×3 dan 3×9 sama-sama bernilai 27 walaupun urutan faktornya ditukar. Dari gambaran itu pembaca melihat wujud nyata memilih kelompok yang mudah dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memilih kelompok yang mudah mengikuti urutan tetap. Mula-mula baca pengertian sifat pertukaran dan pengelompokan dan perhatikan pengerjaan 8×2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada sifat pertukaran dan pengelompokan, memilih kelompok yang mudah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25. Angka 8 dan 5 pada latihan sengaja</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memilih kelompok yang mudah mengikuti alur contoh subbab ini: Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dar Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 5×5 dan 5×5" dan berhenti hanya bila kunci keduanya 25 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 8×2. Pengerjaan: 8×2 = 16 dan 2×8 = 16; kedua urutan memberi hasil yang sama. Latihan: periksa 5×5 dan 5×5. Kunci: keduanya 25. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memilih kelompok yang mudah; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengelompokkan tiga bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memilih kelompok yang mudah dalam sifat pertukaran dan pengelompokan; pokok memeriksa hasil sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung mengelompokkan tiga bilangan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa hasil. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab memilih kelompok yang mudah.</p>\n  <summary><h3>D. Memeriksa hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2054,7 +1990,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menjelaskan alasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih kelompok yang mudah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan alasan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Memilih kelompok yang mudah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan alasan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Pada pengerjaan 6×6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2083,7 +2019,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan alasan; sambungan materinya diteruskan pada bab berikutnya, "Menjumlah banyak bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menjumlah banyak bilangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menjumlah banyak bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab menjelaskan alasan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menjelaskan alasan ialah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Obatnya, pengerjaan 8×2 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2095,7 +2031,7 @@
 <details>
 <summary><h2>Bab 12: Menjumlah banyak bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah dalam kolom; Menjumlah berurutan; Mengelompokkan pasangan sepuluh; Memeriksa total. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah banyak bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah dalam kolom; Menjumlah berurutan; Mengelompokkan pasangan sepuluh; Memeriksa total; Membaca tabel jumlah; penerapan Menjumlah dalam kolom pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah banyak bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah dalam kolom</h3></summary>
@@ -2119,7 +2055,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjumlah dalam kolom; pokok "Menjumlah berurutan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menjumlah berurutan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menjumlah berurutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab menjumlah dalam kolom., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menjumlah dalam kolom ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan 44 + 54 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2140,7 +2076,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah berurutan: Ilustrasinya, kumpulan 7 permen digabung dengan 5 permen menghasilkan 12 permen seluruhnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 69 jelas lebih besar daripada 60 + 8 sebab angka puluhannya telah berbeda, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 26 jelas lebih besar daripada 20 + 6 sebab angka puluhannya telah berbeda, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 59 jelas lebih besar daripada 50 + 6 sebab angka puluhannya telah berbeda. Dari gambaran itu pembaca melihat wujud nyata menjumlah berurutan dalam bab ini.</p>
+  <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah berurutan: Ilustrasinya, kumpulan 7 permen digabung dengan 5 permen menghasilkan 12 permen seluruhnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Dari gambaran itu pembaca melihat wujud nyata menjumlah berurutan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab menjumlah berurutan berjalan sebagai berikut. Pertama-tama baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2148,7 +2084,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah berurutan; kelanjutannya pada "Mengelompokkan pasangan sepuluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjumlah dalam kolom" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan pasangan sepuluh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menjumlah dalam kolom" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan pasangan sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab menjumlah berurutan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menjumlah berurutan ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2177,7 +2113,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengelompokkan pasangan sepuluh; pokok "Memeriksa total" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjumlah berurutan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa total". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menjumlah berurutan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa total". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab mengelompokkan pasangan sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 104 + 22 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2206,7 +2142,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa total. Materi "Membaca tabel jumlah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengelompokkan pasangan sepuluh" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membaca tabel jumlah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Mengelompokkan pasangan sepuluh" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membaca tabel jumlah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab memeriksa total., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2240,7 +2176,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membaca tabel jumlah. Materi "penerapan Menjumlah dalam kolom pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa total", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menjumlah dalam kolom pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Memeriksa total", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menjumlah dalam kolom pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab membaca tabel jumlah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2257,36 +2193,20 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menjumlah dalam kolom pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan menjumlah dalam kolom pada soal sehari-hari pada menjumlah banyak bilangan, pembaca mampu menangani pokok penerapan menjumlah dalam kolom pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 114 + 37" sampai memperoleh kunci 151.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian menjumlah banyak bilangan, lalu menyempit ke penerapan Menjumlah dalam kolom pada soal sehari-hari</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 101 + 41 beserta variasinya yang sejenis</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan menjumlah dalam kolom pada soal sehari-hari sebagaimana dipakai dalam menjumlah banyak bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 101 + 41 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan menjumlah dalam kolom pada soal sehari-hari — latihan "hitung 114 + 37" wajib dihitung sendiri sebelum dicocokkan dengan kunci 151.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Tekanan subbab ini ada pada penerapan Menjumlah dalam kolom pada soal sehari-hari: Ilustrasinya, kumpulan 8 jeruk digabung dengan 6 jeruk menghasilkan 14 jeruk seluruhnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Menjumlah dalam kolom pada soal sehari-hari, urutan pengerjaannya begini. Mula-mula baca pengertian menjumlah banyak bilangan dan perhatikan pengerjaan 101 + 41 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada menjumlah banyak bilangan, penerapan menjumlah dalam kolom pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka s</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan menjumlah dalam kolom pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menun Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 114 + 37" dan berhenti hanya bila kunci 151 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 101 + 41. Pengerjaan: satuan 1 + 1 = 2; puluhan 10 + 4 = 14; gabungkan menjadi 142. Latihan: hitung 114 + 37. Kunci: 151. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menjumlah dalam kolom pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Taksiran hasil penjumlahan".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membaca tabel jumlah", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran hasil penjumlahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Pada pengerjaan 101 + 41 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan menjumlah dalam kolom pada soal sehari-hari dalam menjumlah banyak bilangan; pokok membulatkan ke puluhan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung membaca tabel jumlah yang sudah dikuasai pembaca, lalu mengarah pada membulatkan ke puluhan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab penerapan menjumlah dalam kolom pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan menjumlah dalam kolom pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 114 + 37" dari syaratnya, lalu cocokkan dengan kunci 151.</p>\n  </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Taksiran hasil penjumlahan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membulatkan ke puluhan; Membulatkan ke ratusan; Menaksir jumlah; Menaksir selisih. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil penjumlahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membulatkan ke puluhan; Membulatkan ke ratusan; Menaksir jumlah; Menaksir selisih; Memutuskan taksiran cukup — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil penjumlahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membulatkan ke puluhan</h3></summary>
@@ -2310,7 +2230,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membulatkan ke puluhan. Materi "Membulatkan ke ratusan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membulatkan ke ratusan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membulatkan ke ratusan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab membulatkan ke puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2340,11 +2260,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membulatkan ke ratusan, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 123 + 54 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. Latihan: taksirlah 128 + 54. Kunci: sekitar 170. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. Latihan: taksirlah 128 + 54. Kunci: sekitar 180. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membulatkan ke ratusan; kelanjutannya pada "Menaksir jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membulatkan ke puluhan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menaksir jumlah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Membulatkan ke puluhan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menaksir jumlah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab membulatkan ke ratusan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 123 + 54 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2373,7 +2293,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir jumlah; pokok "Menaksir selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membulatkan ke ratusan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menaksir selisih". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Membulatkan ke ratusan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menaksir selisih". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab menaksir jumlah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 55 + 25 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2385,29 +2305,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menaksir selisih tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menaksir selisih dalam rangkaian taksiran hasil penjumlahan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "taksirlah 118 + 54" berkunci sekitar 170 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok taksiran hasil penjumlahan ditinjau khusus lewat menaksir selisih</li>
-    <li>Latihan berjenjang memakai pengerjaan 113 + 54 dan soal-soal setara dengannya</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menaksir selisih: pengertian, pengerjaan, dan pemeriksaannya di dalam taksiran hasil penjumlahan.</li>\n    <li>Latihan berjenjang memakai pengerjaan 113 + 54 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban menaksir selisih dengan jalan balik, terutama sesudah mengerjakan "taksirlah 118 + 54" yang berkunci sekitar 170.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Pada subbab ini tekanan diberikan pada menaksir selisih: Ilustrasinya, 86 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 93 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 117 dibulatkan menjadi 120 sebelum hasil akhirnya diperkirakan; keadaan tersebut menjadi ciri menaksir selisih pada bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menaksir selisih mengikuti urutan tetap. Mula-mula baca pengertian taksiran hasil penjumlahan dan perhatikan pengerjaan 113 + 54 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunci: sekitar 160. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menaksir selisih; kelanjutannya pada "Memutuskan taksiran cukup" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menaksir jumlah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memutuskan taksiran cukup". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Pada pengerjaan 113 + 54 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menaksir selisih berarti pokok yang dikerjakan pada contoh berikut dalam taksiran hasil penjumlahan: Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunc Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menaksir selisih: tiru pengerjaan contohnya (Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunc), terapkan langkah yang sama pada latihan "taksirlah 118 + 54", lalu cocokkan hasilnya dengan kunci sekitar 170.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunci: sekitar 170. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menaksir selisih saja; begitu pembahasan menyentuh memutuskan taksiran cukup, wilayahnya berpindah ke subbab berikutnya dalam taksiran hasil penjumlahan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah menaksir jumlah, pembahasan bergerak ke menaksir selisih dan hasilnya menjadi modal memasuki memutuskan taksiran cukup. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab menaksir selisih.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada menaksir selisih karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "taksirlah 118 + 54" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci sekitar 170.</p>\n  </details>
 
   <details>
   <summary><h3>E. Memutuskan taksiran cukup</h3></summary>
@@ -2431,7 +2335,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memutuskan taksiran cukup; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita satu langkah".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menaksir selisih" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita satu langkah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menaksir selisih" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita satu langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab memutuskan taksiran cukup., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memutuskan taksiran cukup ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 69 + 56 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2443,7 +2347,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita satu langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memilih operasi; Kata kunci yang menyesatkan; Menulis kalimat matematika; Memeriksa kewajaran jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita satu langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memilih operasi; Kata kunci yang menyesatkan; Menulis kalimat matematika; Memeriksa kewajaran jawaban; Menulis kesimpulan; penerapan Memilih operasi pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Memilih operasi — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita satu langkah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih operasi</h3></summary>
@@ -2467,7 +2371,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih operasi; pokok "Kata kunci yang menyesatkan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Kata kunci yang menyesatkan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Kata kunci yang menyesatkan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memilih operasi ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Karena itu hasil pengerjaan 93 + 22 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2496,7 +2400,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kata kunci yang menyesatkan; kelanjutannya pada "Menulis kalimat matematika" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kalimat matematika". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kalimat matematika". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab kata kunci yang menyesatkan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2513,37 +2417,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis kalimat matematika secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menulis kalimat matematika pada soal cerita satu langkah, pembaca mampu menangani pokok menulis kalimat matematika secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan "enam puluh satu" sebagai lambang" sampai memperoleh kunci 61.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti soal cerita satu langkah yang menjadi perhatian di sini ialah menulis kalimat matematika</li>
-    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menulis kalimat matematika sebagaimana dipakai dalam soal cerita satu langkah, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menulis kalimat matematika — latihan "tuliskan "enam puluh satu" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 61.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menulis kalimat matematika: Ilustrasinya, kumpulan 3 permen digabung dengan 7 permen menghasilkan 10 permen seluruhnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menulis kalimat matematika berjalan sebagai berikut. Langkah awalnya baca pengertian soal cerita satu langkah dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 44 dibaca "empat puluh empat" karena angka 4 menempati puluhan dan 4 menempati satuan; sebutan "lima puluh satu" ditulis 51.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada soal cerita satu langkah, menulis kalimat matematika dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bacalah lambang 44 lalu tuliskan sebutan "lima puluh satu" menjadi lambang. Pengerjaan: 44 dibaca "empat puluh empat" karena angka 4 menempati puluhan dan 4 menempati satuan; sebutan "lima pul</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menulis kalimat matematika mengikuti alur contoh subbab ini: Contoh: bacalah lambang 44 lalu tuliskan sebutan "lima puluh satu" menjadi lambang. Pengerjaan: 44 dibaca "empat puluh empat" karena angka 4 menempati puluhan dan 4 menempati satuan; sebutan "lima puluh satu" ditulis 51. Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan "enam puluh satu" sebagai lambang" dan berhenti hanya bila kunci 61 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 44 lalu tuliskan sebutan "lima puluh satu" menjadi lambang. Pengerjaan: 44 dibaca "empat puluh empat" karena angka 4 menempati puluhan dan 4 menempati satuan; sebutan "lima puluh satu" ditulis 51. Latihan: tuliskan "enam puluh satu" sebagai lambang. Kunci: 61. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis kalimat matematika; kelanjutannya pada "Memeriksa kewajaran jawaban" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kata kunci yang menyesatkan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa kewajaran jawaban". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa kewajaran jawaban</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menulis kalimat matematika dalam soal cerita satu langkah; pokok memeriksa kewajaran jawaban sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung kata kunci yang menyesatkan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa kewajaran jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab menulis kalimat matematika.</p>\n  <summary><h3>D. Memeriksa kewajaran jawaban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2564,7 +2444,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa kewajaran jawaban; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis kalimat matematika" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menulis kalimat matematika" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab memeriksa kewajaran jawaban., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memeriksa kewajaran jawaban ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan 111 + 33 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2593,7 +2473,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Memilih operasi pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa kewajaran jawaban" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Memilih operasi pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Memeriksa kewajaran jawaban" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Memilih operasi pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2627,7 +2507,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Memilih operasi pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Memilih operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Memilih operasi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Memilih operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab penerapan memilih operasi pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Memilih operasi pada soal sehari-hari ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Karena itu hasil pengerjaan 52 + 51 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2656,7 +2536,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Memilih operasi; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita dua langkah".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Memilih operasi pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita dua langkah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "penerapan Memilih operasi pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita dua langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab pemeriksaan hasil pekerjaan tentang memilih operasi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 95 + 37 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2668,65 +2548,33 @@
 <details>
 <summary><h2>Bab 15: Soal cerita dua langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memecah masalah menjadi dua langkah; Menentukan urutan langkah; Menyimpan hasil antara; Memeriksa setiap langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita dua langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memecah masalah menjadi dua langkah; Menentukan urutan langkah; Menyimpan hasil antara; Memeriksa setiap langkah; Menyusun soal serupa; penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita dua langkah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memecah masalah menjadi dua langkah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memecah masalah menjadi dua langkah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memecah masalah menjadi dua langkah pada soal cerita dua langkah, pembaca mampu menangani pokok memecah masalah menjadi dua langkah secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 115 + 20" sampai memperoleh kunci 135.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti soal cerita dua langkah yang menjadi perhatian di sini ialah memecah masalah menjadi dua langkah</li>
-    <li>Latihan berjenjang memakai pengerjaan 102 + 24 dan soal-soal setara dengannya</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memecah masalah menjadi dua langkah sebagaimana dipakai dalam soal cerita dua langkah, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan 102 + 24 dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memecah masalah menjadi dua langkah — latihan "hitung 115 + 20" wajib dihitung sendiri sebelum dicocokkan dengan kunci 135.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Dalam subbab ini pengertian tersebut difokuskan pada memecah masalah menjadi dua langkah: Ilustrasinya, kumpulan 8 jeruk digabung dengan 4 jeruk menghasilkan 12 jeruk seluruhnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kumpulan 4 telur digabung dengan 8 telur menghasilkan 12 telur seluruhnya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memecah masalah menjadi dua langkah, urutan pengerjaannya begini. Langkah awalnya baca pengertian soal cerita dua langkah dan perhatikan pengerjaan 102 + 24 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada soal cerita dua langkah, memecah masalah menjadi dua langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135. Soal latihan mengganti bilangan contoh dengan angka baru, misal</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memecah masalah menjadi dua langkah mengikuti alur contoh subbab ini: Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ke Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 115 + 20" dan berhenti hanya bila kunci 135 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 102 + 24. Pengerjaan: satuan 2 + 4 = 6; puluhan 10 + 2 = 12; gabungkan menjadi 126. Latihan: hitung 115 + 20. Kunci: 135. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memecah masalah menjadi dua langkah; pokok "Menentukan urutan langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menentukan urutan langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat memecah masalah menjadi dua langkah ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Karena itu hasil pengerjaan 102 + 24 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memecah masalah menjadi dua langkah dalam soal cerita dua langkah; pokok menentukan urutan langkah sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang memilih operasi yang sudah dikuasai pembaca, lalu mengarah pada menentukan urutan langkah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab memecah masalah menjadi dua langkah.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada memecah masalah menjadi dua langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 115 + 20" dari syaratnya, lalu cocokkan dengan kunci 135.</p>\n  </details>
 
   <details>
   <summary><h3>B. Menentukan urutan langkah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menentukan urutan langkah dengan tepat, sebagai bagian dari penguasaan soal cerita dua langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menentukan urutan langkah dalam rangkaian soal cerita dua langkah tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "urutkan 19, 8, 15 dari yang terbesar" berkunci 19 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian soal cerita dua langkah, lalu menyempit ke menentukan urutan langkah</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menentukan urutan langkah: pengertian, pengerjaan, dan pemeriksaannya di dalam soal cerita dua langkah.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban menentukan urutan langkah dengan jalan balik, terutama sesudah mengerjakan "urutkan 19, 8, 15 dari yang terbesar" yang berkunci 19.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menentukan urutan langkah, pengertian pokok soal cerita dua langkah perlu ditegaskan lebih dulu. Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Ilustrasinya, kumpulan 3 kelereng digabung dengan 7 kelereng menghasilkan 10 kelereng seluruhnya. Sisi khas menentukan urutan langkah tampak ketika 66 jelas lebih besar daripada 60 + 7 sebab angka puluhannya telah berbeda. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 49 jelas lebih besar daripada 40 + 7 sebab angka puluhannya telah berbeda. Keadaan itu dipakai untuk menunjukkan maksud menentukan urutan langkah secara khusus. Sisi khas menentukan urutan langkah tampak ketika 28 jelas lebih besar daripada 20 + 7 sebab angka puluhannya telah berbeda. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menentukan urutan langkah berjalan sebagai berikut. Pertama-tama baca pengertian soal cerita dua langkah dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Menentukan urutan langkah berarti pokok yang dikerjakan pada contoh berikut dalam soal cerita dua langkah: Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menentukan urutan langkah: tiru pengerjaan contohnya (Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19), terapkan langkah yang sama pada latihan "urutkan 19, 8, 15 dari yang terbesar", lalu cocokkan hasilnya dengan kunci 19.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 8, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menentukan urutan langkah; pokok "Menyimpan hasil antara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memecah masalah menjadi dua langkah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menyimpan hasil antara". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menentukan urutan langkah saja; begitu pembahasan menyentuh menyimpan hasil antara, wilayahnya berpindah ke subbab berikutnya dalam soal cerita dua langkah.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah memecah masalah menjadi dua langkah, pembahasan bergerak ke menentukan urutan langkah dan hasilnya menjadi modal memasuki menyimpan hasil antara. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab menentukan urutan langkah.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada menentukan urutan langkah karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "urutkan 19, 8, 15 dari yang terbesar" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 19.</p>\n  </details>
 
   <details>
   <summary><h3>C. Menyimpan hasil antara</h3></summary>
@@ -2750,7 +2598,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyimpan hasil antara; pokok "Memeriksa setiap langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menentukan urutan langkah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa setiap langkah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menentukan urutan langkah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa setiap langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab menyimpan hasil antara., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2784,7 +2632,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa setiap langkah; pokok "Menyusun soal serupa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyimpan hasil antara" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal serupa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Menyimpan hasil antara" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal serupa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab memeriksa setiap langkah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa setiap langkah ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Karena itu hasil pengerjaan 53 + 61 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2813,7 +2661,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyusun soal serupa; pokok "penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa setiap langkah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Memeriksa setiap langkah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab menyusun soal serupa., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 63 + 52 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2842,7 +2690,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Uang dan kembalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyusun soal serupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Uang dan kembalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menyusun soal serupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Uang dan kembalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab penerapan memecah masalah menjadi dua langkah pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan 71 + 33 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2854,7 +2702,7 @@
 <details>
 <summary><h2>Bab 16: Uang dan kembalian</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah belanja; Menghitung kembalian; Memeriksa uang cukup; Selisih harga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uang dan kembalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah belanja; Menghitung kembalian; Memeriksa uang cukup; Selisih harga; Membaca struk belanja — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uang dan kembalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah belanja</h3></summary>
@@ -2878,7 +2726,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjumlah belanja; kelanjutannya pada "Menghitung kembalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menghitung kembalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menghitung kembalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab menjumlah belanja., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengurangkan uang bayar dari harga, kebalikan dari urutan kembalian yang benar. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7500 − 4500 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2907,7 +2755,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung kembalian; kelanjutannya pada "Memeriksa uang cukup" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjumlah belanja" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa uang cukup". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Menjumlah belanja" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa uang cukup". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab menghitung kembalian., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menghitung kembalian ialah mengurangkan uang bayar dari harga, kebalikan dari urutan kembalian yang benar. Karena itu hasil pengerjaan 10000 − 7500 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2936,7 +2784,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa uang cukup. Materi "Selisih harga" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menghitung kembalian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Selisih harga". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Menghitung kembalian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Selisih harga". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab memeriksa uang cukup., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -2970,7 +2818,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada selisih harga; pokok "Membaca struk belanja" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa uang cukup" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membaca struk belanja". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Memeriksa uang cukup" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membaca struk belanja". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab selisih harga., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3004,7 +2852,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca struk belanja; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim bersusun".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Selisih harga" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim bersusun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Selisih harga" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim bersusun". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab membaca struk belanja., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3021,7 +2869,7 @@
 <details>
 <summary><h2>Bab 17: Kesalahan lazim bersusun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui salah menjajarkan angka; Lupa menyimpan; Salah meminjam; Salah tanda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bersusun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Salah menjajarkan angka; Lupa menyimpan; Salah meminjam; Salah tanda; Cara memeriksa hasil; penerapan Salah menjajarkan angka pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bersusun sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menjajarkan angka</h3></summary>
@@ -3045,7 +2893,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah menjajarkan angka; pokok "Lupa menyimpan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Lupa menyimpan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Lupa menyimpan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab salah menjajarkan angka., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3079,7 +2927,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada lupa menyimpan; pokok "Salah meminjam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah menjajarkan angka" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah meminjam". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Salah menjajarkan angka" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah meminjam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab lupa menyimpan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3096,37 +2944,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat salah meminjam secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab salah meminjam pada kesalahan lazim bersusun, pembaca mampu menangani pokok salah meminjam secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 104 + 33" sampai memperoleh kunci 137.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama kesalahan lazim bersusun dibedah dari sisi salah meminjam</li>
-    <li>Kemampuan menerapkan langkah pada 95 + 33 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah salah meminjam sebagaimana dipakai dalam kesalahan lazim bersusun, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada 95 + 33 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada salah meminjam — latihan "periksa 104 + 33" wajib dihitung sendiri sebelum dicocokkan dengan kunci 137.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Pada subbab ini tekanan diberikan pada salah meminjam: Ilustrasinya, jawaban 114 + 7 = 121 dibuktikan dengan 121 − 7 yang kembali ke 114. Pembeda nyatanya terletak pada keadaan berikut: jawaban 118 + 2 = 120 dibuktikan dengan 120 − 2 yang kembali ke 118. Keadaan itu dipakai untuk menunjukkan maksud salah meminjam secara khusus.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab salah meminjam berjalan sebagai berikut. Pertama-tama baca pengertian kesalahan lazim bersusun dan perhatikan pengerjaan 95 + 33 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 128; pengerjaan balik 128 − 33 = 95 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada kesalahan lazim bersusun, salah meminjam dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 95 + 33. Pengerjaan: jumlahnya 128; pengerjaan balik 128 − 33 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 33. Kunci: 137, dan cek baliknya </p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan salah meminjam mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 95 + 33. Pengerjaan: jumlahnya 128; pengerjaan balik 128 − 33 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 33. Kunci: 137, dan cek baliknya memberi 104. Latihan Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 104 + 33" dan berhenti hanya bila kunci 137 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 95 + 33. Pengerjaan: jumlahnya 128; pengerjaan balik 128 − 33 = 95 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 104 + 33. Kunci: 137, dan cek baliknya memberi 104. Latihan memakai bilangan lain, antara lain 5 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah meminjam. Materi "Salah tanda" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Lupa menyimpan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah tanda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tanda</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada salah meminjam dalam kesalahan lazim bersusun; pokok salah tanda sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung lupa menyimpan yang sudah dikuasai pembaca, lalu mengarah pada salah tanda. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab salah meminjam.</p>\n  <summary><h3>D. Salah tanda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3147,7 +2971,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah tanda; kelanjutannya pada "Cara memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Salah meminjam", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cara memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Sesudah "Salah meminjam", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cara memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab salah tanda., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3181,7 +3005,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara memeriksa hasil; kelanjutannya pada "penerapan Salah menjajarkan angka pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah tanda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Salah menjajarkan angka pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Salah tanda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Salah menjajarkan angka pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab cara memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3215,7 +3039,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Salah menjajarkan angka pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji penjumlahan dan pengurangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Cara memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji penjumlahan dan pengurangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Cara memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji penjumlahan dan pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab penerapan salah menjajarkan angka pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 126 + 48 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -3227,7 +3051,7 @@
 <details>
 <summary><h2>Bab 18: Menguji penjumlahan dan pengurangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penjumlahan dan pengurangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban; Menjelaskan strategi; penerapan Hitung cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Hitung cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penjumlahan dan pengurangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hitung cepat</h3></summary>
@@ -3251,7 +3075,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya hitung cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal campuran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab hitung cepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 108 + 35 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -3280,7 +3104,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Hitung cepat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Hitung cepat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab soal campuran., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 55 + 28 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -3309,7 +3133,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab soal cerita., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3343,7 +3167,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   
   
   
@@ -3377,7 +3201,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Hitung cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung cepat pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung cepat pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab menjelaskan strategi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menjelaskan strategi ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 109 + 66 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -3406,7 +3230,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Hitung cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Hitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menjelaskan strategi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  <p>Bekal dari "Menjelaskan strategi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab penerapan hitung cepat pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Hitung cepat pada soal sehari-hari ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Karena itu hasil pengerjaan 95 + 66 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -3418,28 +3242,12 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Hitung cepat dengan tepat, sebagai bagian dari penguasaan menguji penjumlahan dan pengurangan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang hitung cepat dalam rangkaian menguji penjumlahan dan pengurangan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 133 + 58" berkunci 191 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti menguji penjumlahan dan pengurangan yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Hitung cepat</li>
-    <li>Kemampuan menerapkan langkah pada 124 + 58 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah pemeriksaan hasil pekerjaan tentang hitung cepat: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji penjumlahan dan pengurangan.</li>\n    <li>Kemampuan menerapkan langkah pada 124 + 58 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban pemeriksaan hasil pekerjaan tentang hitung cepat dengan jalan balik, terutama sesudah mengerjakan "periksa 133 + 58" yang berkunci 191.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Hitung cepat: Ilustrasinya, jawaban 78 + 7 = 85 dibuktikan dengan 85 − 7 yang kembali ke 78.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Hitung cepat mengikuti urutan tetap. Mula-mula baca pengertian menguji penjumlahan dan pengurangan dan perhatikan pengerjaan 124 + 58 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 182; pengerjaan balik 182 − 58 = 124 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>pemeriksaan hasil pekerjaan tentang Hitung cepat berarti pokok yang dikerjakan pada contoh berikut dalam menguji penjumlahan dan pengurangan: Contoh: periksa pengerjaan 124 + 58. Pengerjaan: jumlahnya 182; pengerjaan balik 182 − 58 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 58. Kunci: 191, dan cek balikny Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur pemeriksaan hasil pekerjaan tentang hitung cepat: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 124 + 58. Pengerjaan: jumlahnya 182; pengerjaan balik 182 − 58 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 58. Kunci: 191, dan cek balikny), terapkan langkah yang sama pada latihan "periksa 133 + 58", lalu cocokkan hasilnya dengan kunci 191.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 124 + 58. Pengerjaan: jumlahnya 182; pengerjaan balik 182 − 58 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 58. Kunci: 191, dan cek baliknya memberi 133. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Hitung cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Hitung cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 124 + 58 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang hitung cepat saja; begitu pembahasan menyentuh bab berikutnya, wilayahnya berpindah ke subbab berikutnya dalam menguji penjumlahan dan pengurangan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah penerapan hitung cepat pada soal sehari-hari, pembahasan bergerak ke pemeriksaan hasil pekerjaan tentang hitung cepat dan hasilnya menjadi modal memasuki bab berikutnya. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada pemeriksaan hasil pekerjaan tentang hitung cepat karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "periksa 133 + 58" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 191.</p>\n  </details>
 
 </details>

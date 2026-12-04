@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 03</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Perkalian sebagai Penjumlahan Berulang" menguraikan rangkaian bab berikut: arti perkalian; perkalian dengan nol dan satu; perkalian dengan dua; perkalian dengan lima dan sepuluh; perkalian dengan tiga dan empat; perkalian dengan enam dan tujuh; perkalian dengan delapan dan sembilan; sifat pertukaran perkalian — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 02 ("Penjumlahan dan Pengurangan Bersusun") — membahas pokoknya masing-masing dan tidak diulang di sini. Sisanya sengaja tidak dimasukkan ke dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Perkalian sebagai Penjumlahan Berulang" menguraikan 18 bab berikut: Bab 1 Arti perkalian; Bab 2 Perkalian dengan nol dan satu; Bab 3 Perkalian dengan dua; Bab 4 Perkalian dengan lima dan sepuluh; Bab 5 Perkalian dengan tiga dan empat; Bab 6 Perkalian dengan enam dan tujuh; Bab 7 Perkalian dengan delapan dan sembilan; Bab 8 Sifat pertukaran perkalian; Bab 9 Sifat pengelompokan perkalian; Bab 10 Perkalian sebagai susunan persegi; Bab 11 Tabel perkalian; Bab 12 Perkalian puluhan dengan satuan; Bab 13 Perkalian bersusun dua angka; Bab 14 Sifat penyebaran; Bab 15 Kelipatan dan perkalian; Bab 16 Taksiran hasil perkalian; Bab 17 Soal cerita perkalian; Bab 18 Menguji perkalian — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 02 ("Penjumlahan dan Pengurangan Bersusun"); Buku 04 ("Pembagian dan Kebalikan Perkalian"); Buku 05 ("Operasi Campuran dan Urutannya") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Arti perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui penjumlahan berulang; Lambang kali; Faktor dan hasil kali; Susunan baris dan kolom. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Penjumlahan berulang; Lambang kali; Faktor dan hasil kali; Susunan baris dan kolom; Cerita perkalian; penerapan Penjumlahan berulang pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Penjumlahan berulang</h3></summary>
@@ -31,7 +31,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penjumlahan berulang. Materi "Lambang kali" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Lambang kali". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Lambang kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok arti perkalian pada subbab penjumlahan berulang., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -65,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lambang kali; kelanjutannya pada "Faktor dan hasil kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Penjumlahan berulang" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Faktor dan hasil kali". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Penjumlahan berulang" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Faktor dan hasil kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok arti perkalian pada subbab lambang kali., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -91,7 +91,7 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami faktor dan hasil kali, pengertian pokok arti perkalian perlu ditegaskan lebih dulu. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Ilustrasinya, 3 kelompok yang masing-masing berisi 8 pensil memuat 24 pensil seluruhnya. Pembeda nyatanya terletak pada keadaan berikut: 20 habis dibagi 5 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud faktor dan hasil kali secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 24 habis dibagi 4 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 24 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor dan hasil kali pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 20 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor dan hasil kali pada bab ini. Catatan pembeda subbab ini: 12 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya; gambaran itu menegaskan sisi faktor dan hasil kali yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: 20 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor dan hasil kali dalam bab ini. Satu gambaran yang hanya dibahas di sini: 24 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor dan hasil kali dalam bab ini. Satu gambaran yang hanya dibahas di sini: 20 habis dibagi 5 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor dan hasil kali dalam bab ini. Dalam satu kalimat perkalian, dua bilangan yang dikalikan dinamai faktor dan jawabannya dinamai hasil kali.</p>
+  <p>Untuk memahami faktor dan hasil kali, pengertian pokok arti perkalian perlu ditegaskan lebih dulu. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Ilustrasinya, 3 kelompok yang masing-masing berisi 8 pensil memuat 24 pensil seluruhnya. Pembeda nyatanya terletak pada keadaan berikut: 20 habis dibagi 5 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud faktor dan hasil kali secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 24 habis dibagi 4 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 24 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor dan hasil kali pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor dan hasil kali pada bab ini. Catatan pembeda subbab ini: 12 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya; gambaran itu menegaskan sisi faktor dan hasil kali yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor dan hasil kali dalam bab ini. Satu gambaran yang hanya dibahas di sini: 24 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor dan hasil kali dalam bab ini. Satu gambaran yang hanya dibahas di sini: 20 habis dibagi 5 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor dan hasil kali dalam bab ini. Dalam satu kalimat perkalian, dua bilangan yang dikalikan dinamai faktor dan jawabannya dinamai hasil kali.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk faktor dan hasil kali, urutan pengerjaannya begini. Mula-mula baca pengertian arti perkalian dan perhatikan pengerjaan 18÷1 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 18÷1.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -99,7 +99,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas faktor dan hasil kali; kelanjutannya pada "Susunan baris dan kolom" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lambang kali" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Susunan baris dan kolom". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Lambang kali" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Susunan baris dan kolom". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok arti perkalian pada subbab faktor dan hasil kali., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -133,7 +133,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada susunan baris dan kolom; pokok "Cerita perkalian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Faktor dan hasil kali", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Cerita perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Faktor dan hasil kali", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Cerita perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok arti perkalian pada subbab susunan baris dan kolom., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -167,7 +167,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya cerita perkalian. Materi "penerapan Penjumlahan berulang pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Susunan baris dan kolom", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Penjumlahan berulang pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Susunan baris dan kolom", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Penjumlahan berulang pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok arti perkalian pada subbab cerita perkalian., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -201,7 +201,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Penjumlahan berulang pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan nol dan satu".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cerita perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan nol dan satu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Cerita perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan nol dan satu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok arti perkalian pada subbab penerapan penjumlahan berulang pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan 4×6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -213,7 +213,7 @@
 <details>
 <summary><h2>Bab 2: Perkalian dengan nol dan satu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hasil kali dengan nol; Hasil kali dengan satu; Pola hasil; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan nol dan satu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hasil kali dengan nol; Hasil kali dengan satu; Pola hasil; Kesalahan lazim; Memeriksa dengan penjumlahan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan nol dan satu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hasil kali dengan nol</h3></summary>
@@ -237,7 +237,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hasil kali dengan nol; pokok "Hasil kali dengan satu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Hasil kali dengan satu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Hasil kali dengan satu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan nol dan satu pada subbab hasil kali dengan nol., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -271,7 +271,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya hasil kali dengan satu. Materi "Pola hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Hasil kali dengan nol", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pola hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Hasil kali dengan nol", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pola hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan nol dan satu pada subbab hasil kali dengan satu., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -305,7 +305,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya pola hasil. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Hasil kali dengan satu" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Kesalahan lazim". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Hasil kali dengan satu" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Kesalahan lazim". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan nol dan satu pada subbab pola hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -339,7 +339,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kesalahan lazim. Materi "Memeriksa dengan penjumlahan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Pola hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan penjumlahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Pola hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan penjumlahan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan nol dan satu pada subbab kesalahan lazim., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -356,41 +356,15 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa dengan penjumlahan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memeriksa dengan penjumlahan pada perkalian dengan nol dan satu, pembaca mampu menangani pokok memeriksa dengan penjumlahan secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 13×0 dan 13×1" sampai memperoleh kunci 0 dan 13.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti perkalian dengan nol dan satu yang menjadi perhatian di sini ialah memeriksa dengan penjumlahan</li>
-    <li>Latihan berjenjang memakai pengerjaan 8×1 dan soal-soal setara dengannya</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memeriksa dengan penjumlahan sebagaimana dipakai dalam perkalian dengan nol dan satu, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan 8×1 dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa dengan penjumlahan — latihan "hitung 13×0 dan 13×1" wajib dihitung sendiri sebelum dicocokkan dengan kunci 0 dan 13.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan penjumlahan: Ilustrasinya, 8×1 tetap bernilai 8, sedangkan 8×0 langsung runtuh menjadi 0.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa dengan penjumlahan berjalan sebagai berikut. Pertama-tama baca pengertian perkalian dengan nol dan satu dan perhatikan pengerjaan 8×1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satu tidak mengubah bilangan, jadi 8×1 = 8 dan 8÷1 = 8; nol menghapus hasil kali, jadi 8×0 = 0.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada perkalian dengan nol dan satu, memeriksa dengan penjumlahan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 8×1, 8×0, dan 8÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 8×1 = 8 dan 8÷1 = 8; nol menghapus hasil kali, jadi 8×0 = 0. Latihan: hitung 13×0 dan 13×1. Kunci: 0 dan 13. Latihan me</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memeriksa dengan penjumlahan mengikuti alur contoh subbab ini: Contoh: hitung 8×1, 8×0, dan 8÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 8×1 = 8 dan 8÷1 = 8; nol menghapus hasil kali, jadi 8×0 = 0. Latihan: hitung 13×0 dan 13×1. Kunci: 0 dan 13. Latihan memakai bilangan lain, Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 13×0 dan 13×1" dan berhenti hanya bila kunci 0 dan 13 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 8×1, 8×0, dan 8÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 8×1 = 8 dan 8÷1 = 8; nol menghapus hasil kali, jadi 8×0 = 0. Latihan: hitung 13×0 dan 13×1. Kunci: 0 dan 13. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa dengan penjumlahan; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan dua".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Kesalahan lazim", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan dua". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memeriksa dengan penjumlahan dalam perkalian dengan nol dan satu; pokok kelipatan dua sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung kesalahan lazim yang sudah dikuasai pembaca, lalu mengarah pada kelipatan dua. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan nol dan satu pada subbab memeriksa dengan penjumlahan.</p>\n  <summary><h2>Bab 3: Perkalian dengan dua</h2></summary>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Perkalian dengan dua</h2></summary>
-
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui kelipatan dua; Bilangan genap hasil perkalian; Tabel perkalian dua; Cara cepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan dua sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Kelipatan dua; Bilangan genap hasil perkalian; Tabel perkalian dua; Cara cepat; Cerita berpasangan; penerapan Kelipatan dua pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Kelipatan dua — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan dua sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kelipatan dua</h3></summary>
@@ -414,7 +388,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kelipatan dua; pokok "Bilangan genap hasil perkalian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Bilangan genap hasil perkalian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Bilangan genap hasil perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan dua pada subbab kelipatan dua., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -448,7 +422,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas bilangan genap hasil perkalian; kelanjutannya pada "Tabel perkalian dua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kelipatan dua" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Tabel perkalian dua". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Kelipatan dua" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Tabel perkalian dua". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan dua pada subbab bilangan genap hasil perkalian., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -482,7 +456,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada tabel perkalian dua; pokok "Cara cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Bilangan genap hasil perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cara cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Bilangan genap hasil perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cara cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan dua pada subbab tabel perkalian dua., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -516,7 +490,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya cara cepat. Materi "Cerita berpasangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Tabel perkalian dua" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Cerita berpasangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Tabel perkalian dua" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Cerita berpasangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan dua pada subbab cara cepat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -550,7 +524,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cerita berpasangan; kelanjutannya pada "penerapan Kelipatan dua pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Kelipatan dua pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Kelipatan dua pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan dua pada subbab cerita berpasangan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -567,29 +541,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Kelipatan dua pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan kelipatan dua pada soal sehari-hari pada perkalian dengan dua, pembaca mampu menangani pokok penerapan kelipatan dua pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "kelipatan ke-7 dari 5" sampai memperoleh kunci 35.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti perkalian dengan dua yang menjadi perhatian di sini ialah penerapan Kelipatan dua pada soal sehari-hari</li>
-    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan kelipatan dua pada soal sehari-hari sebagaimana dipakai dalam perkalian dengan dua, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan kelipatan dua pada soal sehari-hari — latihan "kelipatan ke-7 dari 5" wajib dihitung sendiri sebelum dicocokkan dengan kunci 35.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Tekanan subbab ini ada pada penerapan Kelipatan dua pada soal sehari-hari: Ilustrasinya, 6 kelompok yang masing-masing berisi 9 apel memuat 54 apel seluruhnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Kelipatan dua pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian perkalian dengan dua dan perhatikan pengerjaan urutan bilangan yang sedang dilatih pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat mulai dari 5, tambah 5 terus: 5, 10, 15, 20, 25, 30.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada perkalian dengan dua, penerapan kelipatan dua pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tuliskan kelipatan 5. Pengerjaan: mulai dari 5, tambah 5 terus: 5, 10, 15, 20, 25, 30. Latihan: kelipatan ke-7 dari 5. Kunci: 35. Soal latihan mengganti bilangan contoh dengan angka baru, misa</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan kelipatan dua pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: tuliskan kelipatan 5. Pengerjaan: mulai dari 5, tambah 5 terus: 5, 10, 15, 20, 25, 30. Latihan: kelipatan ke-7 dari 5. Kunci: 35. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar k Sesudah langkah itu dikuasai, uji diri pada latihan "kelipatan ke-7 dari 5" dan berhenti hanya bila kunci 35 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tuliskan kelipatan 5. Pengerjaan: mulai dari 5, tambah 5 terus: 5, 10, 15, 20, 25, 30. Latihan: kelipatan ke-7 dari 5. Kunci: 35. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Kelipatan dua pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Kelipatan dua" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Cerita berpasangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Kelipatan dua". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah memulai kelipatan dari nol atau melompat tidak tetap saat mendaftar kelipatan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan kelipatan dua pada soal sehari-hari dalam perkalian dengan dua; pokok pemeriksaan hasil pekerjaan tentang kelipatan dua sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung cerita berpasangan yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang kelipatan dua. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan dua pada subbab penerapan kelipatan dua pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan kelipatan dua pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "kelipatan ke-7 dari 5" dari syaratnya, lalu cocokkan dengan kunci 35.</p>\n  </details>
 
   <details>
   <summary><h3>G. pemeriksaan hasil pekerjaan tentang Kelipatan dua</h3></summary>
@@ -613,7 +571,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Kelipatan dua; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan lima dan sepuluh".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Kelipatan dua pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan lima dan sepuluh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "penerapan Kelipatan dua pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan lima dan sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan dua pada subbab pemeriksaan hasil pekerjaan tentang kelipatan dua., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 53 + 54 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -625,7 +583,7 @@
 <details>
 <summary><h2>Bab 4: Perkalian dengan lima dan sepuluh</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui pola angka akhir; Tabel perkalian lima; Cara cepat; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan lima dan sepuluh sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Pola angka akhir; Tabel perkalian lima; Cara cepat; Memeriksa hasil; Cerita uang lima ribuan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan lima dan sepuluh sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pola angka akhir</h3></summary>
@@ -649,7 +607,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pola angka akhir; kelanjutannya pada "Tabel perkalian lima" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Tabel perkalian lima". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Tabel perkalian lima". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan lima dan sepuluh pada subbab pola angka akhir., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -683,7 +641,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya tabel perkalian lima. Materi "Cara cepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pola angka akhir" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cara cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Pola angka akhir" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cara cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan lima dan sepuluh pada subbab tabel perkalian lima., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -717,7 +675,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara cepat; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Tabel perkalian lima", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Tabel perkalian lima", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan lima dan sepuluh pada subbab cara cepat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat cara cepat ialah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Karena itu hasil pengerjaan 4×8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -746,7 +704,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "Cerita uang lima ribuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita uang lima ribuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita uang lima ribuan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan lima dan sepuluh pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -780,7 +738,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita uang lima ribuan; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan tiga dan empat".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan tiga dan empat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan tiga dan empat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan lima dan sepuluh pada subbab cerita uang lima ribuan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat cerita uang lima ribuan ialah mengurangkan uang bayar dari harga, kebalikan dari urutan kembalian yang benar. Karena itu hasil pengerjaan 5000 − 4000 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -792,7 +750,7 @@
 <details>
 <summary><h2>Bab 5: Perkalian dengan tiga dan empat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui tabel perkalian tiga; Tabel perkalian empat; Dua kali lipat dua kali; Cara cepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan tiga dan empat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Tabel perkalian tiga; Tabel perkalian empat; Dua kali lipat dua kali; Cara cepat; Latihan bertingkat; penerapan Tabel perkalian tiga pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan tiga dan empat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tabel perkalian tiga</h3></summary>
@@ -816,7 +774,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya tabel perkalian tiga. Materi "Tabel perkalian empat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Tabel perkalian empat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Tabel perkalian empat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan tiga dan empat pada subbab tabel perkalian tiga., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -850,7 +808,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada tabel perkalian empat; pokok "Dua kali lipat dua kali" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Tabel perkalian tiga" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Dua kali lipat dua kali". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Tabel perkalian tiga" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Dua kali lipat dua kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan tiga dan empat pada subbab tabel perkalian empat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -884,7 +842,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada dua kali lipat dua kali; pokok "Cara cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Tabel perkalian empat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Tabel perkalian empat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan tiga dan empat pada subbab dua kali lipat dua kali., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -918,7 +876,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara cepat; kelanjutannya pada "Latihan bertingkat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Dua kali lipat dua kali" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Dua kali lipat dua kali" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan bertingkat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan tiga dan empat pada subbab cara cepat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -952,7 +910,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas latihan bertingkat; kelanjutannya pada "penerapan Tabel perkalian tiga pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Tabel perkalian tiga pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Tabel perkalian tiga pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan tiga dan empat pada subbab latihan bertingkat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -969,36 +927,20 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Tabel perkalian tiga pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan tabel perkalian tiga pada soal sehari-hari dalam rangkaian perkalian dengan tiga dan empat tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 5×4" berkunci 20 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti perkalian dengan tiga dan empat yang menjadi perhatian di sini ialah penerapan Tabel perkalian tiga pada soal sehari-hari</li>
-    <li>Kemampuan menerapkan langkah pada 4×3 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan tabel perkalian tiga pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam perkalian dengan tiga dan empat.</li>\n    <li>Kemampuan menerapkan langkah pada 4×3 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan tabel perkalian tiga pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 5×4" yang berkunci 20.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Tabel perkalian tiga pada soal sehari-hari: Ilustrasinya, 2 kelompok yang masing-masing berisi 9 pensil memuat 18 pensil seluruhnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 4 kelompok yang masing-masing berisi 7 stiker memuat 28 stiker seluruhnya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 6 kelompok yang masing-masing berisi 6 pensil memuat 36 pensil seluruhnya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 6 kelompok yang masing-masing berisi 9 kelereng memuat 54 kelereng seluruhnya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Tabel perkalian tiga pada soal sehari-hari berjalan sebagai berikut. Mula-mula baca pengertian perkalian dengan tiga dan empat dan perhatikan pengerjaan 4×3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 4×3.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Tabel perkalian tiga pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam perkalian dengan tiga dan empat: Contoh: hitung 4×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 = 12. Latihan: hitung 5×4. Kunci: 20. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihi Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan tabel perkalian tiga pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 4×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 = 12. Latihan: hitung 5×4. Kunci: 20. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihi), terapkan langkah yang sama pada latihan "hitung 5×4", lalu cocokkan hasilnya dengan kunci 20.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 4×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 = 12. Latihan: hitung 5×4. Kunci: 20. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Tabel perkalian tiga pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan enam dan tujuh".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Latihan bertingkat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan enam dan tujuh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan 4×3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan tabel perkalian tiga pada soal sehari-hari saja; begitu pembahasan menyentuh tabel perkalian enam, wilayahnya berpindah ke subbab berikutnya dalam perkalian dengan tiga dan empat.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah latihan bertingkat, pembahasan bergerak ke penerapan tabel perkalian tiga pada soal sehari-hari dan hasilnya menjadi modal memasuki tabel perkalian enam. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan tiga dan empat pada subbab penerapan tabel perkalian tiga pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan tabel perkalian tiga pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 5×4" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 20.</p>\n  </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Perkalian dengan enam dan tujuh</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui tabel perkalian enam; Tabel perkalian tujuh; Memakai hasil yang sudah dikenal; Latihan bertingkat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan enam dan tujuh sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Tabel perkalian enam; Tabel perkalian tujuh; Memakai hasil yang sudah dikenal; Latihan bertingkat; Memeriksa jawaban — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan enam dan tujuh sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tabel perkalian enam</h3></summary>
@@ -1022,7 +964,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada tabel perkalian enam; pokok "Tabel perkalian tujuh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Tabel perkalian tujuh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Tabel perkalian tujuh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan enam dan tujuh pada subbab tabel perkalian enam., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1056,7 +998,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas tabel perkalian tujuh; kelanjutannya pada "Memakai hasil yang sudah dikenal" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Tabel perkalian enam", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai hasil yang sudah dikenal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Tabel perkalian enam", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai hasil yang sudah dikenal". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan enam dan tujuh pada subbab tabel perkalian tujuh., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6×7 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1085,7 +1027,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memakai hasil yang sudah dikenal. Materi "Latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Tabel perkalian tujuh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Latihan bertingkat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Tabel perkalian tujuh" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Latihan bertingkat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan enam dan tujuh pada subbab memakai hasil yang sudah dikenal., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1119,7 +1061,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya latihan bertingkat. Materi "Memeriksa jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memakai hasil yang sudah dikenal", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Memakai hasil yang sudah dikenal", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan enam dan tujuh pada subbab latihan bertingkat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1153,7 +1095,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa jawaban; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan delapan dan sembilan".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Latihan bertingkat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan delapan dan sembilan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Latihan bertingkat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan delapan dan sembilan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan enam dan tujuh pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1170,7 +1112,7 @@
 <details>
 <summary><h2>Bab 7: Perkalian dengan delapan dan sembilan</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui tabel perkalian delapan; Trik perkalian sembilan; Delapan sebagai dua kali empat; Latihan bertingkat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan delapan dan sembilan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Tabel perkalian delapan; Trik perkalian sembilan; Delapan sebagai dua kali empat; Latihan bertingkat; Memeriksa jawaban; penerapan Tabel perkalian delapan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Tabel perkalian delapan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian dengan delapan dan sembilan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tabel perkalian delapan</h3></summary>
@@ -1194,7 +1136,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas tabel perkalian delapan; kelanjutannya pada "Trik perkalian sembilan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Trik perkalian sembilan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Trik perkalian sembilan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan delapan dan sembilan pada subbab tabel perkalian delapan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1228,7 +1170,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada trik perkalian sembilan; pokok "Delapan sebagai dua kali empat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Tabel perkalian delapan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Delapan sebagai dua kali empat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Tabel perkalian delapan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Delapan sebagai dua kali empat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan delapan dan sembilan pada subbab trik perkalian sembilan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1245,37 +1187,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu delapan sebagai dua kali empat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan delapan sebagai dua kali empat diharapkan sanggup bekerja sendiri pada perkalian dengan delapan dan sembilan: ia menyelesaikan "hitung 7×7" dan mencocokkannya dengan kunci 49.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama perkalian dengan delapan dan sembilan dibedah dari sisi delapan sebagai dua kali empat</li>
-    <li>Kemampuan menerapkan langkah pada 6×3 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah delapan sebagai dua kali empat pada perkalian dengan delapan dan sembilan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Kemampuan menerapkan langkah pada 6×3 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Ketelitian membedakan contoh dan latihan pada delapan sebagai dua kali empat: contoh memberi jalan, sedangkan "hitung 7×7" menuntut hitungan baru berkunci 49.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami delapan sebagai dua kali empat, pengertian pokok perkalian dengan delapan dan sembilan perlu ditegaskan lebih dulu. a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Ilustrasinya, 5 kelompok yang masing-masing berisi 6 permen memuat 30 permen seluruhnya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan delapan sebagai dua kali empat mengikuti urutan tetap. Langkah awalnya baca pengertian perkalian dengan delapan dan sembilan dan perhatikan pengerjaan 6×3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 6×3.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud delapan sebagai dua kali empat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 6×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 + 3 + 3 = 18. Latihan: hitung 7×7. Kunci: 49. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban ha — dan pengertian itu tidak dicampur dengan pokok latihan bertingkat maupun trik perkalian sembilan.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok delapan sebagai dua kali empat ialah membaca contohnya sampai tuntas (Contoh: hitung 6×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 + 3 + 3 = 18. Latihan: hitung 7×7. Kunci: 49. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari con), mengulangi langkah yang sama pada "hitung 7×7", dan memeriksa jawaban akhir terhadap kunci 49.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 + 3 + 3 = 18. Latihan: hitung 7×7. Kunci: 49. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada delapan sebagai dua kali empat; pokok "Latihan bertingkat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Trik perkalian sembilan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan bertingkat</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup delapan sebagai dua kali empat pada perkalian dengan delapan dan sembilan dibatasi sampai latihan berkunci 49; bahasan latihan bertingkat dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil delapan sebagai dua kali empat dipakai lagi pada latihan bertingkat dan berdiri di atas bekal trik perkalian sembilan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan delapan dan sembilan pada subbab delapan sebagai dua kali empat.</p>\n  <summary><h3>D. Latihan bertingkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1296,7 +1214,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada latihan bertingkat; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Delapan sebagai dua kali empat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Delapan sebagai dua kali empat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan delapan dan sembilan pada subbab latihan bertingkat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×4 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1325,7 +1243,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "penerapan Tabel perkalian delapan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Tabel perkalian delapan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Tabel perkalian delapan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan delapan dan sembilan pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1359,7 +1277,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Tabel perkalian delapan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Tabel perkalian delapan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Tabel perkalian delapan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Tabel perkalian delapan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan delapan dan sembilan pada subbab penerapan tabel perkalian delapan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Tabel perkalian delapan pada soal sehari-hari ialah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Obatnya, pengerjaan 2×3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1388,7 +1306,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Tabel perkalian delapan; sambungan materinya diteruskan pada bab berikutnya, "Sifat pertukaran perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Tabel perkalian delapan pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pertukaran perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "penerapan Tabel perkalian delapan pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pertukaran perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan delapan dan sembilan pada subbab pemeriksaan hasil pekerjaan tentang tabel perkalian delapan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1405,7 +1323,7 @@
 <details>
 <summary><h2>Bab 8: Sifat pertukaran perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui tiga kali empat sama dengan empat kali tiga; Susunan baris dan kolom; Memilih urutan yang mudah; Mengisi tabel setengah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pertukaran perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Tiga kali empat sama dengan empat kali tiga; Susunan baris dan kolom; Memilih urutan yang mudah; Mengisi tabel setengah; Memeriksa hasil; penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pertukaran perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tiga kali empat sama dengan empat kali tiga</h3></summary>
@@ -1429,7 +1347,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas tiga kali empat sama dengan empat kali tiga; kelanjutannya pada "Susunan baris dan kolom" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Susunan baris dan kolom". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Susunan baris dan kolom". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pertukaran perkalian pada subbab tiga kali empat sama dengan empat kali tiga., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1463,7 +1381,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas susunan baris dan kolom; kelanjutannya pada "Memilih urutan yang mudah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Tiga kali empat sama dengan empat kali tiga", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih urutan yang mudah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Tiga kali empat sama dengan empat kali tiga", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih urutan yang mudah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pertukaran perkalian pada subbab susunan baris dan kolom., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1497,7 +1415,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih urutan yang mudah; kelanjutannya pada "Mengisi tabel setengah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Susunan baris dan kolom" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengisi tabel setengah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Susunan baris dan kolom" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengisi tabel setengah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pertukaran perkalian pada subbab memilih urutan yang mudah., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1531,7 +1449,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengisi tabel setengah; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih urutan yang mudah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Memilih urutan yang mudah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pertukaran perkalian pada subbab mengisi tabel setengah., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat mengisi tabel setengah ialah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Karena itu hasil pengerjaan 7×3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1560,7 +1478,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengisi tabel setengah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Mengisi tabel setengah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pertukaran perkalian pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1594,7 +1512,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Sifat pengelompokan perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pengelompokan perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pengelompokan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pertukaran perkalian pada subbab penerapan tiga kali empat sama dengan empat kali tiga pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Pada pengerjaan 4×3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1606,7 +1524,7 @@
 <details>
 <summary><h2>Bab 9: Sifat pengelompokan perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengelompokkan tiga faktor; Memilih kelompok yang mudah; Perkalian tiga bilangan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pengelompokan perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengelompokkan tiga faktor; Memilih kelompok yang mudah; Perkalian tiga bilangan; Memeriksa hasil; Soal penerapan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pengelompokan perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengelompokkan tiga faktor</h3></summary>
@@ -1630,7 +1548,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengelompokkan tiga faktor; pokok "Memilih kelompok yang mudah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Memilih kelompok yang mudah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Memilih kelompok yang mudah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pengelompokan perkalian pada subbab mengelompokkan tiga faktor., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1664,7 +1582,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih kelompok yang mudah; pokok "Perkalian tiga bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengelompokkan tiga faktor" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Perkalian tiga bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Mengelompokkan tiga faktor" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Perkalian tiga bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pengelompokan perkalian pada subbab memilih kelompok yang mudah., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1698,7 +1616,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas perkalian tiga bilangan; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memilih kelompok yang mudah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Memilih kelompok yang mudah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pengelompokan perkalian pada subbab perkalian tiga bilangan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1732,7 +1650,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Soal penerapan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Perkalian tiga bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal penerapan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Perkalian tiga bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal penerapan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pengelompokan perkalian pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1766,7 +1684,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal penerapan; sambungan materinya diteruskan pada bab berikutnya, "Perkalian sebagai susunan persegi".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian sebagai susunan persegi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian sebagai susunan persegi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pengelompokan perkalian pada subbab soal penerapan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Pada pengerjaan 6×5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1778,7 +1696,7 @@
 <details>
 <summary><h2>Bab 10: Perkalian sebagai susunan persegi</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui baris dan kolom titik; Banyak titik seluruhnya; Faktor sebagai sisi; Pasangan faktor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian sebagai susunan persegi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Baris dan kolom titik; Banyak titik seluruhnya; Faktor sebagai sisi; Pasangan faktor; Cerita susunan kursi; penerapan Baris dan kolom titik pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Baris dan kolom titik — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian sebagai susunan persegi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Baris dan kolom titik</h3></summary>
@@ -1802,7 +1720,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas baris dan kolom titik; kelanjutannya pada "Banyak titik seluruhnya" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Banyak titik seluruhnya". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Banyak titik seluruhnya". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian sebagai susunan persegi pada subbab baris dan kolom titik., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1836,7 +1754,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya banyak titik seluruhnya. Materi "Faktor sebagai sisi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Baris dan kolom titik" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Faktor sebagai sisi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Baris dan kolom titik" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Faktor sebagai sisi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian sebagai susunan persegi pada subbab banyak titik seluruhnya., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1862,7 +1780,7 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Titik atau benda yang tersusun rapi dalam baris dan kolom dihitung dengan perkalian baris dan kolom. Pada subbab ini tekanan diberikan pada faktor sebagai sisi: Ilustrasinya, 6 kelompok yang masing-masing berisi 5 apel memuat 30 apel seluruhnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 18 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 20 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; gambaran itu menegaskan sisi faktor sebagai sisi yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 24 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 12 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 20 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor sebagai sisi pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 24 habis dibagi 4 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor sebagai sisi pada bab ini. Catatan pembeda subbab ini: 12 habis dibagi 4 sehingga bilangan itu tercatat sebagai salah satu faktornya; gambaran itu menegaskan sisi faktor sebagai sisi yang tidak ditekankan subbab lain. Menganggap faktor sebagai sisi susunan persegi membuat perkalian terlihat sebagai baris dan kolom yang nyata.</p>
+  <p>Titik atau benda yang tersusun rapi dalam baris dan kolom dihitung dengan perkalian baris dan kolom. Pada subbab ini tekanan diberikan pada faktor sebagai sisi: Ilustrasinya, 6 kelompok yang masing-masing berisi 5 apel memuat 30 apel seluruhnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 18 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; gambaran itu menegaskan sisi faktor sebagai sisi yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 24 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 12 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor sebagai sisi pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 24 habis dibagi 4 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor sebagai sisi pada bab ini. Catatan pembeda subbab ini: 12 habis dibagi 4 sehingga bilangan itu tercatat sebagai salah satu faktornya; gambaran itu menegaskan sisi faktor sebagai sisi yang tidak ditekankan subbab lain. Menganggap faktor sebagai sisi susunan persegi membuat perkalian terlihat sebagai baris dan kolom yang nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk faktor sebagai sisi, urutan pengerjaannya begini. Mula-mula baca pengertian perkalian sebagai susunan persegi dan perhatikan pengerjaan 18÷1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 18÷1.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1870,7 +1788,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada faktor sebagai sisi; pokok "Pasangan faktor" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Banyak titik seluruhnya" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Pasangan faktor". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Banyak titik seluruhnya" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Pasangan faktor". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian sebagai susunan persegi pada subbab faktor sebagai sisi., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1904,7 +1822,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya pasangan faktor. Materi "Cerita susunan kursi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Faktor sebagai sisi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita susunan kursi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Faktor sebagai sisi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita susunan kursi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian sebagai susunan persegi pada subbab pasangan faktor., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -1938,7 +1856,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita susunan kursi; pokok "penerapan Baris dan kolom titik pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Pasangan faktor" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Baris dan kolom titik pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Pasangan faktor" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Baris dan kolom titik pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian sebagai susunan persegi pada subbab cerita susunan kursi., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menghitung baris ditambah kolom, padahal banyak benda adalah baris dikali kolom. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2×9 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1967,7 +1885,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Baris dan kolom titik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Baris dan kolom titik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Cerita susunan kursi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Baris dan kolom titik". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Cerita susunan kursi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Baris dan kolom titik". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian sebagai susunan persegi pada subbab penerapan baris dan kolom titik pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menghitung baris ditambah kolom, padahal banyak benda adalah baris dikali kolom. Pada pengerjaan 6×3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1996,7 +1914,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Baris dan kolom titik; sambungan materinya diteruskan pada bab berikutnya, "Tabel perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Baris dan kolom titik pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Tabel perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "penerapan Baris dan kolom titik pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Tabel perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian sebagai susunan persegi pada subbab pemeriksaan hasil pekerjaan tentang baris dan kolom titik., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Baris dan kolom titik ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Karena itu hasil pengerjaan 73 + 56 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2008,7 +1926,7 @@
 <details>
 <summary><h2>Bab 11: Tabel perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengisi tabel; Pola pada diagonal; Memakai tabel untuk mencari hasil; Mengingat yang terlupa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengisi tabel; Pola pada diagonal; Memakai tabel untuk mencari hasil; Mengingat yang terlupa; Memeriksa ketepatan tabel — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengisi tabel</h3></summary>
@@ -2032,7 +1950,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengisi tabel; kelanjutannya pada "Pola pada diagonal" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Pola pada diagonal". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Pola pada diagonal". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok tabel perkalian pada subbab mengisi tabel., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat mengisi tabel ialah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Karena itu hasil pengerjaan 3×8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2061,7 +1979,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pola pada diagonal; pokok "Memakai tabel untuk mencari hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengisi tabel" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai tabel untuk mencari hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Mengisi tabel" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai tabel untuk mencari hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok tabel perkalian pada subbab pola pada diagonal., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2095,7 +2013,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memakai tabel untuk mencari hasil. Materi "Mengingat yang terlupa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Pola pada diagonal", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Mengingat yang terlupa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Pola pada diagonal", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Mengingat yang terlupa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok tabel perkalian pada subbab memakai tabel untuk mencari hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2129,7 +2047,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengingat yang terlupa; kelanjutannya pada "Memeriksa ketepatan tabel" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memakai tabel untuk mencari hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa ketepatan tabel". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Memakai tabel untuk mencari hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa ketepatan tabel". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok tabel perkalian pada subbab mengingat yang terlupa., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2163,7 +2081,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa ketepatan tabel; sambungan materinya diteruskan pada bab berikutnya, "Perkalian puluhan dengan satuan".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengingat yang terlupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian puluhan dengan satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Mengingat yang terlupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian puluhan dengan satuan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok tabel perkalian pada subbab memeriksa ketepatan tabel., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2180,7 +2098,7 @@
 <details>
 <summary><h2>Bab 12: Perkalian puluhan dengan satuan</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui dua puluh kali tiga; Memecah puluhan dan satuan; Menyimpan hasil; Perkalian bilangan tiga angka. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian puluhan dengan satuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Dua puluh kali tiga; Memecah puluhan dan satuan; Menyimpan hasil; Perkalian bilangan tiga angka; Memeriksa dengan taksiran; penerapan Dua puluh kali tiga pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian puluhan dengan satuan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dua puluh kali tiga</h3></summary>
@@ -2204,7 +2122,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada dua puluh kali tiga; pokok "Memecah puluhan dan satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Memecah puluhan dan satuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Memecah puluhan dan satuan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian puluhan dengan satuan pada subbab dua puluh kali tiga., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena membuang angka nol dari puluhan dan tidak menempelkannya kembali pada hasil. Pada pengerjaan 60×8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2233,7 +2151,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memecah puluhan dan satuan. Materi "Menyimpan hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Dua puluh kali tiga" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyimpan hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Dua puluh kali tiga" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyimpan hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian puluhan dengan satuan pada subbab memecah puluhan dan satuan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2250,37 +2168,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyimpan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab menyimpan hasil pada perkalian puluhan dengan satuan, pembaca mampu menangani pokok menyimpan hasil secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 116 + 21" sampai memperoleh kunci 137.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian perkalian puluhan dengan satuan, lalu menyempit ke menyimpan hasil</li>
-    <li>Pengerjaan 96 + 26 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah menyimpan hasil sebagaimana dipakai dalam perkalian puluhan dengan satuan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 96 + 26 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menyimpan hasil — latihan "hitung 116 + 21" wajib dihitung sendiri sebelum dicocokkan dengan kunci 137.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyimpan hasil, pengertian pokok perkalian puluhan dengan satuan perlu ditegaskan lebih dulu. Puluhan yang dikalikan satuan menghasilkan puluhan pula, tinggal dihitung dari angka bukan nolnya. Ilustrasinya, 5 kelompok yang masing-masing berisi 8 jeruk memuat 40 jeruk seluruhnya. Catatan pembeda subbab ini: pengerjaan pada bilangan 97 memperlihatkan pengertian itu secara nyata; gambaran itu menegaskan sisi menyimpan hasil yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menyimpan hasil berjalan sebagai berikut. Pertama-tama baca pengertian perkalian puluhan dengan satuan dan perhatikan pengerjaan 96 + 26 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 9 + 2 + 1 simpanan = 12; hasilnya 122.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada perkalian puluhan dengan satuan, menyimpan hasil dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 96 + 26 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 9 + 2 + 1 simpanan = 12; hasilnya 122. Latihan: hitung 116 + 21. Kunci: 137. Soal latihan mengganti bilangan c</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menyimpan hasil mengikuti alur contoh subbab ini: Contoh: hitung 96 + 26 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 9 + 2 + 1 simpanan = 12; hasilnya 122. Latihan: hitung 116 + 21. Kunci: 137. Soal latihan mengganti bilangan contoh dengan angka b Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 116 + 21" dan berhenti hanya bila kunci 137 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 96 + 26 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 9 + 2 + 1 simpanan = 12; hasilnya 122. Latihan: hitung 116 + 21. Kunci: 137. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menyimpan hasil; pokok "Perkalian bilangan tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memecah puluhan dan satuan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Perkalian bilangan tiga angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perkalian bilangan tiga angka</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menyimpan hasil dalam perkalian puluhan dengan satuan; pokok perkalian bilangan tiga angka sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memecah puluhan dan satuan yang sudah dikuasai pembaca, lalu mengarah pada perkalian bilangan tiga angka. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian puluhan dengan satuan pada subbab menyimpan hasil.</p>\n  <summary><h3>D. Perkalian bilangan tiga angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2301,7 +2195,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya perkalian bilangan tiga angka. Materi "Memeriksa dengan taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menyimpan hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan taksiran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Menyimpan hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan taksiran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian puluhan dengan satuan pada subbab perkalian bilangan tiga angka., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2335,7 +2229,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan taksiran; pokok "penerapan Dua puluh kali tiga pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Perkalian bilangan tiga angka" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Dua puluh kali tiga pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Perkalian bilangan tiga angka" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Dua puluh kali tiga pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian puluhan dengan satuan pada subbab memeriksa dengan taksiran., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Pada pengerjaan 114×5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2364,7 +2258,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dua puluh kali tiga pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian bersusun dua angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa dengan taksiran" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian bersusun dua angka". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan taksiran" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian bersusun dua angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian puluhan dengan satuan pada subbab penerapan dua puluh kali tiga pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Dua puluh kali tiga pada soal sehari-hari ialah membuang angka nol dari puluhan dan tidak menempelkannya kembali pada hasil. Karena itu hasil pengerjaan 40×6 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2376,7 +2270,7 @@
 <details>
 <summary><h2>Bab 13: Perkalian bersusun dua angka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menulis bersusun; Hasil antara pertama; Hasil antara kedua; Menjumlah baris hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian bersusun dua angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menulis bersusun; Hasil antara pertama; Hasil antara kedua; Menjumlah baris hasil; Memeriksa dengan taksiran — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perkalian bersusun dua angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis bersusun</h3></summary>
@@ -2400,7 +2294,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis bersusun; kelanjutannya pada "Hasil antara pertama" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Hasil antara pertama". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Hasil antara pertama". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian bersusun dua angka pada subbab menulis bersusun., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2434,7 +2328,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya hasil antara pertama. Materi "Hasil antara kedua" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis bersusun" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Hasil antara kedua". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Menulis bersusun" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Hasil antara kedua". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian bersusun dua angka pada subbab hasil antara pertama., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2468,7 +2362,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hasil antara kedua; pokok "Menjumlah baris hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Hasil antara pertama" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjumlah baris hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Hasil antara pertama" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjumlah baris hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian bersusun dua angka pada subbab hasil antara kedua., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2502,7 +2396,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menjumlah baris hasil. Materi "Memeriksa dengan taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Hasil antara kedua" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan taksiran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Hasil antara kedua" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan taksiran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian bersusun dua angka pada subbab menjumlah baris hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menjumlah baris hasil ialah lupa menggeser hasil perkalian puluhan satu tempat ke kiri saat menulis bersusun. Obatnya, pengerjaan 113×2 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2531,7 +2425,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan taksiran; sambungan materinya diteruskan pada bab berikutnya, "Sifat penyebaran".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjumlah baris hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat penyebaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Menjumlah baris hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat penyebaran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian bersusun dua angka pada subbab memeriksa dengan taksiran., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memeriksa dengan taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 98×3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2543,7 +2437,7 @@
 <details>
 <summary><h2>Bab 14: Sifat penyebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengalikan bilangan dengan jumlah; Memecah bilangan untuk menghitung cepat; Penyebaran pada pengurangan; Memilih bentuk yang mudah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat penyebaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengalikan bilangan dengan jumlah; Memecah bilangan untuk menghitung cepat; Penyebaran pada pengurangan; Memilih bentuk yang mudah; Memeriksa hasil; penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat penyebaran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengalikan bilangan dengan jumlah</h3></summary>
@@ -2567,7 +2461,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengalikan bilangan dengan jumlah; pokok "Memecah bilangan untuk menghitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memecah bilangan untuk menghitung cepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memecah bilangan untuk menghitung cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab mengalikan bilangan dengan jumlah., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×6 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2596,7 +2490,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memecah bilangan untuk menghitung cepat. Materi "Penyebaran pada pengurangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengalikan bilangan dengan jumlah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Penyebaran pada pengurangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Mengalikan bilangan dengan jumlah" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Penyebaran pada pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab memecah bilangan untuk menghitung cepat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memecah bilangan untuk menghitung cepat ialah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Obatnya, pengerjaan 3×4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2608,37 +2502,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penyebaran pada pengurangan secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penyebaran pada pengurangan pada sifat penyebaran, pembaca mampu menangani pokok penyebaran pada pengurangan secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 5×4 dan 4×5" sampai memperoleh kunci keduanya 20.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama sifat penyebaran dibedah dari sisi penyebaran pada pengurangan</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 5×2 beserta variasinya yang sejenis</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah penyebaran pada pengurangan sebagaimana dipakai dalam sifat penyebaran, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 5×2 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penyebaran pada pengurangan — latihan "periksa 5×4 dan 4×5" wajib dihitung sendiri sebelum dicocokkan dengan kunci keduanya 20.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Beberapa pengerjaan boleh ditukar atau dikelompokkan ulang tanpa mengubah hasil akhirnya. Pada subbab ini tekanan diberikan pada penyebaran pada pengurangan: Ilustrasinya, 9×6 dan 6×9 sama-sama bernilai 54 walaupun urutan faktornya ditukar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penyebaran pada pengurangan mengikuti urutan tetap. Mula-mula baca pengertian sifat penyebaran dan perhatikan pengerjaan 5×2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 5×2 = 10 dan 2×5 = 10; kedua urutan memberi hasil yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada sifat penyebaran, penyebaran pada pengurangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 5×2. Pengerjaan: 5×2 = 10 dan 2×5 = 10; kedua urutan memberi hasil yang sama. Latihan: periksa 5×4 dan 4×5. Kunci: keduanya 20. Latihan memakai bilangan lain, ant</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penyebaran pada pengurangan mengikuti alur contoh subbab ini: Contoh: periksa sifat pertukaran pada 5×2. Pengerjaan: 5×2 = 10 dan 2×5 = 10; kedua urutan memberi hasil yang sama. Latihan: periksa 5×4 dan 4×5. Kunci: keduanya 20. Latihan memakai bilangan lain, antara lain 5 dan 4, su Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 5×4 dan 4×5" dan berhenti hanya bila kunci keduanya 20 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 5×2. Pengerjaan: 5×2 = 10 dan 2×5 = 10; kedua urutan memberi hasil yang sama. Latihan: periksa 5×4 dan 4×5. Kunci: keduanya 20. Latihan memakai bilangan lain, antara lain 5 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penyebaran pada pengurangan. Materi "Memilih bentuk yang mudah" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memecah bilangan untuk menghitung cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih bentuk yang mudah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memilih bentuk yang mudah</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penyebaran pada pengurangan dalam sifat penyebaran; pokok memilih bentuk yang mudah sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memecah bilangan untuk menghitung cepat yang sudah dikuasai pembaca, lalu mengarah pada memilih bentuk yang mudah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab penyebaran pada pengurangan.</p>\n  <summary><h3>D. Memilih bentuk yang mudah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2659,7 +2529,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih bentuk yang mudah; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Penyebaran pada pengurangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Penyebaran pada pengurangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab memilih bentuk yang mudah., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2693,7 +2563,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih bentuk yang mudah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Memilih bentuk yang mudah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2727,7 +2597,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab penerapan mengalikan bilangan dengan jumlah pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7×3 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2756,7 +2626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah; sambungan materinya diteruskan pada bab berikutnya, "Kelipatan dan perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kelipatan dan perkalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kelipatan dan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab pemeriksaan hasil pekerjaan tentang mengalikan bilangan dengan jumlah., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 107 + 23 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2768,7 +2638,7 @@
 <details>
 <summary><h2>Bab 15: Kelipatan dan perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui kelipatan dua, tiga, lima; Hubungan kelipatan dan perkalian; Mendaftar kelipatan; Pola kelipatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelipatan dan perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Kelipatan dua, tiga, lima; Hubungan kelipatan dan perkalian; Mendaftar kelipatan; Pola kelipatan; Cerita kelipatan; penerapan Kelipatan dua, tiga, lima pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelipatan dan perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kelipatan dua, tiga, lima</h3></summary>
@@ -2792,7 +2662,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kelipatan dua, tiga, lima. Materi "Hubungan kelipatan dan perkalian" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Hubungan kelipatan dan perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Hubungan kelipatan dan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok kelipatan dan perkalian pada subbab kelipatan dua, tiga, lima., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada kelipatan dua, tiga, lima ialah memulai kelipatan dari nol atau melompat tidak tetap saat mendaftar kelipatan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2821,7 +2691,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas hubungan kelipatan dan perkalian; kelanjutannya pada "Mendaftar kelipatan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kelipatan dua, tiga, lima" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mendaftar kelipatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Kelipatan dua, tiga, lima" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mendaftar kelipatan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok kelipatan dan perkalian pada subbab hubungan kelipatan dan perkalian., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2855,7 +2725,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mendaftar kelipatan; pokok "Pola kelipatan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Hubungan kelipatan dan perkalian" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Pola kelipatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Hubungan kelipatan dan perkalian" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Pola kelipatan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok kelipatan dan perkalian pada subbab mendaftar kelipatan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2889,7 +2759,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya pola kelipatan. Materi "Cerita kelipatan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mendaftar kelipatan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita kelipatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Mendaftar kelipatan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita kelipatan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok kelipatan dan perkalian pada subbab pola kelipatan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -2923,7 +2793,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya cerita kelipatan. Materi "penerapan Kelipatan dua, tiga, lima pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pola kelipatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Kelipatan dua, tiga, lima pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Pola kelipatan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Kelipatan dua, tiga, lima pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok kelipatan dan perkalian pada subbab cerita kelipatan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat cerita kelipatan ialah memulai kelipatan dari nol atau melompat tidak tetap saat mendaftar kelipatan. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2952,7 +2822,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Kelipatan dua, tiga, lima pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Taksiran hasil perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Cerita kelipatan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran hasil perkalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Cerita kelipatan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran hasil perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok kelipatan dan perkalian pada subbab penerapan kelipatan dua, tiga, lima pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Kelipatan dua, tiga, lima pada soal sehari-hari ialah memulai kelipatan dari nol atau melompat tidak tetap saat mendaftar kelipatan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2964,7 +2834,7 @@
 <details>
 <summary><h2>Bab 16: Taksiran hasil perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membulatkan faktor; Menaksir hasil; Menilai kewajaran; Memutuskan taksiran cukup. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membulatkan faktor; Menaksir hasil; Menilai kewajaran; Memutuskan taksiran cukup; Membandingkan dengan hasil tepat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membulatkan faktor</h3></summary>
@@ -2988,7 +2858,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membulatkan faktor; pokok "Menaksir hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menaksir hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menaksir hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok taksiran hasil perkalian pada subbab membulatkan faktor., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3022,7 +2892,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menaksir hasil; kelanjutannya pada "Menilai kewajaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membulatkan faktor" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menilai kewajaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Membulatkan faktor" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menilai kewajaran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok taksiran hasil perkalian pada subbab menaksir hasil., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menaksir hasil ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 88×6 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -3051,7 +2921,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menilai kewajaran; kelanjutannya pada "Memutuskan taksiran cukup" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menaksir hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memutuskan taksiran cukup". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Menaksir hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memutuskan taksiran cukup". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok taksiran hasil perkalian pada subbab menilai kewajaran., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3068,29 +2938,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memutuskan taksiran cukup secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memutuskan taksiran cukup pada taksiran hasil perkalian, pembaca mampu menangani pokok memutuskan taksiran cukup secara mandiri, dibuktikan dengan menuntaskan latihan "taksirlah 35×3" sampai memperoleh kunci sekitar 120.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama taksiran hasil perkalian dibedah dari sisi memutuskan taksiran cukup</li>
-    <li>Latihan berjenjang memakai pengerjaan 54×3 dan soal-soal setara dengannya</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memutuskan taksiran cukup sebagaimana dipakai dalam taksiran hasil perkalian, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan 54×3 dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memutuskan taksiran cukup — latihan "taksirlah 35×3" wajib dihitung sendiri sebelum dicocokkan dengan kunci sekitar 120.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Tekanan subbab ini ada pada memutuskan taksiran cukup: Ilustrasinya, 115 dibulatkan menjadi 120 sebelum hasil akhirnya diperkirakan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memutuskan taksiran cukup mengikuti urutan tetap. Mula-mula baca pengertian taksiran hasil perkalian dan perhatikan pengerjaan 54×3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 54 dibulatkan ke puluhan terdekat menjadi 50, lalu 50×3 = 150 dipakai sebagai taksiran.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada taksiran hasil perkalian, memutuskan taksiran cukup dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: taksirlah hasil 54×3. Pengerjaan: 54 dibulatkan ke puluhan terdekat menjadi 50, lalu 50×3 = 150 dipakai sebagai taksiran. Latihan: taksirlah 35×3. Kunci: sekitar 120. Angka 4 dan 5 pada latiha</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memutuskan taksiran cukup mengikuti alur contoh subbab ini: Contoh: taksirlah hasil 54×3. Pengerjaan: 54 dibulatkan ke puluhan terdekat menjadi 50, lalu 50×3 = 150 dipakai sebagai taksiran. Latihan: taksirlah 35×3. Kunci: sekitar 120. Angka 4 dan 5 pada latihan sengaja dipilih be Sesudah langkah itu dikuasai, uji diri pada latihan "taksirlah 35×3" dan berhenti hanya bila kunci sekitar 120 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 54×3. Pengerjaan: 54 dibulatkan ke puluhan terdekat menjadi 50, lalu 50×3 = 150 dipakai sebagai taksiran. Latihan: taksirlah 35×3. Kunci: sekitar 120. Angka 4 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memutuskan taksiran cukup; kelanjutannya pada "Membandingkan dengan hasil tepat" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menilai kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Membandingkan dengan hasil tepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memutuskan taksiran cukup ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 54×3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memutuskan taksiran cukup dalam taksiran hasil perkalian; pokok membandingkan dengan hasil tepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menilai kewajaran yang sudah dikuasai pembaca, lalu mengarah pada membandingkan dengan hasil tepat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok taksiran hasil perkalian pada subbab memutuskan taksiran cukup.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada memutuskan taksiran cukup ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "taksirlah 35×3" dari syaratnya, lalu cocokkan dengan kunci sekitar 120.</p>\n  </details>
 
   <details>
   <summary><h3>E. Membandingkan dengan hasil tepat</h3></summary>
@@ -3114,7 +2968,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membandingkan dengan hasil tepat; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memutuskan taksiran cukup", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita perkalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Memutuskan taksiran cukup", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok taksiran hasil perkalian pada subbab membandingkan dengan hasil tepat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 56×3 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3126,7 +2980,7 @@
 <details>
 <summary><h2>Bab 17: Soal cerita perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui banyak kelompok sama; Banyak isi tiap kelompok; Memilih perkalian; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Banyak kelompok sama; Banyak isi tiap kelompok; Memilih perkalian; Memeriksa jawaban; Menulis kesimpulan; penerapan Banyak kelompok sama pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Banyak kelompok sama</h3></summary>
@@ -3150,7 +3004,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya banyak kelompok sama. Materi "Banyak isi tiap kelompok" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Banyak isi tiap kelompok". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Banyak isi tiap kelompok". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok soal cerita perkalian pada subbab banyak kelompok sama., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3184,7 +3038,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas banyak isi tiap kelompok; kelanjutannya pada "Memilih perkalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Banyak kelompok sama", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Banyak kelompok sama", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok soal cerita perkalian pada subbab banyak isi tiap kelompok., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3201,37 +3055,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memilih perkalian secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil memilih perkalian dalam rangkaian soal cerita perkalian tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 6×4" berkunci 24 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok soal cerita perkalian ditinjau khusus lewat memilih perkalian</li>
-    <li>Latihan berjenjang memakai pengerjaan 5×5 dan soal-soal setara dengannya</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah memilih perkalian: pengertian, pengerjaan, dan pemeriksaannya di dalam soal cerita perkalian.</li>\n    <li>Latihan berjenjang memakai pengerjaan 5×5 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban memilih perkalian dengan jalan balik, terutama sesudah mengerjakan "hitung 6×4" yang berkunci 24.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Dalam subbab ini pengertian tersebut difokuskan pada memilih perkalian: Ilustrasinya, 4 kelompok yang masing-masing berisi 9 buku gambar memuat 36 buku gambar seluruhnya. Sisi khas memilih perkalian tampak ketika 4 kelompok yang masing-masing berisi 6 telur memuat 24 telur seluruhnya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 6 kelompok yang masing-masing berisi 4 buku gambar memuat 24 buku gambar seluruhnya. Dari gambaran itu pembaca melihat wujud nyata memilih perkalian dalam bab ini. Catatan pembeda subbab ini: 4 kelompok yang masing-masing berisi 6 permen memuat 24 permen seluruhnya; gambaran itu menegaskan sisi memilih perkalian yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memilih perkalian, urutan pengerjaannya begini. Pertama-tama baca pengertian soal cerita perkalian dan perhatikan pengerjaan 5×5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 5×5.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Memilih perkalian berarti pokok yang dikerjakan pada contoh berikut dalam soal cerita perkalian: Contoh: hitung 5×5. Pengerjaan sebagai penjumlahan berulang: 5 + 5 + 5 + 5 + 5 = 25. Latihan: hitung 6×4. Kunci: 24. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ke Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur memilih perkalian: tiru pengerjaan contohnya (Contoh: hitung 5×5. Pengerjaan sebagai penjumlahan berulang: 5 + 5 + 5 + 5 + 5 = 25. Latihan: hitung 6×4. Kunci: 24. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ke), terapkan langkah yang sama pada latihan "hitung 6×4", lalu cocokkan hasilnya dengan kunci 24.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5×5. Pengerjaan sebagai penjumlahan berulang: 5 + 5 + 5 + 5 + 5 = 25. Latihan: hitung 6×4. Kunci: 24. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memilih perkalian; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Banyak isi tiap kelompok", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah memilih perkalian saja; begitu pembahasan menyentuh memeriksa jawaban, wilayahnya berpindah ke subbab berikutnya dalam soal cerita perkalian.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah banyak isi tiap kelompok, pembahasan bergerak ke memilih perkalian dan hasilnya menjadi modal memasuki memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok soal cerita perkalian pada subbab memilih perkalian.</p>\n  <summary><h3>D. Memeriksa jawaban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3252,7 +3082,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih perkalian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Memilih perkalian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok soal cerita perkalian pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3286,7 +3116,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Banyak kelompok sama pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Banyak kelompok sama pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Banyak kelompok sama pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok soal cerita perkalian pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3320,7 +3150,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Banyak kelompok sama pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji perkalian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok soal cerita perkalian pada subbab penerapan banyak kelompok sama pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×8 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3332,7 +3162,7 @@
 <details>
 <summary><h2>Bab 18: Menguji perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perkalian sebagai Penjumlahan Berulang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban; Menjelaskan strategi; penerapan Hitung cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Hitung cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hitung cepat</h3></summary>
@@ -3356,7 +3186,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya hitung cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Soal campuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Soal campuran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok menguji perkalian pada subbab hitung cepat., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 117 + 36 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -3385,7 +3215,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal campuran; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Hitung cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Hitung cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok menguji perkalian pada subbab soal campuran., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3402,37 +3232,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan menguji perkalian.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil soal cerita dalam rangkaian menguji perkalian tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 136 + 24" berkunci 160 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian menguji perkalian, lalu menyempit ke soal cerita</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 127 + 24 beserta variasinya yang sejenis</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah soal cerita: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji perkalian.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 127 + 24 beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban soal cerita dengan jalan balik, terutama sesudah mengerjakan "periksa 136 + 24" yang berkunci 160.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Pada subbab ini tekanan diberikan pada soal cerita: Ilustrasinya, jawaban 86 + 7 = 93 dibuktikan dengan 93 − 7 yang kembali ke 86.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab soal cerita berjalan sebagai berikut. Langkah awalnya baca pengertian menguji perkalian dan perhatikan pengerjaan 127 + 24 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 151; pengerjaan balik 151 − 24 = 127 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Soal cerita berarti pokok yang dikerjakan pada contoh berikut dalam menguji perkalian: Contoh: periksa pengerjaan 127 + 24. Pengerjaan: jumlahnya 151; pengerjaan balik 151 − 24 = 127 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 136 + 24. Kunci: 160, dan cek balikny Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur soal cerita: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 127 + 24. Pengerjaan: jumlahnya 151; pengerjaan balik 151 − 24 = 127 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 136 + 24. Kunci: 160, dan cek balikny), terapkan langkah yang sama pada latihan "periksa 136 + 24", lalu cocokkan hasilnya dengan kunci 160.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 127 + 24. Pengerjaan: jumlahnya 151; pengerjaan balik 151 − 24 = 127 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 136 + 24. Kunci: 160, dan cek baliknya memberi 136. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal campuran" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa jawaban</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah soal cerita saja; begitu pembahasan menyentuh memeriksa jawaban, wilayahnya berpindah ke subbab berikutnya dalam menguji perkalian.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah soal campuran, pembahasan bergerak ke soal cerita dan hasilnya menjadi modal memasuki memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok menguji perkalian pada subbab soal cerita.</p>\n  <summary><h3>D. Memeriksa jawaban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3453,7 +3259,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok menguji perkalian pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3487,7 +3293,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Hitung cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Hitung cepat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Hitung cepat pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok menguji perkalian pada subbab menjelaskan strategi., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   
   
   
@@ -3521,7 +3327,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Hitung cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Hitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
+  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok menguji perkalian pada subbab penerapan hitung cepat pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 95 + 66 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -3533,28 +3339,12 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Hitung cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan pemeriksaan hasil pekerjaan tentang hitung cepat diharapkan sanggup bekerja sendiri pada menguji perkalian: ia menyelesaikan "periksa 86 + 34" dan mencocokkannya dengan kunci 120.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian menguji perkalian, lalu menyempit ke pemeriksaan hasil pekerjaan tentang Hitung cepat</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 77 + 34 beserta variasinya yang sejenis</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji perkalian, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 77 + 34 beserta variasinya yang sejenis</li>\n    <li>Ketelitian membedakan contoh dan latihan pada pemeriksaan hasil pekerjaan tentang hitung cepat: contoh memberi jalan, sedangkan "periksa 86 + 34" menuntut hitungan baru berkunci 120.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Hitung cepat: Ilustrasinya, jawaban 87 + 2 = 89 dibuktikan dengan 89 − 2 yang kembali ke 87.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pemeriksaan hasil pekerjaan tentang Hitung cepat, urutan pengerjaannya begini. Mula-mula baca pengertian menguji perkalian dan perhatikan pengerjaan 77 + 34 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 111; pengerjaan balik 111 − 34 = 77 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud pemeriksaan hasil pekerjaan tentang hitung cepat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 77 + 34. Pengerjaan: jumlahnya 111; pengerjaan balik 111 − 34 = 77 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 86 + 34. Kunci: 120, dan cek baliknya m — dan pengertian itu tidak dicampur dengan pokok bab berikutnya maupun penerapan hitung cepat pada soal sehari-hari.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok pemeriksaan hasil pekerjaan tentang hitung cepat ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 77 + 34. Pengerjaan: jumlahnya 111; pengerjaan balik 111 − 34 = 77 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 86 + 34. Kunci: 120), mengulangi langkah yang sama pada "periksa 86 + 34", dan memeriksa jawaban akhir terhadap kunci 120.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 77 + 34. Pengerjaan: jumlahnya 111; pengerjaan balik 111 − 34 = 77 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 86 + 34. Kunci: 120, dan cek baliknya memberi 86. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 4, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Hitung cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Hitung cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 77 + 34 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji perkalian dibatasi sampai latihan berkunci 120; bahasan bab berikutnya dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil pemeriksaan hasil pekerjaan tentang hitung cepat dipakai lagi pada bab berikutnya dan berdiri di atas bekal penerapan hitung cepat pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok menguji perkalian pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang hitung cepat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 86 + 34" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 120.</p>\n  </details>
 
 </details>

@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 04</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Pembagian dan Kebalikan Perkalian" menguraikan rangkaian bab berikut: arti pembagian; pembagian sebagai pengurangan berulang; hubungan pembagian dan perkalian; pembagian oleh satu dan dirinya sendiri; pembagian dengan sisa; fakta dasar pembagian; pembagian dua angka; pembagian panjang tiga angka — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 02 ("Penjumlahan dan Pengurangan Bersusun") — membahas pokoknya masing-masing dan tidak diulang di sini. Sisanya sengaja tidak dimasukkan ke dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Pembagian dan Kebalikan Perkalian" menguraikan 18 bab berikut: Bab 1 Arti pembagian; Bab 2 Pembagian sebagai pengurangan berulang; Bab 3 Hubungan pembagian dan perkalian; Bab 4 Pembagian oleh satu dan dirinya sendiri; Bab 5 Pembagian dengan sisa; Bab 6 Fakta dasar pembagian; Bab 7 Pembagian dua angka; Bab 8 Pembagian panjang tiga angka; Bab 9 Pembagian dengan bilangan puluhan; Bab 10 Pembagian dan pecahan; Bab 11 Pembagian rata dalam kehidupan; Bab 12 Taksiran hasil pembagian; Bab 13 Soal cerita pembagian; Bab 14 Masalah pembagian bersisa; Bab 15 Pembagian dan faktor; Bab 16 Kesalahan lazim pembagian; Bab 17 Gabungan perkalian dan pembagian; Bab 18 Menguji pembagian — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 02 ("Penjumlahan dan Pengurangan Bersusun"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang"); Buku 05 ("Operasi Campuran dan Urutannya") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Arti pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membagi rata; Lambang bagi; Banyak kelompok; Isi tiap kelompok. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pembagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membagi rata; Lambang bagi; Banyak kelompok; Isi tiap kelompok; Cerita pembagian; penerapan Membagi rata pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pembagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi rata</h3></summary>
@@ -31,7 +31,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membagi rata; pokok "Lambang bagi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang bagi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang bagi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok arti pembagian pada subbab membagi rata., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada membagi rata ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 12÷3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -60,7 +60,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lambang bagi; kelanjutannya pada "Banyak kelompok" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Membagi rata", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Banyak kelompok". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Membagi rata", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Banyak kelompok". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok arti pembagian pada subbab lambang bagi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -90,11 +90,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk banyak kelompok, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti pembagian dan perhatikan pengerjaan 16÷4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 16÷4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada banyak kelompok; pokok "Isi tiap kelompok" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Lambang bagi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Isi tiap kelompok". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Lambang bagi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Isi tiap kelompok". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok arti pembagian pada subbab banyak kelompok., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -124,11 +124,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk isi tiap kelompok, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti pembagian dan perhatikan pengerjaan 6÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6÷2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Latihan: hitung 8÷2. Kunci: 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Latihan: hitung 8÷2. Kunci: 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya isi tiap kelompok. Materi "Cerita pembagian" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Banyak kelompok", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Banyak kelompok", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok arti pembagian pada subbab isi tiap kelompok., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -158,11 +158,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk cerita pembagian, urutan pengerjaannya begini. Pertama-tama baca pengertian arti pembagian dan perhatikan pengerjaan 15÷3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 15÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 15÷3 dengan pengurangan berulang: 15 − 3 − 3 − 3 − 3 berhenti setelah 5 kali pengurangan, jadi 15÷3 = 5. Latihan: hitung 18÷3. Kunci: 6. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 15÷3 dengan pengurangan berulang: 15 − 3 − 3 − 3 − 3 − 3 berhenti setelah 5 kali pengurangan, jadi 15÷3 = 5. Latihan: hitung 18÷3. Kunci: 6. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya cerita pembagian. Materi "penerapan Membagi rata pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Isi tiap kelompok", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Membagi rata pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Isi tiap kelompok", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Membagi rata pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok arti pembagian pada subbab cerita pembagian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -192,11 +192,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Membagi rata pada soal sehari-hari, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti pembagian dan perhatikan pengerjaan 12÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 12÷4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Latihan: hitung 16÷4. Kunci: 4. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Latihan: hitung 16÷4. Kunci: 4. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membagi rata pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembagian sebagai pengurangan berulang".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Cerita pembagian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian sebagai pengurangan berulang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Cerita pembagian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian sebagai pengurangan berulang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok arti pembagian pada subbab penerapan membagi rata pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Membagi rata pada soal sehari-hari ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 12÷4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -208,7 +208,7 @@
 <details>
 <summary><h2>Bab 2: Pembagian sebagai pengurangan berulang</h2></summary>
 
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengurangi berulang; Menghitung banyak langkah; Sisa pengurangan; Hubungan dengan hasil bagi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian sebagai pengurangan berulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengurangi berulang; Menghitung banyak langkah; Sisa pengurangan; Hubungan dengan hasil bagi; Cerita pembagian — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian sebagai pengurangan berulang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengurangi berulang</h3></summary>
@@ -228,11 +228,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan mengurangi berulang mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 32÷4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 32÷4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 32÷4 dengan pengurangan berulang: 32 − 4 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 8 kali pengurangan, jadi 32÷4 = 8. Latihan: hitung 36÷4. Kunci: 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 32÷4 dengan pengurangan berulang: 32 − 4 − 4 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 8 kali pengurangan, jadi 32÷4 = 8. Latihan: hitung 36÷4. Kunci: 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengurangi berulang. Materi "Menghitung banyak langkah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menghitung banyak langkah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menghitung banyak langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian sebagai pengurangan berulang pada subbab mengurangi berulang., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada mengurangi berulang ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 32÷4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -257,11 +257,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab menghitung banyak langkah berjalan sebagai berikut. Mula-mula baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 30÷5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 30÷5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung banyak langkah; kelanjutannya pada "Sisa pengurangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengurangi berulang" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Sisa pengurangan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Mengurangi berulang" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Sisa pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian sebagai pengurangan berulang pada subbab menghitung banyak langkah., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menghitung banyak langkah ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 30÷5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -290,7 +290,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya sisa pengurangan. Materi "Hubungan dengan hasil bagi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menghitung banyak langkah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Hubungan dengan hasil bagi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Menghitung banyak langkah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Hubungan dengan hasil bagi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian sebagai pengurangan berulang pada subbab sisa pengurangan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat sisa pengurangan ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Karena itu hasil pengerjaan 31÷6 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -315,11 +315,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab hubungan dengan hasil bagi berjalan sebagai berikut. Pertama-tama baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 12÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 12÷2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷2 dengan pengurangan berulang: 12 − 2 − 2 − 2 − 2 − 2 berhenti setelah 6 kali pengurangan, jadi 12÷2 = 6. Latihan: hitung 14÷2. Kunci: 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 12÷2 dengan pengurangan berulang: 12 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 6 kali pengurangan, jadi 12÷2 = 6. Latihan: hitung 14÷2. Kunci: 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hubungan dengan hasil bagi; pokok "Cerita pembagian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Sisa pengurangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cerita pembagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Sisa pengurangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cerita pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian sebagai pengurangan berulang pada subbab hubungan dengan hasil bagi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -349,11 +349,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk cerita pembagian, urutan pengerjaannya begini. Pertama-tama baca pengertian pembagian sebagai pengurangan berulang dan perhatikan pengerjaan 16÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 16÷2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷2 dengan pengurangan berulang: 16 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8. Latihan: hitung 18÷2. Kunci: 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 16÷2 dengan pengurangan berulang: 16 − 2 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8. Latihan: hitung 18÷2. Kunci: 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita pembagian; sambungan materinya diteruskan pada bab berikutnya, "Hubungan pembagian dan perkalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Hubungan dengan hasil bagi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Hubungan pembagian dan perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Hubungan dengan hasil bagi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Hubungan pembagian dan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian sebagai pengurangan berulang pada subbab cerita pembagian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada cerita pembagian ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 16÷2 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -365,7 +365,7 @@
 <details>
 <summary><h2>Bab 3: Hubungan pembagian dan perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui keluarga fakta; Memeriksa hasil bagi dengan kali; Mengisi bilangan yang hilang; Memilih operasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan pembagian dan perkalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Keluarga fakta; Memeriksa hasil bagi dengan kali; Mengisi bilangan yang hilang; Memilih operasi; Soal dua arah; penerapan Keluarga fakta pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Keluarga fakta — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan pembagian dan perkalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Keluarga fakta</h3></summary>
@@ -385,11 +385,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab keluarga fakta berjalan sebagai berikut. Pertama-tama baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 18÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 18÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷3 dengan pengurangan berulang: 18 − 3 − 3 − 3 − 3 − 3 berhenti setelah 6 kali pengurangan, jadi 18÷3 = 6. Latihan: hitung 21÷3. Kunci: 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 18÷3 dengan pengurangan berulang: 18 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 6 kali pengurangan, jadi 18÷3 = 6. Latihan: hitung 21÷3. Kunci: 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada keluarga fakta; pokok "Memeriksa hasil bagi dengan kali" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil bagi dengan kali". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil bagi dengan kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab keluarga fakta., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat keluarga fakta ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 18÷3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -414,11 +414,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa hasil bagi dengan kali, urutan pengerjaannya begini. Mula-mula baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 18÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 18÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷6 dengan pengurangan berulang: 18 − 6 − 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Latihan: hitung 24÷6. Kunci: 4. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 18÷6 dengan pengurangan berulang: 18 − 6 − 6 − 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Latihan: hitung 24÷6. Kunci: 4. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil bagi dengan kali. Materi "Mengisi bilangan yang hilang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Keluarga fakta", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengisi bilangan yang hilang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Keluarga fakta", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengisi bilangan yang hilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab memeriksa hasil bagi dengan kali., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memeriksa hasil bagi dengan kali ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 18÷6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -443,11 +443,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengisi bilangan yang hilang, urutan pengerjaannya begini. Mula-mula baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 27÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 27÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengisi bilangan yang hilang. Materi "Memilih operasi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil bagi dengan kali", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih operasi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Memeriksa hasil bagi dengan kali", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab mengisi bilangan yang hilang., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -477,11 +477,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memilih operasi mengikuti urutan tetap. Langkah awalnya baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 12÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 12÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih operasi; kelanjutannya pada "Soal dua arah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengisi bilangan yang hilang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal dua arah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Mengisi bilangan yang hilang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal dua arah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memilih operasi ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 12÷3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -506,11 +506,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan soal dua arah mengikuti urutan tetap. Pertama-tama baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 42÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 42÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 42÷6 dengan pengurangan berulang: 42 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 7 kali pengurangan, jadi 42÷6 = 7. Latihan: hitung 48÷6. Kunci: 8. Angka 7 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 42÷6 dengan pengurangan berulang: 42 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 7 kali pengurangan, jadi 42÷6 = 7. Latihan: hitung 48÷6. Kunci: 8. Angka 7 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas soal dua arah; kelanjutannya pada "penerapan Keluarga fakta pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Keluarga fakta pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Keluarga fakta pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab soal dua arah., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -540,11 +540,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Keluarga fakta pada soal sehari-hari mengikuti urutan tetap. Langkah awalnya baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 30÷5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 30÷5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Keluarga fakta pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Keluarga fakta" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal dua arah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Keluarga fakta". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Soal dua arah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Keluarga fakta". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab penerapan keluarga fakta pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Keluarga fakta pada soal sehari-hari ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 30÷5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -573,7 +573,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Keluarga fakta; sambungan materinya diteruskan pada bab berikutnya, "Pembagian oleh satu dan dirinya sendiri".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Keluarga fakta pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian oleh satu dan dirinya sendiri". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "penerapan Keluarga fakta pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian oleh satu dan dirinya sendiri". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab pemeriksaan hasil pekerjaan tentang keluarga fakta., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -590,7 +590,7 @@
 <details>
 <summary><h2>Bab 4: Pembagian oleh satu dan dirinya sendiri</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui dibagi satu; Dibagi dirinya sendiri; Nol dibagi bilangan; Mengapa tidak bisa dibagi nol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian oleh satu dan dirinya sendiri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Dibagi satu; Dibagi dirinya sendiri; Nol dibagi bilangan; Mengapa tidak bisa dibagi nol; Memeriksa aturan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian oleh satu dan dirinya sendiri sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dibagi satu</h3></summary>
@@ -614,7 +614,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas dibagi satu; kelanjutannya pada "Dibagi dirinya sendiri" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Dibagi dirinya sendiri". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Dibagi dirinya sendiri". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian oleh satu dan dirinya sendiri pada subbab dibagi satu., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -648,7 +648,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas dibagi dirinya sendiri; kelanjutannya pada "Nol dibagi bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Dibagi satu" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Nol dibagi bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Dibagi satu" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Nol dibagi bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian oleh satu dan dirinya sendiri pada subbab dibagi dirinya sendiri., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -682,7 +682,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nol dibagi bilangan. Materi "Mengapa tidak bisa dibagi nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Dibagi dirinya sendiri" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengapa tidak bisa dibagi nol". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Dibagi dirinya sendiri" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengapa tidak bisa dibagi nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian oleh satu dan dirinya sendiri pada subbab nol dibagi bilangan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -699,37 +699,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mengapa tidak bisa dibagi nol secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab mengapa tidak bisa dibagi nol pada pembagian oleh satu dan dirinya sendiri, pembaca mampu menangani pokok mengapa tidak bisa dibagi nol secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 11×0 dan 11×1" sampai memperoleh kunci 0 dan 11.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pembagian oleh satu dan dirinya sendiri ditinjau khusus lewat mengapa tidak bisa dibagi nol</li>
-    <li>Kemampuan menerapkan langkah pada 6×1 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah mengapa tidak bisa dibagi nol sebagaimana dipakai dalam pembagian oleh satu dan dirinya sendiri, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada 6×1 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada mengapa tidak bisa dibagi nol — latihan "hitung 11×0 dan 11×1" wajib dihitung sendiri sebelum dicocokkan dengan kunci 0 dan 11.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Tekanan subbab ini ada pada mengapa tidak bisa dibagi nol: Ilustrasinya, 10×1 tetap bernilai 10, sedangkan 10×0 langsung runtuh menjadi 0. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 9×1 tetap bernilai 9, sedangkan 9×0 langsung runtuh menjadi 0, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 9×1 tetap bernilai 9, sedangkan 9×0 langsung runtuh menjadi 0, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas mengapa tidak bisa dibagi nol tampak ketika 9×1 tetap bernilai 9, sedangkan 9×0 langsung runtuh menjadi 0. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 8×1 tetap bernilai 8, sedangkan 8×0 langsung runtuh menjadi 0, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 4×1 tetap bernilai 4, sedangkan 4×0 langsung runtuh menjadi 0; keadaan tersebut menjadi ciri mengapa tidak bisa dibagi nol pada bab ini. Satu gambaran yang hanya dibahas di sini: 8×1 tetap bernilai 8, sedangkan 8×0 langsung runtuh menjadi 0. Dari gambaran itu pembaca melihat wujud nyata mengapa tidak bisa dibagi nol dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 8×1 tetap bernilai 8, sedangkan 8×0 langsung runtuh menjadi 0; keadaan tersebut menjadi ciri mengapa tidak bisa dibagi nol pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 4×1 tetap bernilai 4, sedangkan 4×0 langsung runtuh menjadi 0, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengapa tidak bisa dibagi nol mengikuti urutan tetap. Mula-mula baca pengertian pembagian oleh satu dan dirinya sendiri dan perhatikan pengerjaan 6×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada pembagian oleh satu dan dirinya sendiri, mengapa tidak bisa dibagi nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11. Perhatikan</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan mengapa tidak bisa dibagi nol mengikuti alur contoh subbab ini: Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11. Perhatikan bahwa latihan tidak Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 11×0 dan 11×1" dan berhenti hanya bila kunci 0 dan 11 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: hitung 11×1, 11×0, dan 11÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 11×1 = 11 dan 11÷1 = 11; nol menghapus hasil kali, jadi 11×0 = 0. Keadaan keseharian semacam itu sengaja dipilih agar mengapa tidak bisa dibagi nol terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya mengapa tidak bisa dibagi nol. Materi "Memeriksa aturan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Nol dibagi bilangan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa aturan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa aturan</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada mengapa tidak bisa dibagi nol dalam pembagian oleh satu dan dirinya sendiri; pokok memeriksa aturan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nol dibagi bilangan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa aturan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian oleh satu dan dirinya sendiri pada subbab mengapa tidak bisa dibagi nol.</p>\n  <summary><h3>E. Memeriksa aturan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -750,7 +726,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa aturan; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dengan sisa".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengapa tidak bisa dibagi nol" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dengan sisa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Mengapa tidak bisa dibagi nol" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dengan sisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian oleh satu dan dirinya sendiri pada subbab memeriksa aturan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×1 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -762,7 +738,7 @@
 <details>
 <summary><h2>Bab 5: Pembagian dengan sisa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui arti sisa; Sisa lebih kecil dari pembagi; Menulis hasil bagi dan sisa; Memeriksa dengan perkalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dengan sisa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Arti sisa; Sisa lebih kecil dari pembagi; Menulis hasil bagi dan sisa; Memeriksa dengan perkalian; Cerita sisa barang; penerapan Arti sisa pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dengan sisa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti sisa</h3></summary>
@@ -786,7 +762,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada arti sisa; pokok "Sisa lebih kecil dari pembagi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Sisa lebih kecil dari pembagi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Sisa lebih kecil dari pembagi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan sisa pada subbab arti sisa., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat arti sisa ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Karena itu hasil pengerjaan 15÷4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -815,7 +791,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada sisa lebih kecil dari pembagi; pokok "Menulis hasil bagi dan sisa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Arti sisa" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis hasil bagi dan sisa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Arti sisa" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis hasil bagi dan sisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan sisa pada subbab sisa lebih kecil dari pembagi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -849,7 +825,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis hasil bagi dan sisa; kelanjutannya pada "Memeriksa dengan perkalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Sisa lebih kecil dari pembagi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan perkalian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Sisa lebih kecil dari pembagi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan sisa pada subbab menulis hasil bagi dan sisa., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -883,7 +859,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan perkalian; pokok "Cerita sisa barang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis hasil bagi dan sisa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita sisa barang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Menulis hasil bagi dan sisa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita sisa barang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan sisa pada subbab memeriksa dengan perkalian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -917,7 +893,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cerita sisa barang; kelanjutannya pada "penerapan Arti sisa pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa dengan perkalian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Arti sisa pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Memeriksa dengan perkalian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Arti sisa pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan sisa pada subbab cerita sisa barang., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat cerita sisa barang ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Karena itu hasil pengerjaan 11÷2 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -946,7 +922,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Arti sisa pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Fakta dasar pembagian".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Cerita sisa barang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Fakta dasar pembagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Cerita sisa barang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Fakta dasar pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan sisa pada subbab penerapan arti sisa pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Arti sisa pada soal sehari-hari ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Obatnya, pengerjaan 19÷6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -958,7 +934,7 @@
 <details>
 <summary><h2>Bab 6: Fakta dasar pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membaca tabel pembagian; Menghafal fakta dasar; Cara cepat; Mengingat lewat perkalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fakta dasar pembagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membaca tabel pembagian; Menghafal fakta dasar; Cara cepat; Mengingat lewat perkalian; Latihan bertingkat — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fakta dasar pembagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca tabel pembagian</h3></summary>
@@ -982,7 +958,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membaca tabel pembagian; kelanjutannya pada "Menghafal fakta dasar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menghafal fakta dasar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menghafal fakta dasar". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok fakta dasar pembagian pada subbab membaca tabel pembagian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1012,11 +988,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menghafal fakta dasar, urutan pengerjaannya begini. Pertama-tama baca pengertian fakta dasar pembagian dan perhatikan pengerjaan 12÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 12÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menghafal fakta dasar. Materi "Cara cepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membaca tabel pembagian" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Membaca tabel pembagian" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok fakta dasar pembagian pada subbab menghafal fakta dasar., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1046,11 +1022,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan cara cepat mengikuti urutan tetap. Mula-mula baca pengertian fakta dasar pembagian dan perhatikan pengerjaan 27÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 27÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara cepat; kelanjutannya pada "Mengingat lewat perkalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menghafal fakta dasar" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengingat lewat perkalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Menghafal fakta dasar" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengingat lewat perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok fakta dasar pembagian pada subbab cara cepat., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada cara cepat ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 27÷3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1075,11 +1051,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab mengingat lewat perkalian berjalan sebagai berikut. Langkah awalnya baca pengertian fakta dasar pembagian dan perhatikan pengerjaan 42÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 42÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 42÷6 dengan pengurangan berulang: 42 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 7 kali pengurangan, jadi 42÷6 = 7. Latihan: hitung 48÷6. Kunci: 8. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 42÷6 dengan pengurangan berulang: 42 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 7 kali pengurangan, jadi 42÷6 = 7. Latihan: hitung 48÷6. Kunci: 8. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengingat lewat perkalian. Materi "Latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Cara cepat" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Latihan bertingkat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok fakta dasar pembagian pada subbab mengingat lewat perkalian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1096,41 +1072,15 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup latihan bertingkat sebagai bekal menguasai fakta dasar pembagian.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab latihan bertingkat pada fakta dasar pembagian, pembaca mampu menangani pokok latihan bertingkat secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 20÷4" sampai memperoleh kunci 5.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian fakta dasar pembagian, lalu menyempit ke latihan bertingkat</li>
-    <li>Latihan berjenjang memakai pengerjaan 16÷4 dan soal-soal setara dengannya</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah latihan bertingkat sebagaimana dipakai dalam fakta dasar pembagian, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan 16÷4 dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada latihan bertingkat — latihan "hitung 20÷4" wajib dihitung sendiri sebelum dicocokkan dengan kunci 5.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada latihan bertingkat: Ilustrasinya, 32 pensil yang dibagi rata ke 4 anak memberi 8 pensil kepada setiap anak. Pembeda nyatanya terletak pada keadaan berikut: 28 jeruk yang dibagi rata ke 4 anak memberi 7 jeruk kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud latihan bertingkat secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 10 telur yang dibagi rata ke 2 anak memberi 5 telur kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud latihan bertingkat secara khusus. Satu gambaran yang hanya dibahas di sini: 30 stiker yang dibagi rata ke 5 anak memberi 6 stiker kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata latihan bertingkat dalam bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk latihan bertingkat, urutan pengerjaannya begini. Pertama-tama baca pengertian fakta dasar pembagian dan perhatikan pengerjaan 16÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 16÷4.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada latihan bertingkat; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dua angka".</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengingat lewat perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dua angka". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada fakta dasar pembagian, latihan bertingkat dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Soal latihan mengganti bilangan contoh dengan an</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan latihan bertingkat mengikuti alur contoh subbab ini: Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 20÷4" dan berhenti hanya bila kunci 5 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada latihan bertingkat dalam fakta dasar pembagian; pokok menulis pembagian bersusun sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung mengingat lewat perkalian yang sudah dikuasai pembaca, lalu mengarah pada menulis pembagian bersusun. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok fakta dasar pembagian pada subbab latihan bertingkat.</p>\n  <summary><h2>Bab 7: Pembagian dua angka</h2></summary>
 
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Pembagian dua angka</h2></summary>
-
-<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menulis pembagian bersusun; Mencari hasil bagi; Menulis sisa; Memeriksa dengan perkalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dua angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menulis pembagian bersusun; Mencari hasil bagi; Menulis sisa; Memeriksa dengan perkalian; Kesalahan lazim; penerapan Menulis pembagian bersusun pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dua angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis pembagian bersusun</h3></summary>
@@ -1154,7 +1104,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis pembagian bersusun; kelanjutannya pada "Mencari hasil bagi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mencari hasil bagi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mencari hasil bagi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dua angka pada subbab menulis pembagian bersusun., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1184,11 +1134,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mencari hasil bagi, urutan pengerjaannya begini. Pertama-tama baca pengertian pembagian dua angka dan perhatikan pengerjaan 32÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 32÷4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 32÷4 dengan pengurangan berulang: 32 − 4 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 8 kali pengurangan, jadi 32÷4 = 8. Latihan: hitung 36÷4. Kunci: 9. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 32÷4 dengan pengurangan berulang: 32 − 4 − 4 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 8 kali pengurangan, jadi 32÷4 = 8. Latihan: hitung 36÷4. Kunci: 9. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mencari hasil bagi; pokok "Menulis sisa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis pembagian bersusun", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis sisa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Menulis pembagian bersusun", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis sisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dua angka pada subbab mencari hasil bagi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1222,7 +1172,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis sisa; kelanjutannya pada "Memeriksa dengan perkalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mencari hasil bagi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan perkalian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Mencari hasil bagi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dua angka pada subbab menulis sisa., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1239,37 +1189,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan perkalian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan perkalian dalam rangkaian pembagian dua angka tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 47×6" berkunci 282 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama pembagian dua angka dibedah dari sisi memeriksa dengan perkalian</li>
-    <li>Pengerjaan 44×6 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah memeriksa dengan perkalian: pengertian, pengerjaan, dan pemeriksaannya di dalam pembagian dua angka.</li>\n    <li>Pengerjaan 44×6 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kebiasaan memeriksa kembali jawaban memeriksa dengan perkalian dengan jalan balik, terutama sesudah mengerjakan "hitung 47×6" yang berkunci 282.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan perkalian: Ilustrasinya, 30 kelereng yang dibagi rata ke 5 anak memberi 6 kelereng kepada setiap anak. Catatan pembeda subbab ini: 4 kelompok yang masing-masing berisi 8 telur memuat 32 telur seluruhnya; gambaran itu menegaskan sisi memeriksa dengan perkalian yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan perkalian, urutan pengerjaannya begini. Langkah awalnya baca pengertian pembagian dua angka dan perhatikan pengerjaan 44×6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 44×6 = (40×6) + (4×6) = 240 + 24 = 264.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Memeriksa dengan perkalian berarti pokok yang dikerjakan pada contoh berikut dalam pembagian dua angka: Contoh: hitung 44×6. Pengerjaan: 44×6 = (40×6) + (4×6) = 240 + 24 = 264. Latihan: hitung 47×6. Kunci: 282. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan la Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur memeriksa dengan perkalian: tiru pengerjaan contohnya (Contoh: hitung 44×6. Pengerjaan: 44×6 = (40×6) + (4×6) = 240 + 24 = 264. Latihan: hitung 47×6. Kunci: 282. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan la), terapkan langkah yang sama pada latihan "hitung 47×6", lalu cocokkan hasilnya dengan kunci 282.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 44×6. Pengerjaan: 44×6 = (40×6) + (4×6) = 240 + 24 = 264. Latihan: hitung 47×6. Kunci: 282. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa dengan perkalian; pokok "Kesalahan lazim" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis sisa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Kesalahan lazim". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kesalahan lazim</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah memeriksa dengan perkalian saja; begitu pembahasan menyentuh kesalahan lazim, wilayahnya berpindah ke subbab berikutnya dalam pembagian dua angka.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah menulis sisa, pembahasan bergerak ke memeriksa dengan perkalian dan hasilnya menjadi modal memasuki kesalahan lazim. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dua angka pada subbab memeriksa dengan perkalian.</p>\n  <summary><h3>E. Kesalahan lazim</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1290,7 +1216,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kesalahan lazim; kelanjutannya pada "penerapan Menulis pembagian bersusun pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa dengan perkalian", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menulis pembagian bersusun pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Memeriksa dengan perkalian", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menulis pembagian bersusun pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dua angka pada subbab kesalahan lazim., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1324,7 +1250,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Menulis pembagian bersusun pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kesalahan lazim" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Kesalahan lazim" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dua angka pada subbab penerapan menulis pembagian bersusun pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1353,7 +1279,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun; sambungan materinya diteruskan pada bab berikutnya, "Pembagian panjang tiga angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "penerapan Menulis pembagian bersusun pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian panjang tiga angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "penerapan Menulis pembagian bersusun pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian panjang tiga angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dua angka pada subbab pemeriksaan hasil pekerjaan tentang menulis pembagian bersusun., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1370,7 +1296,7 @@
 <details>
 <summary><h2>Bab 8: Pembagian panjang tiga angka</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menurunkan angka berikutnya; Hasil bagi dua angka; Nol di tengah hasil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian panjang tiga angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menurunkan angka berikutnya; Hasil bagi dua angka; Nol di tengah hasil; Memeriksa hasil; Cerita pembagian panjang; penerapan Menurunkan angka berikutnya pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian panjang tiga angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menurunkan angka berikutnya</h3></summary>
@@ -1394,7 +1320,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menurunkan angka berikutnya; pokok "Hasil bagi dua angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Hasil bagi dua angka". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Hasil bagi dua angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab menurunkan angka berikutnya., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menurunkan angka berikutnya ialah menurunkan angka berikutnya sebelum hasil bagi tempat sebelumnya ditulis. Karena itu hasil pengerjaan 292÷4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1406,37 +1332,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup hasil bagi dua angka sebagai bekal menguasai pembagian panjang tiga angka.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil hasil bagi dua angka dalam rangkaian pembagian panjang tiga angka tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 177÷3" berkunci 59 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pembagian panjang tiga angka ditinjau khusus lewat hasil bagi dua angka</li>
-    <li>Pengerjaan 171÷3 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah hasil bagi dua angka: pengertian, pengerjaan, dan pemeriksaannya di dalam pembagian panjang tiga angka.</li>\n    <li>Pengerjaan 171÷3 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kebiasaan memeriksa kembali jawaban hasil bagi dua angka dengan jalan balik, terutama sesudah mengerjakan "hitung 177÷3" yang berkunci 59.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian panjang membagi bilangan besar tempat demi tempat, dimulai dari tempat yang nilainya tertinggi. Pada subbab ini tekanan diberikan pada hasil bagi dua angka: Ilustrasinya, 30 telur yang dibagi rata ke 5 anak memberi 6 telur kepada setiap anak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab hasil bagi dua angka berjalan sebagai berikut. Pertama-tama baca pengertian pembagian panjang tiga angka dan perhatikan pengerjaan 171÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tebak hasil bagi 57; periksa 3×57 = 171, tepat sama, jadi 171÷3 = 57.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Hasil bagi dua angka berarti pokok yang dikerjakan pada contoh berikut dalam pembagian panjang tiga angka: Contoh: hitung 171÷3. Pengerjaan: tebak hasil bagi 57; periksa 3×57 = 171, tepat sama, jadi 171÷3 = 57. Latihan: hitung 177÷3. Kunci: 59. Soal latihan mengganti bilangan contoh dengan angka baru, misa Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur hasil bagi dua angka: tiru pengerjaan contohnya (Contoh: hitung 171÷3. Pengerjaan: tebak hasil bagi 57; periksa 3×57 = 171, tepat sama, jadi 171÷3 = 57. Latihan: hitung 177÷3. Kunci: 59. Soal latihan mengganti bilangan contoh dengan angka baru, misa), terapkan langkah yang sama pada latihan "hitung 177÷3", lalu cocokkan hasilnya dengan kunci 59.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 171÷3. Pengerjaan: tebak hasil bagi 57; periksa 3×57 = 171, tepat sama, jadi 171÷3 = 57. Latihan: hitung 177÷3. Kunci: 59. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada hasil bagi dua angka; pokok "Nol di tengah hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menurunkan angka berikutnya" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Nol di tengah hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Nol di tengah hasil</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah hasil bagi dua angka saja; begitu pembahasan menyentuh nol di tengah hasil, wilayahnya berpindah ke subbab berikutnya dalam pembagian panjang tiga angka.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah menurunkan angka berikutnya, pembahasan bergerak ke hasil bagi dua angka dan hasilnya menjadi modal memasuki nol di tengah hasil. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab hasil bagi dua angka.</p>\n  <summary><h3>C. Nol di tengah hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1457,7 +1359,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nol di tengah hasil. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Hasil bagi dua angka" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Hasil bagi dua angka" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab nol di tengah hasil., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1491,7 +1393,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "Cerita pembagian panjang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Nol di tengah hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian panjang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Nol di tengah hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian panjang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1525,7 +1427,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cerita pembagian panjang; kelanjutannya pada "penerapan Menurunkan angka berikutnya pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Menurunkan angka berikutnya pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Menurunkan angka berikutnya pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab cerita pembagian panjang., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1559,7 +1461,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menurunkan angka berikutnya pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dengan bilangan puluhan".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cerita pembagian panjang" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dengan bilangan puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Cerita pembagian panjang" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dengan bilangan puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab penerapan menurunkan angka berikutnya pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menurunkan angka berikutnya sebelum hasil bagi tempat sebelumnya ditulis. Pada pengerjaan 294÷6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1571,7 +1473,7 @@
 <details>
 <summary><h2>Bab 9: Pembagian dengan bilangan puluhan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui enam puluh dibagi tiga; Memecah puluhan; Pembagian bertahap; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dengan bilangan puluhan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Enam puluh dibagi tiga; Memecah puluhan; Pembagian bertahap; Memeriksa hasil; Cerita pembagian rata — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dengan bilangan puluhan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Enam puluh dibagi tiga</h3></summary>
@@ -1591,11 +1493,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab enam puluh dibagi tiga berjalan sebagai berikut. Langkah awalnya baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 21÷3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 21÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Maya: hitung 54÷6 dengan pengurangan berulang: 54 − 6 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 9 kali pengurangan, jadi 54÷6 = 9. Keadaan tambahan ini memperlihatkan bahwa enam puluh dibagi tiga bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Bima di halaman sekolah menghadapi keadaan ini: hitung 28÷4 dengan pengurangan berulang: 28 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. Keadaan keseharian semacam itu sengaja dipilih agar enam puluh dibagi tiga terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Maya: hitung 54÷6 dengan pengurangan berulang: 54 − 6 − 6 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 9 kali pengurangan, jadi 54÷6 = 9. Keadaan tambahan ini memperlihatkan bahwa enam puluh dibagi tiga bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Bima di halaman sekolah menghadapi keadaan ini: hitung 28÷4 dengan pengurangan berulang: 28 − 4 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. Keadaan keseharian semacam itu sengaja dipilih agar enam puluh dibagi tiga terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada enam puluh dibagi tiga; pokok "Memecah puluhan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memecah puluhan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memecah puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab enam puluh dibagi tiga., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1612,37 +1514,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memecah puluhan sebagai bekal menguasai pembagian dengan bilangan puluhan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab memecah puluhan pada pembagian dengan bilangan puluhan, pembaca mampu menangani pokok memecah puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 24÷3" sampai memperoleh kunci 8.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengertian pokok pembagian dengan bilangan puluhan ditinjau khusus lewat memecah puluhan</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 21÷3 beserta variasinya yang sejenis</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah memecah puluhan sebagaimana dipakai dalam pembagian dengan bilangan puluhan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 21÷3 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada memecah puluhan — latihan "hitung 24÷3" wajib dihitung sendiri sebelum dicocokkan dengan kunci 8.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memecah puluhan, pengertian pokok pembagian dengan bilangan puluhan perlu ditegaskan lebih dulu. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Ilustrasinya, 36 apel yang dibagi rata ke 4 anak memberi 9 apel kepada setiap anak. Catatan pembeda subbab ini: 24 telur yang dibagi rata ke 3 anak memberi 8 telur kepada setiap anak; gambaran itu menegaskan sisi memecah puluhan yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 6 kelereng yang dibagi rata ke 2 anak memberi 3 kelereng kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud memecah puluhan secara khusus. Sisi khas memecah puluhan tampak ketika 20 pensil yang dibagi rata ke 4 anak memberi 5 pensil kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 9 telur yang dibagi rata ke 3 anak memberi 3 telur kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 36 apel yang dibagi rata ke 4 anak memberi 9 apel kepada setiap anak; keadaan tersebut menjadi ciri memecah puluhan pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 telur yang dibagi rata ke 3 anak memberi 4 telur kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud memecah puluhan secara khusus. Sisi khas memecah puluhan tampak ketika 40 buku gambar yang dibagi rata ke 5 anak memberi 8 buku gambar kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas memecah puluhan tampak ketika 20 stiker yang dibagi rata ke 4 anak memberi 5 stiker kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memecah puluhan mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 21÷3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 21÷3.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Joko: hitung 12÷2 dengan pengurangan berulang: 12 − 2 − 2 − 2 − 2 − 2 berhenti setelah 6 kali pengurangan, jadi 12÷2 = 6. Keadaan tambahan ini memperlihatkan bahwa memecah puluhan bekerja juga di luar soal bersimbol. Di dapur rumah, Sari menjumpai persoalan berikut: hitung 20÷4 dengan pengurangan berulang: 20 − 4 − 4 − 4 − 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Sebagai variasi, bayangkan Rudi di halaman sekolah menghadapi keadaan ini: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Keadaan keseharian semacam itu sengaja dipilih agar memecah puluhan terasa dekat dengan pengalaman pembaca.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memecah puluhan; pokok "Pembagian bertahap" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Enam puluh dibagi tiga" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Pembagian bertahap". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pembagian bertahap</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada pembagian dengan bilangan puluhan, memecah puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Angka 7 dan 5 pada latihan sengaja d</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan memecah puluhan mengikuti alur contoh subbab ini: Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari  Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 24÷3" dan berhenti hanya bila kunci 8 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Joko: hitung 12÷2 dengan pengurangan berulang: 12 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 6 kali pengurangan, jadi 12÷2 = 6. Keadaan tambahan ini memperlihatkan bahwa memecah puluhan bekerja juga di luar soal bersimbol. Di dapur rumah, Sari menjumpai persoalan berikut: hitung 20÷4 dengan pengurangan berulang: 20 − 4 − 4 − 4 − 4 − 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Sebagai variasi, bayangkan Rudi di halaman sekolah menghadapi keadaan ini: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Keadaan keseharian semacam itu sengaja dipilih agar memecah puluhan terasa dekat dengan pengalaman pembaca.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada memecah puluhan dalam pembagian dengan bilangan puluhan; pokok pembagian bertahap sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung enam puluh dibagi tiga yang sudah dikuasai pembaca, lalu mengarah pada pembagian bertahap. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab memecah puluhan.</p>\n  <summary><h3>C. Pembagian bertahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1659,11 +1537,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pembagian bertahap mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 16÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 16÷2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷2 dengan pengurangan berulang: 16 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8. Latihan: hitung 18÷2. Kunci: 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 16÷2 dengan pengurangan berulang: 16 − 2 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8. Latihan: hitung 18÷2. Kunci: 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pembagian bertahap; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memecah puluhan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Memecah puluhan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab pembagian bertahap., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1693,11 +1571,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memeriksa hasil mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 21÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 21÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Joko menjumpai persoalan berikut: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Rina di perpustakaan kecil: hitung 48÷6 dengan pengurangan berulang: 48 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 8 kali pengurangan, jadi 48÷6 = 8. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa hasil tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Joko menjumpai persoalan berikut: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Rina di perpustakaan kecil: hitung 48÷6 dengan pengurangan berulang: 48 − 6 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 8 kali pengurangan, jadi 48÷6 = 8. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa hasil tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Cerita pembagian rata" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pembagian bertahap" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian rata". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Pembagian bertahap" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian rata". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1727,11 +1605,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab cerita pembagian rata berjalan sebagai berikut. Mula-mula baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 18÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 18÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷6 dengan pengurangan berulang: 18 − 6 − 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Latihan: hitung 24÷6. Kunci: 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 18÷6 dengan pengurangan berulang: 18 − 6 − 6 − 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Latihan: hitung 24÷6. Kunci: 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cerita pembagian rata; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dan pecahan".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dan pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dan pecahan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab cerita pembagian rata., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1748,7 +1626,7 @@
 <details>
 <summary><h2>Bab 10: Pembagian dan pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hasil bagi sebagai pecahan; Sisa sebagai bagian pecahan; Membagi kue; Membandingkan dua bentuk jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dan pecahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hasil bagi sebagai pecahan; Sisa sebagai bagian pecahan; Membagi kue; Membandingkan dua bentuk jawaban; Memilih bentuk yang tepat; penerapan Hasil bagi sebagai pecahan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Hasil bagi sebagai pecahan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dan pecahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hasil bagi sebagai pecahan</h3></summary>
@@ -1772,7 +1650,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas hasil bagi sebagai pecahan; kelanjutannya pada "Sisa sebagai bagian pecahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Sisa sebagai bagian pecahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Sisa sebagai bagian pecahan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab hasil bagi sebagai pecahan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menukar kedudukan pembilang dan penyebut saat menuliskan hasil bagi sebagai pecahan. Pada pengerjaan 6÷11 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1801,7 +1679,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya sisa sebagai bagian pecahan. Materi "Membagi kue" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Hasil bagi sebagai pecahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membagi kue". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Hasil bagi sebagai pecahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membagi kue". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab sisa sebagai bagian pecahan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1835,7 +1713,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membagi kue; pokok "Membandingkan dua bentuk jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Sisa sebagai bagian pecahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membandingkan dua bentuk jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Sisa sebagai bagian pecahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membandingkan dua bentuk jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab membagi kue., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada membagi kue ialah menukar kedudukan pembilang dan penyebut saat menuliskan hasil bagi sebagai pecahan. Obatnya, pengerjaan 10÷16 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -1864,7 +1742,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membandingkan dua bentuk jawaban; kelanjutannya pada "Memilih bentuk yang tepat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membagi kue" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memilih bentuk yang tepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Membagi kue" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memilih bentuk yang tepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab membandingkan dua bentuk jawaban., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua bentuk jawaban ialah menukar kedudukan pembilang dan penyebut saat menuliskan hasil bagi sebagai pecahan. Karena itu hasil pengerjaan 7÷11 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -1893,7 +1771,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih bentuk yang tepat; kelanjutannya pada "penerapan Hasil bagi sebagai pecahan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membandingkan dua bentuk jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Hasil bagi sebagai pecahan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Membandingkan dua bentuk jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Hasil bagi sebagai pecahan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab memilih bentuk yang tepat., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1910,29 +1788,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat penerapan Hasil bagi sebagai pecahan pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan hasil bagi sebagai pecahan pada soal sehari-hari pada pembagian dan pecahan, pembaca mampu menangani pokok penerapan hasil bagi sebagai pecahan pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan 8÷13" sampai memperoleh kunci 8/13.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama pembagian dan pecahan dibedah dari sisi penerapan Hasil bagi sebagai pecahan pada soal sehari-hari</li>
-    <li>Kemampuan menerapkan langkah pada 7÷13 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan hasil bagi sebagai pecahan pada soal sehari-hari sebagaimana dipakai dalam pembagian dan pecahan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada 7÷13 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan hasil bagi sebagai pecahan pada soal sehari-hari — latihan "tuliskan 8÷13" wajib dihitung sendiri sebelum dicocokkan dengan kunci 8/13.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pecahan a/b menyatakan a bagian dari suatu keseluruhan yang dibagi menjadi b bagian sama besar. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Hasil bagi sebagai pecahan pada soal sehari-hari: Ilustrasinya, 4÷9 ditulis 4/9 karena yang dibagi lebih kecil daripada pembaginya. Pembeda nyatanya terletak pada keadaan berikut: 6÷9 ditulis 6/9 karena yang dibagi lebih kecil daripada pembaginya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Hasil bagi sebagai pecahan pada soal sehari-hari secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 3÷9 ditulis 3/9 karena yang dibagi lebih kecil daripada pembaginya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: 8÷12 ditulis 8/12 karena yang dibagi lebih kecil daripada pembaginya; gambaran itu menegaskan sisi penerapan Hasil bagi sebagai pecahan pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Hasil bagi sebagai pecahan pada soal sehari-hari, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian dan pecahan dan perhatikan pengerjaan 7÷13 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat pembagian itu berarti 7 bagian dari 13 bagian sama besar, ditulis 7/13.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada pembagian dan pecahan, penerapan hasil bagi sebagai pecahan pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tuliskan 7÷13 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 13 bagian sama besar, ditulis 7/13. Latihan: tuliskan 8÷13. Kunci: 8/13. Latihan memakai bilangan lain, antara la</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan hasil bagi sebagai pecahan pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: tuliskan 7÷13 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 13 bagian sama besar, ditulis 7/13. Latihan: tuliskan 8÷13. Kunci: 8/13. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya p Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan 8÷13" dan berhenti hanya bila kunci 8/13 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tuliskan 7÷13 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 13 bagian sama besar, ditulis 7/13. Latihan: tuliskan 8÷13. Kunci: 8/13. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya penerapan Hasil bagi sebagai pecahan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Hasil bagi sebagai pecahan" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih bentuk yang tepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hasil bagi sebagai pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Hasil bagi sebagai pecahan pada soal sehari-hari ialah menukar kedudukan pembilang dan penyebut saat menuliskan hasil bagi sebagai pecahan. Karena itu hasil pengerjaan 7÷13 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan hasil bagi sebagai pecahan pada soal sehari-hari dalam pembagian dan pecahan; pokok pemeriksaan hasil pekerjaan tentang hasil bagi sebagai pecahan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memilih bentuk yang tepat yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang hasil bagi sebagai pecahan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab penerapan hasil bagi sebagai pecahan pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan hasil bagi sebagai pecahan pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "tuliskan 8÷13" dari syaratnya, lalu cocokkan dengan kunci 8/13.</p>\n  </details>
 
   <details>
   <summary><h3>G. pemeriksaan hasil pekerjaan tentang Hasil bagi sebagai pecahan</h3></summary>
@@ -1956,7 +1818,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Hasil bagi sebagai pecahan; sambungan materinya diteruskan pada bab berikutnya, "Pembagian rata dalam kehidupan".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Hasil bagi sebagai pecahan pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian rata dalam kehidupan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "penerapan Hasil bagi sebagai pecahan pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian rata dalam kehidupan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab pemeriksaan hasil pekerjaan tentang hasil bagi sebagai pecahan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -1973,36 +1835,20 @@
 <details>
 <summary><h2>Bab 11: Pembagian rata dalam kehidupan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membagi permen; Membentuk kelompok; Mengisi kotak; Sisa yang tidak terbagi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian rata dalam kehidupan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membagi permen; Membentuk kelompok; Mengisi kotak; Sisa yang tidak terbagi; Menulis kesimpulan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian rata dalam kehidupan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi permen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membagi permen dengan tepat, sebagai bagian dari penguasaan pembagian rata dalam kehidupan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab membagi permen pada pembagian rata dalam kehidupan, pembaca mampu menangani pokok membagi permen secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 35÷5" sampai memperoleh kunci 7.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama pembagian rata dalam kehidupan dibedah dari sisi membagi permen</li>
-    <li>Kemampuan menerapkan langkah pada 30÷5 tanpa menyalin mentah-mentah dari contoh</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah membagi permen sebagaimana dipakai dalam pembagian rata dalam kehidupan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada 30÷5 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membagi permen — latihan "hitung 35÷5" wajib dihitung sendiri sebelum dicocokkan dengan kunci 7.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membagi permen, pengertian pokok pembagian rata dalam kehidupan perlu ditegaskan lebih dulu. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Ilustrasinya, 12 pensil yang dibagi rata ke 4 anak memberi 3 pensil kepada setiap anak. Catatan pembeda subbab ini: 36 kelereng yang dibagi rata ke 4 anak memberi 9 kelereng kepada setiap anak; gambaran itu menegaskan sisi membagi permen yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membagi permen berjalan sebagai berikut. Mula-mula baca pengertian pembagian rata dalam kehidupan dan perhatikan pengerjaan 30÷5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 30÷5.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas membagi permen; kelanjutannya pada "Membentuk kelompok" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Membentuk kelompok". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 30÷5 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
-  </details>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada pembagian rata dalam kehidupan, membagi permen dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Angka 6 dan 6 pada latihan sengaja dipil</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membagi permen mengikuti alur contoh subbab ini: Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari cont Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 35÷5" dan berhenti hanya bila kunci 7 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membagi permen dalam pembagian rata dalam kehidupan; pokok membentuk kelompok sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang hasil bagi sebagai pecahan yang sudah dikuasai pembaca, lalu mengarah pada membentuk kelompok. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian rata dalam kehidupan pada subbab membagi permen.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada membagi permen ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 35÷5" dari syaratnya, lalu cocokkan dengan kunci 7.</p>\n  </details>
 
   <details>
   <summary><h3>B. Membentuk kelompok</h3></summary>
@@ -2022,11 +1868,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membentuk kelompok, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian rata dalam kehidupan dan perhatikan pengerjaan 16÷4 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 16÷4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Latihan memakai bilangan lain, antara lain 4 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Latihan memakai bilangan lain, antara lain 4 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membentuk kelompok; kelanjutannya pada "Mengisi kotak" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membagi permen" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengisi kotak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Membagi permen" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengisi kotak". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian rata dalam kehidupan pada subbab membentuk kelompok., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2043,71 +1889,23 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengisi kotak dengan tepat, sebagai bagian dari penguasaan pembagian rata dalam kehidupan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil mengisi kotak dalam rangkaian pembagian rata dalam kehidupan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 30÷5" berkunci 6 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pembagian rata dalam kehidupan yang menjadi perhatian di sini ialah mengisi kotak</li>
-    <li>Pengerjaan 25÷5 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah mengisi kotak: pengertian, pengerjaan, dan pemeriksaannya di dalam pembagian rata dalam kehidupan.</li>\n    <li>Pengerjaan 25÷5 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kebiasaan memeriksa kembali jawaban mengisi kotak dengan jalan balik, terutama sesudah mengerjakan "hitung 30÷5" yang berkunci 6.</li>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada mengisi kotak: Ilustrasinya, 30 pensil yang dibagi rata ke 6 anak memberi 5 pensil kepada setiap anak. Sisi khas mengisi kotak tampak ketika 27 jeruk yang dibagi rata ke 3 anak memberi 9 jeruk kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 20 apel yang dibagi rata ke 5 anak memberi 4 apel kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud mengisi kotak secara khusus. Catatan pembeda subbab ini: 14 pensil yang dibagi rata ke 2 anak memberi 7 pensil kepada setiap anak; gambaran itu menegaskan sisi mengisi kotak yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengisi kotak mengikuti urutan tetap. Pertama-tama baca pengertian pembagian rata dalam kehidupan dan perhatikan pengerjaan 25÷5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 25÷5.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 25÷5 dengan pengurangan berulang: 25 − 5 − 5 − 5 − 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas mengisi kotak; kelanjutannya pada "Sisa yang tidak terbagi" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Membentuk kelompok", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Sisa yang tidak terbagi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sisa yang tidak terbagi</h3></summary>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Mengisi kotak berarti pokok yang dikerjakan pada contoh berikut dalam pembagian rata dalam kehidupan: Contoh: hitung 25÷5 dengan pengurangan berulang: 25 − 5 − 5 − 5 − 5 − 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6. Angka 5 dan 4 pada latihan sengaja dipilih b Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur mengisi kotak: tiru pengerjaan contohnya (Contoh: hitung 25÷5 dengan pengurangan berulang: 25 − 5 − 5 − 5 − 5 − 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6. Angka 5 dan 4 pada latihan sengaja dipilih b), terapkan langkah yang sama pada latihan "hitung 30÷5", lalu cocokkan hasilnya dengan kunci 6.</p>\n  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hitung 25÷5 dengan pengurangan berulang: 25 − 5 − 5 − 5 − 5 − 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah mengisi kotak saja; begitu pembahasan menyentuh sisa yang tidak terbagi, wilayahnya berpindah ke subbab berikutnya dalam pembagian rata dalam kehidupan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membentuk kelompok, pembahasan bergerak ke mengisi kotak dan hasilnya menjadi modal memasuki sisa yang tidak terbagi. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian rata dalam kehidupan pada subbab mengisi kotak.</p>\n  <summary><h3>D. Sisa yang tidak terbagi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat sisa yang tidak terbagi secara berurutan dan tidak melompat langkah.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan sisa yang tidak terbagi diharapkan sanggup bekerja sendiri pada pembagian rata dalam kehidupan: ia menyelesaikan "hitung 33÷4" dan mencocokkannya dengan kunci hasil bagi 8 sisa 1.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian pembagian rata dalam kehidupan, lalu menyempit ke sisa yang tidak terbagi</li>
-    <li>Pengerjaan 29÷4 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah sisa yang tidak terbagi pada pembagian rata dalam kehidupan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Pengerjaan 29÷4 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Ketelitian membedakan contoh dan latihan pada sisa yang tidak terbagi: contoh memberi jalan, sedangkan "hitung 33÷4" menuntut hitungan baru berkunci hasil bagi 8 sisa 1.</li>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami sisa yang tidak terbagi, pengertian pokok pembagian rata dalam kehidupan perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 9 apel yang dibagi rata ke 3 anak memberi 3 apel kepada setiap anak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk sisa yang tidak terbagi, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian rata dalam kehidupan dan perhatikan pengerjaan 29÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat kelipatan 4 yang paling dekat tanpa melebihi 29 ialah 4×7 = 28; sisanya 29 − 28 = 1; jadi hasil bagi 7 sisa 1.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud sisa yang tidak terbagi di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 29÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 29 ialah 4×7 = 28; sisanya 29 − 28 = 1; jadi hasil bagi 7 sisa 1. Latihan: hitung 33÷4. Kunci: hasil bagi 8 sisa 1. Angka  — dan pengertian itu tidak dicampur dengan pokok menulis kesimpulan maupun mengisi kotak.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok sisa yang tidak terbagi ialah membaca contohnya sampai tuntas (Contoh: hitung 29÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 29 ialah 4×7 = 28; sisanya 29 − 28 = 1; jadi hasil bagi 7 sisa 1. Latihan: hitung 33÷4. Kunci: hasil b), mengulangi langkah yang sama pada "hitung 33÷4", dan memeriksa jawaban akhir terhadap kunci hasil bagi 8 sisa 1.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 29÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 29 ialah 4×7 = 28; sisanya 29 − 28 = 1; jadi hasil bagi 7 sisa 1. Latihan: hitung 33÷4. Kunci: hasil bagi 8 sisa 1. Angka 7 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada sisa yang tidak terbagi; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengisi kotak" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup sisa yang tidak terbagi pada pembagian rata dalam kehidupan dibatasi sampai latihan berkunci hasil bagi 8 sisa 1; bahasan menulis kesimpulan dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil sisa yang tidak terbagi dipakai lagi pada menulis kesimpulan dan berdiri di atas bekal mengisi kotak. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian rata dalam kehidupan pada subbab sisa yang tidak terbagi.</p>\n  <summary><h3>E. Menulis kesimpulan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2128,7 +1926,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Taksiran hasil pembagian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Sisa yang tidak terbagi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran hasil pembagian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Sisa yang tidak terbagi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran hasil pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian rata dalam kehidupan pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2145,7 +1943,7 @@
 <details>
 <summary><h2>Bab 12: Taksiran hasil pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membulatkan bilangan; Menaksir hasil bagi; Menilai kewajaran; Memilih taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil pembagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membulatkan bilangan; Menaksir hasil bagi; Menilai kewajaran; Memilih taksiran; Memeriksa dengan perkalian; penerapan Membulatkan bilangan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil pembagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membulatkan bilangan</h3></summary>
@@ -2163,13 +1961,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membulatkan bilangan, pengertian pokok taksiran hasil pembagian perlu ditegaskan lebih dulu. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Ilustrasinya, 123 dibulatkan menjadi 120 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membulatkan bilangan berjalan sebagai berikut. Langkah awalnya baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 87÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 87 dibulatkan menjadi 90 yang mudah dibagi 4, sehingga taksirannya 22.</p>
+  <p>Prosedur pada subbab membulatkan bilangan berjalan sebagai berikut. Langkah awalnya baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 87÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 87 dibulatkan menjadi 88, kelipatan 4 terdekat yang mudah dibagi 4, sehingga taksirannya 88÷4 = 22.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah hasil 87÷4. Pengerjaan: 87 dibulatkan menjadi 90 yang mudah dibagi 4, sehingga taksirannya 22. Latihan: taksirlah 42÷4. Kunci: sekitar 10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membulatkan bilangan; pokok "Menaksir hasil bagi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menaksir hasil bagi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menaksir hasil bagi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok taksiran hasil pembagian pada subbab membulatkan bilangan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2197,13 +1995,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Tekanan subbab ini ada pada menaksir hasil bagi: Ilustrasinya, 86 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir hasil bagi, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 53÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 53 dibulatkan menjadi 50 yang mudah dibagi 3, sehingga taksirannya 17.</p>
+  <p>Untuk menaksir hasil bagi, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 53÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 53 dibulatkan menjadi 54, kelipatan 3 terdekat yang mudah dibagi 3, sehingga taksirannya 54÷3 = 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah hasil 53÷3. Pengerjaan: 53 dibulatkan menjadi 50 yang mudah dibagi 3, sehingga taksirannya 17. Latihan: taksirlah 35÷3. Kunci: sekitar 13. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: taksirlah hasil 53÷3. Pengerjaan: 53 dibulatkan menjadi 50 yang mudah dibagi 3, sehingga taksirannya 17. Latihan: taksirlah 35÷3. Kunci: sekitar 12. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menaksir hasil bagi; kelanjutannya pada "Menilai kewajaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membulatkan bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menilai kewajaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Membulatkan bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menilai kewajaran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok taksiran hasil pembagian pada subbab menaksir hasil bagi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat menaksir hasil bagi ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 53÷3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2226,13 +2024,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Dalam subbab ini pengertian tersebut difokuskan pada menilai kewajaran: Ilustrasinya, 67 dibulatkan menjadi 70 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menilai kewajaran, urutan pengerjaannya begini. Pertama-tama baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 129÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 129 dibulatkan menjadi 130 yang mudah dibagi 3, sehingga taksirannya 43.</p>
+  <p>Untuk menilai kewajaran, urutan pengerjaannya begini. Pertama-tama baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 129÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 129 sudah habis dibagi 3, sehingga taksirannya tepat 129÷3 = 43.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah hasil 129÷3. Pengerjaan: 129 dibulatkan menjadi 130 yang mudah dibagi 3, sehingga taksirannya 43. Latihan: taksirlah 37÷3. Kunci: sekitar 13. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: taksirlah hasil 129÷3. Pengerjaan: 129 dibulatkan menjadi 130 yang mudah dibagi 3, sehingga taksirannya 43. Latihan: taksirlah 37÷3. Kunci: sekitar 12. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menilai kewajaran; pokok "Memilih taksiran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menaksir hasil bagi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih taksiran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Menaksir hasil bagi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih taksiran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok taksiran hasil pembagian pada subbab menilai kewajaran., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada menilai kewajaran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 129÷3 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2255,13 +2053,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Dalam subbab ini pengertian tersebut difokuskan pada memilih taksiran: Ilustrasinya, 106 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memilih taksiran berjalan sebagai berikut. Langkah awalnya baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 47÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 47 dibulatkan menjadi 50 yang mudah dibagi 6, sehingga taksirannya 8.</p>
+  <p>Prosedur pada subbab memilih taksiran berjalan sebagai berikut. Langkah awalnya baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 47÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 47 dibulatkan menjadi 48, kelipatan 6 terdekat yang mudah dibagi 6, sehingga taksirannya 48÷6 = 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah hasil 47÷6. Pengerjaan: 47 dibulatkan menjadi 50 yang mudah dibagi 6, sehingga taksirannya 8. Latihan: taksirlah 67÷6. Kunci: sekitar 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: taksirlah hasil 47÷6. Pengerjaan: 47 dibulatkan menjadi 50 yang mudah dibagi 6, sehingga taksirannya 8. Latihan: taksirlah 67÷6. Kunci: sekitar 11. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih taksiran; kelanjutannya pada "Memeriksa dengan perkalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menilai kewajaran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Menilai kewajaran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok taksiran hasil pembagian pada subbab memilih taksiran., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 47÷6 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2284,13 +2082,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memeriksa dengan perkalian, pengertian pokok taksiran hasil pembagian perlu ditegaskan lebih dulu. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Ilustrasinya, 114 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa dengan perkalian, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 96÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 96 dibulatkan menjadi 100 yang mudah dibagi 3, sehingga taksirannya 33.</p>
+  <p>Untuk memeriksa dengan perkalian, urutan pengerjaannya begini. Mula-mula baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 96÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 96 sudah habis dibagi 3, sehingga taksirannya tepat 96÷3 = 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah hasil 96÷3. Pengerjaan: 96 dibulatkan menjadi 100 yang mudah dibagi 3, sehingga taksirannya 33. Latihan: taksirlah 35÷3. Kunci: sekitar 13. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: taksirlah hasil 96÷3. Pengerjaan: 96 dibulatkan menjadi 100 yang mudah dibagi 3, sehingga taksirannya 33. Latihan: taksirlah 35÷3. Kunci: sekitar 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa dengan perkalian; pokok "penerapan Membulatkan bilangan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memilih taksiran", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Membulatkan bilangan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Memilih taksiran", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Membulatkan bilangan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok taksiran hasil pembagian pada subbab memeriksa dengan perkalian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa dengan perkalian ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Karena itu hasil pengerjaan 96÷3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2319,7 +2117,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membulatkan bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita pembagian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa dengan perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita pembagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok taksiran hasil pembagian pada subbab penerapan membulatkan bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 96÷2 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2331,7 +2129,7 @@
 <details>
 <summary><h2>Bab 13: Soal cerita pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memilih pembagian; Membedakan banyak kelompok dan isi; Kata kunci yang menyesatkan; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pembagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memilih pembagian; Membedakan banyak kelompok dan isi; Kata kunci yang menyesatkan; Memeriksa jawaban; Menulis kesimpulan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pembagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih pembagian</h3></summary>
@@ -2351,11 +2149,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab memilih pembagian berjalan sebagai berikut. Mula-mula baca pengertian soal cerita pembagian dan perhatikan pengerjaan 27÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 27÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Nina di dapur rumah menghadapi keadaan ini: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Keadaan keseharian semacam itu sengaja dipilih agar memilih pembagian terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Nina di dapur rumah menghadapi keadaan ini: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Keadaan keseharian semacam itu sengaja dipilih agar memilih pembagian terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih pembagian. Materi "Membedakan banyak kelompok dan isi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Membedakan banyak kelompok dan isi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Membedakan banyak kelompok dan isi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab memilih pembagian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2385,11 +2183,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab membedakan banyak kelompok dan isi berjalan sebagai berikut. Mula-mula baca pengertian soal cerita pembagian dan perhatikan pengerjaan 40÷5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 40÷5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 40÷5 dengan pengurangan berulang: 40 − 5 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 8 kali pengurangan, jadi 40÷5 = 8. Latihan: hitung 45÷5. Kunci: 9. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 40÷5 dengan pengurangan berulang: 40 − 5 − 5 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 8 kali pengurangan, jadi 40÷5 = 8. Latihan: hitung 45÷5. Kunci: 9. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membedakan banyak kelompok dan isi. Materi "Kata kunci yang menyesatkan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memilih pembagian" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Kata kunci yang menyesatkan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Memilih pembagian" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Kata kunci yang menyesatkan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab membedakan banyak kelompok dan isi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Pada pengerjaan 40÷5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2414,11 +2212,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan kata kunci yang menyesatkan mengikuti urutan tetap. Langkah awalnya baca pengertian soal cerita pembagian dan perhatikan pengerjaan 18÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 18÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷3 dengan pengurangan berulang: 18 − 3 − 3 − 3 − 3 − 3 berhenti setelah 6 kali pengurangan, jadi 18÷3 = 6. Latihan: hitung 21÷3. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung 18÷3 dengan pengurangan berulang: 18 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 6 kali pengurangan, jadi 18÷3 = 6. Latihan: hitung 21÷3. Kunci: 7. Latihan memakai bilangan lain, antara lain 6 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kata kunci yang menyesatkan; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membedakan banyak kelompok dan isi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Membedakan banyak kelompok dan isi" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab kata kunci yang menyesatkan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2448,11 +2246,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa jawaban, urutan pengerjaannya begini. Langkah awalnya baca pengertian soal cerita pembagian dan perhatikan pengerjaan 6÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6÷2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Latihan: hitung 8÷2. Kunci: 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Latihan: hitung 8÷2. Kunci: 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kata kunci yang menyesatkan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Kata kunci yang menyesatkan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2486,7 +2284,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Masalah pembagian bersisa".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Masalah pembagian bersisa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Masalah pembagian bersisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2503,7 +2301,7 @@
 <details>
 <summary><h2>Bab 14: Masalah pembagian bersisa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui sisa barang; Butuh berapa kotak; Sisa uang; Memutuskan pembulatan ke atas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan masalah pembagian bersisa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Sisa barang; Butuh berapa kotak; Sisa uang; Memutuskan pembulatan ke atas; Memeriksa keputusan; penerapan Sisa barang pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Sisa barang — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan masalah pembagian bersisa sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Sisa barang</h3></summary>
@@ -2527,7 +2325,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada sisa barang; pokok "Butuh berapa kotak" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Butuh berapa kotak". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Butuh berapa kotak". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab sisa barang., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada sisa barang ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Obatnya, pengerjaan 48÷5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2556,7 +2354,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada butuh berapa kotak; pokok "Sisa uang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Sisa barang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Sisa uang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Sisa barang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Sisa uang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab butuh berapa kotak., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2573,37 +2371,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa sisa uang dengan tepat, sebagai bagian dari penguasaan masalah pembagian bersisa.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab sisa uang pada masalah pembagian bersisa, pembaca mampu menangani pokok sisa uang secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 51÷5" sampai memperoleh kunci hasil bagi 10 sisa 1.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian masalah pembagian bersisa, lalu menyempit ke sisa uang</li>
-    <li>Pengerjaan 46÷5 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Pokok yang dibahas di sini ialah sisa uang sebagaimana dipakai dalam masalah pembagian bersisa, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 46÷5 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada sisa uang — latihan "hitung 51÷5" wajib dihitung sendiri sebelum dicocokkan dengan kunci hasil bagi 10 sisa 1.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami sisa uang, pengertian pokok masalah pembagian bersisa perlu ditegaskan lebih dulu. Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Ilustrasinya, 20 telur yang dibagi rata ke 4 anak memberi 5 telur kepada setiap anak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan sisa uang mengikuti urutan tetap. Pertama-tama baca pengertian masalah pembagian bersisa dan perhatikan pengerjaan 46÷5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat kelipatan 5 yang paling dekat tanpa melebihi 46 ialah 5×9 = 45; sisanya 46 − 45 = 1; jadi hasil bagi 9 sisa 1.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada masalah pembagian bersisa, sisa uang dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 46÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 46 ialah 5×9 = 45; sisanya 46 − 45 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 51÷5. Kunci: hasil bagi 10 sisa 1. Angka</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan sisa uang mengikuti alur contoh subbab ini: Contoh: hitung 46÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 46 ialah 5×9 = 45; sisanya 46 − 45 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 51÷5. Kunci: hasil bagi 10 sisa 1. Angka 9 dan 7 pada latiha Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 51÷5" dan berhenti hanya bila kunci hasil bagi 10 sisa 1 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 46÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 46 ialah 5×9 = 45; sisanya 46 − 45 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 51÷5. Kunci: hasil bagi 10 sisa 1. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas sisa uang; kelanjutannya pada "Memutuskan pembulatan ke atas" dibiarkan untuk subbab sesudahnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Butuh berapa kotak", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memutuskan pembulatan ke atas". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memutuskan pembulatan ke atas</h3></summary>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada sisa uang dalam masalah pembagian bersisa; pokok memutuskan pembulatan ke atas sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung butuh berapa kotak yang sudah dikuasai pembaca, lalu mengarah pada memutuskan pembulatan ke atas. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab sisa uang.</p>\n  <summary><h3>D. Memutuskan pembulatan ke atas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2624,7 +2398,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memutuskan pembulatan ke atas; pokok "Memeriksa keputusan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Sisa uang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa keputusan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Sisa uang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Memeriksa keputusan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab memutuskan pembulatan ke atas., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Pada pengerjaan 49÷6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2653,7 +2427,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa keputusan. Materi "penerapan Sisa barang pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memutuskan pembulatan ke atas" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Sisa barang pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Memutuskan pembulatan ke atas" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Sisa barang pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab memeriksa keputusan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2687,7 +2461,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Sisa barang pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Sisa barang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa keputusan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Sisa barang". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Memeriksa keputusan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Sisa barang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab penerapan sisa barang pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Pada pengerjaan 41÷5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2716,7 +2490,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Sisa barang; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dan faktor".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Sisa barang pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dan faktor". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "penerapan Sisa barang pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dan faktor". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab pemeriksaan hasil pekerjaan tentang sisa barang., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2733,7 +2507,7 @@
 <details>
 <summary><h2>Bab 15: Pembagian dan faktor</h2></summary>
 
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui faktor suatu bilangan; Kelipatan sebagai hasil bagi; Hubungan faktor dan kelipatan; Memeriksa dengan perkalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dan faktor sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Faktor suatu bilangan; Kelipatan sebagai hasil bagi; Hubungan faktor dan kelipatan; Memeriksa dengan perkalian; Cerita faktor; penerapan Faktor suatu bilangan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembagian dan faktor sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Faktor suatu bilangan</h3></summary>
@@ -2757,7 +2531,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada faktor suatu bilangan; pokok "Kelipatan sebagai hasil bagi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Kelipatan sebagai hasil bagi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Kelipatan sebagai hasil bagi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan faktor pada subbab faktor suatu bilangan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2791,7 +2565,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kelipatan sebagai hasil bagi. Materi "Hubungan faktor dan kelipatan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Faktor suatu bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Hubungan faktor dan kelipatan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Faktor suatu bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Hubungan faktor dan kelipatan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan faktor pada subbab kelipatan sebagai hasil bagi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2825,7 +2599,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hubungan faktor dan kelipatan; pokok "Memeriksa dengan perkalian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Kelipatan sebagai hasil bagi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan perkalian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Kelipatan sebagai hasil bagi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan faktor pada subbab hubungan faktor dan kelipatan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2859,7 +2633,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa dengan perkalian. Materi "Cerita faktor" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Hubungan faktor dan kelipatan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita faktor". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Hubungan faktor dan kelipatan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita faktor". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan faktor pada subbab memeriksa dengan perkalian., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2893,7 +2667,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya cerita faktor. Materi "penerapan Faktor suatu bilangan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa dengan perkalian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Faktor suatu bilangan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Memeriksa dengan perkalian" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Faktor suatu bilangan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan faktor pada subbab cerita faktor., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -2919,7 +2693,7 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan yang dapat membagi suatu bilangan sampai habis disebut faktor dari bilangan itu. Tekanan subbab ini ada pada penerapan Faktor suatu bilangan pada soal sehari-hari: Ilustrasinya, 24 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri penerapan Faktor suatu bilangan pada soal sehari-hari pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Faktor suatu bilangan pada soal sehari-hari secara khusus. Sisi khas penerapan Faktor suatu bilangan pada soal sehari-hari tampak ketika 24 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 20 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata penerapan Faktor suatu bilangan pada soal sehari-hari dalam bab ini. Sisi khas penerapan Faktor suatu bilangan pada soal sehari-hari tampak ketika 20 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Faktor suatu bilangan pada soal sehari-hari secara khusus. Dalam kehidupan, faktor menentukan ukuran kelompok atau kemasan yang membagi habis tanpa menyisakan barang.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan yang dapat membagi suatu bilangan sampai habis disebut faktor dari bilangan itu. Tekanan subbab ini ada pada penerapan Faktor suatu bilangan pada soal sehari-hari: Ilustrasinya, 24 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri penerapan Faktor suatu bilangan pada soal sehari-hari pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Faktor suatu bilangan pada soal sehari-hari secara khusus. Sisi khas penerapan Faktor suatu bilangan pada soal sehari-hari tampak ketika 24 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata penerapan Faktor suatu bilangan pada soal sehari-hari dalam bab ini. Sisi khas penerapan Faktor suatu bilangan pada soal sehari-hari tampak ketika 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Faktor suatu bilangan pada soal sehari-hari secara khusus. Dalam kehidupan, faktor menentukan ukuran kelompok atau kemasan yang membagi habis tanpa menyisakan barang.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab penerapan Faktor suatu bilangan pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian pembagian dan faktor dan perhatikan pengerjaan 30÷1 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 30÷1.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2927,7 +2701,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Faktor suatu bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim pembagian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Cerita faktor" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim pembagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Cerita faktor" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan faktor pada subbab penerapan faktor suatu bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat penerapan Faktor suatu bilangan pada soal sehari-hari ialah berhenti mencari setelah menemukan satu faktor dan melewatkan pasangan faktornya. Karena itu hasil pengerjaan 30÷1 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2939,7 +2713,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui salah menyusun; Lupa menulis sisa; Salah menurunkan angka; Salah membagi dengan nol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim pembagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Salah menyusun; Lupa menulis sisa; Salah menurunkan angka; Salah membagi dengan nol; Cara memeriksa — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim pembagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menyusun</h3></summary>
@@ -2963,7 +2737,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya salah menyusun. Materi "Lupa menulis sisa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Lupa menulis sisa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Lupa menulis sisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab salah menyusun., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 58 + 56 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -2992,7 +2766,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lupa menulis sisa. Materi "Salah menurunkan angka" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Salah menyusun", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Salah menurunkan angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Salah menyusun", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Salah menurunkan angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab lupa menulis sisa., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 118 + 33 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3021,7 +2795,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah menurunkan angka; kelanjutannya pada "Salah membagi dengan nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lupa menulis sisa" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Salah membagi dengan nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Lupa menulis sisa" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Salah membagi dengan nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab salah menurunkan angka., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 66 + 56 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -3033,29 +2807,13 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil salah membagi dengan nol tanpa bergantung pada contoh yang sudah dikerjakan.</p>
-  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>\n  <p>Di akhir subbab salah membagi dengan nol pada kesalahan lazim pembagian, pembaca mampu menangani pokok salah membagi dengan nol secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 127 + 37" sampai memperoleh kunci 164.</p>\n  <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti kesalahan lazim pembagian yang menjadi perhatian di sini ialah salah membagi dengan nol</li>
-    <li>Pengerjaan 118 + 37 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <ul>\n    <li>Pokok yang dibahas di sini ialah salah membagi dengan nol sebagaimana dipakai dalam kesalahan lazim pembagian, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 118 + 37 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada salah membagi dengan nol — latihan "periksa 127 + 37" wajib dihitung sendiri sebelum dicocokkan dengan kunci 164.</li>\n  </ul>
   </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Tekanan subbab ini ada pada salah membagi dengan nol: Ilustrasinya, jawaban 45 + 4 = 49 dibuktikan dengan 49 − 4 yang kembali ke 45. Satu gambaran yang hanya dibahas di sini: jawaban 54 + 3 = 57 dibuktikan dengan 57 − 3 yang kembali ke 54. Dari gambaran itu pembaca melihat wujud nyata salah membagi dengan nol dalam bab ini. Satu gambaran yang hanya dibahas di sini: jawaban 78 + 7 = 85 dibuktikan dengan 85 − 7 yang kembali ke 78. Dari gambaran itu pembaca melihat wujud nyata salah membagi dengan nol dalam bab ini. Catatan pembeda subbab ini: jawaban 59 + 7 = 66 dibuktikan dengan 66 − 7 yang kembali ke 59; gambaran itu menegaskan sisi salah membagi dengan nol yang tidak ditekankan subbab lain.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab salah membagi dengan nol berjalan sebagai berikut. Mula-mula baca pengertian kesalahan lazim pembagian dan perhatikan pengerjaan 118 + 37 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 155; pengerjaan balik 155 − 37 = 118 sama dengan bilangan awal, jadi pengerjaan benar.</p>
-  <h4>Contoh &amp; latihan</h4>
+  <h4>Definisi &amp; notasi</h4>\n  <p>Pada kesalahan lazim pembagian, salah membagi dengan nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 118 + 37. Pengerjaan: jumlahnya 155; pengerjaan balik 155 − 37 = 118 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 127 + 37. Kunci: 164, dan cek balikny</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan salah membagi dengan nol mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 118 + 37. Pengerjaan: jumlahnya 155; pengerjaan balik 155 − 37 = 118 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 127 + 37. Kunci: 164, dan cek baliknya memberi 127. Latih Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 127 + 37" dan berhenti hanya bila kunci 164 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 118 + 37. Pengerjaan: jumlahnya 155; pengerjaan balik 155 − 37 = 118 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 127 + 37. Kunci: 164, dan cek baliknya memberi 127. Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya salah membagi dengan nol. Materi "Cara memeriksa" sengaja ditunda ke subbab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sesudah "Salah menurunkan angka", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cara memeriksa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 118 + 37 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
-  </details>
+  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada salah membagi dengan nol dalam kesalahan lazim pembagian; pokok cara memeriksa sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung salah menurunkan angka yang sudah dikuasai pembaca, lalu mengarah pada cara memeriksa. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab salah membagi dengan nol.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada salah membagi dengan nol ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "periksa 127 + 37" dari syaratnya, lalu cocokkan dengan kunci 164.</p>\n  </details>
 
   <details>
   <summary><h3>E. Cara memeriksa</h3></summary>
@@ -3079,7 +2837,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cara memeriksa; sambungan materinya diteruskan pada bab berikutnya, "Gabungan perkalian dan pembagian".</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Salah membagi dengan nol" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Gabungan perkalian dan pembagian". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Salah membagi dengan nol" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Gabungan perkalian dan pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab cara memeriksa., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3096,7 +2854,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan perkalian dan pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui urutan pengerjaan; Kebalikan satu sama lain; Memeriksa hasil; Soal gabungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan perkalian dan pembagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Urutan pengerjaan; Kebalikan satu sama lain; Memeriksa hasil; Soal gabungan; Cerita gabungan; penerapan Urutan pengerjaan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan perkalian dan pembagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Urutan pengerjaan</h3></summary>
@@ -3120,7 +2878,7 @@
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas urutan pengerjaan; kelanjutannya pada "Kebalikan satu sama lain" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Kebalikan satu sama lain". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Kebalikan satu sama lain". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok gabungan perkalian dan pembagian pada subbab urutan pengerjaan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3150,11 +2908,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kebalikan satu sama lain, urutan pengerjaannya begini. Pertama-tama baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan 27÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 27÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji. Di pasar pagi, Tuti menjumpai persoalan berikut: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji. Di pasar pagi, Tuti menjumpai persoalan berikut: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kebalikan satu sama lain. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Urutan pengerjaan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Urutan pengerjaan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok gabungan perkalian dan pembagian pada subbab kebalikan satu sama lain., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3184,11 +2942,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memeriksa hasil mengikuti urutan tetap. Langkah awalnya baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan 12÷4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 12÷4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Latihan: hitung 16÷4. Kunci: 4. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Latihan: hitung 16÷4. Kunci: 4. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "Soal gabungan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Kebalikan satu sama lain" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal gabungan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Kebalikan satu sama lain" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal gabungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok gabungan perkalian dan pembagian pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3218,11 +2976,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk soal gabungan, urutan pengerjaannya begini. Langkah awalnya baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan 12÷3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 12÷3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal gabungan. Materi "Cerita gabungan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita gabungan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Cerita gabungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok gabungan perkalian dan pembagian pada subbab soal gabungan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3252,11 +3010,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pada subbab cerita gabungan berjalan sebagai berikut. Pertama-tama baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan 24÷6 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 24÷6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 24÷6 dengan pengurangan berulang: 24 − 6 − 6 − 6 berhenti setelah 4 kali pengurangan, jadi 24÷6 = 4. Latihan: hitung 30÷6. Kunci: 5. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung 24÷6 dengan pengurangan berulang: 24 − 6 − 6 − 6 − 6 berhenti setelah 4 kali pengurangan, jadi 24÷6 = 4. Latihan: hitung 30÷6. Kunci: 5. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cerita gabungan; kelanjutannya pada "penerapan Urutan pengerjaan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal gabungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Urutan pengerjaan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Soal gabungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Urutan pengerjaan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok gabungan perkalian dan pembagian pada subbab cerita gabungan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3290,7 +3048,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Urutan pengerjaan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji pembagian".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Cerita gabungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji pembagian". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "Cerita gabungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok gabungan perkalian dan pembagian pada subbab penerapan urutan pengerjaan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Urutan pengerjaan pada soal sehari-hari ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -3302,7 +3060,7 @@
 <details>
 <summary><h2>Bab 18: Menguji pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pembagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pembagian dan Kebalikan Perkalian" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban; Menjelaskan strategi; penerapan Hitung cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Hitung cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pembagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hitung cepat</h3></summary>
@@ -3326,7 +3084,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hitung cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab hitung cepat., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 78 + 45 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -3355,7 +3113,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Hitung cepat" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Hitung cepat" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab soal campuran., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3389,7 +3147,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal campuran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Soal campuran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab soal cerita., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3423,7 +3181,7 @@
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 75 + 35 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -3452,7 +3210,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjelaskan strategi; pokok "penerapan Hitung cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Bekal dari "Memeriksa jawaban" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung cepat pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab menjelaskan strategi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   
   
   
@@ -3486,7 +3244,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Hitung cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Hitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab penerapan hitung cepat pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 59 + 37 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -3515,7 +3273,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Hitung cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Hitung cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Sesudah "penerapan Hitung cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab ini adalah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 58 + 55 dan memeriksa kewajaran hasil akhirnya.</p>
   
