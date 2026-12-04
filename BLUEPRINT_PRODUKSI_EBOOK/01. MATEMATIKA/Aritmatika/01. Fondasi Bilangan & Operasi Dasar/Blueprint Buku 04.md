@@ -374,19 +374,17 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami keluarga fakta, pengertian pokok hubungan pembagian dan perkalian perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 12 permen yang dibagi rata ke 4 anak memberi 3 permen kepada setiap anak.</p>
+  <p>Pada hubungan pembagian dan perkalian, pokok keluarga fakta tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 4, 4, dan 16. Pengerjaan: 4x4 = 16; kebalikannya 16÷4 = 4 dan 16÷4 = 4. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab keluarga fakta berjalan sebagai berikut. Pertama-tama baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 18÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 18÷3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan keluarga fakta untuk 4, 4, dan 16. Pengerjaan: 4x4 = 16; kebalikannya 16÷4 = 4 dan 16÷4 = 4. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan keluarga fakta untuk 4, 5, dan 20" dan cocokkan hasilnya dengan kunci 4x5 = 20.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷3 dengan pengurangan berulang: 18 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 6 kali pengurangan, jadi 18÷3 = 6. Latihan: hitung 21÷3. Kunci: 7.</p>
+  <p>Contoh: tuliskan keluarga fakta untuk 4, 4, dan 16. Pengerjaan: 4x4 = 16; kebalikannya 16÷4 = 4 dan 16÷4 = 4. Latihan: tuliskan keluarga fakta untuk 4, 5, dan 20. Kunci: 4x5 = 20; 20÷4 = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada keluarga fakta; pokok "Memeriksa hasil bagi dengan kali" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil bagi dengan kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab keluarga fakta., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat keluarga fakta ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 18÷3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat keluarga fakta ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 16÷4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -403,19 +401,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hasil bagi dengan kali, pengertian pokok hubungan pembagian dan perkalian perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 42 kelereng yang dibagi rata ke 6 anak memberi 7 kelereng kepada setiap anak.</p>
+  <p>Pada hubungan pembagian dan perkalian, pokok memeriksa hasil bagi dengan kali tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 7, 4, dan 28. Pengerjaan: 7x4 = 28; kebalikannya 28÷7 = 4 dan 28÷4 = 7. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil bagi dengan kali, urutan pengerjaannya begini. Mula-mula baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 18÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 18÷6.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tuliskan keluarga fakta untuk 7, 4, dan 28. Pengerjaan: 7x4 = 28; kebalikannya 28÷7 = 4 dan 28÷4 = 7. — lalu mengulangi langkah yang sama pada latihan "tuliskan keluarga fakta untuk 7, 5, dan 35" dan memeriksa jawaban akhir terhadap kunci 7x5 = 35.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷6 dengan pengurangan berulang: 18 − 6 − 6 − 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Latihan: hitung 24÷6. Kunci: 4.</p>
+  <p>Contoh: tuliskan keluarga fakta untuk 7, 4, dan 28. Pengerjaan: 7x4 = 28; kebalikannya 28÷7 = 4 dan 28÷4 = 7. Latihan: tuliskan keluarga fakta untuk 7, 5, dan 35. Kunci: 7x5 = 35; 35÷7 = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil bagi dengan kali. Materi "Mengisi bilangan yang hilang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Keluarga fakta", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengisi bilangan yang hilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab memeriksa hasil bagi dengan kali., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil bagi dengan kali ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 18÷6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada memeriksa hasil bagi dengan kali ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Obatnya, pengerjaan 28÷7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -432,11 +428,11 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada mengisi bilangan yang hilang: Ilustrasinya, 15 stiker yang dibagi rata ke 5 anak memberi 3 stiker kepada setiap anak.</p>
+  <p>Pada hubungan pembagian dan perkalian, pokok mengisi bilangan yang hilang tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 4, 6, dan 24. Pengerjaan: 4x6 = 24; kebalikannya 24÷4 = 6 dan 24÷6 = 4. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengisi bilangan yang hilang, urutan pengerjaannya begini. Mula-mula baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 27÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 27÷3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan keluarga fakta untuk 4, 6, dan 24. Pengerjaan: 4x6 = 24; kebalikannya 24÷4 = 6 dan 24÷6 = 4. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan keluarga fakta untuk 4, 7, dan 28" dan cocokkan hasilnya dengan kunci 4x7 = 28.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10.</p>
+  <p>Contoh: tuliskan keluarga fakta untuk 4, 6, dan 24. Pengerjaan: 4x6 = 24; kebalikannya 24÷4 = 6 dan 24÷6 = 4. Latihan: tuliskan keluarga fakta untuk 4, 7, dan 28. Kunci: 4x7 = 28; 28÷4 = 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengisi bilangan yang hilang. Materi "Memilih operasi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -466,19 +462,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memilih operasi, pengertian pokok hubungan pembagian dan perkalian perlu ditegaskan lebih dulu. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Ilustrasinya, 10 telur yang dibagi rata ke 2 anak memberi 5 telur kepada setiap anak.</p>
+  <p>Pada hubungan pembagian dan perkalian, pokok memilih operasi tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 5, 5, dan 25. Pengerjaan: 5x5 = 25; kebalikannya 25÷5 = 5 dan 25÷5 = 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memilih operasi mengikuti urutan tetap. Langkah awalnya baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 12÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 12÷3.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tuliskan keluarga fakta untuk 5, 5, dan 25. Pengerjaan: 5x5 = 25; kebalikannya 25÷5 = 5 dan 25÷5 = 5. — lalu mengulangi langkah yang sama pada latihan "tuliskan keluarga fakta untuk 5, 6, dan 30" dan memeriksa jawaban akhir terhadap kunci 5x6 = 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5.</p>
+  <p>Contoh: tuliskan keluarga fakta untuk 5, 5, dan 25. Pengerjaan: 5x5 = 25; kebalikannya 25÷5 = 5 dan 25÷5 = 5. Latihan: tuliskan keluarga fakta untuk 5, 6, dan 30. Kunci: 5x6 = 30; 30÷5 = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih operasi; kelanjutannya pada "Soal dua arah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Mengisi bilangan yang hilang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal dua arah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat memilih operasi ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 12÷3 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat memilih operasi ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 25÷5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -495,11 +489,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada soal dua arah: Ilustrasinya, 20 pensil yang dibagi rata ke 4 anak memberi 5 pensil kepada setiap anak. Sisi khas soal dua arah tampak ketika 20 apel yang dibagi rata ke 4 anak memberi 5 apel kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 30 telur yang dibagi rata ke 5 anak memberi 6 telur kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: 12 kelereng yang dibagi rata ke 3 anak memberi 4 kelereng kepada setiap anak; gambaran itu menegaskan sisi soal dua arah yang tidak ditekankan subbab lain.</p>
+  <p>Pada hubungan pembagian dan perkalian, pokok soal dua arah tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 6, 7, dan 42. Pengerjaan: 6x7 = 42; kebalikannya 42÷6 = 7 dan 42÷7 = 6. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal dua arah mengikuti urutan tetap. Pertama-tama baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 42÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 42÷6.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan keluarga fakta untuk 6, 7, dan 42. Pengerjaan: 6x7 = 42; kebalikannya 42÷6 = 7 dan 42÷7 = 6. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan keluarga fakta untuk 6, 8, dan 48" dan cocokkan hasilnya dengan kunci 6x8 = 48.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 42÷6 dengan pengurangan berulang: 42 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 7 kali pengurangan, jadi 42÷6 = 7. Latihan: hitung 48÷6. Kunci: 8.</p>
+  <p>Contoh: tuliskan keluarga fakta untuk 6, 7, dan 42. Pengerjaan: 6x7 = 42; kebalikannya 42÷6 = 7 dan 42÷7 = 6. Latihan: tuliskan keluarga fakta untuk 6, 8, dan 48. Kunci: 6x8 = 48; 48÷6 = 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas soal dua arah; kelanjutannya pada "penerapan Keluarga fakta pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -529,19 +523,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Tekanan subbab ini ada pada penerapan Keluarga fakta pada soal sehari-hari: Ilustrasinya, 12 stiker yang dibagi rata ke 3 anak memberi 4 stiker kepada setiap anak.</p>
+  <p>Pada hubungan pembagian dan perkalian, pokok penerapan keluarga fakta pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Rina membagikan 56 permen sama rata kepada 8 temannya. Pengerjaan: 56÷8 = 7, jadi tiap teman menerima 7 permen. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Keluarga fakta pada soal sehari-hari mengikuti urutan tetap. Langkah awalnya baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 30÷5 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 30÷5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Rina membagikan 56 permen sama rata kepada 8 temannya. Pengerjaan: 56÷8 = 7, jadi tiap teman menerima 7 permen. — lalu mengulangi langkah yang sama pada latihan "Rina membagikan 64 permen sama rata kepada 8 temannya" dan memeriksa jawaban akhir terhadap kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7.</p>
+  <p>Contoh: Rina membagikan 56 permen sama rata kepada 8 temannya. Pengerjaan: 56÷8 = 7, jadi tiap teman menerima 7 permen. Latihan: Rina membagikan 64 permen sama rata kepada 8 temannya. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Keluarga fakta pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Keluarga fakta" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Soal dua arah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Keluarga fakta". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok hubungan pembagian dan perkalian pada subbab penerapan keluarga fakta pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Keluarga fakta pada soal sehari-hari ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 30÷5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat penerapan Keluarga fakta pada soal sehari-hari ialah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Karena itu hasil pengerjaan 56÷8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -558,11 +550,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Keluarga fakta: Ilustrasinya, 54 apel yang dibagi rata ke 6 anak memberi 9 apel kepada setiap anak.</p>
+  <p>Pada hubungan pembagian dan perkalian, pokok pemeriksaan hasil pekerjaan tentang keluarga fakta tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 25÷5 tentang keluarga fakta. Pengerjaan: 5x5 = 25; kebalikannya 25÷5 = 5 dan 25÷5 = 5; 5x5 = 25, jadi pengerjaan benar. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Keluarga fakta mengikuti urutan tetap. Pertama-tama baca pengertian hubungan pembagian dan perkalian dan perhatikan pengerjaan 118 + 66 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 184; pengerjaan balik 184 − 66 = 118 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 25÷5 tentang keluarga fakta. Pengerjaan: 5x5 = 25; kebalikannya 25÷5 = 5 dan 25÷5 = 5; 5x5 = 25, jadi pengerjaan benar. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 30÷5" dan cocokkan hasilnya dengan kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 24÷6 tentang keluarga fakta. Pengerjaan: kali balik 6×4 = 24 sama dengan bilangan yang dibagi, jadi hasil bagi 4 benar. Latihan: periksa 30÷6. Kunci: 5, dan kali baliknya 6×5 = 30.</p>
+  <p>Contoh: periksa pengerjaan 25÷5 tentang keluarga fakta. Pengerjaan: 5x5 = 25; kebalikannya 25÷5 = 5 dan 25÷5 = 5; 5x5 = 25, jadi pengerjaan benar. Latihan: periksa 30÷5. Kunci: 6, dan cek baliknya memberi 5x6 = 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Keluarga fakta; sambungan materinya diteruskan pada bab berikutnya, "Pembagian oleh satu dan dirinya sendiri".</p>
   <h4>Keterkaitan</h4>
@@ -599,11 +591,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Dalam subbab ini pengertian tersebut difokuskan pada dibagi satu: Ilustrasinya, 4×1 tetap bernilai 4, sedangkan 4×0 langsung runtuh menjadi 0. Satu gambaran yang hanya dibahas di sini: 5×1 tetap bernilai 5, sedangkan 5×0 langsung runtuh menjadi 0. Dari gambaran itu pembaca melihat wujud nyata dibagi satu dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 12×1 tetap bernilai 12, sedangkan 12×0 langsung runtuh menjadi 0; keadaan tersebut menjadi ciri dibagi satu pada bab ini. Sisi khas dibagi satu tampak ketika 5×1 tetap bernilai 5, sedangkan 5×0 langsung runtuh menjadi 0. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 11×1 tetap bernilai 11, sedangkan 11×0 langsung runtuh menjadi 0. Dari gambaran itu pembaca melihat wujud nyata dibagi satu dalam bab ini. Satu gambaran yang hanya dibahas di sini: 6×1 tetap bernilai 6, sedangkan 6×0 langsung runtuh menjadi 0. Dari gambaran itu pembaca melihat wujud nyata dibagi satu dalam bab ini. Satu gambaran yang hanya dibahas di sini: 7×1 tetap bernilai 7, sedangkan 7×0 langsung runtuh menjadi 0. Dari gambaran itu pembaca melihat wujud nyata dibagi satu dalam bab ini. Catatan pembeda subbab ini: 4×1 tetap bernilai 4, sedangkan 4×0 langsung runtuh menjadi 0; gambaran itu menegaskan sisi dibagi satu yang tidak ditekankan subbab lain. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 6×1 tetap bernilai 6, sedangkan 6×0 langsung runtuh menjadi 0; keadaan tersebut menjadi ciri dibagi satu pada bab ini.</p>
+  <p>Pada pembagian oleh satu dan dirinya sendiri, pokok dibagi satu tampak pada pengerjaan contoh subbab ini: hitung 30÷1. Pengerjaan: membagi dengan satu tidak mengubah bilangan, jadi 30÷1 = 30. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan dibagi satu mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian oleh satu dan dirinya sendiri dan perhatikan pengerjaan 6×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 30÷1. Pengerjaan: membagi dengan satu tidak mengubah bilangan, jadi 30÷1 = 30. — lalu mengulangi langkah yang sama pada latihan "hitung 33÷1" dan memeriksa jawaban akhir terhadap kunci 33.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11. Wujud lain persoalan yang sama dialami Eko di lapangan kampung: hitung 10×1, 10×0, dan 10÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 10×1 = 10 dan 10÷1 = 10; nol menghapus hasil kali, jadi 10×0 = 0. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang dibagi satu tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: hitung 30÷1. Pengerjaan: membagi dengan satu tidak mengubah bilangan, jadi 30÷1 = 30. Latihan: hitung 33÷1. Kunci: 33.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas dibagi satu; kelanjutannya pada "Dibagi dirinya sendiri" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -633,11 +625,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Tekanan subbab ini ada pada dibagi dirinya sendiri: Ilustrasinya, 9×1 tetap bernilai 9, sedangkan 9×0 langsung runtuh menjadi 0.</p>
+  <p>Pada pembagian oleh satu dan dirinya sendiri, pokok dibagi dirinya sendiri tampak pada pengerjaan contoh subbab ini: hitung 30÷30. Pengerjaan: bilangan dibagi dirinya sendiri selalu satu, jadi 30÷30 = 1. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk dibagi dirinya sendiri, urutan pengerjaannya begini. Langkah awalnya baca pengertian pembagian oleh satu dan dirinya sendiri dan perhatikan pengerjaan 10×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satu tidak mengubah bilangan, jadi 10×1 = 10 dan 10÷1 = 10; nol menghapus hasil kali, jadi 10×0 = 0.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 30÷30. Pengerjaan: bilangan dibagi dirinya sendiri selalu satu, jadi 30÷30 = 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 35÷35" dan cocokkan hasilnya dengan kunci 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 10×1, 10×0, dan 10÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 10×1 = 10 dan 10÷1 = 10; nol menghapus hasil kali, jadi 10×0 = 0. Latihan: hitung 15×0 dan 15×1. Kunci: 0 dan 15.</p>
+  <p>Contoh: hitung 30÷30. Pengerjaan: bilangan dibagi dirinya sendiri selalu satu, jadi 30÷30 = 1. Latihan: hitung 35÷35. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas dibagi dirinya sendiri; kelanjutannya pada "Nol dibagi bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -667,11 +659,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami nol dibagi bilangan, pengertian pokok pembagian oleh satu dan dirinya sendiri perlu ditegaskan lebih dulu. Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Ilustrasinya, 6×1 tetap bernilai 6, sedangkan 6×0 langsung runtuh menjadi 0.</p>
+  <p>Pada pembagian oleh satu dan dirinya sendiri, pokok nol dibagi bilangan tampak pada pengerjaan contoh subbab ini: hitung 0÷48. Pengerjaan: nol dibagi bilangan berapa pun tetap nol, jadi 0÷48 = 0. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan nol dibagi bilangan mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian oleh satu dan dirinya sendiri dan perhatikan pengerjaan 8×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satu tidak mengubah bilangan, jadi 8×1 = 8 dan 8÷1 = 8; nol menghapus hasil kali, jadi 8×0 = 0.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 0÷48. Pengerjaan: nol dibagi bilangan berapa pun tetap nol, jadi 0÷48 = 0. — lalu mengulangi langkah yang sama pada latihan "hitung 0÷50" dan memeriksa jawaban akhir terhadap kunci 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 8×1, 8×0, dan 8÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 8×1 = 8 dan 8÷1 = 8; nol menghapus hasil kali, jadi 8×0 = 0. Latihan: hitung 13×0 dan 13×1. Kunci: 0 dan 13.</p>
+  <p>Contoh: hitung 0÷48. Pengerjaan: nol dibagi bilangan berapa pun tetap nol, jadi 0÷48 = 0. Latihan: hitung 0÷50. Kunci: 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nol dibagi bilangan. Materi "Mengapa tidak bisa dibagi nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -703,11 +695,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada pembagian oleh satu dan dirinya sendiri, mengapa tidak bisa dibagi nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11. Perhatikan</p>
+  <p>Pada pembagian oleh satu dan dirinya sendiri, pokok mengapa tidak bisa dibagi nol tampak pada pengerjaan contoh subbab ini: mengapa 34÷0 tidak dapat dikerjakan. Pengerjaan: membagi dengan nol berarti mencari bilangan yang dikali 0 menghasilkan 34; tidak ada bilangan seperti itu karena semua bilangan kal Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengapa tidak bisa dibagi nol mengikuti alur contoh subbab ini: Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11. Perhatikan bahwa latihan tidak Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 11×0 dan 11×1" dan berhenti hanya bila kunci 0 dan 11 tercapai.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: mengapa 34÷0 tidak dapat dikerjakan. Pengerjaan: membagi dengan nol berarti mencari bilangan yang dikali 0 menghasilkan 34; tidak ada bilangan seperti itu karena semua bilangan kali 0 adalah 0, jadi 34÷0 tidak terdefinisi. Sesudah langkah itu dikuasai, terapkan pada latihan "mengapa 7÷0 tidak dapat dikerjakan" dan cocokkan hasilnya dengan kunci tidak terdefinisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6×1, 6×0, dan 6÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 6×1 = 6 dan 6÷1 = 6; nol menghapus hasil kali, jadi 6×0 = 0. Latihan: hitung 11×0 dan 11×1. Kunci: 0 dan 11. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: hitung 11×1, 11×0, dan 11÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 11×1 = 11 dan 11÷1 = 11; nol menghapus hasil kali, jadi 11×0 = 0. Keadaan keseharian semacam itu sengaja dipilih agar mengapa tidak bisa dibagi nol terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: mengapa 34÷0 tidak dapat dikerjakan. Pengerjaan: membagi dengan nol berarti mencari bilangan yang dikali 0 menghasilkan 34; tidak ada bilangan seperti itu karena semua bilangan kali 0 adalah 0, jadi 34÷0 tidak terdefinisi. Latihan: mengapa 7÷0 tidak dapat dikerjakan. Kunci: tidak terdefinisi, karena tidak ada bilangan yang dikali 0 menghasilkan 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada mengapa tidak bisa dibagi nol dalam pembagian oleh satu dan dirinya sendiri; pokok memeriksa aturan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -728,19 +720,17 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan satu tidak mengubah nilai pada perkalian dan pembagian, sedangkan nol membuat hasil kali selalu nol. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa aturan: Ilustrasinya, 12×1 tetap bernilai 12, sedangkan 12×0 langsung runtuh menjadi 0.</p>
+  <p>Pada pembagian oleh satu dan dirinya sendiri, pokok memeriksa aturan tampak pada pengerjaan contoh subbab ini: hitung 43÷1. Pengerjaan: membagi dengan satu tidak mengubah bilangan, jadi 43÷1 = 43. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa aturan berjalan sebagai berikut. Mula-mula baca pengertian pembagian oleh satu dan dirinya sendiri dan perhatikan pengerjaan 5×1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satu tidak mengubah bilangan, jadi 5×1 = 5 dan 5÷1 = 5; nol menghapus hasil kali, jadi 5×0 = 0.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 43÷1. Pengerjaan: membagi dengan satu tidak mengubah bilangan, jadi 43÷1 = 43. — lalu mengulangi langkah yang sama pada latihan "hitung 46÷1" dan memeriksa jawaban akhir terhadap kunci 46.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5×1, 5×0, dan 5÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 5×1 = 5 dan 5÷1 = 5; nol menghapus hasil kali, jadi 5×0 = 0. Latihan: hitung 10×0 dan 10×1. Kunci: 0 dan 10.</p>
+  <p>Contoh: hitung 43÷1. Pengerjaan: membagi dengan satu tidak mengubah bilangan, jadi 43÷1 = 43. Latihan: hitung 46÷1. Kunci: 46.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa aturan; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dengan sisa".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Mengapa tidak bisa dibagi nol" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dengan sisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian oleh satu dan dirinya sendiri pada subbab memeriksa aturan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5×1 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 43÷1 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
 </details>
@@ -1352,19 +1342,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian panjang membagi bilangan besar tempat demi tempat, dimulai dari tempat yang nilainya tertinggi. Dalam subbab ini pengertian tersebut difokuskan pada menurunkan angka berikutnya: Ilustrasinya, 12 telur yang dibagi rata ke 3 anak memberi 4 telur kepada setiap anak.</p>
+  <p>Pada pembagian panjang tiga angka, pokok menurunkan angka berikutnya tampak pada pengerjaan contoh subbab ini: hitung 232÷8. Pengerjaan: bagi bertahap: 232÷8 dicari dengan taksiran 29, periksa 8x29 = 232, tepat sama, jadi 232÷8 = 29. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menurunkan angka berikutnya berjalan sebagai berikut. Mula-mula baca pengertian pembagian panjang tiga angka dan perhatikan pengerjaan 292÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tebak hasil bagi 73; periksa 4×73 = 292, tepat sama, jadi 292÷4 = 73.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 232÷8. Pengerjaan: bagi bertahap: 232÷8 dicari dengan taksiran 29, periksa 8x29 = 232, tepat sama, jadi 232÷8 = 29. — lalu mengulangi langkah yang sama pada latihan "hitung 240÷8" dan memeriksa jawaban akhir terhadap kunci 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 292÷4. Pengerjaan: tebak hasil bagi 73; periksa 4×73 = 292, tepat sama, jadi 292÷4 = 73. Latihan: hitung 300÷4. Kunci: 75.</p>
+  <p>Contoh: hitung 232÷8. Pengerjaan: bagi bertahap: 232÷8 dicari dengan taksiran 29, periksa 8x29 = 232, tepat sama, jadi 232÷8 = 29. Latihan: hitung 240÷8. Kunci: 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menurunkan angka berikutnya; pokok "Hasil bagi dua angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Hasil bagi dua angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab menurunkan angka berikutnya., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menurunkan angka berikutnya ialah menurunkan angka berikutnya sebelum hasil bagi tempat sebelumnya ditulis. Karena itu hasil pengerjaan 292÷4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat menurunkan angka berikutnya ialah menurunkan angka berikutnya sebelum hasil bagi tempat sebelumnya ditulis. Karena itu hasil pengerjaan 232÷8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -1385,11 +1373,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hasil bagi dua angka berarti pokok yang dikerjakan pada contoh berikut dalam pembagian panjang tiga angka: Contoh: hitung 171÷3. Pengerjaan: tebak hasil bagi 57; periksa 3×57 = 171, tepat sama, jadi 171÷3 = 57. Latihan: hitung 177÷3. Kunci: 59.</p>
+  <p>Pada pembagian panjang tiga angka, pokok hasil bagi dua angka tampak pada pengerjaan contoh subbab ini: hitung 136÷4. Pengerjaan: bagi bertahap: 136÷4 dicari dengan taksiran 34, periksa 4x34 = 136, tepat sama, jadi 136÷4 = 34. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur hasil bagi dua angka: tiru pengerjaan contohnya (Contoh: hitung 171÷3. Pengerjaan: tebak hasil bagi 57; periksa 3×57 = 171, tepat sama, jadi 171÷3 = 57. Latihan: hitung 177÷3. Kunci: 59.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 136÷4. Pengerjaan: bagi bertahap: 136÷4 dicari dengan taksiran 34, periksa 4x34 = 136, tepat sama, jadi 136÷4 = 34. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 140÷4" dan cocokkan hasilnya dengan kunci 35.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 171÷3. Pengerjaan: tebak hasil bagi 57; periksa 3×57 = 171, tepat sama, jadi 171÷3 = 57. Latihan: hitung 177÷3. Kunci: 59.</p>
+  <p>Contoh: hitung 136÷4. Pengerjaan: bagi bertahap: 136÷4 dicari dengan taksiran 34, periksa 4x34 = 136, tepat sama, jadi 136÷4 = 34. Latihan: hitung 140÷4. Kunci: 35.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah hasil bagi dua angka saja; begitu pembahasan menyentuh nol di tengah hasil, wilayahnya berpindah ke subbab berikutnya dalam pembagian panjang tiga angka.</p>
   <h4>Keterkaitan</h4>
@@ -1410,11 +1398,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami nol di tengah hasil, pengertian pokok pembagian panjang tiga angka perlu ditegaskan lebih dulu. Pada pembagian panjang, hasil bagi dicari tempat demi tempat sambil menurunkan angka berikutnya. Ilustrasinya, 30 buku gambar yang dibagi rata ke 6 anak memberi 5 buku gambar kepada setiap anak.</p>
+  <p>Pada pembagian panjang tiga angka, pokok nol di tengah hasil tampak pada pengerjaan contoh subbab ini: hitung 270÷6. Pengerjaan: bagi bertahap: 270÷6 dicari dengan taksiran 45, periksa 6x45 = 270, tepat sama, jadi 270÷6 = 45. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk nol di tengah hasil, urutan pengerjaannya begini. Pertama-tama baca pengertian pembagian panjang tiga angka dan perhatikan pengerjaan 198÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tebak hasil bagi 33; periksa 6×33 = 198, tepat sama, jadi 198÷6 = 33.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 270÷6. Pengerjaan: bagi bertahap: 270÷6 dicari dengan taksiran 45, periksa 6x45 = 270, tepat sama, jadi 270÷6 = 45. — lalu mengulangi langkah yang sama pada latihan "hitung 276÷6" dan memeriksa jawaban akhir terhadap kunci 46.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 198÷6. Pengerjaan: tebak hasil bagi 33; periksa 6×33 = 198, tepat sama, jadi 198÷6 = 33. Latihan: hitung 210÷6. Kunci: 35.</p>
+  <p>Contoh: hitung 270÷6. Pengerjaan: bagi bertahap: 270÷6 dicari dengan taksiran 45, periksa 6x45 = 270, tepat sama, jadi 270÷6 = 45. Latihan: hitung 276÷6. Kunci: 46.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nol di tengah hasil. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1446,11 +1434,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada pembagian panjang tiga angka, memeriksa hasil dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 234÷6. Pengerjaan: tebak hasil bagi 39; periksa 6×39 = 234, tepat sama, jadi 234÷6 = 39. Latihan: hitung 246÷6. Kunci: 41.</p>
+  <p>Pada pembagian panjang tiga angka, pokok memeriksa hasil tampak pada pengerjaan contoh subbab ini: hitung 352÷8. Pengerjaan: bagi bertahap: 352÷8 dicari dengan taksiran 44, periksa 8x44 = 352, tepat sama, jadi 352÷8 = 44. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan memeriksa hasil mengikuti alur contoh subbab ini: Contoh: hitung 234÷6. Pengerjaan: tebak hasil bagi 39; periksa 6×39 = 234, tepat sama, jadi 234÷6 = 39. Latihan: hitung 246÷6. Kunci: 41. Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 246÷6" dan berhenti hanya bila kunci 41 tercapai.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 352÷8. Pengerjaan: bagi bertahap: 352÷8 dicari dengan taksiran 44, periksa 8x44 = 352, tepat sama, jadi 352÷8 = 44. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 360÷8" dan cocokkan hasilnya dengan kunci 45.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 234÷6. Pengerjaan: tebak hasil bagi 39; periksa 6×39 = 234, tepat sama, jadi 234÷6 = 39. Latihan: hitung 246÷6. Kunci: 41.</p>
+  <p>Contoh: hitung 352÷8. Pengerjaan: bagi bertahap: 352÷8 dicari dengan taksiran 44, periksa 8x44 = 352, tepat sama, jadi 352÷8 = 44. Latihan: hitung 360÷8. Kunci: 45.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada memeriksa hasil dalam pembagian panjang tiga angka; pokok cerita pembagian panjang sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1471,11 +1459,11 @@
     <li>Pada subbab ini ditekankan bahwa persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada pembagian panjang, hasil bagi dicari tempat demi tempat sambil menurunkan angka berikutnya. Dalam subbab ini pengertian tersebut difokuskan pada cerita pembagian panjang: Ilustrasinya, 36 kelereng yang dibagi rata ke 4 anak memberi 9 kelereng kepada setiap anak.</p>
+  <p>Pada pembagian panjang tiga angka, pokok cerita pembagian panjang tampak pada pengerjaan contoh subbab ini: hitung 110÷5. Pengerjaan: bagi bertahap: 110÷5 dicari dengan taksiran 22, periksa 5x22 = 110, tepat sama, jadi 110÷5 = 22. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab cerita pembagian panjang berjalan sebagai berikut. Mula-mula baca pengertian pembagian panjang tiga angka dan perhatikan pengerjaan 146÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tebak hasil bagi 73; periksa 2×73 = 146, tepat sama, jadi 146÷2 = 73.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 110÷5. Pengerjaan: bagi bertahap: 110÷5 dicari dengan taksiran 22, periksa 5x22 = 110, tepat sama, jadi 110÷5 = 22. — lalu mengulangi langkah yang sama pada latihan "hitung 115÷5" dan memeriksa jawaban akhir terhadap kunci 23.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 146÷2. Pengerjaan: tebak hasil bagi 73; periksa 2×73 = 146, tepat sama, jadi 146÷2 = 73. Latihan: hitung 150÷2. Kunci: 75.</p>
+  <p>Contoh: hitung 110÷5. Pengerjaan: bagi bertahap: 110÷5 dicari dengan taksiran 22, periksa 5x22 = 110, tepat sama, jadi 110÷5 = 22. Latihan: hitung 115÷5. Kunci: 23.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cerita pembagian panjang; kelanjutannya pada "penerapan Menurunkan angka berikutnya pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1505,19 +1493,17 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Menurunkan angka berikutnya pada soal sehari-hari, pengertian pokok pembagian panjang tiga angka perlu ditegaskan lebih dulu. Pada pembagian panjang, hasil bagi dicari tempat demi tempat sambil menurunkan angka berikutnya. Ilustrasinya, 48 stiker yang dibagi rata ke 6 anak memberi 8 stiker kepada setiap anak.</p>
+  <p>Pada pembagian panjang tiga angka, pokok penerapan menurunkan angka berikutnya pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Dodi membagikan 220 apel sama rata kepada 5 temannya. Pengerjaan: 220÷5 = 44, jadi tiap teman menerima 44 apel. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Menurunkan angka berikutnya pada soal sehari-hari, urutan pengerjaannya begini. Mula-mula baca pengertian pembagian panjang tiga angka dan perhatikan pengerjaan 294÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tebak hasil bagi 49; periksa 6×49 = 294, tepat sama, jadi 294÷6 = 49.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dodi membagikan 220 apel sama rata kepada 5 temannya. Pengerjaan: 220÷5 = 44, jadi tiap teman menerima 44 apel. Sesudah langkah itu dikuasai, terapkan pada latihan "Dodi membagikan 225 apel sama rata kepada 5 temannya" dan cocokkan hasilnya dengan kunci 45.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 294÷6. Pengerjaan: tebak hasil bagi 49; periksa 6×49 = 294, tepat sama, jadi 294÷6 = 49. Latihan: hitung 306÷6. Kunci: 51.</p>
+  <p>Contoh: Dodi membagikan 220 apel sama rata kepada 5 temannya. Pengerjaan: 220÷5 = 44, jadi tiap teman menerima 44 apel. Latihan: Dodi membagikan 225 apel sama rata kepada 5 temannya. Kunci: 45.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menurunkan angka berikutnya pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dengan bilangan puluhan".</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Cerita pembagian panjang" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dengan bilangan puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian panjang tiga angka pada subbab penerapan menurunkan angka berikutnya pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena menurunkan angka berikutnya sebelum hasil bagi tempat sebelumnya ditulis. Pada pengerjaan 294÷6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena menurunkan angka berikutnya sebelum hasil bagi tempat sebelumnya ditulis. Pada pengerjaan 220÷5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
 </details>
@@ -1541,11 +1527,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Pada subbab ini tekanan diberikan pada enam puluh dibagi tiga: Ilustrasinya, 6 kelereng yang dibagi rata ke 2 anak memberi 3 kelereng kepada setiap anak. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 18 telur yang dibagi rata ke 6 anak memberi 3 telur kepada setiap anak; keadaan tersebut menjadi ciri enam puluh dibagi tiga pada bab ini. Catatan pembeda subbab ini: 30 pensil yang dibagi rata ke 6 anak memberi 5 pensil kepada setiap anak; gambaran itu menegaskan sisi enam puluh dibagi tiga yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: 12 jeruk yang dibagi rata ke 3 anak memberi 4 jeruk kepada setiap anak; gambaran itu menegaskan sisi enam puluh dibagi tiga yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 10 permen yang dibagi rata ke 2 anak memberi 5 permen kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas enam puluh dibagi tiga tampak ketika 24 kelereng yang dibagi rata ke 3 anak memberi 8 kelereng kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 45 jeruk yang dibagi rata ke 5 anak memberi 9 jeruk kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata enam puluh dibagi tiga dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 15 permen yang dibagi rata ke 3 anak memberi 5 permen kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 30 permen yang dibagi rata ke 6 anak memberi 5 permen kepada setiap anak; keadaan tersebut menjadi ciri enam puluh dibagi tiga pada bab ini.</p>
+  <p>Pada pembagian dengan bilangan puluhan, pokok enam puluh dibagi tiga tampak pada pengerjaan contoh subbab ini: hitung 120÷20. Pengerjaan: abaikan nol pembagi dulu: 12÷2 = 6, jadi 120÷20 = 6; periksa 20x6 = 120. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab enam puluh dibagi tiga berjalan sebagai berikut. Langkah awalnya baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 21÷3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 21÷3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 120÷20. Pengerjaan: abaikan nol pembagi dulu: 12÷2 = 6, jadi 120÷20 = 6; periksa 20x6 = 120. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 140÷20" dan cocokkan hasilnya dengan kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Maya: hitung 54÷6 dengan pengurangan berulang: 54 − 6 − 6 − 6 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 9 kali pengurangan, jadi 54÷6 = 9. Keadaan tambahan ini memperlihatkan bahwa enam puluh dibagi tiga bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Bima di halaman sekolah menghadapi keadaan ini: hitung 28÷4 dengan pengurangan berulang: 28 − 4 − 4 − 4 − 4 − 4 − 4 − 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. Keadaan keseharian semacam itu sengaja dipilih agar enam puluh dibagi tiga terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: hitung 120÷20. Pengerjaan: abaikan nol pembagi dulu: 12÷2 = 6, jadi 120÷20 = 6; periksa 20x6 = 120. Latihan: hitung 140÷20. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada enam puluh dibagi tiga; pokok "Memecah puluhan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1577,11 +1563,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada pembagian dengan bilangan puluhan, memecah puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8. Angka 7 dan 5 pada latihan sengaja d</p>
+  <p>Pada pembagian dengan bilangan puluhan, pokok memecah puluhan tampak pada pengerjaan contoh subbab ini: hitung 120÷40. Pengerjaan: abaikan nol pembagi dulu: 12÷4 = 3, jadi 120÷40 = 3; periksa 40x3 = 120. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan memecah puluhan mengikuti alur contoh subbab ini: Contoh: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Latihan: hitung 24÷3. Kunci: 8.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 120÷40. Pengerjaan: abaikan nol pembagi dulu: 12÷4 = 3, jadi 120÷40 = 3; periksa 40x3 = 120. — lalu mengulangi langkah yang sama pada latihan "hitung 160÷40" dan memeriksa jawaban akhir terhadap kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Pengerjaan: tiap pengurangan mengurangi 3 sampai habis. Latihan: hitung 30÷3. Kunci: 10.</p>
+  <p>Contoh: hitung 120÷40. Pengerjaan: abaikan nol pembagi dulu: 12÷4 = 3, jadi 120÷40 = 3; periksa 40x3 = 120. Latihan: hitung 160÷40. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada memecah puluhan dalam pembagian dengan bilangan puluhan; pokok pembagian bertahap sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1602,11 +1588,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada pembagian bertahap: Ilustrasinya, 16 jeruk yang dibagi rata ke 4 anak memberi 4 jeruk kepada setiap anak.</p>
+  <p>Pada pembagian dengan bilangan puluhan, pokok pembagian bertahap tampak pada pengerjaan contoh subbab ini: hitung 90÷30. Pengerjaan: abaikan nol pembagi dulu: 9÷3 = 3, jadi 90÷30 = 3; periksa 30x3 = 90. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pembagian bertahap mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 16÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 16÷2.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 90÷30. Pengerjaan: abaikan nol pembagi dulu: 9÷3 = 3, jadi 90÷30 = 3; periksa 30x3 = 90. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 120÷30" dan cocokkan hasilnya dengan kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷2 dengan pengurangan berulang: 16 − 2 − 2 − 2 − 2 − 2 − 2 − 2 − 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8. Latihan: hitung 18÷2. Kunci: 9.</p>
+  <p>Contoh: hitung 90÷30. Pengerjaan: abaikan nol pembagi dulu: 9÷3 = 3, jadi 90÷30 = 3; periksa 30x3 = 90. Latihan: hitung 120÷30. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pembagian bertahap; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1628,32 +1614,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai pembagian dengan bilangan puluhan.</p>
+  <p>Di akhir subbab memeriksa hasil pada pembagian dengan bilangan puluhan, pembaca mampu menangani pokok memeriksa hasil secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 120÷30" sampai memperoleh kunci 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti pembagian dengan bilangan puluhan yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah memeriksa hasil sebagaimana dipakai dalam pembagian dengan bilangan puluhan, bukan kedudukan subbab ini di antara tetangganya.</li>
     <li>Pengerjaan 21÷3 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa hasil — latihan "hitung 120÷30" wajib dihitung sendiri sebelum dicocokkan dengan kunci 4.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 27 pensil yang dibagi rata ke 3 anak memberi 9 pensil kepada setiap anak. Pembeda nyatanya terletak pada keadaan berikut: 12 permen yang dibagi rata ke 3 anak memberi 4 permen kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus. Satu gambaran yang hanya dibahas di sini: 27 stiker yang dibagi rata ke 3 anak memberi 9 stiker kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini. Satu gambaran yang hanya dibahas di sini: 18 kelereng yang dibagi rata ke 2 anak memberi 9 kelereng kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 36 telur yang dibagi rata ke 6 anak memberi 6 telur kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas memeriksa hasil tampak ketika 10 kelereng yang dibagi rata ke 2 anak memberi 5 kelereng kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 48 apel yang dibagi rata ke 6 anak memberi 8 apel kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus. Catatan pembeda subbab ini: 16 jeruk yang dibagi rata ke 4 anak memberi 4 jeruk kepada setiap anak; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 28 permen yang dibagi rata ke 4 anak memberi 7 permen kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Pada pembagian dengan bilangan puluhan, memeriksa hasil dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 90÷30. Pengerjaan: abaikan nol pembagi dulu: 9÷3 = 3, jadi 90÷30 = 3; periksa 30x3 = 90. Latihan: hitung 120÷30. Kunci: 4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil mengikuti urutan tetap. Langkah awalnya baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 21÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 21÷3.</p>
+  <p>Kerjakan memeriksa hasil mengikuti alur contoh subbab ini: Contoh: hitung 90÷30. Pengerjaan: abaikan nol pembagi dulu: 9÷3 = 3, jadi 90÷30 = 3; periksa 30x3 = 90. Latihan: hitung 120÷30. Kunci: 4. Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 120÷30" dan berhenti hanya bila kunci 4 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Pengerjaan: tiap pengurangan mengurangi 3 sampai habis. Latihan: hitung 30÷3. Kunci: 10.</p>
+  <p>Contoh: hitung 90÷30. Pengerjaan: abaikan nol pembagi dulu: 9÷3 = 3, jadi 90÷30 = 3; periksa 30x3 = 90. Latihan: hitung 120÷30. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Cerita pembagian rata" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Cakupan subbab ini berhenti pada memeriksa hasil dalam pembagian dengan bilangan puluhan; pokok cerita pembagian rata sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Pembagian bertahap" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Cerita pembagian rata". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Subbab ini menyambung pembagian bertahap yang sudah dikuasai pembaca, lalu mengarah pada cerita pembagian rata. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab memeriksa hasil.</p>
   </details>
 
   <details>
@@ -1662,32 +1641,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu cerita pembagian rata sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil cerita pembagian rata dalam rangkaian pembagian dengan bilangan puluhan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 140÷20" berkunci 7 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama pembagian dengan bilangan puluhan dibedah dari sisi cerita pembagian rata</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah cerita pembagian rata: pengertian, pengerjaan, dan pemeriksaannya di dalam pembagian dengan bilangan puluhan.</li>
     <li>Keterampilan mengerjakan pengerjaan seperti 18÷6 beserta variasinya yang sejenis</li>
-    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
+    <li>Kebiasaan memeriksa kembali jawaban cerita pembagian rata dengan jalan balik, terutama sesudah mengerjakan "hitung 140÷20" yang berkunci 7.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada cerita pembagian rata: Ilustrasinya, 40 kelereng yang dibagi rata ke 5 anak memberi 8 kelereng kepada setiap anak.</p>
+  <p>Cerita pembagian rata berarti pokok yang dikerjakan pada contoh berikut dalam pembagian dengan bilangan puluhan: Contoh: hitung 120÷20. Pengerjaan: abaikan nol pembagi dulu: 12÷2 = 6, jadi 120÷20 = 6; periksa 20x6 = 120. Latihan: hitung 140÷20. Kunci: 7. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab cerita pembagian rata berjalan sebagai berikut. Mula-mula baca pengertian pembagian dengan bilangan puluhan dan perhatikan pengerjaan 18÷6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 18÷6.</p>
+  <p>Prosedur cerita pembagian rata: tiru pengerjaan contohnya (Contoh: hitung 120÷20. Pengerjaan: abaikan nol pembagi dulu: 12÷2 = 6, jadi 120÷20 = 6; periksa 20x6 = 120. Latihan: hitung 140÷20. Kunci: 7.), terapkan langkah yang sama pada latihan "hitung 140÷20", lalu cocokkan hasilnya dengan kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷6 dengan pengurangan berulang: 18 − 6 − 6 − 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Latihan: hitung 24÷6. Kunci: 4.</p>
+  <p>Contoh: hitung 120÷20. Pengerjaan: abaikan nol pembagi dulu: 12÷2 = 6, jadi 120÷20 = 6; periksa 20x6 = 120. Latihan: hitung 140÷20. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada cerita pembagian rata; sambungan materinya diteruskan pada bab berikutnya, "Pembagian dan pecahan".</p>
+  <p>Yang diselesaikan di sini ialah cerita pembagian rata saja; begitu pembahasan menyentuh hasil bagi sebagai pecahan, wilayahnya berpindah ke subbab berikutnya dalam pembagian dengan bilangan puluhan.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembagian dan pecahan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab cerita pembagian rata., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Sesudah memeriksa hasil, pembahasan bergerak ke cerita pembagian rata dan hasilnya menjadi modal memasuki hasil bagi sebagai pecahan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan bilangan puluhan pada subbab cerita pembagian rata.</p>
   </details>
 
 </details>
@@ -1931,17 +1903,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada pembagian rata dalam kehidupan, membagi permen dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7. Angka 6 dan 6 pada latihan sengaja dipil</p>
+  <p>Pada pembagian rata dalam kehidupan, pokok membagi permen tampak pada pengerjaan contoh subbab ini: hitung 42÷7. Pengerjaan: dengan pengurangan berulang: 42 - 7 - 7 - 7 - 7 - 7 - 7 berhenti setelah 6 kali pengurangan, jadi 42÷7 = 6. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan membagi permen mengikuti alur contoh subbab ini: Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 42÷7. Pengerjaan: dengan pengurangan berulang: 42 - 7 - 7 - 7 - 7 - 7 - 7 berhenti setelah 6 kali pengurangan, jadi 42÷7 = 6. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 49÷7" dan cocokkan hasilnya dengan kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Latihan: hitung 35÷5. Kunci: 7.</p>
+  <p>Contoh: hitung 42÷7. Pengerjaan: dengan pengurangan berulang: 42 - 7 - 7 - 7 - 7 - 7 - 7 berhenti setelah 6 kali pengurangan, jadi 42÷7 = 6. Latihan: hitung 49÷7. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada membagi permen dalam pembagian rata dalam kehidupan; pokok membentuk kelompok sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang hasil bagi sebagai pecahan yang sudah dikuasai pembaca, lalu mengarah pada membentuk kelompok. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian rata dalam kehidupan pada subbab membagi permen.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada membagi permen ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 35÷5" dari syaratnya, lalu cocokkan dengan kunci 7.</p>
+  <p>Kesalahan umum Kesalahan yang kerap muncul pada membagi permen ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 42÷7" dari syaratnya, lalu cocokkan dengan kunci 7.</p>
   </details>
 
   <details>
@@ -1960,11 +1932,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membentuk kelompok berarti pokok yang dikerjakan pada contoh berikut dalam pembagian rata dalam kehidupan: Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada pembagian rata dalam kehidupan, pokok membentuk kelompok tampak pada pengerjaan contoh subbab ini: hitung 28÷4. Pengerjaan: dengan pengurangan berulang: 28 - 4 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membentuk kelompok: tiru pengerjaan contohnya (Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5.), terapkan langkah yang sama pada latihan "hitung 20÷4", lalu cocokkan hasilnya dengan kunci 5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 28÷4. Pengerjaan: dengan pengurangan berulang: 28 - 4 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. — lalu mengulangi langkah yang sama pada latihan "hitung 32÷4" dan memeriksa jawaban akhir terhadap kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 16÷4 dengan pengurangan berulang: 16 − 4 − 4 − 4 − 4 berhenti setelah 4 kali pengurangan, jadi 16÷4 = 4. Latihan: hitung 20÷4. Kunci: 5.</p>
+  <p>Contoh: hitung 28÷4. Pengerjaan: dengan pengurangan berulang: 28 - 4 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. Latihan: hitung 32÷4. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah membentuk kelompok saja; begitu pembahasan menyentuh mengisi kotak, wilayahnya berpindah ke subbab berikutnya dalam pembagian rata dalam kehidupan.</p>
   <h4>Keterkaitan</h4>
@@ -1995,11 +1967,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud mengisi kotak di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 25÷5 dengan pengurangan berulang: 25 − 5 − 5 − 5 − 5 − 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6. — dan pengertian itu tidak dicampur dengan pokok sisa yang tidak terbagi maupun membentuk kelompok.</p>
+  <p>Pada pembagian rata dalam kehidupan, pokok mengisi kotak tampak pada pengerjaan contoh subbab ini: hitung 27÷3. Pengerjaan: dengan pengurangan berulang: 27 - 3 - 3 - 3 - 3 - 3 - 3 - 3 - 3 - 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok mengisi kotak ialah membaca contohnya sampai tuntas (Contoh: hitung 25÷5 dengan pengurangan berulang: 25 − 5 − 5 − 5 − 5 − 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6.), mengulangi langkah yang sama pada "hitung 30÷5", dan memeriksa jawaban akhir terhadap kunci 6.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 27÷3. Pengerjaan: dengan pengurangan berulang: 27 - 3 - 3 - 3 - 3 - 3 - 3 - 3 - 3 - 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 30÷3" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 25÷5 dengan pengurangan berulang: 25 − 5 − 5 − 5 − 5 − 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6.</p>
+  <p>Contoh: hitung 27÷3. Pengerjaan: dengan pengurangan berulang: 27 - 3 - 3 - 3 - 3 - 3 - 3 - 3 - 3 - 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup mengisi kotak pada pembagian rata dalam kehidupan dibatasi sampai latihan berkunci 6; bahasan sisa yang tidak terbagi dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2026,11 +1998,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sisa yang tidak terbagi di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 29÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 29 ialah 4×7 = 28; sisanya 29 − 28 = 1; jadi hasil bagi 7 sisa 1. Latihan: hitung 33÷4. Kunci: hasil bagi 8 sisa 1. Angka  — dan pengertian itu tidak dicampur dengan pokok menulis kesimpulan maupun mengisi kotak.</p>
+  <p>Pada pembagian rata dalam kehidupan, pokok sisa yang tidak terbagi tampak pada pengerjaan contoh subbab ini: hitung 25÷5. Pengerjaan: dengan pengurangan berulang: 25 - 5 - 5 - 5 - 5 - 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok sisa yang tidak terbagi ialah membaca contohnya sampai tuntas (Contoh: hitung 29÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 29 ialah 4×7 = 28; sisanya 29 − 28 = 1; jadi hasil bagi 7 sisa 1. Latihan: hitung 33÷4. Kunci: hasil b), mengulangi langkah yang sama pada "hitung 33÷4", dan memeriksa jawaban akhir terhadap kunci hasil bagi 8 sisa 1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 25÷5. Pengerjaan: dengan pengurangan berulang: 25 - 5 - 5 - 5 - 5 - 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. — lalu mengulangi langkah yang sama pada latihan "hitung 30÷5" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 29÷4. Pengerjaan: kelipatan 4 yang paling dekat tanpa melebihi 29 ialah 4×7 = 28; sisanya 29 − 28 = 1; jadi hasil bagi 7 sisa 1. Latihan: hitung 33÷4. Kunci: hasil bagi 8 sisa 1.</p>
+  <p>Contoh: hitung 25÷5. Pengerjaan: dengan pengurangan berulang: 25 - 5 - 5 - 5 - 5 - 5 berhenti setelah 5 kali pengurangan, jadi 25÷5 = 5. Latihan: hitung 30÷5. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup sisa yang tidak terbagi pada pembagian rata dalam kehidupan dibatasi sampai latihan berkunci hasil bagi 8 sisa 1; bahasan menulis kesimpulan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2047,15 +2019,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok pembagian rata dalam kehidupan ditinjau khusus lewat menulis kesimpulan</li>
-    <li>Keterampilan menuntaskan "tuliskan "delapan puluh lima" sebagai lambang." dalam konteks pembagian rata dalam kehidupan sampai memperoleh kunci 85</li>
+    <li>Keterampilan menuntaskan "hitung 63÷7"delapan puluh lima" sebagai lambang." dalam konteks pembagian rata dalam kehidupan sampai memperoleh kunci 9</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Dalam subbab ini pengertian tersebut difokuskan pada menulis kesimpulan: Ilustrasinya, 54 stiker yang dibagi rata ke 6 anak memberi 9 stiker kepada setiap anak.</p>
+  <p>Pada pembagian rata dalam kehidupan, pokok menulis kesimpulan tampak pada pengerjaan contoh subbab ini: hitung 56÷7. Pengerjaan: dengan pengurangan berulang: 56 - 7 - 7 - 7 - 7 - 7 - 7 - 7 - 7 berhenti setelah 8 kali pengurangan, jadi 56÷7 = 8. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis kesimpulan mengikuti urutan tetap. Mula-mula baca pengertian pembagian rata dalam kehidupan dan perhatikan pengerjaan menulis kesimpulan pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 68 dibaca "enam puluh delapan" karena angka 6 menempati puluhan dan 8 menempati satuan; sebutan "tujuh puluh lima" ditulis 75.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 56÷7. Pengerjaan: dengan pengurangan berulang: 56 - 7 - 7 - 7 - 7 - 7 - 7 - 7 - 7 berhenti setelah 8 kali pengurangan, jadi 56÷7 = 8. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 63÷7" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 68 lalu tuliskan sebutan "tujuh puluh lima" menjadi lambang. Pengerjaan: 68 dibaca "enam puluh delapan" karena angka 6 menempati puluhan dan 8 menempati satuan; sebutan "tujuh puluh lima" ditulis 75. Latihan: tuliskan "delapan puluh lima" sebagai lambang. Kunci: 85.</p>
+  <p>Contoh: hitung 56÷7. Pengerjaan: dengan pengurangan berulang: 56 - 7 - 7 - 7 - 7 - 7 - 7 - 7 - 7 berhenti setelah 8 kali pengurangan, jadi 56÷7 = 8. Latihan: hitung 63÷7. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Taksiran hasil pembagian".</p>
   <h4>Keterkaitan</h4>
@@ -2278,11 +2250,11 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Dalam subbab ini pengertian tersebut difokuskan pada memilih pembagian: Ilustrasinya, 35 pensil yang dibagi rata ke 5 anak memberi 7 pensil kepada setiap anak. Pembeda nyatanya terletak pada keadaan berikut: 40 jeruk yang dibagi rata ke 5 anak memberi 8 jeruk kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud memilih pembagian secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 20 telur yang dibagi rata ke 5 anak memberi 4 telur kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud memilih pembagian secara khusus. Catatan pembeda subbab ini: 8 telur yang dibagi rata ke 2 anak memberi 4 telur kepada setiap anak; gambaran itu menegaskan sisi memilih pembagian yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: 8 apel yang dibagi rata ke 2 anak memberi 4 apel kepada setiap anak; gambaran itu menegaskan sisi memilih pembagian yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 15 pensil yang dibagi rata ke 5 anak memberi 3 pensil kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: 15 apel yang dibagi rata ke 5 anak memberi 3 apel kepada setiap anak; gambaran itu menegaskan sisi memilih pembagian yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 18 buku gambar yang dibagi rata ke 2 anak memberi 9 buku gambar kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud memilih pembagian secara khusus. Sisi khas memilih pembagian tampak ketika 20 jeruk yang dibagi rata ke 5 anak memberi 4 jeruk kepada setiap anak. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Pada soal cerita pembagian, pokok memilih pembagian tampak pada pengerjaan contoh subbab ini: hitung 20÷4. Pengerjaan: dengan pengurangan berulang: 20 - 4 - 4 - 4 - 4 - 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memilih pembagian berjalan sebagai berikut. Mula-mula baca pengertian soal cerita pembagian dan perhatikan pengerjaan 27÷3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 27÷3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 20÷4. Pengerjaan: dengan pengurangan berulang: 20 - 4 - 4 - 4 - 4 - 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 24÷4" dan cocokkan hasilnya dengan kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Sebagai variasi, bayangkan Nina di dapur rumah menghadapi keadaan ini: hitung 21÷3 dengan pengurangan berulang: 21 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 7 kali pengurangan, jadi 21÷3 = 7. Keadaan keseharian semacam itu sengaja dipilih agar memilih pembagian terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: hitung 20÷4. Pengerjaan: dengan pengurangan berulang: 20 - 4 - 4 - 4 - 4 - 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Latihan: hitung 24÷4. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih pembagian. Materi "Membedakan banyak kelompok dan isi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2312,19 +2284,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Pada subbab ini tekanan diberikan pada membedakan banyak kelompok dan isi: Ilustrasinya, 20 permen yang dibagi rata ke 5 anak memberi 4 permen kepada setiap anak.</p>
+  <p>Pada soal cerita pembagian, pokok membedakan banyak kelompok dan isi tampak pada pengerjaan contoh subbab ini: hitung 40÷8. Pengerjaan: dengan pengurangan berulang: 40 - 8 - 8 - 8 - 8 - 8 berhenti setelah 5 kali pengurangan, jadi 40÷8 = 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membedakan banyak kelompok dan isi berjalan sebagai berikut. Mula-mula baca pengertian soal cerita pembagian dan perhatikan pengerjaan 40÷5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 40÷5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 40÷8. Pengerjaan: dengan pengurangan berulang: 40 - 8 - 8 - 8 - 8 - 8 berhenti setelah 5 kali pengurangan, jadi 40÷8 = 5. — lalu mengulangi langkah yang sama pada latihan "hitung 48÷8" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 40÷5 dengan pengurangan berulang: 40 − 5 − 5 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 8 kali pengurangan, jadi 40÷5 = 8. Latihan: hitung 45÷5. Kunci: 9.</p>
+  <p>Contoh: hitung 40÷8. Pengerjaan: dengan pengurangan berulang: 40 - 8 - 8 - 8 - 8 - 8 berhenti setelah 5 kali pengurangan, jadi 40÷8 = 5. Latihan: hitung 48÷8. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membedakan banyak kelompok dan isi. Materi "Kata kunci yang menyesatkan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Memilih pembagian" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Kata kunci yang menyesatkan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab membedakan banyak kelompok dan isi., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Pada pengerjaan 40÷5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Pada pengerjaan 40÷8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -2341,11 +2311,11 @@
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami kata kunci yang menyesatkan, pengertian pokok soal cerita pembagian perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 18 kelereng yang dibagi rata ke 2 anak memberi 9 kelereng kepada setiap anak.</p>
+  <p>Pada soal cerita pembagian, pokok kata kunci yang menyesatkan tampak pada pengerjaan contoh subbab ini: hitung 8÷2. Pengerjaan: dengan pengurangan berulang: 8 - 2 - 2 - 2 - 2 berhenti setelah 4 kali pengurangan, jadi 8÷2 = 4. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kata kunci yang menyesatkan mengikuti urutan tetap. Langkah awalnya baca pengertian soal cerita pembagian dan perhatikan pengerjaan 18÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 18÷3.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 8÷2. Pengerjaan: dengan pengurangan berulang: 8 - 2 - 2 - 2 - 2 berhenti setelah 4 kali pengurangan, jadi 8÷2 = 4. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 10÷2" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 18÷3 dengan pengurangan berulang: 18 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 6 kali pengurangan, jadi 18÷3 = 6. Latihan: hitung 21÷3. Kunci: 7.</p>
+  <p>Contoh: hitung 8÷2. Pengerjaan: dengan pengurangan berulang: 8 - 2 - 2 - 2 - 2 berhenti setelah 4 kali pengurangan, jadi 8÷2 = 4. Latihan: hitung 10÷2. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kata kunci yang menyesatkan; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2375,11 +2345,11 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa jawaban: Ilustrasinya, 9 pensil yang dibagi rata ke 3 anak memberi 3 pensil kepada setiap anak.</p>
+  <p>Pada soal cerita pembagian, pokok memeriksa jawaban tampak pada pengerjaan contoh subbab ini: hitung 20÷5. Pengerjaan: dengan pengurangan berulang: 20 - 5 - 5 - 5 - 5 berhenti setelah 4 kali pengurangan, jadi 20÷5 = 4. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa jawaban, urutan pengerjaannya begini. Langkah awalnya baca pengertian soal cerita pembagian dan perhatikan pengerjaan 6÷2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 6÷2.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 20÷5. Pengerjaan: dengan pengurangan berulang: 20 - 5 - 5 - 5 - 5 berhenti setelah 4 kali pengurangan, jadi 20÷5 = 4. — lalu mengulangi langkah yang sama pada latihan "hitung 25÷5" dan memeriksa jawaban akhir terhadap kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6÷2 dengan pengurangan berulang: 6 − 2 − 2 − 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3. Latihan: hitung 8÷2. Kunci: 4.</p>
+  <p>Contoh: hitung 20÷5. Pengerjaan: dengan pengurangan berulang: 20 - 5 - 5 - 5 - 5 berhenti setelah 4 kali pengurangan, jadi 20÷5 = 4. Latihan: hitung 25÷5. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2401,32 +2371,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis kesimpulan dengan tepat, sebagai bagian dari penguasaan soal cerita pembagian.</p>
+  <p>Pembaca yang menuntaskan menulis kesimpulan diharapkan sanggup bekerja sendiri pada soal cerita pembagian: ia menyelesaikan "hitung 24÷4" dan mencocokkannya dengan kunci 6.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Inti soal cerita pembagian yang menjadi perhatian di sini ialah menulis kesimpulan</li>
-    <li>Keterampilan menuntaskan "tuliskan "enam puluh" sebagai lambang." dalam konteks soal cerita pembagian sampai memperoleh kunci 60</li>
-    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah menulis kesimpulan pada soal cerita pembagian, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan menuntaskan "hitung 24÷4"enam puluh" sebagai lambang." dalam konteks soal cerita pembagian sampai memperoleh kunci 6</li>
+    <li>Ketelitian membedakan contoh dan latihan pada menulis kesimpulan: contoh memberi jalan, sedangkan "hitung 24÷4" menuntut hitungan baru berkunci 6.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, 14 stiker yang dibagi rata ke 2 anak memberi 7 stiker kepada setiap anak.</p>
+  <p>Yang dimaksud menulis kesimpulan di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 20÷4. Pengerjaan: dengan pengurangan berulang: 20 - 4 - 4 - 4 - 4 - 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Latihan: hitung 24÷4. Kunci: 6. — dan pengertian itu tidak dicampur dengan pokok sisa barang maupun memeriksa jawaban.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kesimpulan, urutan pengerjaannya begini. Langkah awalnya baca pengertian soal cerita pembagian dan perhatikan pengerjaan menulis kesimpulan pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 43 dibaca "empat puluh tiga" karena angka 4 menempati puluhan dan 3 menempati satuan; sebutan "lima puluh" ditulis 50.</p>
+  <p>Langkah pokok menulis kesimpulan ialah membaca contohnya sampai tuntas (Contoh: hitung 20÷4. Pengerjaan: dengan pengurangan berulang: 20 - 4 - 4 - 4 - 4 - 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Latihan: hitung 24÷4. Kunci: 6.), mengulangi langkah yang sama pada "hitung 24÷4", dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 43 lalu tuliskan sebutan "lima puluh" menjadi lambang. Pengerjaan: 43 dibaca "empat puluh tiga" karena angka 4 menempati puluhan dan 3 menempati satuan; sebutan "lima puluh" ditulis 50. Latihan: tuliskan "enam puluh" sebagai lambang. Kunci: 60.</p>
+  <p>Contoh: hitung 20÷4. Pengerjaan: dengan pengurangan berulang: 20 - 4 - 4 - 4 - 4 - 4 berhenti setelah 5 kali pengurangan, jadi 20÷4 = 5. Latihan: hitung 24÷4. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Masalah pembagian bersisa".</p>
+  <p>Ruang lingkup menulis kesimpulan pada soal cerita pembagian dibatasi sampai latihan berkunci 6; bahasan sisa barang dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Masalah pembagian bersisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab menulis kesimpulan., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Hasil menulis kesimpulan dipakai lagi pada sisa barang dan berdiri di atas bekal memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok soal cerita pembagian pada subbab menulis kesimpulan.</p>
   </details>
 
 </details>
@@ -2876,19 +2839,17 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Tekanan subbab ini ada pada salah menyusun: Ilustrasinya, jawaban 55 + 8 = 63 dibuktikan dengan 63 − 8 yang kembali ke 55. Satu gambaran yang hanya dibahas di sini: jawaban 64 + 5 = 69 dibuktikan dengan 69 − 5 yang kembali ke 64. Dari gambaran itu pembaca melihat wujud nyata salah menyusun dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: jawaban 103 + 7 = 110 dibuktikan dengan 110 − 7 yang kembali ke 103, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: jawaban 107 + 8 = 115 dibuktikan dengan 115 − 8 yang kembali ke 107. Keadaan itu dipakai untuk menunjukkan maksud salah menyusun secara khusus.</p>
+  <p>Pada kesalahan lazim pembagian, pokok salah menyusun tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 27÷9 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 27 - 9 - 9 - 9 berhenti setelah 3 kali pengurangan, jadi 27÷9 = 3; jadi hasil yang benar 3,  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab salah menyusun berjalan sebagai berikut. Langkah awalnya baca pengertian kesalahan lazim pembagian dan perhatikan pengerjaan 58 + 56 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 114; pengerjaan balik 114 − 56 = 58 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 27÷9 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 27 - 9 - 9 - 9 berhenti setelah 3 kali pengurangan, jadi 27÷9 = 3; jadi hasil yang benar 3, bukan 4. — lalu mengulangi langkah yang sama pada latihan "periksa 36÷9 = 5" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 36÷6 tentang salah menyusun. Pengerjaan: kali balik 6×6 = 36 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 42÷6. Kunci: 7, dan kali baliknya 6×7 = 42.</p>
+  <p>Contoh: periksa pengerjaan 27÷9 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 27 - 9 - 9 - 9 berhenti setelah 3 kali pengurangan, jadi 27÷9 = 3; jadi hasil yang benar 3, bukan 4. Latihan: periksa 36÷9 = 5. Kunci: keliru; yang benar 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya salah menyusun. Materi "Lupa menulis sisa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Lupa menulis sisa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab salah menyusun., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 58 + 56 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 27÷9 = 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -2905,19 +2866,17 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami lupa menulis sisa, pengertian pokok kesalahan lazim pembagian perlu ditegaskan lebih dulu. Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Ilustrasinya, jawaban 108 + 4 = 112 dibuktikan dengan 112 − 4 yang kembali ke 108. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: jawaban 69 + 8 = 77 dibuktikan dengan 77 − 8 yang kembali ke 69, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Pada kesalahan lazim pembagian, pokok lupa menulis sisa tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 14÷2 = 8. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 14 - 2 - 2 - 2 - 2 - 2 - 2 - 2 berhenti setelah 7 kali pengurangan, jadi 14÷2 = 7; jadi hasi Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab lupa menulis sisa berjalan sebagai berikut. Pertama-tama baca pengertian kesalahan lazim pembagian dan perhatikan pengerjaan 118 + 33 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 151; pengerjaan balik 151 − 33 = 118 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 14÷2 = 8. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 14 - 2 - 2 - 2 - 2 - 2 - 2 - 2 berhenti setelah 7 kali pengurangan, jadi 14÷2 = 7; jadi hasil yang benar 7, bukan 8. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 16÷2 = 9" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 42÷6 tentang lupa menulis sisa. Pengerjaan: kali balik 6×7 = 42 sama dengan bilangan yang dibagi, jadi hasil bagi 7 benar. Latihan: periksa 48÷6. Kunci: 8, dan kali baliknya 6×8 = 48.</p>
+  <p>Contoh: periksa pengerjaan 14÷2 = 8. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 14 - 2 - 2 - 2 - 2 - 2 - 2 - 2 berhenti setelah 7 kali pengurangan, jadi 14÷2 = 7; jadi hasil yang benar 7, bukan 8. Latihan: periksa 16÷2 = 9. Kunci: keliru; yang benar 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lupa menulis sisa. Materi "Salah menurunkan angka" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Salah menyusun", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Salah menurunkan angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab lupa menulis sisa., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 118 + 33 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 14÷2 = 8 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -2926,27 +2885,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa salah menurunkan angka dengan tepat, sebagai bagian dari penguasaan kesalahan lazim pembagian.</p>
+  <p>Di akhir subbab salah menurunkan angka pada kesalahan lazim pembagian, pembaca mampu menangani pokok salah menurunkan angka secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 24÷6 = 5" sampai memperoleh kunci keliru; yang benar 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembahasan berangkat dari pengertian kesalahan lazim pembagian, lalu menyempit ke salah menurunkan angka</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah salah menurunkan angka sebagaimana dipakai dalam kesalahan lazim pembagian, bukan kedudukan subbab ini di antara tetangganya.</li>
     <li>Keterampilan mengerjakan pengerjaan seperti 66 + 56 beserta variasinya yang sejenis</li>
-    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada salah menurunkan angka — latihan "periksa 24÷6 = 5" wajib dihitung sendiri sebelum dicocokkan dengan kunci keliru; yang benar 4.</li>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami salah menurunkan angka, pengertian pokok kesalahan lazim pembagian perlu ditegaskan lebih dulu. Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Ilustrasinya, jawaban 123 + 7 = 130 dibuktikan dengan 130 − 7 yang kembali ke 123.</p>
+  <p>Pada kesalahan lazim pembagian, salah menurunkan angka dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 18÷6 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 18 - 6 - 6 - 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3; jadi hasil yang benar 3, bukan 4. Lat</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk salah menurunkan angka, urutan pengerjaannya begini. Mula-mula baca pengertian kesalahan lazim pembagian dan perhatikan pengerjaan 66 + 56 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 122; pengerjaan balik 122 − 56 = 66 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan salah menurunkan angka mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 18÷6 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 18 - 6 - 6 - 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3; jadi hasil yang benar 3, bukan 4. Latihan: periksa 24÷6 = Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 24÷6 = 5" dan berhenti hanya bila kunci keliru; yang benar 4 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 24÷4 tentang salah menurunkan angka. Pengerjaan: kali balik 4×6 = 24 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 28÷4. Kunci: 7, dan kali baliknya 4×7 = 28.</p>
+  <p>Contoh: periksa pengerjaan 96÷4 yang ditulis hasilnya 2. Pengerjaan: hasil itu keliru karena angka 6 lupa diturunkan: 9 puluhan dibagi 4 memberi 2 sisa 1 puluhan; turunkan 6 menjadi 16, lalu 16÷4 = 4; jadi hasil yang benar 24, bukan 2. Latihan: periksa pengerjaan 84÷3 yang ditulis hasilnya 2. Kunci: keliru; yang benar 28.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas salah menurunkan angka; kelanjutannya pada "Salah membagi dengan nol" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Cakupan subbab ini berhenti pada salah menurunkan angka dalam kesalahan lazim pembagian; pokok salah membagi dengan nol sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lupa menulis sisa" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Salah membagi dengan nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab salah menurunkan angka., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
+  <p>Subbab ini menyambung lupa menulis sisa yang sudah dikuasai pembaca, lalu mengarah pada salah membagi dengan nol. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab salah menurunkan angka.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 66 + 56 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Kesalahan yang kerap muncul pada salah menurunkan angka ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "periksa 96÷4 yang ditulis hasilnya 2 = 5" dari syaratnya, lalu cocokkan dengan kunci keliru; yang benar 4.</p>
   </details>
 
   <details>
@@ -2955,27 +2914,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab salah membagi dengan nol pada kesalahan lazim pembagian, pembaca mampu menangani pokok salah membagi dengan nol secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 127 + 37" sampai memperoleh kunci 164.</p>
+  <p>Di akhir subbab salah membagi dengan nol pada kesalahan lazim pembagian, pembaca mampu menangani pokok salah membagi dengan nol secara mandiri, dibuktikan dengan menuntaskan latihan "periksa pengerjaan 9÷0 = 0" sampai memperoleh kunci keliru; 9÷0 tidak terdefinisi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
     <li>Pokok yang dibahas di sini ialah salah membagi dengan nol sebagaimana dipakai dalam kesalahan lazim pembagian, bukan kedudukan subbab ini di antara tetangganya.</li>
     <li>Pengerjaan 118 + 37 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Kewaspadaan terhadap meniru hasil contoh pada salah membagi dengan nol — latihan "periksa 127 + 37" wajib dihitung sendiri sebelum dicocokkan dengan kunci 164.</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada salah membagi dengan nol — latihan "periksa pengerjaan 9÷0 = 0" wajib dihitung sendiri sebelum dicocokkan dengan kunci keliru; 9÷0 tidak terdefinisi.</li>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada kesalahan lazim pembagian, salah membagi dengan nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 118 + 37. Pengerjaan: jumlahnya 155; pengerjaan balik 155 − 37 = 118 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 127 + 37. Kunci: 164, dan cek balikny</p>
+  <p>Pada kesalahan lazim pembagian, salah membagi dengan nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 7÷0 = 0. Pengerjaan: pengerjaan itu keliru konsepnya: membagi dengan nol tidak terdefinisi, karena tidak ada bilangan yang dikali 0 menghasilkan 7; yang benar adalah 0÷7 = 0</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan salah membagi dengan nol mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 118 + 37. Pengerjaan: jumlahnya 155; pengerjaan balik 155 − 37 = 118 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 127 + 37. Kunci: 164, dan cek baliknya memberi 127. Latih Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 127 + 37" dan berhenti hanya bila kunci 164 tercapai.</p>
+  <p>Kerjakan salah membagi dengan nol mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 7÷0 = 0. Pengerjaan: pengerjaan itu keliru konsepnya: membagi dengan nol tidak terdefinisi, karena tidak ada bilangan yang dikali 0 menghasilkan 7; yang benar adalah 0÷7 = 0. Latihan: periksa p Sesudah langkah itu dikuasai, uji diri pada latihan "periksa pengerjaan 9÷0 = 0" dan berhenti hanya bila kunci keliru; 9÷0 tidak terdefinisi tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 30÷6 tentang salah membagi dengan nol. Pengerjaan: kali balik 6×5 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. Latihan: periksa 36÷6. Kunci: 6, dan kali baliknya 6×6 = 36.</p>
+  <p>Contoh: periksa pengerjaan 7÷0 = 0. Pengerjaan: pengerjaan itu keliru konsepnya: membagi dengan nol tidak terdefinisi, karena tidak ada bilangan yang dikali 0 menghasilkan 7; yang benar adalah 0÷7 = 0. Latihan: periksa pengerjaan 9÷0 = 0. Kunci: keliru; 9÷0 tidak terdefinisi, sedangkan 0÷9 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada salah membagi dengan nol dalam kesalahan lazim pembagian; pokok cara memeriksa sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung salah menurunkan angka yang sudah dikuasai pembaca, lalu mengarah pada cara memeriksa. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok kesalahan lazim pembagian pada subbab salah membagi dengan nol.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada salah membagi dengan nol ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "periksa 127 + 37" dari syaratnya, lalu cocokkan dengan kunci 164.</p>
+  <p>Kesalahan yang kerap muncul pada salah membagi dengan nol ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "periksa pengerjaan 9÷0 = 0" dari syaratnya, lalu cocokkan dengan kunci keliru; 9÷0 tidak terdefinisi.</p>
   </details>
 
   <details>
@@ -2992,11 +2967,11 @@
     <li>Pada subbab ini ditekankan bahwa setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Dalam subbab ini pengertian tersebut difokuskan pada cara memeriksa: Ilustrasinya, jawaban 75 + 4 = 79 dibuktikan dengan 79 − 4 yang kembali ke 75.</p>
+  <p>Pada kesalahan lazim pembagian, pokok cara memeriksa tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 6÷2 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 6 - 2 - 2 - 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3; jadi hasil yang benar 3, buk Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cara memeriksa, urutan pengerjaannya begini. Mula-mula baca pengertian kesalahan lazim pembagian dan perhatikan pengerjaan 126 + 37 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 163; pengerjaan balik 163 − 37 = 126 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 6÷2 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 6 - 2 - 2 - 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3; jadi hasil yang benar 3, bukan 4. — lalu mengulangi langkah yang sama pada latihan "periksa 8÷2 = 5" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 20÷4 tentang cara memeriksa. Pengerjaan: kali balik 4×5 = 20 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. Latihan: periksa 24÷4. Kunci: 6, dan kali baliknya 4×6 = 24.</p>
+  <p>Contoh: periksa pengerjaan 6÷2 = 4. Pengerjaan: hasil itu keliru. dengan pengurangan berulang: 6 - 2 - 2 - 2 berhenti setelah 3 kali pengurangan, jadi 6÷2 = 3; jadi hasil yang benar 3, bukan 4. Latihan: periksa 8÷2 = 5. Kunci: keliru; yang benar 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cara memeriksa; sambungan materinya diteruskan pada bab berikutnya, "Gabungan perkalian dan pembagian".</p>
   <h4>Keterkaitan</h4>
@@ -3029,15 +3004,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok gabungan perkalian dan pembagian ditinjau khusus lewat urutan pengerjaan</li>
-    <li>Keterampilan menuntaskan "urutkan 19, 8, 15 dari yang terbesar." dalam konteks gabungan perkalian dan pembagian sampai memperoleh kunci 19</li>
+    <li>Keterampilan menuntaskan "hitung 9x8÷8" dalam konteks gabungan perkalian dan pembagian sampai memperoleh kunci 9</li>
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Dalam subbab ini pengertian tersebut difokuskan pada urutan pengerjaan: Ilustrasinya, 8 jeruk yang dibagi rata ke 2 anak memberi 4 jeruk kepada setiap anak.</p>
+  <p>Pada gabungan perkalian dan pembagian, pokok urutan pengerjaan tampak pada pengerjaan contoh subbab ini: hitung 9x7÷7. Pengerjaan: kerjakan dari kiri: 9x7 = 63; lalu 63÷7 = 9; kali dan bagi dengan bilangan yang sama saling meniadakan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk urutan pengerjaan, urutan pengerjaannya begini. Mula-mula baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan urutan pengerjaan pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 9x7÷7. Pengerjaan: kerjakan dari kiri: 9x7 = 63; lalu 63÷7 = 9; kali dan bagi dengan bilangan yang sama saling meniadakan. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 9x8÷8" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8.</p>
+  <p>Contoh: hitung 9x7÷7. Pengerjaan: kerjakan dari kiri: 9x7 = 63; lalu 63÷7 = 9; kali dan bagi dengan bilangan yang sama saling meniadakan. Latihan: hitung 9x8÷8. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas urutan pengerjaan; kelanjutannya pada "Kebalikan satu sama lain" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3067,11 +3042,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Dalam subbab ini pengertian tersebut difokuskan pada kebalikan satu sama lain: Ilustrasinya, 32 kelereng yang dibagi rata ke 4 anak memberi 8 kelereng kepada setiap anak. Catatan pembeda subbab ini: 16 stiker yang dibagi rata ke 2 anak memberi 8 stiker kepada setiap anak; gambaran itu menegaskan sisi kebalikan satu sama lain yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 20 stiker yang dibagi rata ke 4 anak memberi 5 stiker kepada setiap anak, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 35 apel yang dibagi rata ke 5 anak memberi 7 apel kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata kebalikan satu sama lain dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 15 stiker yang dibagi rata ke 5 anak memberi 3 stiker kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud kebalikan satu sama lain secara khusus. Satu gambaran yang hanya dibahas di sini: 36 stiker yang dibagi rata ke 4 anak memberi 9 stiker kepada setiap anak. Dari gambaran itu pembaca melihat wujud nyata kebalikan satu sama lain dalam bab ini. Catatan pembeda subbab ini: 15 stiker yang dibagi rata ke 5 anak memberi 3 stiker kepada setiap anak; gambaran itu menegaskan sisi kebalikan satu sama lain yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 12 stiker yang dibagi rata ke 2 anak memberi 6 stiker kepada setiap anak. Keadaan itu dipakai untuk menunjukkan maksud kebalikan satu sama lain secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 8 kelereng yang dibagi rata ke 2 anak memberi 4 kelereng kepada setiap anak; keadaan tersebut menjadi ciri kebalikan satu sama lain pada bab ini.</p>
+  <p>Pada gabungan perkalian dan pembagian, pokok kebalikan satu sama lain tampak pada pengerjaan contoh subbab ini: hitung 8x8÷8. Pengerjaan: kerjakan dari kiri: 8x8 = 64; lalu 64÷8 = 8; kali dan bagi dengan bilangan yang sama saling meniadakan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kebalikan satu sama lain, urutan pengerjaannya begini. Pertama-tama baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan 27÷3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 27÷3.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 8x8÷8. Pengerjaan: kerjakan dari kiri: 8x8 = 64; lalu 64÷8 = 8; kali dan bagi dengan bilangan yang sama saling meniadakan. — lalu mengulangi langkah yang sama pada latihan "hitung 8x9÷9" dan memeriksa jawaban akhir terhadap kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 27÷3 dengan pengurangan berulang: 27 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 − 3 berhenti setelah 9 kali pengurangan, jadi 27÷3 = 9. Latihan: hitung 30÷3. Kunci: 10. Di pasar pagi, Tuti menjumpai persoalan berikut: hitung 30÷5 dengan pengurangan berulang: 30 − 5 − 5 − 5 − 5 − 5 − 5 berhenti setelah 6 kali pengurangan, jadi 30÷5 = 6. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: hitung 8x8÷8. Pengerjaan: kerjakan dari kiri: 8x8 = 64; lalu 64÷8 = 8; kali dan bagi dengan bilangan yang sama saling meniadakan. Latihan: hitung 8x9÷9. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kebalikan satu sama lain. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -3101,11 +3076,11 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 28 jeruk yang dibagi rata ke 4 anak memberi 7 jeruk kepada setiap anak.</p>
+  <p>Pada gabungan perkalian dan pembagian, pokok memeriksa hasil tampak pada pengerjaan contoh subbab ini: hitung 5x6÷6. Pengerjaan: kerjakan dari kiri: 5x6 = 30; lalu 30÷6 = 5; kali dan bagi dengan bilangan yang sama saling meniadakan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil mengikuti urutan tetap. Langkah awalnya baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan 12÷4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 12÷4.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5x6÷6. Pengerjaan: kerjakan dari kiri: 5x6 = 30; lalu 30÷6 = 5; kali dan bagi dengan bilangan yang sama saling meniadakan. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 5x7÷7" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Latihan: hitung 16÷4. Kunci: 4.</p>
+  <p>Contoh: hitung 5x6÷6. Pengerjaan: kerjakan dari kiri: 5x6 = 30; lalu 30÷6 = 5; kali dan bagi dengan bilangan yang sama saling meniadakan. Latihan: hitung 5x7÷7. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "Soal gabungan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3139,11 +3114,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Soal gabungan berarti pokok yang dikerjakan pada contoh berikut dalam gabungan perkalian dan pembagian: Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada gabungan perkalian dan pembagian, pokok soal gabungan tampak pada pengerjaan contoh subbab ini: hitung 6x8÷8. Pengerjaan: kerjakan dari kiri: 6x8 = 48; lalu 48÷8 = 6; kali dan bagi dengan bilangan yang sama saling meniadakan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal gabungan: tiru pengerjaan contohnya (Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5.), terapkan langkah yang sama pada latihan "hitung 15÷3", lalu cocokkan hasilnya dengan kunci 5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 6x8÷8. Pengerjaan: kerjakan dari kiri: 6x8 = 48; lalu 48÷8 = 6; kali dan bagi dengan bilangan yang sama saling meniadakan. — lalu mengulangi langkah yang sama pada latihan "hitung 6x9÷9" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷3 dengan pengurangan berulang: 12 − 3 − 3 − 3 − 3 berhenti setelah 4 kali pengurangan, jadi 12÷3 = 4. Latihan: hitung 15÷3. Kunci: 5.</p>
+  <p>Contoh: hitung 6x8÷8. Pengerjaan: kerjakan dari kiri: 6x8 = 48; lalu 48÷8 = 6; kali dan bagi dengan bilangan yang sama saling meniadakan. Latihan: hitung 6x9÷9. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah soal gabungan saja; begitu pembahasan menyentuh cerita gabungan, wilayahnya berpindah ke subbab berikutnya dalam gabungan perkalian dan pembagian.</p>
   <h4>Keterkaitan</h4>
@@ -3164,11 +3139,11 @@
     <li>Pada subbab ini ditekankan bahwa persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada cerita gabungan: Ilustrasinya, 20 telur yang dibagi rata ke 5 anak memberi 4 telur kepada setiap anak.</p>
+  <p>Pada gabungan perkalian dan pembagian, pokok cerita gabungan tampak pada pengerjaan contoh subbab ini: hitung 5x3÷3. Pengerjaan: kerjakan dari kiri: 5x3 = 15; lalu 15÷3 = 5; kali dan bagi dengan bilangan yang sama saling meniadakan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab cerita gabungan berjalan sebagai berikut. Pertama-tama baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan 24÷6 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 24÷6.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5x3÷3. Pengerjaan: kerjakan dari kiri: 5x3 = 15; lalu 15÷3 = 5; kali dan bagi dengan bilangan yang sama saling meniadakan. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 5x4÷4" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 24÷6 dengan pengurangan berulang: 24 − 6 − 6 − 6 − 6 berhenti setelah 4 kali pengurangan, jadi 24÷6 = 4. Latihan: hitung 30÷6. Kunci: 5.</p>
+  <p>Contoh: hitung 5x3÷3. Pengerjaan: kerjakan dari kiri: 5x3 = 15; lalu 15÷3 = 5; kali dan bagi dengan bilangan yang sama saling meniadakan. Latihan: hitung 5x4÷4. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cerita gabungan; kelanjutannya pada "penerapan Urutan pengerjaan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3194,15 +3169,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembahasan berangkat dari pengertian gabungan perkalian dan pembagian, lalu menyempit ke penerapan Urutan pengerjaan pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "urutkan 20, 9, 16 dari yang terbesar." dalam konteks gabungan perkalian dan pembagian sampai memperoleh kunci 20</li>
+    <li>Keterampilan menuntaskan "hitung 7x5÷5" dalam konteks gabungan perkalian dan pembagian sampai memperoleh kunci 7</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Pada subbab ini tekanan diberikan pada penerapan Urutan pengerjaan pada soal sehari-hari: Ilustrasinya, 15 telur yang dibagi rata ke 5 anak memberi 3 telur kepada setiap anak.</p>
+  <p>Pada gabungan perkalian dan pembagian, pokok penerapan urutan pengerjaan pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 7x4÷4. Pengerjaan: kerjakan dari kiri: 7x4 = 28; lalu 28÷4 = 7; kali dan bagi dengan bilangan yang sama saling meniadakan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Urutan pengerjaan pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian gabungan perkalian dan pembagian dan perhatikan pengerjaan penerapan urutan pengerjaan pada soal sehari-hari pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7x4÷4. Pengerjaan: kerjakan dari kiri: 7x4 = 28; lalu 28÷4 = 7; kali dan bagi dengan bilangan yang sama saling meniadakan. — lalu mengulangi langkah yang sama pada latihan "hitung 7x5÷5" dan memeriksa jawaban akhir terhadap kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 15, 8, 19, 11 dari yang terkecil. Pengerjaan: bilangan terkecil 8 diambil lebih dulu, disusul 11, kemudian 15, dan terakhir 19. Latihan: urutkan 20, 9, 16 dari yang terbesar. Kunci: 20, 16, 9.</p>
+  <p>Contoh: hitung 7x4÷4. Pengerjaan: kerjakan dari kiri: 7x4 = 28; lalu 28÷4 = 7; kali dan bagi dengan bilangan yang sama saling meniadakan. Latihan: hitung 7x5÷5. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Urutan pengerjaan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji pembagian".</p>
   <h4>Keterkaitan</h4>
@@ -3234,19 +3209,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami hitung cepat, pengertian pokok menguji pembagian perlu ditegaskan lebih dulu. Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Ilustrasinya, jawaban 125 + 6 = 131 dibuktikan dengan 131 − 6 yang kembali ke 125.</p>
+  <p>Pada menguji pembagian, pokok hitung cepat tampak pada pengerjaan contoh subbab ini: hitung 18÷6. Pengerjaan: dengan pengurangan berulang: 18 - 6 - 6 - 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk hitung cepat, urutan pengerjaannya begini. Mula-mula baca pengertian menguji pembagian dan perhatikan pengerjaan 78 + 45 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat jumlahnya 123; pengerjaan balik 123 − 45 = 78 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 18÷6. Pengerjaan: dengan pengurangan berulang: 18 - 6 - 6 - 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. — lalu mengulangi langkah yang sama pada latihan "hitung 24÷6" dan memeriksa jawaban akhir terhadap kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 42÷6 tentang hitung cepat. Pengerjaan: kali balik 6×7 = 42 sama dengan bilangan yang dibagi, jadi hasil bagi 7 benar. Latihan: periksa 48÷6. Kunci: 8, dan kali baliknya 6×8 = 48.</p>
+  <p>Contoh: hitung 18÷6. Pengerjaan: dengan pengurangan berulang: 18 - 6 - 6 - 6 berhenti setelah 3 kali pengurangan, jadi 18÷6 = 3. Latihan: hitung 24÷6. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada hitung cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab hitung cepat., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 78 + 45 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 18÷6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -3263,11 +3236,11 @@
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Memeriksa hasil berarti membuktikan jawaban lewat pengerjaan balik atau cara kedua yang berbeda. Dalam subbab ini pengertian tersebut difokuskan pada soal campuran: Ilustrasinya, jawaban 129 + 6 = 135 dibuktikan dengan 135 − 6 yang kembali ke 129.</p>
+  <p>Pada menguji pembagian, pokok soal campuran tampak pada pengerjaan contoh subbab ini: hitung 56÷8. Pengerjaan: dengan pengurangan berulang: 56 - 8 - 8 - 8 - 8 - 8 - 8 - 8 berhenti setelah 7 kali pengurangan, jadi 56÷8 = 7. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal campuran mengikuti urutan tetap. Langkah awalnya baca pengertian menguji pembagian dan perhatikan pengerjaan 64 + 38 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 102; pengerjaan balik 102 − 38 = 64 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 56÷8. Pengerjaan: dengan pengurangan berulang: 56 - 8 - 8 - 8 - 8 - 8 - 8 - 8 berhenti setelah 7 kali pengurangan, jadi 56÷8 = 7. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 64÷8" dan cocokkan hasilnya dengan kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 42÷7 tentang soal campuran. Pengerjaan: kali balik 7×6 = 42 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 49÷7. Kunci: 7, dan kali baliknya 7×7 = 49.</p>
+  <p>Contoh: hitung 56÷8. Pengerjaan: dengan pengurangan berulang: 56 - 8 - 8 - 8 - 8 - 8 - 8 - 8 berhenti setelah 7 kali pengurangan, jadi 56÷8 = 7. Latihan: hitung 64÷8. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -3289,32 +3262,39 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu soal cerita sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil soal cerita dalam rangkaian menguji pembagian tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 32÷4" berkunci 8 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gagasan utama menguji pembagian dibedah dari sisi soal cerita</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah soal cerita: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji pembagian.</li>
     <li>Pengerjaan 116 + 44 dijadikan tolok ukur keterampilan yang dilatih</li>
-    <li>Pada subbab ini ditekankan bahwa persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
+    <li>Kebiasaan memeriksa kembali jawaban soal cerita dengan jalan balik, terutama sesudah mengerjakan "hitung 32÷4" yang berkunci 8.</li>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Pada subbab ini tekanan diberikan pada soal cerita: Ilustrasinya, jawaban 89 + 5 = 94 dibuktikan dengan 94 − 5 yang kembali ke 89.</p>
+  <p>Soal cerita berarti pokok yang dikerjakan pada contoh berikut dalam menguji pembagian: Contoh: hitung 28÷4. Pengerjaan: dengan pengurangan berulang: 28 - 4 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. Latihan: hitung 32÷4. Kunci: 8. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab soal cerita berjalan sebagai berikut. Langkah awalnya baca pengertian menguji pembagian dan perhatikan pengerjaan 116 + 44 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan jumlahnya 160; pengerjaan balik 160 − 44 = 116 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Prosedur soal cerita: tiru pengerjaan contohnya (Contoh: hitung 28÷4. Pengerjaan: dengan pengurangan berulang: 28 - 4 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 7 kali pengurangan, jadi 28÷4 = 7. Latihan: hitung 32÷4. Kunci: 8.), terapkan langkah yang sama pada latihan "hitung 32÷4", lalu cocokkan hasilnya dengan kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 24÷4 tentang soal cerita. Pengerjaan: kali balik 4×6 = 24 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 28÷4. Kunci: 7, dan kali baliknya 4×7 = 28.</p>
+  <p>Contoh: soal cerita — 36 siswa dibagi menjadi 6 kelompok sama banyak untuk kerja kelompok. Berapa siswa pada tiap kelompok? Pengerjaan: banyak siswa tiap kelompok dicari dengan pembagian: 36÷6 = 6, diperiksa 6x6 = 36. Latihan: 42 siswa dibagi menjadi 6 kelompok sama banyak. Kunci: 7 siswa tiap kelompok.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Yang diselesaikan di sini ialah soal cerita saja; begitu pembahasan menyentuh memeriksa jawaban, wilayahnya berpindah ke subbab berikutnya dalam menguji pembagian.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Soal campuran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab soal cerita., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
-  
-  
-  
-  
-  
-  
-  
-  
-
+  <p>Sesudah soal campuran, pembahasan bergerak ke soal cerita dan hasilnya menjadi modal memasuki memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab soal cerita.</p>
   </details>
 
   <details>
@@ -3331,19 +3311,17 @@
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Pada subbab ini tekanan diberikan pada memeriksa jawaban: Ilustrasinya, jawaban 105 + 8 = 113 dibuktikan dengan 113 − 8 yang kembali ke 105.</p>
+  <p>Pada menguji pembagian, pokok memeriksa jawaban tampak pada pengerjaan contoh subbab ini: hitung 24÷4. Pengerjaan: dengan pengurangan berulang: 24 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 6 kali pengurangan, jadi 24÷4 = 6. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa jawaban mengikuti urutan tetap. Langkah awalnya baca pengertian menguji pembagian dan perhatikan pengerjaan 75 + 35 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 110; pengerjaan balik 110 − 35 = 75 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 24÷4. Pengerjaan: dengan pengurangan berulang: 24 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 6 kali pengurangan, jadi 24÷4 = 6. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 28÷4" dan cocokkan hasilnya dengan kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 27÷3 tentang memeriksa jawaban. Pengerjaan: kali balik 3×9 = 27 sama dengan bilangan yang dibagi, jadi hasil bagi 9 benar. Latihan: periksa 30÷3. Kunci: 10, dan kali baliknya 3×10 = 30.</p>
+  <p>Contoh: hitung 24÷4. Pengerjaan: dengan pengurangan berulang: 24 - 4 - 4 - 4 - 4 - 4 - 4 berhenti setelah 6 kali pengurangan, jadi 24÷4 = 6. Latihan: hitung 28÷4. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 75 + 35 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 24÷4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -3362,11 +3340,11 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menjelaskan strategi berarti pokok yang dikerjakan pada contoh berikut dalam menguji pembagian: Contoh: periksa pengerjaan 24÷4 tentang menjelaskan strategi. Pengerjaan: kali balik 4×6 = 24 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 28÷4. Kunci: 7, dan kali balik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada menguji pembagian, pokok menjelaskan strategi tampak pada pengerjaan contoh subbab ini: hitung 63÷9. Pengerjaan: dengan pengurangan berulang: 63 - 9 - 9 - 9 - 9 - 9 - 9 - 9 berhenti setelah 7 kali pengurangan, jadi 63÷9 = 7. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menjelaskan strategi: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 24÷4 tentang menjelaskan strategi. Pengerjaan: kali balik 4×6 = 24 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 28÷4. Kunci: 7, dan kali balik), terapkan langkah yang sama pada latihan "periksa 28÷4", lalu cocokkan hasilnya dengan kunci 7.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 63÷9. Pengerjaan: dengan pengurangan berulang: 63 - 9 - 9 - 9 - 9 - 9 - 9 - 9 berhenti setelah 7 kali pengurangan, jadi 63÷9 = 7. — lalu mengulangi langkah yang sama pada latihan "hitung 72÷9" dan memeriksa jawaban akhir terhadap kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 24÷4 tentang menjelaskan strategi. Pengerjaan: kali balik 4×6 = 24 sama dengan bilangan yang dibagi, jadi hasil bagi 6 benar. Latihan: periksa 28÷4. Kunci: 7, dan kali baliknya 4×7 = 28.</p>
+  <p>Contoh: hitung 63÷9. Pengerjaan: dengan pengurangan berulang: 63 - 9 - 9 - 9 - 9 - 9 - 9 - 9 berhenti setelah 7 kali pengurangan, jadi 63÷9 = 7. Latihan: hitung 72÷9. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah menjelaskan strategi saja; begitu pembahasan menyentuh penerapan hitung cepat pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam menguji pembagian.</p>
   <h4>Keterkaitan</h4>
@@ -3387,19 +3365,17 @@
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Hitung cepat pada soal sehari-hari, pengertian pokok menguji pembagian perlu ditegaskan lebih dulu. Jawaban dinyatakan benar hanya sesudah pengerjaan balik atau cara lain memberi hasil yang sama. Ilustrasinya, jawaban 103 + 4 = 107 dibuktikan dengan 107 − 4 yang kembali ke 103.</p>
+  <p>Pada menguji pembagian, pokok penerapan hitung cepat pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Sinta membagikan 27 kelereng sama rata kepada 3 temannya. Pengerjaan: 27÷3 = 9, jadi tiap teman menerima 9 kelereng. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Hitung cepat pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian menguji pembagian dan perhatikan pengerjaan 59 + 37 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat jumlahnya 96; pengerjaan balik 96 − 37 = 59 sama dengan bilangan awal, jadi pengerjaan benar.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Sinta membagikan 27 kelereng sama rata kepada 3 temannya. Pengerjaan: 27÷3 = 9, jadi tiap teman menerima 9 kelereng. Sesudah langkah itu dikuasai, terapkan pada latihan "Sinta membagikan 30 kelereng sama rata kepada 3 temannya" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 35÷7 tentang penerapan hitung cepat pada soal sehari-hari. Pengerjaan: kali balik 7×5 = 35 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. Latihan: periksa 42÷7. Kunci: 6, dan kali baliknya 7×6 = 42.</p>
+  <p>Contoh: Sinta membagikan 27 kelereng sama rata kepada 3 temannya. Pengerjaan: 27÷3 = 9, jadi tiap teman menerima 9 kelereng. Latihan: Sinta membagikan 30 kelereng sama rata kepada 3 temannya. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Hitung cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Hitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menjelaskan strategi" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab penerapan hitung cepat pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 59 + 37 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 27÷3 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -3420,17 +3396,17 @@
   </ul>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>pemeriksaan hasil pekerjaan tentang Hitung cepat berarti pokok yang dikerjakan pada contoh berikut dalam menguji pembagian: Contoh: periksa pengerjaan 30÷6 tentang hitung cepat. Pengerjaan: kali balik 6×5 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. Latihan: periksa 36÷6. Kunci: 6, dan kali baliknya 6×6  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <p>Pada menguji pembagian, pokok pemeriksaan hasil pekerjaan tentang hitung cepat tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 16÷2 tentang hitung cepat. Pengerjaan: dengan pengurangan berulang: 16 - 2 - 2 - 2 - 2 - 2 - 2 - 2 - 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8; 2x8 =  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pemeriksaan hasil pekerjaan tentang hitung cepat: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 30÷6 tentang hitung cepat. Pengerjaan: kali balik 6×5 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. Latihan: periksa 36÷6. Kunci: 6, dan kali baliknya 6×6 ), terapkan langkah yang sama pada latihan "periksa 36÷6", lalu cocokkan hasilnya dengan kunci 6.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 16÷2 tentang hitung cepat. Pengerjaan: dengan pengurangan berulang: 16 - 2 - 2 - 2 - 2 - 2 - 2 - 2 - 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8; 2x8 = 16, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 18÷2" dan memeriksa jawaban akhir terhadap kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa pengerjaan 30÷6 tentang hitung cepat. Pengerjaan: kali balik 6×5 = 30 sama dengan bilangan yang dibagi, jadi hasil bagi 5 benar. Latihan: periksa 36÷6. Kunci: 6, dan kali baliknya 6×6 = 36.</p>
+  <p>Contoh: periksa pengerjaan 16÷2 tentang hitung cepat. Pengerjaan: dengan pengurangan berulang: 16 - 2 - 2 - 2 - 2 - 2 - 2 - 2 - 2 berhenti setelah 8 kali pengurangan, jadi 16÷2 = 8; 2x8 = 16, jadi pengerjaan benar. Latihan: periksa 18÷2. Kunci: 9, dan cek baliknya memberi 2x9 = 18.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang hitung cepat saja; begitu pembahasan menyentuh bab berikutnya, wilayahnya berpindah ke subbab berikutnya dalam menguji pembagian.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah penerapan hitung cepat pada soal sehari-hari, pembahasan bergerak ke pemeriksaan hasil pekerjaan tentang hitung cepat dan hasilnya menjadi modal memasuki bab berikutnya. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok menguji pembagian pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada pemeriksaan hasil pekerjaan tentang hitung cepat karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "periksa 36÷6" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 6.</p>
+  <p>Kesalahan umum Pembaca kerap tergelincir pada pemeriksaan hasil pekerjaan tentang hitung cepat karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "periksa 16÷2 tentang hitung cepat" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 6.</p>
   </details>
 
 </details>
