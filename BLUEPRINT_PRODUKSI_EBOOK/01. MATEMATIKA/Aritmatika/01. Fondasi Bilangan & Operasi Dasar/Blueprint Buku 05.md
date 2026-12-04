@@ -19,13 +19,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama mengapa perlu urutan operasi dibedah dari sisi dua orang dua hasil berbeda</li>
-    <li>Keterampilan menuntaskan "Hitung 8−2×3." dalam konteks mengapa perlu urutan operasi sampai memperoleh kunci 8−6=2</li>
+    <li>Keterampilan menuntaskan "Hitung 8−2×3" dalam konteks mengapa perlu urutan operasi sampai memperoleh kunci 8−6=2</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Keadaan itu dipakai untuk menunjukkan maksud dua orang dua hasil berbeda secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab dua orang dua hasil berbeda berjalan sebagai berikut. Langkah awalnya baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan dua orang dua hasil berbeda pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 6 diambil lebih dulu, disusul 9, kemudian 13, dan terakhir 17.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 6+6. Sesudah langkah itu dikuasai, terapkan pada latihan "Hitung 8−2×3" dan cocokkan hasilnya dengan kunci 8−6=2.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada 6+2×3, kalikan dahulu: 6+6=12; menghitung (6+2)×3 menghasilkan 24 karena kurung mengubah soal. Latihan: Hitung 8−2×3. Kunci: 8−6=2.</p>
   <h4>Batas Cakupan</h4>
@@ -623,7 +623,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Pada subbab ini tekanan diberikan pada mengerjakan dari kiri ke kanan: Ilustrasinya, pada 9 + 4×5 perkalian dimenangkan lebih dulu sehingga hasilnya 29. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada 8 + 2×3 perkalian dimenangkan lebih dulu sehingga hasilnya 14; keadaan tersebut menjadi ciri mengerjakan dari kiri ke kanan pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada 3 + 2×3 perkalian dimenangkan lebih dulu sehingga hasilnya 9, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengerjakan dari kiri ke kanan, urutan pengerjaannya begini. Pertama-tama baca pengertian rantai operasi dan perhatikan pengerjaan 6 + 7 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 7×5 = 35; lalu jumlahkan, 6 + 35 = 41.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 6 + 7×5. Pengerjaan: tandai kali lebih dulu, 7×5 = 35; lalu jumlahkan, 6 + 35 = 41. — lalu mengulangi langkah yang sama pada latihan "hitung 41 − 7×5" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6 + 7×5. Pengerjaan: tandai kali lebih dulu, 7×5 = 35; lalu jumlahkan, 6 + 35 = 41. Latihan: hitung 41 − 7×5. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
@@ -686,7 +686,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Tekanan subbab ini ada pada menyusun langkah rapi: Ilustrasinya, pada 3 + 3×2 perkalian dimenangkan lebih dulu sehingga hasilnya 9. Satu gambaran yang hanya dibahas di sini: pada 3 + 3×3 perkalian dimenangkan lebih dulu sehingga hasilnya 12. Dari gambaran itu pembaca melihat wujud nyata menyusun langkah rapi dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada 3 + 7×4 perkalian dimenangkan lebih dulu sehingga hasilnya 31, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: pada 6 + 8×6 perkalian dimenangkan lebih dulu sehingga hasilnya 54. Keadaan itu dipakai untuk menunjukkan maksud menyusun langkah rapi secara khusus. Satu gambaran yang hanya dibahas di sini: pada 7 + 4×6 perkalian dimenangkan lebih dulu sehingga hasilnya 31. Dari gambaran itu pembaca melihat wujud nyata menyusun langkah rapi dalam bab ini. Sisi khas menyusun langkah rapi tampak ketika pada 4 + 4×4 perkalian dimenangkan lebih dulu sehingga hasilnya 20. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: pada 6 + 8×4 perkalian dimenangkan lebih dulu sehingga hasilnya 38; gambaran itu menegaskan sisi menyusun langkah rapi yang tidak ditekankan subbab lain. Sisi khas menyusun langkah rapi tampak ketika pada 9 + 2×4 perkalian dimenangkan lebih dulu sehingga hasilnya 17. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyusun langkah rapi, urutan pengerjaannya begini. Mula-mula baca pengertian rantai operasi dan perhatikan pengerjaan 9 + 2 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 2×6 = 12; lalu jumlahkan, 9 + 12 = 21.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 9 + 2×6. Pengerjaan: tandai kali lebih dulu, 2×6 = 12; lalu jumlahkan, 9 + 12 = 21. — lalu mengulangi langkah yang sama pada latihan "hitung 23 − 2×6" dan memeriksa jawaban akhir terhadap kunci 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 9 + 2×6. Pengerjaan: tandai kali lebih dulu, 2×6 = 12; lalu jumlahkan, 9 + 12 = 21. Latihan: hitung 23 − 2×6. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
@@ -715,7 +715,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, pada 4 + 8×2 perkalian dimenangkan lebih dulu sehingga hasilnya 20.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, urutan pengerjaannya begini. Langkah awalnya baca pengertian rantai operasi dan perhatikan pengerjaan 3 + 8 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 3 + 48 = 51.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 8×6. Pengerjaan: tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 3 + 48 = 51. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 57 − 8×6" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 8×6. Pengerjaan: tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 3 + 48 = 51. Latihan: hitung 57 − 8×6. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
@@ -744,7 +744,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Pada subbab ini tekanan diberikan pada cerita rantai operasi: Ilustrasinya, pada 3 + 5×6 perkalian dimenangkan lebih dulu sehingga hasilnya 33. Catatan pembeda subbab ini: pada 9 + 7×6 perkalian dimenangkan lebih dulu sehingga hasilnya 51; gambaran itu menegaskan sisi cerita rantai operasi yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita rantai operasi, urutan pengerjaannya begini. Mula-mula baca pengertian rantai operasi dan perhatikan pengerjaan 7 + 3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 7 + 15 = 22.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7 + 3×5. Pengerjaan: tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 7 + 15 = 22. — lalu mengulangi langkah yang sama pada latihan "hitung 21 − 3×5" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 7 + 3×5. Pengerjaan: tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 7 + 15 = 22. Latihan: hitung 21 − 3×5. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
@@ -1354,7 +1354,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada langkah bersusun: Ilustrasinya, pada 9 + 3×5 perkalian dimenangkan lebih dulu sehingga hasilnya 24. Catatan pembeda subbab ini: pada 9 + 4×5 perkalian dimenangkan lebih dulu sehingga hasilnya 29; gambaran itu menegaskan sisi langkah bersusun yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: pada 7 + 3×5 perkalian dimenangkan lebih dulu sehingga hasilnya 22. Dari gambaran itu pembaca melihat wujud nyata langkah bersusun dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab langkah bersusun berjalan sebagai berikut. Pertama-tama baca pengertian operasi campuran bilangan besar dan perhatikan pengerjaan 8 + 7 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 8 + 42 = 50.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 8 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 8 + 42 = 50. — lalu mengulangi langkah yang sama pada latihan "hitung 48 − 7×6" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 8 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 8 + 42 = 50. Latihan: hitung 48 − 7×6. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
@@ -1448,7 +1448,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada operasi campuran bilangan besar, menyusun langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalny</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan menyusun langkah mengikuti alur contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19 − 7×2" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
@@ -1475,7 +1475,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Pada subbab ini tekanan diberikan pada cerita bilangan besar: Ilustrasinya, pada 9 + 6×2 perkalian dimenangkan lebih dulu sehingga hasilnya 21. Sisi khas cerita bilangan besar tampak ketika pada 5 + 6×4 perkalian dimenangkan lebih dulu sehingga hasilnya 29. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk cerita bilangan besar, urutan pengerjaannya begini. Mula-mula baca pengertian operasi campuran bilangan besar dan perhatikan pengerjaan 3 + 4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 4×3 = 12; lalu jumlahkan, 3 + 12 = 15.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 4×3. Pengerjaan: tandai kali lebih dulu, 4×3 = 12; lalu jumlahkan, 3 + 12 = 15. — lalu mengulangi langkah yang sama pada latihan "hitung 18 − 4×3" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 4×3. Pengerjaan: tandai kali lebih dulu, 4×3 = 12; lalu jumlahkan, 3 + 12 = 15. Latihan: hitung 18 − 4×3. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
@@ -1509,7 +1509,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Langkah bersusun pada soal sehari-hari: Ilustrasinya, pada 6 + 6×6 perkalian dimenangkan lebih dulu sehingga hasilnya 42.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Langkah bersusun pada soal sehari-hari berjalan sebagai berikut. Pertama-tama baca pengertian operasi campuran bilangan besar dan perhatikan pengerjaan 3 + 2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 2×5 = 10; lalu jumlahkan, 3 + 10 = 13.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 2×5. Pengerjaan: tandai kali lebih dulu, 2×5 = 10; lalu jumlahkan, 3 + 10 = 13. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 14 − 2×5" dan cocokkan hasilnya dengan kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 2×5. Pengerjaan: tandai kali lebih dulu, 2×5 = 10; lalu jumlahkan, 3 + 10 = 13. Latihan: hitung 14 − 2×5. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
@@ -1700,7 +1700,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Tekanan subbab ini ada pada memecah langkah: Ilustrasinya, pada 5 + 3×6 perkalian dimenangkan lebih dulu sehingga hasilnya 23. Pembeda nyatanya terletak pada keadaan berikut: pada 3 + 5×3 perkalian dimenangkan lebih dulu sehingga hasilnya 18. Keadaan itu dipakai untuk menunjukkan maksud memecah langkah secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada 6 + 6×3 perkalian dimenangkan lebih dulu sehingga hasilnya 24, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memecah langkah berjalan sebagai berikut. Pertama-tama baca pengertian soal dua langkah bertingkat dan perhatikan pengerjaan 4 + 3 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 3×4 = 12; lalu jumlahkan, 4 + 12 = 16.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 4 + 3×4. Pengerjaan: tandai kali lebih dulu, 3×4 = 12; lalu jumlahkan, 4 + 12 = 16. — lalu mengulangi langkah yang sama pada latihan "hitung 16 − 3×4" dan memeriksa jawaban akhir terhadap kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 4 + 3×4. Pengerjaan: tandai kali lebih dulu, 3×4 = 12; lalu jumlahkan, 4 + 12 = 16. Latihan: hitung 16 − 3×4. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
@@ -1765,7 +1765,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada soal dua langkah bertingkat, memeriksa tiap langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 8 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 8 + 10 = 18. Latihan: hitung 17 − 5×2. Kunci: 7.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan memeriksa tiap langkah mengikuti alur contoh subbab ini: Contoh: hitung 8 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 8 + 10 = 18. Latihan: hitung 17 − 5×2. Kunci: 7. Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 17 − 5×2" dan berhenti hanya bila kunci 7 tercapai.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 8 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 8 + 10 = 18. — lalu mengulangi langkah yang sama pada latihan "hitung 17 − 5×2" dan memeriksa jawaban akhir terhadap kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 8 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 8 + 10 = 18. Latihan: hitung 17 − 5×2. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
@@ -1792,7 +1792,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menilai kewajaran, pengertian pokok soal dua langkah bertingkat perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 6 + 3×5 perkalian dimenangkan lebih dulu sehingga hasilnya 21. Satu gambaran yang hanya dibahas di sini: pada 4 + 6×5 perkalian dimenangkan lebih dulu sehingga hasilnya 34. Dari gambaran itu pembaca melihat wujud nyata menilai kewajaran dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menilai kewajaran, urutan pengerjaannya begini. Langkah awalnya baca pengertian soal dua langkah bertingkat dan perhatikan pengerjaan 6 + 5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 6 + 30 = 36.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 6 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 6 + 30 = 36. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 39 − 5×6" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 6 + 30 = 36. Latihan: hitung 39 − 5×6. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
@@ -1821,7 +1821,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menyusun soal serupa, pengertian pokok soal dua langkah bertingkat perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 9 + 6×3 perkalian dimenangkan lebih dulu sehingga hasilnya 27. Catatan pembeda subbab ini: pada 3 + 3×4 perkalian dimenangkan lebih dulu sehingga hasilnya 15; gambaran itu menegaskan sisi menyusun soal serupa yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun soal serupa mengikuti urutan tetap. Pertama-tama baca pengertian soal dua langkah bertingkat dan perhatikan pengerjaan 7 + 5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 7 + 15 = 22.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7 + 5×3. Pengerjaan: tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 7 + 15 = 22. — lalu mengulangi langkah yang sama pada latihan "hitung 22 − 5×3" dan memeriksa jawaban akhir terhadap kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 7 + 5×3. Pengerjaan: tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 7 + 15 = 22. Latihan: hitung 22 − 5×3. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
@@ -1850,7 +1850,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Memecah langkah pada soal sehari-hari, pengertian pokok soal dua langkah bertingkat perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 7 + 8×4 perkalian dimenangkan lebih dulu sehingga hasilnya 39.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Memecah langkah pada soal sehari-hari berjalan sebagai berikut. Mula-mula baca pengertian soal dua langkah bertingkat dan perhatikan pengerjaan 6 + 4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 4×6 = 24; lalu jumlahkan, 6 + 24 = 30.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 6 + 4×6. Pengerjaan: tandai kali lebih dulu, 4×6 = 24; lalu jumlahkan, 6 + 24 = 30. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 30 − 4×6" dan cocokkan hasilnya dengan kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6 + 4×6. Pengerjaan: tandai kali lebih dulu, 4×6 = 24; lalu jumlahkan, 6 + 24 = 30. Latihan: hitung 30 − 4×6. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
@@ -1917,7 +1917,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menyusun rencana berarti pokok yang dikerjakan pada contoh berikut dalam soal tiga langkah: Contoh: hitung 3 + 2×4. Pengerjaan: tandai kali lebih dulu, 2×4 = 8; lalu jumlahkan, 3 + 8 = 11. Latihan: hitung 19 − 2×4. Kunci: 11. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyusun rencana: tiru pengerjaan contohnya (Contoh: hitung 3 + 2×4. Pengerjaan: tandai kali lebih dulu, 2×4 = 8; lalu jumlahkan, 3 + 8 = 11. Latihan: hitung 19 − 2×4. Kunci: 11.), terapkan langkah yang sama pada latihan "hitung 19 − 2×4", lalu cocokkan hasilnya dengan kunci 11.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 2×4. Pengerjaan: tandai kali lebih dulu, 2×4 = 8; lalu jumlahkan, 3 + 8 = 11. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19 − 2×4" dan cocokkan hasilnya dengan kunci 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 2×4. Pengerjaan: tandai kali lebih dulu, 2×4 = 8; lalu jumlahkan, 3 + 8 = 11. Latihan: hitung 19 − 2×4. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
@@ -2002,7 +2002,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Tekanan subbab ini ada pada memeriksa hasil akhir: Ilustrasinya, pada 3 + 4×4 perkalian dimenangkan lebih dulu sehingga hasilnya 19.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil akhir mengikuti urutan tetap. Pertama-tama baca pengertian soal tiga langkah dan perhatikan pengerjaan 5 + 8 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 5 + 48 = 53.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 8×6. Pengerjaan: tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 5 + 48 = 53. — lalu mengulangi langkah yang sama pada latihan "hitung 59 − 8×6" dan memeriksa jawaban akhir terhadap kunci 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 8×6. Pengerjaan: tandai kali lebih dulu, 8×6 = 48; lalu jumlahkan, 5 + 48 = 53. Latihan: hitung 59 − 8×6. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
@@ -2077,7 +2077,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Tekanan subbab ini ada pada hitung langsung: Ilustrasinya, pada 6 + 6×4 perkalian dimenangkan lebih dulu sehingga hasilnya 30. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada 6 + 3×5 perkalian dimenangkan lebih dulu sehingga hasilnya 21, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: pada 3 + 3×2 perkalian dimenangkan lebih dulu sehingga hasilnya 9. Dari gambaran itu pembaca melihat wujud nyata hitung langsung dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada 3 + 2×6 perkalian dimenangkan lebih dulu sehingga hasilnya 15; keadaan tersebut menjadi ciri hitung langsung pada bab ini. Sisi khas hitung langsung tampak ketika pada 8 + 7×6 perkalian dimenangkan lebih dulu sehingga hasilnya 50. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: pada 5 + 7×2 perkalian dimenangkan lebih dulu sehingga hasilnya 19. Keadaan itu dipakai untuk menunjukkan maksud hitung langsung secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk hitung langsung, urutan pengerjaannya begini. Mula-mula baca pengertian memilih strategi menghitung dan perhatikan pengerjaan 4 + 7 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 7×4 = 28; lalu jumlahkan, 4 + 28 = 32.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 4 + 7×4. Pengerjaan: tandai kali lebih dulu, 7×4 = 28; lalu jumlahkan, 4 + 28 = 32. — lalu mengulangi langkah yang sama pada latihan "hitung 40 − 7×4" dan memeriksa jawaban akhir terhadap kunci 12.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 4 + 7×4. Pengerjaan: tandai kali lebih dulu, 7×4 = 28; lalu jumlahkan, 4 + 28 = 32. Latihan: hitung 40 − 7×4. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
@@ -2140,7 +2140,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Tekanan subbab ini ada pada mengelompokkan: Ilustrasinya, pada 6 + 7×6 perkalian dimenangkan lebih dulu sehingga hasilnya 48.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengelompokkan mengikuti urutan tetap. Langkah awalnya baca pengertian memilih strategi menghitung dan perhatikan pengerjaan 6 + 7 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 6 + 21 = 27.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 6 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 6 + 21 = 27. — lalu mengulangi langkah yang sama pada latihan "hitung 29 − 7×3" dan memeriksa jawaban akhir terhadap kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 6 + 21 = 27. Latihan: hitung 29 − 7×3. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
@@ -2236,7 +2236,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>penerapan Hitung langsung pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam memilih strategi menghitung: Contoh: hitung 5 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 5 + 8 = 13. Latihan: hitung 18 − 4×2. Kunci: 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan hitung langsung pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 5 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 5 + 8 = 13. Latihan: hitung 18 − 4×2. Kunci: 10.), terapkan langkah yang sama pada latihan "hitung 18 − 4×2", lalu cocokkan hasilnya dengan kunci 10.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 5 + 8 = 13. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 18 − 4×2" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 5 + 8 = 13. Latihan: hitung 18 − 4×2. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
@@ -2658,7 +2658,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada belanja harian: Ilustrasinya, pada 6 + 8×4 perkalian dimenangkan lebih dulu sehingga hasilnya 38.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab belanja harian berjalan sebagai berikut. Pertama-tama baca pengertian operasi campuran dalam kehidupan dan perhatikan pengerjaan 3 + 4 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 3 + 8 = 11.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 3 + 8 = 11. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 19 − 4×2" dan cocokkan hasilnya dengan kunci 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 3 + 8 = 11. Latihan: hitung 19 − 4×2. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
@@ -2692,7 +2692,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami mengikuti resep, pengertian pokok operasi campuran dalam kehidupan perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 8 + 5×2 perkalian dimenangkan lebih dulu sehingga hasilnya 18.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengikuti resep, urutan pengerjaannya begini. Mula-mula baca pengertian operasi campuran dalam kehidupan dan perhatikan pengerjaan 5 + 3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 3×2 = 6; lalu jumlahkan, 5 + 6 = 11.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 3×2. Pengerjaan: tandai kali lebih dulu, 3×2 = 6; lalu jumlahkan, 5 + 6 = 11. — lalu mengulangi langkah yang sama pada latihan "hitung 16 − 3×2" dan memeriksa jawaban akhir terhadap kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 3×2. Pengerjaan: tandai kali lebih dulu, 3×2 = 6; lalu jumlahkan, 5 + 6 = 11. Latihan: hitung 16 − 3×2. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
@@ -2726,7 +2726,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami menghitung waktu perjalanan, pengertian pokok operasi campuran dalam kehidupan perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 7 + 7×4 perkalian dimenangkan lebih dulu sehingga hasilnya 35.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menghitung waktu perjalanan berjalan sebagai berikut. Langkah awalnya baca pengertian operasi campuran dalam kehidupan dan perhatikan pengerjaan 6 + 7 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 6 + 14 = 20.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 6 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 6 + 14 = 20. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 18 − 7×2" dan cocokkan hasilnya dengan kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 6 + 14 = 20. Latihan: hitung 18 − 7×2. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
@@ -2817,7 +2817,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud penerapan belanja harian pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. — dan pengertian itu tidak dicampur dengan pokok mengisi tanda operasi maupun menulis kesimpulan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok penerapan belanja harian pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11.), mengulangi langkah yang sama pada "hitung 21 − 5×2", dan memeriksa jawaban akhir terhadap kunci 11.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. — lalu mengulangi langkah yang sama pada latihan "hitung 21 − 5×2" dan memeriksa jawaban akhir terhadap kunci 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
@@ -2851,7 +2851,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Dalam subbab ini pengertian tersebut difokuskan pada mengisi tanda operasi: Ilustrasinya, pada 5 + 6×3 perkalian dimenangkan lebih dulu sehingga hasilnya 23. Catatan pembeda subbab ini: pada 5 + 8×6 perkalian dimenangkan lebih dulu sehingga hasilnya 53; gambaran itu menegaskan sisi mengisi tanda operasi yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengisi tanda operasi mengikuti urutan tetap. Langkah awalnya baca pengertian permainan dan teka-teki operasi dan perhatikan pengerjaan 7 + 4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 7 + 20 = 27.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 7 + 20 = 27. — lalu mengulangi langkah yang sama pada latihan "hitung 25 − 4×5" dan memeriksa jawaban akhir terhadap kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 7 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 7 + 20 = 27. Latihan: hitung 25 − 4×5. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
@@ -2880,7 +2880,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Tekanan subbab ini ada pada membuat hasil tertentu: Ilustrasinya, pada 7 + 8×5 perkalian dimenangkan lebih dulu sehingga hasilnya 47.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab membuat hasil tertentu berjalan sebagai berikut. Langkah awalnya baca pengertian permainan dan teka-teki operasi dan perhatikan pengerjaan 5 + 7 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 5 + 42 = 47.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 5 + 42 = 47. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 46 − 7×6" dan cocokkan hasilnya dengan kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 7×6. Pengerjaan: tandai kali lebih dulu, 7×6 = 42; lalu jumlahkan, 5 + 42 = 47. Latihan: hitung 46 − 7×6. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
@@ -2918,7 +2918,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menebak operasi yang hilang berarti pokok yang dikerjakan pada contoh berikut dalam permainan dan teka-teki operasi: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 18 − 7×2. Kunci: 4. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menebak operasi yang hilang: tiru pengerjaan contohnya (Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 18 − 7×2. Kunci: 4.), terapkan langkah yang sama pada latihan "hitung 18 − 7×2", lalu cocokkan hasilnya dengan kunci 4.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. — lalu mengulangi langkah yang sama pada latihan "hitung 18 − 7×2" dan memeriksa jawaban akhir terhadap kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 18 − 7×2. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
@@ -2953,7 +2953,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud memeriksa jawaban di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 3 + 5×4. Pengerjaan: tandai kali lebih dulu, 5×4 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 25 − 5×4. Kunci: 5. — dan pengertian itu tidak dicampur dengan pokok menjelaskan alasan maupun menebak operasi yang hilang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok memeriksa jawaban ialah membaca contohnya sampai tuntas (Contoh: hitung 3 + 5×4. Pengerjaan: tandai kali lebih dulu, 5×4 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 25 − 5×4. Kunci: 5.), mengulangi langkah yang sama pada "hitung 25 − 5×4", dan memeriksa jawaban akhir terhadap kunci 5.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 3 + 5×4. Pengerjaan: tandai kali lebih dulu, 5×4 = 20; lalu jumlahkan, 3 + 20 = 23. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 25 − 5×4" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 5×4. Pengerjaan: tandai kali lebih dulu, 5×4 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 25 − 5×4. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
@@ -2982,7 +2982,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud menjelaskan alasan di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 7 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 7 + 30 = 37. Latihan: hitung 41 − 5×6. Kunci: 11. — dan pengertian itu tidak dicampur dengan pokok mengubah soal yang ada maupun memeriksa jawaban.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok menjelaskan alasan ialah membaca contohnya sampai tuntas (Contoh: hitung 7 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 7 + 30 = 37. Latihan: hitung 41 − 5×6. Kunci: 11.), mengulangi langkah yang sama pada "hitung 41 − 5×6", dan memeriksa jawaban akhir terhadap kunci 11.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 7 + 30 = 37. — lalu mengulangi langkah yang sama pada latihan "hitung 41 − 5×6" dan memeriksa jawaban akhir terhadap kunci 11.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 7 + 5×6. Pengerjaan: tandai kali lebih dulu, 5×6 = 30; lalu jumlahkan, 7 + 30 = 37. Latihan: hitung 41 − 5×6. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
@@ -3016,7 +3016,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami mengubah soal yang ada, pengertian pokok menyusun soal sendiri perlu ditegaskan lebih dulu. Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Ilustrasinya, pada 9 + 3×6 perkalian dimenangkan lebih dulu sehingga hasilnya 27. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada 9 + 8×3 perkalian dimenangkan lebih dulu sehingga hasilnya 33, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas mengubah soal yang ada tampak ketika pada 3 + 8×3 perkalian dimenangkan lebih dulu sehingga hasilnya 27. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengubah soal yang ada, urutan pengerjaannya begini. Pertama-tama baca pengertian menyusun soal sendiri dan perhatikan pengerjaan 6 + 8 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat tandai kali lebih dulu, 8×2 = 16; lalu jumlahkan, 6 + 16 = 22.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 6 + 8×2. Pengerjaan: tandai kali lebih dulu, 8×2 = 16; lalu jumlahkan, 6 + 16 = 22. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 25 − 8×2" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 6 + 8×2. Pengerjaan: tandai kali lebih dulu, 8×2 = 16; lalu jumlahkan, 6 + 16 = 22. Latihan: hitung 25 − 8×2. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
@@ -3049,7 +3049,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menyusun soal dua langkah berarti pokok yang dikerjakan pada contoh berikut dalam menyusun soal sendiri: Contoh: hitung 3 + 6×2. Pengerjaan: tandai kali lebih dulu, 6×2 = 12; lalu jumlahkan, 3 + 12 = 15. Latihan: hitung 17 − 6×2. Kunci: 5. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menyusun soal dua langkah: tiru pengerjaan contohnya (Contoh: hitung 3 + 6×2. Pengerjaan: tandai kali lebih dulu, 6×2 = 12; lalu jumlahkan, 3 + 12 = 15. Latihan: hitung 17 − 6×2. Kunci: 5.), terapkan langkah yang sama pada latihan "hitung 17 − 6×2", lalu cocokkan hasilnya dengan kunci 5.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 6×2. Pengerjaan: tandai kali lebih dulu, 6×2 = 12; lalu jumlahkan, 3 + 12 = 15. — lalu mengulangi langkah yang sama pada latihan "hitung 17 − 6×2" dan memeriksa jawaban akhir terhadap kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 6×2. Pengerjaan: tandai kali lebih dulu, 6×2 = 12; lalu jumlahkan, 3 + 12 = 15. Latihan: hitung 17 − 6×2. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
@@ -3076,7 +3076,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Pada subbab ini tekanan diberikan pada memastikan jawaban tunggal: Ilustrasinya, pada 3 + 5×6 perkalian dimenangkan lebih dulu sehingga hasilnya 33.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memastikan jawaban tunggal mengikuti urutan tetap. Mula-mula baca pengertian menyusun soal sendiri dan perhatikan pengerjaan 5 + 5 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 5 + 15 = 20.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 5×3. Pengerjaan: tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 5 + 15 = 20. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 24 − 5×3" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 5×3. Pengerjaan: tandai kali lebih dulu, 5×3 = 15; lalu jumlahkan, 5 + 15 = 20. Latihan: hitung 24 − 5×3. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
@@ -3110,7 +3110,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan operasi yang disepakati ialah kurung lebih dulu, lalu kali dan bagi, terakhir tambah dan kurang. Pada subbab ini tekanan diberikan pada menukar soal dengan teman: Ilustrasinya, pada 8 + 7×3 perkalian dimenangkan lebih dulu sehingga hasilnya 29.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab menukar soal dengan teman berjalan sebagai berikut. Pertama-tama baca pengertian menyusun soal sendiri dan perhatikan pengerjaan 3 + 3 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 3 + 15 = 18.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 3×5. Pengerjaan: tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 3 + 15 = 18. — lalu mengulangi langkah yang sama pada latihan "hitung 23 − 3×5" dan memeriksa jawaban akhir terhadap kunci 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 3×5. Pengerjaan: tandai kali lebih dulu, 3×5 = 15; lalu jumlahkan, 3 + 15 = 18. Latihan: hitung 23 − 3×5. Kunci: 8.</p>
   <h4>Batas Cakupan</h4>
@@ -3146,7 +3146,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud menilai kualitas soal di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 7 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 7 + 21 = 28. Latihan: hitung 30 − 7×3. Kunci: 9. — dan pengertian itu tidak dicampur dengan pokok penerapan mengubah soal yang ada pada soal sehari-hari maupun menukar soal dengan teman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok menilai kualitas soal ialah membaca contohnya sampai tuntas (Contoh: hitung 7 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 7 + 21 = 28. Latihan: hitung 30 − 7×3. Kunci: 9.), mengulangi langkah yang sama pada "hitung 30 − 7×3", dan memeriksa jawaban akhir terhadap kunci 9.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 7 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 7 + 21 = 28. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 30 − 7×3" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 7 + 7×3. Pengerjaan: tandai kali lebih dulu, 7×3 = 21; lalu jumlahkan, 7 + 21 = 28. Latihan: hitung 30 − 7×3. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
@@ -3181,7 +3181,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada menyusun soal sendiri, penerapan mengubah soal yang ada pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan penerapan mengubah soal yang ada pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 30 − 4×5" dan berhenti hanya bila kunci 10 tercapai.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. — lalu mengulangi langkah yang sama pada latihan "hitung 30 − 4×5" dan memeriksa jawaban akhir terhadap kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>

@@ -19,13 +19,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembahasan berangkat dari pengertian membilang benda 1 sampai 10, lalu menyempit ke menyebut urutan bilangan</li>
-    <li>Keterampilan menuntaskan "Tuliskan urutan dari 4 hingga 7." dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 4</li>
+    <li>Keterampilan menuntaskan "Tuliskan urutan dari 4 hingga 7" dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 4</li>
     <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan naik menyusun bilangan yang makin besar; urutan turun menyusun yang makin kecil. Pokok subbab ini ialah menyebut urutan bilangan pada rangkaian membilang benda 1 sampai 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menyebut urutan bilangan, urutan pengerjaannya begini. Langkah awalnya baca pengertian membilang benda 1 sampai 10 dan perhatikan pengerjaan menyebut urutan bilangan pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat bilangan terkecil 11 diambil lebih dulu, disusul 14, kemudian 18, dan terakhir 22.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: . Sesudah langkah itu dikuasai, terapkan pada latihan "Tuliskan urutan dari 4 hingga 7" dan cocokkan hasilnya dengan kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Urutkan dari 1 hingga 5: 1, 2, 3, 4, 5; tiap bilangan berikut bertambah satu. Latihan: Tuliskan urutan dari 4 hingga 7. Kunci: 4, 5, 6, 7.</p>
   <h4>Batas Cakupan</h4>
@@ -53,13 +53,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti membilang benda 1 sampai 10 yang menjadi perhatian di sini ialah memasangkan benda dan lambang</li>
-    <li>Keterampilan menuntaskan "pasangkan tiga benda dengan lambangnya." dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 3</li>
+    <li>Keterampilan menuntaskan "pasangkan tiga benda dengan lambangnya" dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 3</li>
     <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami memasangkan benda dan lambang, pengertian pokok membilang benda 1 sampai 10 perlu ditegaskan lebih dulu. Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Ilustrasinya, sesudah menyebut 9 pembaca melanjutkan ke 10, lalu 11, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memasangkan benda dan lambang berjalan sebagai berikut. Langkah awalnya baca pengertian membilang benda 1 sampai 10 dan perhatikan pengerjaan memasangkan benda dan lambang pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 86 dibaca "delapan puluh enam" karena angka 8 menempati puluhan dan 6 menempati satuan; sebutan "sembilan puluh tiga" ditulis 93.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "pasangkan tiga benda dengan lambangnya" dan memeriksa jawaban akhir terhadap kunci 3.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pasangkan lima benda satu per satu dengan lima lambang hitung; jumlahnya 5. Latihan: pasangkan tiga benda dengan lambangnya. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
@@ -449,7 +449,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami nilai tempat pada bilangan muda, pengertian pokok membilang puluhan sampai 99 perlu ditegaskan lebih dulu. Membilang maju berarti menyebut bilangan berurutan dengan menambah satu pada setiap langkah. Ilustrasinya, sesudah menyebut 13 pembaca melanjutkan ke 14, lalu 15, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk nilai tempat pada bilangan muda, urutan pengerjaannya begini. Pertama-tama baca pengertian membilang puluhan sampai 99 dan perhatikan pengerjaan 400 + 30 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka 4 bernilai 400, angka 3 bernilai 30, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 400 + 30 + 8 = 438.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 438 menurut nilai tempatnya. Pengerjaan: angka 4 bernilai 400, angka 3 bernilai 30, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 400 + 30 + 8 = 438. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 549" dan cocokkan hasilnya dengan kunci 500 + 40 + 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 438 menurut nilai tempatnya. Pengerjaan: angka 4 bernilai 400, angka 3 bernilai 30, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 400 + 30 + 8 = 438. Latihan: uraikan 549. Kunci: 500 + 40 + 9.</p>
   <h4>Batas Cakupan</h4>
@@ -771,7 +771,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Posisi angka di dalam lambang menentukan nilainya: satuan, puluhan, ratusan, dan seterusnya. Tekanan subbab ini ada pada arti angka pada satuan: Ilustrasinya, lambang 258 menyimpan nilai 200 + 50 + 8 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk arti angka pada satuan, urutan pengerjaannya begini. Pertama-tama baca pengertian nilai tempat satuan dan puluhan dan perhatikan pengerjaan 300 + 50 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka 3 bernilai 300, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 300 + 50 + 7 = 357.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 357 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 300 + 50 + 7 = 357. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 468" dan cocokkan hasilnya dengan kunci 400 + 60 + 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 357 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 300 + 50 + 7 = 357. Latihan: uraikan 468. Kunci: 400 + 60 + 8.</p>
   <h4>Batas Cakupan</h4>
@@ -807,7 +807,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Arti angka pada puluhan berarti pokok yang dikerjakan pada contoh berikut dalam nilai tempat satuan dan puluhan: Contoh: uraikan lambang 853 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 5 bernilai 50, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 50 + 3 = 853. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur arti angka pada puluhan: tiru pengerjaan contohnya (Contoh: uraikan lambang 853 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 5 bernilai 50, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 50 + 3 = 853. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 964", lalu cocokkan hasilnya dengan kunci 900 + 60 + 4.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 853 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 5 bernilai 50, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 50 + 3 = 853. — lalu mengulangi langkah yang sama pada latihan "uraikan 964" dan memeriksa jawaban akhir terhadap kunci 900 + 60 + 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 853 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 5 bernilai 50, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 50 + 3 = 853. Latihan: uraikan 964. Kunci: 900 + 60 + 4.</p>
   <h4>Batas Cakupan</h4>
@@ -838,7 +838,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada nilai tempat satuan dan puluhan, menguraikan bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan menguraikan bilangan mengikuti alur contoh subbab ini: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraikan 769. Kunci: 700 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 769" dan berhenti hanya bila kunci 700 + 60 + 9 tercapai.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 769" dan cocokkan hasilnya dengan kunci 700 + 60 + 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraikan 769. Kunci: 700 + 60 + 9.</p>
   <h4>Batas Cakupan</h4>
@@ -863,7 +863,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Dalam subbab ini pengertian tersebut difokuskan pada nol sebagai penjaga tempat: Ilustrasinya, lambang 228 menyimpan nilai 200 + 20 + 8 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan nol sebagai penjaga tempat mengikuti urutan tetap. Mula-mula baca pengertian nilai tempat satuan dan puluhan dan perhatikan pengerjaan 200 + 60 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka 2 bernilai 200, angka 6 bernilai 60, angka 5 bernilai 5; ketiganya dijumlahkan kembali menjadi 200 + 60 + 5 = 265.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 265 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 5 bernilai 5; ketiganya dijumlahkan kembali menjadi 200 + 60 + 5 = 265. — lalu mengulangi langkah yang sama pada latihan "uraikan 376" dan memeriksa jawaban akhir terhadap kunci 300 + 70 + 6.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 265 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 5 bernilai 5; ketiganya dijumlahkan kembali menjadi 200 + 60 + 5 = 265. Latihan: uraikan 376. Kunci: 300 + 70 + 6.</p>
   <h4>Batas Cakupan</h4>
@@ -897,7 +897,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Posisi angka di dalam lambang menentukan nilainya: satuan, puluhan, ratusan, dan seterusnya. Dalam subbab ini pengertian tersebut difokuskan pada menyusun bilangan dari uraian: Ilustrasinya, lambang 868 menyimpan nilai 800 + 60 + 8 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun bilangan dari uraian mengikuti urutan tetap. Mula-mula baca pengertian nilai tempat satuan dan puluhan dan perhatikan pengerjaan 800 + 30 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka 8 bernilai 800, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 30 + 3 = 833.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 833 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 30 + 3 = 833. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 944" dan cocokkan hasilnya dengan kunci 900 + 40 + 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 833 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 30 + 3 = 833. Latihan: uraikan 944. Kunci: 900 + 40 + 4.</p>
   <h4>Batas Cakupan</h4>
@@ -932,7 +932,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud penerapan arti angka pada satuan pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraik — dan pengertian itu tidak dicampur dengan pokok tanda lebih besar dan lebih kecil maupun menyusun bilangan dari uraian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok penerapan arti angka pada satuan pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 =), mengulangi langkah yang sama pada "uraikan 479", dan memeriksa jawaban akhir terhadap kunci 400 + 70 + 9.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. — lalu mengulangi langkah yang sama pada latihan "uraikan 479" dan memeriksa jawaban akhir terhadap kunci 400 + 70 + 9.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraikan 479. Kunci: 400 + 70 + 9.</p>
   <h4>Batas Cakupan</h4>
@@ -2100,7 +2100,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami membilang sampai seratus, pengertian pokok mengenal ratusan dan ribuan perlu ditegaskan lebih dulu. Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Ilustrasinya, lambang 847 menyimpan nilai 800 + 40 + 7 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membilang sampai seratus, urutan pengerjaannya begini. Mula-mula baca pengertian mengenal ratusan dan ribuan dan perhatikan pengerjaan 200 + 40 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka 2 bernilai 200, angka 4 bernilai 40, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 200 + 40 + 3 = 243.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 243 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 4 bernilai 40, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 200 + 40 + 3 = 243. — lalu mengulangi langkah yang sama pada latihan "uraikan 354" dan memeriksa jawaban akhir terhadap kunci 300 + 50 + 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 243 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 4 bernilai 40, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 200 + 40 + 3 = 243. Latihan: uraikan 354. Kunci: 300 + 50 + 4.</p>
   <h4>Batas Cakupan</h4>
@@ -2134,7 +2134,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Dalam subbab ini pengertian tersebut difokuskan pada lambang ratusan: Ilustrasinya, lambang 345 menyimpan nilai 300 + 40 + 5 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan lambang ratusan mengikuti urutan tetap. Pertama-tama baca pengertian mengenal ratusan dan ribuan dan perhatikan pengerjaan 200 + 50 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat angka 2 bernilai 200, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 50 + 7 = 257.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 257 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 50 + 7 = 257. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 368" dan cocokkan hasilnya dengan kunci 300 + 60 + 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 257 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 50 + 7 = 257. Latihan: uraikan 368. Kunci: 300 + 60 + 8.</p>
   <h4>Batas Cakupan</h4>
@@ -2170,7 +2170,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada mengenal ratusan dan ribuan, membaca bilangan ratusan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraik</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan membaca bilangan ratusan mengikuti alur contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraikan 974. Kunci: 900 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 974" dan berhenti hanya bila kunci 900 + 70 + 4 tercapai.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. — lalu mengulangi langkah yang sama pada latihan "uraikan 974" dan memeriksa jawaban akhir terhadap kunci 900 + 70 + 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraikan 974. Kunci: 900 + 70 + 4.</p>
   <h4>Batas Cakupan</h4>
@@ -2199,7 +2199,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menulis bilangan ratusan berarti pokok yang dikerjakan pada contoh berikut dalam mengenal ratusan dan ribuan: Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis bilangan ratusan: tiru pengerjaan contohnya (Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 850", lalu cocokkan hasilnya dengan kunci 800 + 50 + 0.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 850" dan cocokkan hasilnya dengan kunci 800 + 50 + 0.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraikan 850. Kunci: 800 + 50 + 0.</p>
   <h4>Batas Cakupan</h4>
@@ -2224,7 +2224,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami nilai tempat ratusan, pengertian pokok mengenal ratusan dan ribuan perlu ditegaskan lebih dulu. Posisi angka di dalam lambang menentukan nilainya: satuan, puluhan, ratusan, dan seterusnya. Ilustrasinya, lambang 369 menyimpan nilai 300 + 60 + 9 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab nilai tempat ratusan berjalan sebagai berikut. Langkah awalnya baca pengertian mengenal ratusan dan ribuan dan perhatikan pengerjaan 200 + 30 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan angka 2 bernilai 200, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 200 + 30 + 3 = 233.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 233 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 200 + 30 + 3 = 233. — lalu mengulangi langkah yang sama pada latihan "uraikan 344" dan memeriksa jawaban akhir terhadap kunci 300 + 40 + 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 233 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 200 + 30 + 3 = 233. Latihan: uraikan 344. Kunci: 300 + 40 + 4.</p>
   <h4>Batas Cakupan</h4>
@@ -2274,7 +2274,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud penerapan membilang sampai seratus pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraik — dan pengertian itu tidak dicampur dengan pokok pola bertambah satu maupun nilai tempat ratusan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok penerapan membilang sampai seratus pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 =), mengulangi langkah yang sama pada "uraikan 855", dan memeriksa jawaban akhir terhadap kunci 800 + 50 + 5.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 855" dan cocokkan hasilnya dengan kunci 800 + 50 + 5.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraikan 855. Kunci: 800 + 50 + 5.</p>
   <h4>Batas Cakupan</h4>

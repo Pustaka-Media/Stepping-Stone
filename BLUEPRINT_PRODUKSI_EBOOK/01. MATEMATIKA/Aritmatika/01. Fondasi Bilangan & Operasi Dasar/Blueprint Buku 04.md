@@ -19,13 +19,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembahasan berangkat dari pengertian arti pembagian, lalu menyempit ke membagi rata</li>
-    <li>Latihan berjenjang memakai pengerjaan 20÷4 dan soal-soal setara dengannya</li>
+    <li>Latihan berjenjang memakai pengerjaan 12÷3 dan soal-soal setara dengannya</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Pada subbab ini tekanan diberikan pada membagi rata: Ilustrasinya, 10 permen yang dibagi rata ke 2 anak memberi 5 permen kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membagi rata, urutan pengerjaannya begini. Pertama-tama baca pengertian arti pembagian dan perhatikan pengerjaan 20÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 20÷4.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 12÷3. Sesudah langkah itu dikuasai, terapkan pada latihan "Bagikan 20 benda sama rata kepada 4 anak" dan cocokkan hasilnya dengan kunci 5 benda per anak.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bagikan 12 benda sama rata kepada 3 anak: 12÷3=4 benda per anak. Latihan: Bagikan 20 benda sama rata kepada 4 anak. Kunci: 5 benda per anak.</p>
   <h4>Batas Cakupan</h4>
@@ -2675,13 +2675,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok pembagian dan faktor ditinjau khusus lewat faktor suatu bilangan</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 30÷1 beserta variasinya yang sejenis</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 18÷1 beserta variasinya yang sejenis</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan yang dapat membagi suatu bilangan sampai habis disebut faktor dari bilangan itu. Pada subbab ini tekanan diberikan pada faktor suatu bilangan: Ilustrasinya, 24 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud faktor suatu bilangan secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 24 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor suatu bilangan pada bab ini. Satu gambaran yang hanya dibahas di sini: 20 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor suatu bilangan dalam bab ini. Sisi khas faktor suatu bilangan tampak ketika 20 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 18 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata faktor suatu bilangan dalam bab ini. Sisi khas faktor suatu bilangan tampak ketika 20 habis dibagi 4 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri faktor suatu bilangan pada bab ini. Sisi khas faktor suatu bilangan tampak ketika 12 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Faktor suatu bilangan adalah pembagi yang membuat pembagian habis tanpa meninggalkan sisa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan faktor suatu bilangan mengikuti urutan tetap. Pertama-tama baca pengertian pembagian dan faktor dan perhatikan pengerjaan 30÷1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 30÷1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: carilah semua faktor dari 18. Pengerjaan: uji pembagian satu demi satu; 18÷1 = 18, 18÷2 = 9, 18÷3 = 6, 18÷4 bersisa, 18÷6 = 3 dan pasangan mulai berbalik, jadi faktor 18 ialah 1, 2, 3, 6, 9, 18. Sesudah langkah itu dikuasai, terapkan pada latihan "carilah semua faktor dari 20" dan cocokkan hasilnya dengan kunci 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: carilah semua faktor dari 18. Pengerjaan: uji pembagian satu demi satu; 18÷1 = 18, 18÷2 = 9, 18÷3 = 6, 18÷4 bersisa, 18÷6 = 3 dan pasangan mulai berbalik, jadi faktor 18 ialah 1, 2, 3, 6, 9, 18. Latihan: carilah semua faktor dari 20. Kunci: 1, 2, 4, 5, 10, 20.</p>
   <h4>Batas Cakupan</h4>
@@ -2777,13 +2777,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti pembagian dan faktor yang menjadi perhatian di sini ialah memeriksa dengan perkalian</li>
-    <li>Keterampilan mengerjakan pengerjaan seperti 30÷1 beserta variasinya yang sejenis</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti contoh subbab ini beserta variasinya yang sejenis</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Faktor suatu bilangan adalah bilangan lain yang membagi habis bilangan tersebut tanpa sisa. Tekanan subbab ini ada pada memeriksa dengan perkalian: Ilustrasinya, 20 habis dibagi 5 sehingga bilangan itu tercatat sebagai salah satu faktornya. Sisi khas memeriksa dengan perkalian tampak ketika 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud memeriksa dengan perkalian secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 24 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas memeriksa dengan perkalian tampak ketika 12 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud memeriksa dengan perkalian secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 18 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri memeriksa dengan perkalian pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud memeriksa dengan perkalian secara khusus. Catatan pembeda subbab ini: 12 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; gambaran itu menegaskan sisi memeriksa dengan perkalian yang tidak ditekankan subbab lain. Keanggotaan faktor dibuktikan dengan perkalian pasangan, bukan dengan menebak dari besar kecilnya bilangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab memeriksa dengan perkalian berjalan sebagai berikut. Pertama-tama baca pengertian pembagian dan faktor dan perhatikan pengerjaan 30÷1 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 30÷1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa apakah 6 termasuk faktor dari 24 dengan perkalian. Pengerjaan: cari bilangan yang dikali 6 menghasilkan 24; karena 6×4 = 24 tepat, maka 6 adalah faktor dari 24 dan pasangannya adalah 4. — lalu mengulangi langkah yang sama pada latihan "periksalah apakah 7 termasuk faktor dari 28" dan memeriksa jawaban akhir terhadap kunci ya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa apakah 6 termasuk faktor dari 24 dengan perkalian. Pengerjaan: cari bilangan yang dikali 6 menghasilkan 24; karena 6×4 = 24 tepat, maka 6 adalah faktor dari 24 dan pasangannya adalah 4. Latihan: periksalah apakah 7 termasuk faktor dari 28. Kunci: ya, karena 7×4 = 28.</p>
   <h4>Batas Cakupan</h4>
@@ -2838,13 +2838,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok pembagian dan faktor ditinjau khusus lewat penerapan Faktor suatu bilangan pada soal sehari-hari</li>
-    <li>Pengerjaan 30÷1 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pengerjaan 24÷6 dijadikan tolok ukur keterampilan yang dilatih</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan yang dapat membagi suatu bilangan sampai habis disebut faktor dari bilangan itu. Tekanan subbab ini ada pada penerapan Faktor suatu bilangan pada soal sehari-hari: Ilustrasinya, 24 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya; keadaan tersebut menjadi ciri penerapan Faktor suatu bilangan pada soal sehari-hari pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 2 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Faktor suatu bilangan pada soal sehari-hari secara khusus. Sisi khas penerapan Faktor suatu bilangan pada soal sehari-hari tampak ketika 24 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 18 habis dibagi 3 sehingga bilangan itu tercatat sebagai salah satu faktornya. Dari gambaran itu pembaca melihat wujud nyata penerapan Faktor suatu bilangan pada soal sehari-hari dalam bab ini. Sisi khas penerapan Faktor suatu bilangan pada soal sehari-hari tampak ketika 20 habis dibagi 5 sehingga 5 tercatat sebagai salah satu faktornya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: 12 habis dibagi 6 sehingga bilangan itu tercatat sebagai salah satu faktornya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Faktor suatu bilangan pada soal sehari-hari secara khusus. Dalam kehidupan, faktor menentukan ukuran kelompok atau kemasan yang membagi habis tanpa menyisakan barang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Faktor suatu bilangan pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian pembagian dan faktor dan perhatikan pengerjaan 30÷1 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 30÷1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: 24 botol air akan dipak ke dalam kotak tanpa sisa; kotak isi 6 dipilih. Pengerjaan: banyak kotak yang dibutuhkan 24÷6 = 4 kotak, dan pemeriksaan 6×4 = 24 membuktikan 6 termasuk faktor dari 24 sehingga pengepakan habis tanpa sisa. — lalu mengulangi langkah yang sama pada latihan "30 botol dipak isi 5 tiap kotak; berapa kotak yang dibutuhkan?" dan memeriksa jawaban akhir terhadap kunci 6 kotak.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: 24 botol air akan dipak ke dalam kotak tanpa sisa; kotak isi 6 dipilih. Pengerjaan: banyak kotak yang dibutuhkan 24÷6 = 4 kotak, dan pemeriksaan 6×4 = 24 membuktikan 6 termasuk faktor dari 24 sehingga pengepakan habis tanpa sisa. Latihan: 30 botol dipak isi 5 tiap kotak; berapa kotak yang dibutuhkan? Kunci: 6 kotak.</p>
   <h4>Batas Cakupan</h4>
@@ -2852,9 +2852,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Cerita faktor" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan faktor pada subbab penerapan faktor suatu bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Faktor suatu bilangan pada soal sehari-hari ialah berhenti mencari setelah menemukan satu faktor dan melewatkan pasangan faktornya. Karena itu hasil pengerjaan 30÷1 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat penerapan Faktor suatu bilangan pada soal sehari-hari ialah berhenti mencari setelah menemukan satu faktor dan melewatkan pasangan faktornya. Karena itu hasil pengerjaan 24÷6 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
 </details>

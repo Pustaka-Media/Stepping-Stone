@@ -19,13 +19,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok arti penjumlahan ditinjau khusus lewat menggabungkan dua kumpulan</li>
-    <li>Pengerjaan 121 + 41 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pengerjaan 3+2 dijadikan tolok ukur keterampilan yang dilatih</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Pada subbab ini tekanan diberikan pada menggabungkan dua kumpulan: Ilustrasinya, kumpulan 4 jeruk digabung dengan 8 jeruk menghasilkan 12 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menggabungkan dua kumpulan, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti penjumlahan dan perhatikan pengerjaan 121 + 41 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 1 + 1 = 2; puluhan 12 + 4 = 16; gabungkan menjadi 162.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 3+2. Sesudah langkah itu dikuasai, terapkan pada latihan "Gabungkan 4 kelereng dan 3 kelereng" dan cocokkan hasilnya dengan kunci 4+3=7 kelereng.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Gabungkan 3 apel dan 2 apel: 3+2=5 apel. Latihan: Gabungkan 4 kelereng dan 3 kelereng. Kunci: 4+3=7 kelereng.</p>
   <h4>Batas Cakupan</h4>
@@ -1537,7 +1537,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah ratusan: Ilustrasinya, kumpulan 9 buku gambar digabung dengan 3 buku gambar menghasilkan 12 buku gambar seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menjumlah ratusan, urutan pengerjaannya begini. Pertama-tama baca pengertian penjumlahan bersusun tiga angka dan perhatikan pengerjaan 200 + 60 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 267 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 378" dan cocokkan hasilnya dengan kunci 300 + 70 + 8.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 267 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267. Latihan: uraikan 378. Kunci: 300 + 70 + 8.</p>
   <h4>Batas Cakupan</h4>
