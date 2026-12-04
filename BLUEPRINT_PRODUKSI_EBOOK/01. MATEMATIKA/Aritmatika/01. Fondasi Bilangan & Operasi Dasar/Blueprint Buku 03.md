@@ -195,17 +195,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>a×b artinya menjumlahkan b berulang sebanyak a kali, dan hasilnya dinamai hasil kali. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Penjumlahan berulang pada soal sehari-hari: Ilustrasinya, 3 kelompok yang masing-masing berisi 9 buku gambar memuat 27 buku gambar seluruhnya. Pembeda nyatanya terletak pada keadaan berikut: 2 kelompok yang masing-masing berisi 5 kelereng memuat 10 kelereng seluruhnya. Keadaan itu dipakai untuk menunjukkan maksud penerapan Penjumlahan berulang pada soal sehari-hari secara khusus. Satu gambaran yang hanya dibahas di sini: 3 kelompok yang masing-masing berisi 4 permen memuat 12 permen seluruhnya. Dari gambaran itu pembaca melihat wujud nyata penerapan Penjumlahan berulang pada soal sehari-hari dalam bab ini. Satu gambaran yang hanya dibahas di sini: 2 kelompok yang masing-masing berisi 4 kelereng memuat 8 kelereng seluruhnya. Dari gambaran itu pembaca melihat wujud nyata penerapan Penjumlahan berulang pada soal sehari-hari dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Penjumlahan berulang pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian arti perkalian dan perhatikan pengerjaan 4×6 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 4×6.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "Sinta menyusun 5 kelompok berisi 6. Berapa semuanya?" dan memeriksa jawaban akhir terhadap kunci 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 4×6. Pengerjaan sebagai penjumlahan berulang: 6 + 6 + 6 + 6 = 24. Latihan: hitung 5×5. Kunci: 25.</p>
+  <p>Contoh: Sinta menyusun 4 kelompok permen, tiap kelompok berisi 6. Berapa permen seluruhnya? Pengerjaan: sebagai penjumlahan berulang hasilnya 4x6 = 24. Latihan: Sinta menyusun 5 kelompok berisi 6. Berapa semuanya? Kunci: 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Penjumlahan berulang pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian dengan nol dan satu".</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Cerita perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian dengan nol dan satu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok arti perkalian pada subbab penerapan penjumlahan berulang pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan 4×6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
 </details>
@@ -960,15 +958,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>penerapan Tabel perkalian tiga pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam perkalian dengan tiga dan empat: Contoh: hitung 4×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 = 12. Latihan: hitung 5×4. Kunci: 20.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan tabel perkalian tiga pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 4×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 = 12. Latihan: hitung 5×4. Kunci: 20.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "Sari menyusun 5 kelompok berisi 3. Berapa semuanya?" dan memeriksa jawaban akhir terhadap kunci 15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 4×3. Pengerjaan sebagai penjumlahan berulang: 3 + 3 + 3 + 3 = 12. Latihan: hitung 5×4. Kunci: 20.</p>
+  <p>Contoh: Sari menyusun 4 kelompok biji saga, tiap kelompok berisi 3. Berapa biji saga seluruhnya? Pengerjaan: sebagai penjumlahan berulang hasilnya 4x3 = 12. Latihan: Sari menyusun 5 kelompok berisi 3. Berapa semuanya? Kunci: 15.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan tabel perkalian tiga pada soal sehari-hari saja; begitu pembahasan menyentuh tabel perkalian enam, wilayahnya berpindah ke subbab berikutnya dalam perkalian dengan tiga dan empat.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah latihan bertingkat, pembahasan bergerak ke penerapan tabel perkalian tiga pada soal sehari-hari dan hasilnya menjadi modal memasuki tabel perkalian enam. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian dengan tiga dan empat pada subbab penerapan tabel perkalian tiga pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada penerapan tabel perkalian tiga pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 5×4" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 20.</p>
+  <p>Kesalahan umum Pembaca kerap tergelincir pada penerapan tabel perkalian tiga pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung contoh subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 20.</p>
   </details>
 
 </details>
@@ -1533,17 +1531,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat operasi menyatakan dua susunan pengerjaan yang berbeda tetapi selalu menghasilkan nilai yang sama. Pada subbab ini tekanan diberikan pada penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari: Ilustrasinya, 9×4 dan 4×9 sama-sama bernilai 36 walaupun urutan faktornya ditukar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari mengikuti urutan tetap. Langkah awalnya baca pengertian sifat pertukaran perkalian dan perhatikan pengerjaan 4×3 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 4×3 = 12 dan 3×4 = 12; kedua urutan memberi hasil yang sama.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Eko membandingkan susunan kursi 4 baris berisi 3 dengan 3 baris berisi 4. Pengerjaan: 4x3 = 12 dan 3x4 = 12; kedua susunan memuat kursi sama banyak, jadi urutan faktor tidak mengubah hasil. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa sifat pertukaran pada 4x4 dengan susunan kursi" dan cocokkan hasilnya dengan kunci keduanya 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: periksa sifat pertukaran pada 4×3. Pengerjaan: 4×3 = 12 dan 3×4 = 12; kedua urutan memberi hasil yang sama. Latihan: periksa 10×7 dan 7×10. Kunci: keduanya 70.</p>
+  <p>Contoh: Eko membandingkan susunan kursi 4 baris berisi 3 dengan 3 baris berisi 4. Pengerjaan: 4x3 = 12 dan 3x4 = 12; kedua susunan memuat kursi sama banyak, jadi urutan faktor tidak mengubah hasil. Latihan: periksa sifat pertukaran pada 4x4 dengan susunan kursi. Kunci: keduanya 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Tiga kali empat sama dengan empat kali tiga pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Sifat pengelompokan perkalian".</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pengelompokan perkalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat pertukaran perkalian pada subbab penerapan tiga kali empat sama dengan empat kali tiga pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Pada pengerjaan 4×3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Pada pengerjaan contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
 </details>
@@ -2287,17 +2283,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mengalikan puluhan dengan satuan cukup dilakukan dengan mengalahkan satuannya lalu menempelkan kembali angka nol. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Dua puluh kali tiga pada soal sehari-hari: Ilustrasinya, 5 kelompok yang masing-masing berisi 7 buku gambar memuat 35 buku gambar seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Dua puluh kali tiga pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian perkalian puluhan dengan satuan dan perhatikan pengerjaan 40×6 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan abaikan nolnya, 4×6 = 24, lalu kembalikan nol: 240.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: . Sesudah langkah itu dikuasai, terapkan pada latihan "Budi menyusun 41 kelompok berisi 6. Berapa semuanya?" dan cocokkan hasilnya dengan kunci 246.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 40×6. Pengerjaan: abaikan nolnya, 4×6 = 24, lalu kembalikan nol: 240. Latihan: hitung 50×8. Kunci: 400.</p>
+  <p>Contoh: Budi menyusun 40 kelompok buku cerita, tiap kelompok berisi 6. Berapa buku cerita seluruhnya? Pengerjaan: sebagai penjumlahan berulang hasilnya 40x6 = 240. Latihan: Budi menyusun 41 kelompok berisi 6. Berapa semuanya? Kunci: 246.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dua puluh kali tiga pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Perkalian bersusun dua angka".</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Memeriksa dengan taksiran" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Perkalian bersusun dua angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok perkalian puluhan dengan satuan pada subbab penerapan dua puluh kali tiga pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Dua puluh kali tiga pada soal sehari-hari ialah membuang angka nol dari puluhan dan tidak menempelkannya kembali pada hasil. Karena itu hasil pengerjaan 40×6 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat penerapan Dua puluh kali tiga pada soal sehari-hari ialah membuang angka nol dari puluhan dan tidak menempelkannya kembali pada hasil. Karena itu hasil pengerjaan contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
 </details>
@@ -2630,15 +2624,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada sifat penyebaran, pokok penerapan mengalikan bilangan dengan jumlah pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 7x(18+4) dengan sifat penyebaran. Pengerjaan: sebarkan: 7x18 + 7x4 = 126 + 28 = 154; pemeriksaan langsung: 18+4 = 22, lalu 7x22 = 154. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 7x(18+4) dengan sifat penyebaran. Pengerjaan: sebarkan: 7x18 + 7x4 = 126 + 28 = 154; pemeriksaan langsung: 18+4 = 22, lalu 7x22 = 154. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 7x(18+5) dengan sifat penyebaran" dan cocokkan hasilnya dengan kunci 161.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 126 + 28. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 7x(18+5) untuk pembelian kotak berikutnya" dan cocokkan hasilnya dengan kunci 161.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 7x(18+4) dengan sifat penyebaran. Pengerjaan: sebarkan: 7x18 + 7x4 = 126 + 28 = 154; pemeriksaan langsung: 18+4 = 22, lalu 7x22 = 154. Latihan: hitung 7x(18+5) dengan sifat penyebaran. Kunci: 161.</p>
+  <p>Contoh: Sari membeli 7 kotak; tiap kotak berisi 18 pensil dan 4 penghapus. Berapa alat tulis seluruhnya? Pengerjaan: dengan sifat penyebaran: 7x18 + 7x4 = 126 + 28 = 154. Latihan: hitung 7x(18+5) untuk pembelian kotak berikutnya. Kunci: 161.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Mengalikan bilangan dengan jumlah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.4, untuk pokok sifat penyebaran pada subbab penerapan mengalikan bilangan dengan jumlah pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum Kesalahan khas subbab ini adalah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7x(18+4) dengan sifat penyebaran dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan umum Kesalahan umum Kesalahan khas subbab ini adalah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7x(126 + 28) dengan sifat penyebaran dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -2845,15 +2839,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama kelipatan dan perkalian dibedah dari sisi penerapan Kelipatan dua, tiga, lima pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "tuliskan empat kelipatan pertama dari 6" dalam konteks kelipatan dan perkalian sampai memperoleh kunci 6</li>
+    <li>Keterampilan menuntaskan "tuliskan empat kelipatan pertama dari 6 untuk jadwal bus lain" dalam konteks kelipatan dan perkalian sampai memperoleh kunci 6</li>
     <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Kelipatan suatu bilangan adalah hasil perkalian bilangan itu dengan 1, 2, 3, dan seterusnya. Tekanan subbab ini ada pada penerapan Kelipatan dua, tiga, lima pada soal sehari-hari: Ilustrasinya, kelipatan 9 berjalan 9, 18, 27, 36 dengan langkah tetap sebesar 9. Sisi khas penerapan Kelipatan dua, tiga, lima pada soal sehari-hari tampak ketika kelipatan 6 berjalan 6, 12, 18, 24 dengan langkah tetap sebesar 6. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: kelipatan 5 berjalan 5, 10, 15, 20 dengan langkah tetap sebesar 5. Keadaan itu dipakai untuk menunjukkan maksud penerapan Kelipatan dua, tiga, lima pada soal sehari-hari secara khusus. Satu gambaran yang hanya dibahas di sini: kelipatan 5 berjalan 5, 10, 15, 20 dengan langkah tetap sebesar 5. Dari gambaran itu pembaca melihat wujud nyata penerapan Kelipatan dua, tiga, lima pada soal sehari-hari dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Kelipatan dua, tiga, lima pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian kelipatan dan perkalian dan perhatikan pengerjaan penerapan kelipatan dua, tiga, lima pada soal sehari-hari pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat mulai dari 4, tambah 4 terus: 4, 8, 12, 16, 20, 24.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bus yang ditunggu Eko berangkat tiap 5 menit, mulai tepat pukul pertama. Pengerjaan: menit keberangkatannya adalah kelipatan 5: 5, 10, 15, 20, 25. — lalu mengulangi langkah yang sama pada latihan "tuliskan empat kelipatan pertama dari 6 untuk jadwal bus lain" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan kelipatan 5. Pengerjaan: mulai dari 5, tambah 5 terus: 5, 10, 15, 20, 25. Latihan: tuliskan empat kelipatan pertama dari 6. Kunci: 6, 12, 18, 24.</p>
+  <p>Contoh: bus yang ditunggu Eko berangkat tiap 5 menit, mulai tepat pukul pertama. Pengerjaan: menit keberangkatannya adalah kelipatan 5: 5, 10, 15, 20, 25. Latihan: tuliskan empat kelipatan pertama dari 6 untuk jadwal bus lain. Kunci: 6, 12, 18, 24.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Kelipatan dua, tiga, lima pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Taksiran hasil perkalian".</p>
   <h4>Keterkaitan</h4>

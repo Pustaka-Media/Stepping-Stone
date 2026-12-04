@@ -182,15 +182,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok membilang benda 1 sampai 10 ditinjau khusus lewat penerapan Menyebut urutan bilangan pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "urutkan 17, 6, 13 dari yang terbesar." dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 17</li>
+    <li>Keterampilan menuntaskan "Eko menyusun kartu antrian bernomor 16, 8, 5, 12 dari yang terkecil" dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 5</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Pada subbab ini tekanan diberikan pada penerapan Menyebut urutan bilangan pada soal sehari-hari: Ilustrasinya, sesudah menyebut 13 pembaca melanjutkan ke 14, lalu 15, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menyebut urutan bilangan pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian membilang benda 1 sampai 10 dan perhatikan pengerjaan penerapan menyebut urutan bilangan pada soal sehari-hari pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat bilangan terkecil 5 diambil lebih dulu, disusul 8, kemudian 12, dan terakhir 16.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Eko menyusun kartu antrian bernomor 12, 5, 16, 8 agar panggilan berjalan dari nomor terkecil. Pengerjaan: nomor terkecil 5 dipanggil lebih dulu, disusul 8, 12, 16; urutan panggilan yang benar 5, 8, 12, 16. — lalu mengulangi langkah yang sama pada latihan "Eko menyusun kartu antrian bernomor 16, 8, 5, 12 dari yang terkecil" dan memeriksa jawaban akhir terhadap kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 12, 5, 16, 8 dari yang terkecil. Pengerjaan: bilangan terkecil 5 diambil lebih dulu, disusul 8, kemudian 12, dan terakhir 16. Latihan: urutkan 17, 6, 13 dari yang terbesar. Kunci: 17, 13, 6.</p>
+  <p>Contoh: Eko menyusun kartu antrian bernomor 12, 5, 16, 8 agar panggilan berjalan dari nomor terkecil. Pengerjaan: nomor terkecil 5 dipanggil lebih dulu, disusul 8, 12, 16; urutan panggilan yang benar 5, 8, 12, 16. Latihan: Eko menyusun kartu antrian bernomor 16, 8, 5, 12 dari yang terkecil. Kunci: 5, 8, 12, 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menyebut urutan bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membilang 11 sampai 20".</p>
   <h4>Keterkaitan</h4>
@@ -541,17 +541,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membilang maju berarti menyebut bilangan berurutan dengan menambah satu pada setiap langkah. Tekanan subbab ini ada pada penerapan Menyusun kelompok sepuluh pada soal sehari-hari: Ilustrasinya, sesudah menyebut 10 pembaca melanjutkan ke 11, lalu 12, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Menyusun kelompok sepuluh pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian membilang puluhan sampai 99 dan perhatikan pengerjaan 3×8 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan 3×8.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "Andi menyusun 4 kelompok berisi 8. Berapa semuanya?" dan memeriksa jawaban akhir terhadap kunci 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 3×8. Pengerjaan sebagai penjumlahan berulang: 8 + 8 + 8 = 24. Latihan: hitung 4×5. Kunci: 20.</p>
+  <p>Contoh: Andi menyusun 3 kelompok permen, tiap kelompok berisi 8. Berapa permen seluruhnya? Pengerjaan: sebagai penjumlahan berulang hasilnya 3x8 = 24. Latihan: Andi menyusun 4 kelompok berisi 8. Berapa semuanya? Kunci: 32.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menyusun kelompok sepuluh pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Membilang lompat sepuluh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab penerapan menyusun kelompok sepuluh pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan 3×8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -932,9 +930,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud penerapan arti angka pada satuan pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraik — dan pengertian itu tidak dicampur dengan pokok tanda lebih besar dan lebih kecil maupun menyusun bilangan dari uraian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. — lalu mengulangi langkah yang sama pada latihan "uraikan 479" dan memeriksa jawaban akhir terhadap kunci 400 + 70 + 9.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: pada odometer sepeda Eko terbaca bilangan 368; uraikan nilai tempat tiap angkanya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; jadi 368 = 300 + 60 + 8. — lalu mengulangi langkah yang sama pada latihan "uraikan lambang 479 pada papan skor pertandingan" dan memeriksa jawaban akhir terhadap kunci 479 = 400 + 70 + 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraikan 479. Kunci: 400 + 70 + 9.</p>
+  <p>Contoh: pada odometer sepeda Eko terbaca bilangan 368; uraikan nilai tempat tiap angkanya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; jadi 368 = 300 + 60 + 8. Latihan: uraikan lambang 479 pada papan skor pertandingan. Kunci: 479 = 400 + 70 + 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan dibatasi sampai latihan berkunci 400 + 70 + 9; bahasan tanda lebih besar dan lebih kecil dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1497,15 +1495,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama garis bilangan sebagai peta dibedah dari sisi penerapan Menggambar garis bilangan pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "bilangan berapa yang terletak 3 langkah di kiri 19?" dalam konteks garis bilangan sebagai peta sampai memperoleh kunci 16</li>
+    <li>Keterampilan menuntaskan "tandai bilangan 19 pada garis bilangan untuk lintasan Eko" dalam konteks garis bilangan sebagai peta sampai memperoleh kunci berhenti tepat di tanda 19</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Garis bilangan memetakan setiap bilangan ke sebuah titik; bilangan yang lebih besar terletak lebih ke kanan. Tekanan subbab ini ada pada penerapan Menggambar garis bilangan pada soal sehari-hari: Ilustrasinya, titik 10 berada 2 langkah di sebelah kanan titik 8 pada garis yang sama. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu titik 14 berada 3 langkah di sebelah kanan titik 11 pada garis yang sama; keadaan tersebut menjadi ciri penerapan Menggambar garis bilangan pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menggambar garis bilangan pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian garis bilangan sebagai peta dan perhatikan pengerjaan penerapan menggambar garis bilangan pada soal sehari-hari pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat mulai dari 0, melangkah satu-satu ke kanan sebanyak 16 langkah berhenti tepat di titik 16; bilangan 19 terletak masih 3 langkah lebih ke kanan.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Eko berjalan pada lintasan lurus bernomor mulai dari 0 dan harus berhenti di tanda 16. Pengerjaan: ia melangkah satu-satu ke kanan sebanyak 16 langkah dan berhenti tepat di tanda 16 pada garis bilangan. Sesudah langkah itu dikuasai, terapkan pada latihan "tandai bilangan 19 pada garis bilangan untuk lintasan Eko" dan cocokkan hasilnya dengan kunci berhenti tepat di tanda 19.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tandai bilangan 16 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 16 langkah berhenti tepat di titik 16; bilangan 19 terletak masih 3 langkah lebih ke kanan. Latihan: bilangan berapa yang terletak 3 langkah di kiri 19? Kunci: 16.</p>
+  <p>Contoh: Eko berjalan pada lintasan lurus bernomor mulai dari 0 dan harus berhenti di tanda 16. Pengerjaan: ia melangkah satu-satu ke kanan sebanyak 16 langkah dan berhenti tepat di tanda 16 pada garis bilangan. Latihan: tandai bilangan 19 pada garis bilangan untuk lintasan Eko. Kunci: berhenti tepat di tanda 19.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menggambar garis bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Bilangan genap dan ganjil".</p>
   <h4>Keterkaitan</h4>
@@ -1872,15 +1870,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembahasan berangkat dari pengertian membilang lompat, lalu menyempit ke penerapan Lompat dua pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 22." dalam konteks membilang lompat sampai memperoleh kunci 24</li>
+    <li>Keterampilan menuntaskan "Dewi melompat 2 anak tangga mulai dari 15" dalam konteks membilang lompat sampai memperoleh kunci 15</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Lompat dua pada soal sehari-hari, pengertian pokok membilang lompat perlu ditegaskan lebih dulu. Membilang lompat memakai langkah tetap, misalnya dua, lima, atau sepuluh, pada setiap sebutan. Ilustrasinya, lompatan dua dari 10 berbunyi 10, 12, 14, 16 secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Lompat dua pada soal sehari-hari, urutan pengerjaannya begini. Pertama-tama baca pengertian membilang lompat dan perhatikan pengerjaan penerapan lompat dua pada soal sehari-hari pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat barisannya berbunyi 14, 16, 18, 20, 22, setiap sebutan bertambah tepat 2.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dewi naik tangga dengan melompat 2 anak tangga tiap langkah mulai dari anak tangga 14. Pengerjaan: anak tangga yang diinjaknya berbunyi 14, 16, 18, 20, 22; setiap lompatan menambah tepat 2. Sesudah langkah itu dikuasai, terapkan pada latihan "Dewi melompat 2 anak tangga mulai dari 15" dan cocokkan hasilnya dengan kunci 15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membilang lompat 2 mulai dari 14. Pengerjaan: barisannya berbunyi 14, 16, 18, 20, 22, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 22. Kunci: 24, 26.</p>
+  <p>Contoh: Dewi naik tangga dengan melompat 2 anak tangga tiap langkah mulai dari anak tangga 14. Pengerjaan: anak tangga yang diinjaknya berbunyi 14, 16, 18, 20, 22; setiap lompatan menambah tepat 2. Latihan: Dewi melompat 2 anak tangga mulai dari 15. Kunci: 15, 17, 19, 21.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Lompat dua pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Lompat dua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2288,9 +2286,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada mengenal ratusan dan ribuan, pokok penerapan membilang sampai seratus pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: membilang lompat 10 mulai dari 48. Pengerjaan: sebutannya berjalan 48, 58, 68, 78, 88, 98. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: membilang lompat 10 mulai dari 48. Pengerjaan: sebutannya berjalan 48, 58, 68, 78, 88, 98. Sesudah langkah itu dikuasai, terapkan pada latihan "membilang lompat 10 mulai dari 49" dan cocokkan hasilnya dengan kunci 49.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Sari naik tangga dengan melompat 10 anak tangga tiap langkah mulai dari anak tangga 48. Pengerjaan: anak tangga yang diinjaknya berbunyi 48, 58, 68, 78, 88; setiap lompatan menambah tepat 10. Sesudah langkah itu dikuasai, terapkan pada latihan "Sari melompat 10 anak tangga mulai dari 49" dan cocokkan hasilnya dengan kunci 49.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membilang lompat 10 mulai dari 48. Pengerjaan: sebutannya berjalan 48, 58, 68, 78, 88, 98. Latihan: membilang lompat 10 mulai dari 49. Kunci: 49, 59, 69, 79.</p>
+  <p>Contoh: Sari naik tangga dengan melompat 10 anak tangga tiap langkah mulai dari anak tangga 48. Pengerjaan: anak tangga yang diinjaknya berbunyi 48, 58, 68, 78, 88; setiap lompatan menambah tepat 10. Latihan: Sari melompat 10 anak tangga mulai dari 49. Kunci: 49, 59, 69, 79.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan membilang sampai seratus pada soal sehari-hari pada mengenal ratusan dan ribuan dibatasi sampai latihan berkunci 800 + 50 + 5; bahasan pola bertambah satu dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2658,9 +2656,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada bilangan di sekitar kita, pokok penerapan nomor rumah pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: membaca nomor rumah 177. Pengerjaan: nomor rumah dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: membaca nomor rumah 177. Pengerjaan: nomor rumah dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Sesudah langkah itu dikuasai, terapkan pada latihan "membaca nomor rumah 184" dan cocokkan hasilnya dengan kunci nomor 184 dibaca sebagai lambang alamat.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Putri mengantar surat ke rumah bernomor 177 di gangnya. Pengerjaan: nomor itu dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Sesudah langkah itu dikuasai, terapkan pada latihan "Putri mengantar surat ke rumah bernomor 184" dan cocokkan hasilnya dengan kunci rumah bernomor 184.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membaca nomor rumah 177. Pengerjaan: nomor rumah dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Latihan: membaca nomor rumah 184. Kunci: nomor 184 dibaca sebagai lambang alamat.</p>
+  <p>Contoh: Putri mengantar surat ke rumah bernomor 177 di gangnya. Pengerjaan: nomor itu dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Latihan: Putri mengantar surat ke rumah bernomor 184. Kunci: rumah bernomor 184.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan nomor rumah pada soal sehari-hari saja; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam bilangan di sekitar kita.</p>
   <h4>Keterkaitan</h4>
@@ -2886,9 +2884,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Tekanan subbab ini ada pada penerapan Dekak-dekak pada soal sehari-hari: Ilustrasinya, sesudah menyebut 10 pembaca melanjutkan ke 11, lalu 12, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Dekak-dekak pada soal sehari-hari, urutan pengerjaannya begini. Pertama-tama baca pengertian membilang dengan alat bantu dan perhatikan pengerjaan 44 + 63 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 4 + 3 = 7; puluhan 4 + 6 = 10; gabungkan menjadi 107.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Budi mempunyai 44 kerang. Ia membeli lagi 63 kerang di warung dekat rumah. Pengerjaan: 44 + 63 = 107; jadi kerang Budi sekarang 107. — lalu mengulangi langkah yang sama pada latihan "Budi mempunyai 49 kerang, lalu membeli lagi 63. Berapa sekarang?" dan memeriksa jawaban akhir terhadap kunci 112.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 44 + 63. Pengerjaan: satuan 4 + 3 = 7; puluhan 4 + 6 = 10; gabungkan menjadi 107. Latihan: hitung 57 + 59. Kunci: 116.</p>
+  <p>Contoh: Budi mempunyai 44 kerang. Ia membeli lagi 63 kerang di warung dekat rumah. Pengerjaan: 44 + 63 = 107; jadi kerang Budi sekarang 107. Latihan: Budi mempunyai 49 kerang, lalu membeli lagi 63. Berapa sekarang? Kunci: 112.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dekak-dekak pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim saat membilang".</p>
   <h4>Keterkaitan</h4>

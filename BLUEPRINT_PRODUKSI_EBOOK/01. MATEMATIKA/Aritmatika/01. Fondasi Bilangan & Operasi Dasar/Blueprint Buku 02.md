@@ -185,9 +185,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Menggabungkan dua kumpulan pada soal sehari-hari, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 4 kelereng digabung dengan 6 kelereng menghasilkan 10 kelereng seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menggabungkan dua kumpulan pada soal sehari-hari mengikuti urutan tetap. Pertama-tama baca pengertian arti penjumlahan dan perhatikan pengerjaan 124 + 62 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 4 + 2 = 6; puluhan 12 + 6 = 18; gabungkan menjadi 186.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sari mempunyai 124 buku cerita. Ia membeli lagi 62 buku cerita di warung dekat rumah. Pengerjaan: 124 + 62 = 186; jadi buku cerita Sari sekarang 186. — lalu mengulangi langkah yang sama pada latihan "Sari mempunyai 129 buku cerita, lalu membeli lagi 62. Berapa sekarang?" dan memeriksa jawaban akhir terhadap kunci 191.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 124 + 62. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 6 = 18; gabungkan menjadi 186. Latihan: hitung 137 + 58. Kunci: 195.</p>
+  <p>Contoh: Sari mempunyai 124 buku cerita. Ia membeli lagi 62 buku cerita di warung dekat rumah. Pengerjaan: 124 + 62 = 186; jadi buku cerita Sari sekarang 186. Latihan: Sari mempunyai 129 buku cerita, lalu membeli lagi 62. Berapa sekarang? Kunci: 191.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Arti pengurangan".</p>
   <h4>Keterkaitan</h4>
@@ -929,9 +929,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Satuan yang melampaui sembilan pada soal sehari-hari, pengertian pokok penjumlahan dengan menyimpan perlu ditegaskan lebih dulu. Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Ilustrasinya, kumpulan 3 permen digabung dengan 6 permen menghasilkan 9 permen seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Satuan yang melampaui sembilan pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian penjumlahan dengan menyimpan dan perhatikan pengerjaan 77 + 26 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 7 + 2 + 1 simpanan = 10; hasilnya 103.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Andi mempunyai 77 biji saga. Ia membeli lagi 26 biji saga di warung dekat rumah. Pengerjaan: 77 + 26 = 103; jadi biji saga Andi sekarang 103. — lalu mengulangi langkah yang sama pada latihan "Andi mempunyai 82 biji saga, lalu membeli lagi 26. Berapa sekarang?" dan memeriksa jawaban akhir terhadap kunci 108.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 77 + 26 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 7 + 2 + 1 simpanan = 10; hasilnya 103. Latihan: hitung 97 + 21. Kunci: 118.</p>
+  <p>Contoh: Andi mempunyai 77 biji saga. Ia membeli lagi 26 biji saga di warung dekat rumah. Pengerjaan: 77 + 26 = 103; jadi biji saga Andi sekarang 103. Latihan: Andi mempunyai 82 biji saga, lalu membeli lagi 26. Berapa sekarang? Kunci: 108.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan tanpa meminjam".</p>
   <h4>Keterkaitan</h4>
@@ -1268,9 +1268,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika satuan tidak cukup dikurangi, satu puluhan dipecah menjadi sepuluh satuan terlebih dahulu. Pada subbab ini tekanan diberikan pada penerapan Meminjam satu puluhan pada soal sehari-hari: Ilustrasinya, pengerjaan pada bilangan 125 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Meminjam satu puluhan pada soal sehari-hari, urutan pengerjaannya begini. Pertama-tama baca pengertian pengurangan dengan meminjam dan perhatikan pengerjaan 63 − 28 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 5 − 2 = 3; hasilnya 35.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Raka mempunyai 63 buku cerita. Sebanyak 28 buku cerita diberikan kepada adiknya. Pengerjaan: 63 - 28 = 35; sisa buku cerita Raka adalah 35. — lalu mengulangi langkah yang sama pada latihan "Raka mempunyai 69 buku cerita, lalu memberikan 28. Berapa sisanya?" dan memeriksa jawaban akhir terhadap kunci 41.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 63 − 28 bersusun. Pengerjaan: satuan 3 lebih kecil dari 8, pinjam satu puluhan: 13 − 8 = 5; puluhan tersisa 5 − 2 = 3; hasilnya 35. Latihan: hitung 73 − 28. Kunci: 45.</p>
+  <p>Contoh: Raka mempunyai 63 buku cerita. Sebanyak 28 buku cerita diberikan kepada adiknya. Pengerjaan: 63 - 28 = 35; sisa buku cerita Raka adalah 35. Latihan: Raka mempunyai 69 buku cerita, lalu memberikan 28. Berapa sisanya? Kunci: 41.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Meminjam satu puluhan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1839,9 +1839,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Tekanan subbab ini ada pada penerapan Meminjam dua kali pada soal sehari-hari: Ilustrasinya, dari 7 kelereng diambil 4, maka yang tersisa tinggal 3 kelereng.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Meminjam dua kali pada soal sehari-hari mengikuti urutan tetap. Langkah awalnya baca pengertian pengurangan bersusun tiga angka dan perhatikan pengerjaan 72 − 48 pada contoh. Sesudah itu kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 6 − 4 = 2; hasilnya 24.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Rina mempunyai 72 biji saga. Sebanyak 48 biji saga diberikan kepada adiknya. Pengerjaan: 72 - 48 = 24; sisa biji saga Rina adalah 24. Sesudah langkah itu dikuasai, terapkan pada latihan "Rina mempunyai 78 biji saga, lalu memberikan 48. Berapa sisanya?" dan cocokkan hasilnya dengan kunci 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 72 − 48 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 6 − 4 = 2; hasilnya 24. Latihan: hitung 82 − 48. Kunci: 34.</p>
+  <p>Contoh: Rina mempunyai 72 biji saga. Sebanyak 48 biji saga diberikan kepada adiknya. Pengerjaan: 72 - 48 = 24; sisa biji saga Rina adalah 24. Latihan: Rina mempunyai 78 biji saga, lalu memberikan 48. Berapa sisanya? Kunci: 30.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Meminjam dua kali pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Meminjam dua kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2217,15 +2217,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada menjumlah banyak bilangan, pokok penerapan menjumlah dalam kolom pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 63 + 67 + 53 + 56. Pengerjaan: jumlahkan dua-dua dari kiri: 63 + 67 = 130; 130 + 53 = 183; 183 + 56 = 239. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 63 + 67 + 53 + 56. Pengerjaan: jumlahkan dua-dua dari kiri: 63 + 67 = 130; 130 + 53 = 183; 183 + 56 = 239. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 65 + 69 + 55 + 58" dan cocokkan hasilnya dengan kunci 247.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 63 + 67. Sesudah langkah itu dikuasai, terapkan pada latihan "Eko mengumpulkan lagi 66 kelereng dari tempat pertama. Berapa total barunya?" dan cocokkan hasilnya dengan kunci 305.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 63 + 67 + 53 + 56. Pengerjaan: jumlahkan dua-dua dari kiri: 63 + 67 = 130; 130 + 53 = 183; 183 + 56 = 239. Latihan: hitung 65 + 69 + 55 + 58. Kunci: 247.</p>
+  <p>Contoh: Eko mengumpulkan kelereng dari 4 tempat: 63 kelereng, 67 kelereng, 53 kelereng, 56 kelereng. Berapa kelereng seluruhnya? Pengerjaan: jumlahkan dua-dua dari kiri: 63 + 67 = 130; 130 + 53 = 183; 183 + 56 = 239; seluruhnya 239. Latihan: Eko mengumpulkan lagi 66 kelereng dari tempat pertama. Berapa total barunya? Kunci: 305.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada penerapan menjumlah dalam kolom pada soal sehari-hari dalam menjumlah banyak bilangan; pokok membulatkan ke puluhan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung membaca tabel jumlah yang sudah dikuasai pembaca, lalu mengarah pada membulatkan ke puluhan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab penerapan menjumlah dalam kolom pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum Kesalahan yang kerap muncul pada penerapan menjumlah dalam kolom pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 63 + 67 + 53 + 56" dari syaratnya, lalu cocokkan dengan kunci 151.</p>
+  <p>Kesalahan umum Kesalahan umum Kesalahan yang kerap muncul pada penerapan menjumlah dalam kolom pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 63 + 67" dari syaratnya, lalu cocokkan dengan kunci 151.</p>
   </details>
 
 </details>

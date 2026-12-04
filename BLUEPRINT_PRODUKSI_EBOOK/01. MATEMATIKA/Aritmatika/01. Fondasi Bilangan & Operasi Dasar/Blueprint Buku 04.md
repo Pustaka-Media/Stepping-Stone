@@ -190,9 +190,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Membagi rata pada soal sehari-hari, pengertian pokok arti pembagian perlu ditegaskan lebih dulu. Pembagian membagi suatu banyak ke dalam kelompok-kelompok sama besar dan hasilnya dicek dengan perkalian. Ilustrasinya, 25 kelereng yang dibagi rata ke 5 anak memberi 5 kelereng kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Membagi rata pada soal sehari-hari, urutan pengerjaannya begini. Langkah awalnya baca pengertian arti pembagian dan perhatikan pengerjaan 12÷4 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Terakhir periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 12÷4.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Andi membagikan 12 permen sama rata kepada 4 temannya. Pengerjaan: 12÷4 = 3; tiap teman menerima 3 permen, diperiksa 4x3 = 12. — lalu mengulangi langkah yang sama pada latihan "Andi membagikan 16 permen sama rata kepada 4 temannya" dan memeriksa jawaban akhir terhadap kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12÷4 dengan pengurangan berulang: 12 − 4 − 4 − 4 berhenti setelah 3 kali pengurangan, jadi 12÷4 = 3. Latihan: hitung 16÷4. Kunci: 4.</p>
+  <p>Contoh: Andi membagikan 12 permen sama rata kepada 4 temannya. Pengerjaan: 12÷4 = 3; tiap teman menerima 3 permen, diperiksa 4x3 = 12. Latihan: Andi membagikan 16 permen sama rata kepada 4 temannya. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membagi rata pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembagian sebagai pengurangan berulang".</p>
   <h4>Keterkaitan</h4>
@@ -916,17 +916,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila pembagian tidak habis, yang tertinggal disebut sisa dan ukurannya selalu di bawah pembagi. Pada subbab ini tekanan diberikan pada penerapan Arti sisa pada soal sehari-hari: Ilustrasinya, 12 pensil yang dibagi rata ke 3 anak memberi 4 pensil kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Arti sisa pada soal sehari-hari berjalan sebagai berikut. Mula-mula baca pengertian pembagian dengan sisa dan perhatikan pengerjaan 19÷6 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan kelipatan 6 yang paling dekat tanpa melebihi 19 ialah 6×3 = 18; sisanya 19 − 18 = 1; jadi hasil bagi 3 sisa 1.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Raka mengisi kotak dengan 6 apel tiap kotak dari persediaan 19 apel. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 19 ialah 6x3 = 18; terisi 3 kotak dan sisanya 19 - 18 = 1 apel tidak terbagi. — lalu mengulangi langkah yang sama pada latihan "Raka mengisi kotak berisi 6 dari persediaan 25 apel" dan memeriksa jawaban akhir terhadap kunci 4 kotak penuh dan sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 19÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 19 ialah 6×3 = 18; sisanya 19 − 18 = 1; jadi hasil bagi 3 sisa 1. Latihan: hitung 25÷6. Kunci: hasil bagi 4 sisa 1.</p>
+  <p>Contoh: Raka mengisi kotak dengan 6 apel tiap kotak dari persediaan 19 apel. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 19 ialah 6x3 = 18; terisi 3 kotak dan sisanya 19 - 18 = 1 apel tidak terbagi. Latihan: Raka mengisi kotak berisi 6 dari persediaan 25 apel. Kunci: 4 kotak penuh dan sisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Arti sisa pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Fakta dasar pembagian".</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Cerita sisa barang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Fakta dasar pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dengan sisa pada subbab penerapan arti sisa pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Arti sisa pada soal sehari-hari ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Obatnya, pengerjaan 19÷6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada penerapan Arti sisa pada soal sehari-hari ialah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Obatnya, pengerjaan 19 - 18 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
 </details>
@@ -1268,15 +1266,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama pembagian dua angka dibedah dari sisi penerapan Menulis pembagian bersusun pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "tuliskan "sembilan puluh satu" sebagai lambang." dalam konteks pembagian dua angka sampai memperoleh kunci 91</li>
+    <li>Keterampilan menuntaskan "Andi membagikan 27 apel kepada 3 temannya"sembilan puluh satu" sebagai lambang." dalam konteks pembagian dua angka sampai memperoleh kunci 9</li>
     <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Menulis pembagian bersusun pada soal sehari-hari, pengertian pokok pembagian dua angka perlu ditegaskan lebih dulu. Pembagian mencari berapa banyak kelompok sama besar yang dapat dibentuk dari suatu banyak. Ilustrasinya, 36 kelereng yang dibagi rata ke 6 anak memberi 6 kelereng kepada setiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menulis pembagian bersusun pada soal sehari-hari mengikuti urutan tetap. Mula-mula baca pengertian pembagian dua angka dan perhatikan pengerjaan penerapan menulis pembagian bersusun pada soal sehari-hari pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Andi membagikan 24 apel sama rata kepada 3 temannya tentang pokok menulis pembagian bersusun. Pengerjaan: dengan pembagian bersusun: 24÷3 = 8, diperiksa 3x8 = 24. — lalu mengulangi langkah yang sama pada latihan "Andi membagikan 27 apel kepada 3 temannya" dan memeriksa jawaban akhir terhadap kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 74 lalu tuliskan sebutan "delapan puluh satu" menjadi lambang. Pengerjaan: 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81. Latihan: tuliskan "sembilan puluh satu" sebagai lambang. Kunci: 91.</p>
+  <p>Contoh: Andi membagikan 24 apel sama rata kepada 3 temannya tentang pokok menulis pembagian bersusun. Pengerjaan: dengan pembagian bersusun: 24÷3 = 8, diperiksa 3x8 = 24. Latihan: Andi membagikan 27 apel kepada 3 temannya. Kunci: 9.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Menulis pembagian bersusun pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Menulis pembagian bersusun" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1835,15 +1833,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada pembagian dan pecahan, penerapan hasil bagi sebagai pecahan pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tuliskan 7÷13 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 13 bagian sama besar, ditulis 7/13. Latihan: tuliskan 8÷13. Kunci: 8/13. Latihan memakai bilangan lain, antara la</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan penerapan hasil bagi sebagai pecahan pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: tuliskan 7÷13 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 13 bagian sama besar, ditulis 7/13. Latihan: tuliskan 8÷13. Kunci: 8/13.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: . Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan 9÷13 sebagai pecahan untuk pembagian kue lain" dan cocokkan hasilnya dengan kunci 9/13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 7÷13 sebagai pecahan. Pengerjaan: pembagian itu berarti 7 bagian dari 13 bagian sama besar, ditulis 7/13. Latihan: tuliskan 8÷13. Kunci: 8/13.</p>
+  <p>Contoh: Budi membagi 7 kue sama rata kepada 13 temannya; berapa bagian kue tiap teman? Pengerjaan: tiap teman menerima 7÷13 bagian, ditulis sebagai pecahan 7/13 karena pembagian berarti 7 bagian dari 13 bagian sama besar. Latihan: tuliskan 9÷13 sebagai pecahan untuk pembagian kue lain. Kunci: 9/13.</p>
   <h4>Batas Cakupan</h4>
   <p>Cakupan subbab ini berhenti pada penerapan hasil bagi sebagai pecahan pada soal sehari-hari dalam pembagian dan pecahan; pokok pemeriksaan hasil pekerjaan tentang hasil bagi sebagai pecahan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung memilih bentuk yang tepat yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang hasil bagi sebagai pecahan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok pembagian dan pecahan pada subbab penerapan hasil bagi sebagai pecahan pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang kerap muncul pada penerapan hasil bagi sebagai pecahan pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "tuliskan 8÷13" dari syaratnya, lalu cocokkan dengan kunci 8/13.</p>
+  <p>Kesalahan umum Kesalahan yang kerap muncul pada penerapan hasil bagi sebagai pecahan pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "tuliskan contoh subbab ini" dari syaratnya, lalu cocokkan dengan kunci 8/13.</p>
   </details>
 
   <details>
@@ -2216,17 +2214,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Menaksir berarti memperkirakan banyak benda atau hasil hitung tanpa menghitungnya secara tepat. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Membulatkan bilangan pada soal sehari-hari: Ilustrasinya, 129 dibulatkan menjadi 130 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Membulatkan bilangan pada soal sehari-hari, urutan pengerjaannya begini. Pertama-tama baca pengertian taksiran hasil pembagian dan perhatikan pengerjaan 96÷2 pada contoh. Berikutnya kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Wujudnya pada contoh terlihat saat 96 dibulatkan menjadi 100 yang mudah dibagi 2, sehingga taksirannya 50.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Andi menaksir berapa banyak penumpang tiap bus bila 96 penumpang dibagi rata ke 2 bus. Pengerjaan: 96 dibulatkan menjadi 100 agar mudah dibagi 2; taksirannya 100÷2 = 50 penumpang tiap bus. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah hasil 106÷2 untuk rombongan lain" dan cocokkan hasilnya dengan kunci kira-kira 55.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah hasil 96÷2. Pengerjaan: 96 dibulatkan menjadi 100 yang mudah dibagi 2, sehingga taksirannya 50. Latihan: taksirlah 26÷2. Kunci: sekitar 15.</p>
+  <p>Contoh: Andi menaksir berapa banyak penumpang tiap bus bila 96 penumpang dibagi rata ke 2 bus. Pengerjaan: 96 dibulatkan menjadi 100 agar mudah dibagi 2; taksirannya 100÷2 = 50 penumpang tiap bus. Latihan: taksirlah hasil 106÷2 untuk rombongan lain. Kunci: kira-kira 55.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membulatkan bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita pembagian".</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Memeriksa dengan perkalian" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita pembagian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok taksiran hasil pembagian pada subbab penerapan membulatkan bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 96÷2 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 100÷2 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
 </details>
@@ -2576,15 +2572,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang dimaksud penerapan sisa barang pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 41÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 41 ialah 5×8 = 40; sisanya 41 − 40 = 1; jadi hasil bagi 8 sisa 1. Latihan: hitung 46÷5. Kunci: hasil bagi 9 sisa 1. — dan pengertian itu tidak dicampur dengan pokok pemeriksaan hasil pekerjaan tentang sisa barang maupun memeriksa keputusan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok penerapan sisa barang pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: hitung 41÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 41 ialah 5×8 = 40; sisanya 41 − 40 = 1; jadi hasil bagi 8 sisa 1. Latihan: hitung 46÷5. Kunci: hasil b), mengulangi langkah yang sama pada "hitung 46÷5", dan memeriksa jawaban akhir terhadap kunci hasil bagi 9 sisa 1.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dodi mengisi kotak dengan 5 kerang tiap kotak dari persediaan 41 kerang. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 41 ialah 5x8 = 40; terisi 8 kotak dan sisanya 41 - 40 = 1 kerang tidak terbagi. Sesudah langkah itu dikuasai, terapkan pada latihan "Dodi mengisi kotak berisi 5 dari persediaan 46 kerang" dan cocokkan hasilnya dengan kunci 9 kotak penuh dan sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 41÷5. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 41 ialah 5×8 = 40; sisanya 41 − 40 = 1; jadi hasil bagi 8 sisa 1. Latihan: hitung 46÷5. Kunci: hasil bagi 9 sisa 1.</p>
+  <p>Contoh: Dodi mengisi kotak dengan 5 kerang tiap kotak dari persediaan 41 kerang. Pengerjaan: kelipatan 5 yang paling dekat tanpa melebihi 41 ialah 5x8 = 40; terisi 8 kotak dan sisanya 41 - 40 = 1 kerang tidak terbagi. Latihan: Dodi mengisi kotak berisi 5 dari persediaan 46 kerang. Kunci: 9 kotak penuh dan sisa 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan sisa barang pada soal sehari-hari pada masalah pembagian bersisa dibatasi sampai latihan berkunci hasil bagi 9 sisa 1; bahasan pemeriksaan hasil pekerjaan tentang sisa barang dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil penerapan sisa barang pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang sisa barang dan berdiri di atas bekal memeriksa keputusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.5, untuk pokok masalah pembagian bersisa pada subbab penerapan sisa barang pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jebakan khas penerapan sisa barang pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 46÷5" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci hasil bagi 9 sisa 1.</p>
+  <p>Kesalahan umum Jebakan khas penerapan sisa barang pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 41 - 40" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci hasil bagi 9 sisa 1.</p>
   </details>
 
   <details>
@@ -3169,15 +3165,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembahasan berangkat dari pengertian gabungan perkalian dan pembagian, lalu menyempit ke penerapan Urutan pengerjaan pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "hitung 7x5÷5" dalam konteks gabungan perkalian dan pembagian sampai memperoleh kunci 7</li>
+    <li>Keterampilan menuntaskan "Eko menyusun 8 kelompok berisi 4. Berapa semuanya?" dalam konteks gabungan perkalian dan pembagian sampai memperoleh kunci 32</li>
     <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada gabungan perkalian dan pembagian, pokok penerapan urutan pengerjaan pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 7x4÷4. Pengerjaan: kerjakan dari kiri: 7x4 = 28; lalu 28÷4 = 7; kali dan bagi dengan bilangan yang sama saling meniadakan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 7x4÷4. Pengerjaan: kerjakan dari kiri: 7x4 = 28; lalu 28÷4 = 7; kali dan bagi dengan bilangan yang sama saling meniadakan. — lalu mengulangi langkah yang sama pada latihan "hitung 7x5÷5" dan memeriksa jawaban akhir terhadap kunci 7.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "Eko menyusun 8 kelompok berisi 4. Berapa semuanya?" dan memeriksa jawaban akhir terhadap kunci 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 7x4÷4. Pengerjaan: kerjakan dari kiri: 7x4 = 28; lalu 28÷4 = 7; kali dan bagi dengan bilangan yang sama saling meniadakan. Latihan: hitung 7x5÷5. Kunci: 7.</p>
+  <p>Contoh: Eko menyusun 7 kelompok pensil, tiap kelompok berisi 4. Berapa pensil seluruhnya? Pengerjaan: sebagai penjumlahan berulang hasilnya 7x4 = 28. Latihan: Eko menyusun 8 kelompok berisi 4. Berapa semuanya? Kunci: 32.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Urutan pengerjaan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji pembagian".</p>
   <h4>Keterkaitan</h4>

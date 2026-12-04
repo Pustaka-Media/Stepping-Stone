@@ -179,15 +179,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti mengapa perlu urutan operasi yang menjadi perhatian di sini ialah penerapan Dua orang dua hasil berbeda pada soal sehari-hari</li>
-    <li>Keterampilan menuntaskan "urutkan 18, 7, 14 dari yang terbesar." dalam konteks mengapa perlu urutan operasi sampai memperoleh kunci 18</li>
+    <li>Keterampilan menuntaskan "Sari menyusun kartu antrian bernomor 17, 9, 6, 13 dari yang terkecil" dalam konteks mengapa perlu urutan operasi sampai memperoleh kunci 6</li>
     <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Dua orang dua hasil berbeda pada soal sehari-hari berjalan sebagai berikut. Pertama-tama baca pengertian mengapa perlu urutan operasi dan perhatikan pengerjaan penerapan dua orang dua hasil berbeda pada soal sehari-hari pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Akhirnya periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan bilangan terkecil 6 diambil lebih dulu, disusul 9, kemudian 13, dan terakhir 17.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sari menyusun kartu antrian bernomor 13, 6, 17, 9 agar panggilan berjalan dari nomor terkecil. Pengerjaan: nomor terkecil 6 dipanggil lebih dulu, disusul 9, 13, 17; urutan panggilan yang benar 6, 9, 13, 17. — lalu mengulangi langkah yang sama pada latihan "Sari menyusun kartu antrian bernomor 17, 9, 6, 13 dari yang terkecil" dan memeriksa jawaban akhir terhadap kunci 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 13, 6, 17, 9 dari yang terkecil. Pengerjaan: bilangan terkecil 6 diambil lebih dulu, disusul 9, kemudian 13, dan terakhir 17. Latihan: urutkan 18, 7, 14 dari yang terbesar. Kunci: 18, 14, 7.</p>
+  <p>Contoh: Sari menyusun kartu antrian bernomor 13, 6, 17, 9 agar panggilan berjalan dari nomor terkecil. Pengerjaan: nomor terkecil 6 dipanggil lebih dulu, disusul 9, 13, 17; urutan panggilan yang benar 6, 9, 13, 17. Latihan: Sari menyusun kartu antrian bernomor 17, 9, 6, 13 dari yang terkecil. Kunci: 6, 9, 13, 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Dua orang dua hasil berbeda pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kali dan bagi dikerjakan lebih dahulu".</p>
   <h4>Keterkaitan</h4>
@@ -556,17 +556,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tanda kurung memaksa pengerjaan di dalam kurung didahulukan mengalahkan urutan pengerjaan biasa. Tekanan subbab ini ada pada penerapan Arti tanda kurung pada soal sehari-hari: Ilustrasinya, pada 4 + 5×2 perkalian dimenangkan lebih dulu sehingga hasilnya 14.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Arti tanda kurung pada soal sehari-hari mengikuti urutan tetap. Langkah awalnya baca pengertian tanda kurung mengubah urutan dan perhatikan pengerjaan 5+2 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Contoh di bawah memperlihatkannya lewat isi kurung 5+2 = 7; kemudian 7×4 = 28.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Budi mempunyai 52 apel dan membeli lagi 36 tentang pokok arti tanda kurung. Pengerjaan: 52 + 36 = 88. — lalu mengulangi langkah yang sama pada latihan "Budi mempunyai 56 apel, lalu membeli lagi 36" dan memeriksa jawaban akhir terhadap kunci 92.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung (5+2)×4. Pengerjaan: isi kurung 5+2 = 7; kemudian 7×4 = 28. Latihan: hitung (10−2)×4. Kunci: 32.</p>
+  <p>Contoh: Budi mempunyai 52 apel dan membeli lagi 36 tentang pokok arti tanda kurung. Pengerjaan: 52 + 36 = 88. Latihan: Budi mempunyai 56 apel, lalu membeli lagi 36. Kunci: 92.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Arti tanda kurung pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Arti tanda kurung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Cerita berkurung", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Arti tanda kurung". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok tanda kurung mengubah urutan pada subbab penerapan arti tanda kurung pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Arti tanda kurung pada soal sehari-hari ialah mengabaikan tanda kurung dan mengerjakan dari kiri seperti tanpa kurung. Obatnya, pengerjaan 5+2 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada penerapan Arti tanda kurung pada soal sehari-hari ialah mengabaikan tanda kurung dan mengerjakan dari kiri seperti tanpa kurung. Obatnya, pengerjaan 52 + 36 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -1280,17 +1278,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mengalikan dengan satu mempertahankan bilangan, mengali dengan nol menghasilkan nol. Pada subbab ini tekanan diberikan pada penerapan Menambah nol pada soal sehari-hari: Ilustrasinya, 4×1 tetap bernilai 4, sedangkan 4×0 langsung runtuh menjadi 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada subbab penerapan Menambah nol pada soal sehari-hari berjalan sebagai berikut. Langkah awalnya baca pengertian operasi campuran dengan nol dan perhatikan pengerjaan 12×1 pada contoh. Lalu kerjakan latihan dengan bilangan yang berbeda dari contoh. Sebagai penutup periksa jawaban dengan pengerjaan balik atau cara lain sebelum dinyatakan selesai. Pada contoh, langkah itu tampak pada pengerjaan satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0.</p>
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Rina menyusun 12 pensil dalam satu kelompok penuh, lalu membayangkan kelompok kosong, tentang pokok menambah nol. Pengerjaan: 12x1 = 12 karena satu kelompok utuh; 12x0 = 0 karena kelompok kosong tidak berisi apa pun; 12÷1 = 12 karen — lalu mengulangi langkah yang sama pada latihan "hitung 14×1, 14×0, dan 14÷1" dan memeriksa jawaban akhir terhadap kunci 14.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17.</p>
+  <p>Contoh: Rina menyusun 12 pensil dalam satu kelompok penuh, lalu membayangkan kelompok kosong, tentang pokok menambah nol. Pengerjaan: 12x1 = 12 karena satu kelompok utuh; 12x0 = 0 karena kelompok kosong tidak berisi apa pun; 12÷1 = 12 karena dibagi ke satu kelompok saja. Latihan: hitung 14×1, 14×0, dan 14÷1. Kunci: 14, 0, dan 14.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Menambah nol pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Menambah nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Menambah nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab penerapan menambah nol pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menambah nol pada soal sehari-hari ialah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Obatnya, pengerjaan 12×1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada penerapan Menambah nol pada soal sehari-hari ialah mengira mengali dengan nol mempertahankan bilangan, seperti halnya mengali dengan satu. Obatnya, pengerjaan 12÷1 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -1501,15 +1497,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada operasi campuran bilangan besar, pokok penerapan langkah bersusun pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 125x4 + 343. Pengerjaan: x dikerjakan lebih dulu: 125x4 = 500; lalu 500 + 343 = 843. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 125x4 + 343. Pengerjaan: x dikerjakan lebih dulu: 125x4 = 500; lalu 500 + 343 = 843. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 127x4 + 343" dan cocokkan hasilnya dengan kunci 851.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 500 + 343. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 125x4 + 348 untuk belanja Sinta berikutnya" dan cocokkan hasilnya dengan kunci 848.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 125x4 + 343. Pengerjaan: x dikerjakan lebih dulu: 125x4 = 500; lalu 500 + 343 = 843. Latihan: hitung 127x4 + 343. Kunci: 851.</p>
+  <p>Contoh: Sinta membeli 125 bungkus permen berisi 4 tiap bungkus dan menambah 343 permen lepas. Berapa seluruhnya? Pengerjaan: kali lebih dulu: 125x4 = 500; lalu 500 + 343 = 843. Latihan: hitung 125x4 + 348 untuk belanja Sinta berikutnya. Kunci: 848.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Langkah bersusun pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membaca soal dua operasi".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Cerita bilangan besar" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca soal dua operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab penerapan langkah bersusun pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 125x4 + 343 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Kesalahan umum Kesalahan umum Pembaca kerap tergelincir karena mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Pada pengerjaan 125x500 + 343 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
 </details>
@@ -1833,17 +1829,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Memecah langkah pada soal sehari-hari, pengertian pokok soal dua langkah bertingkat perlu ditegaskan lebih dulu. Dalam kalimat campuran, kurung didahulukan, disusul kali dan bagi, lalu tambah dan kurang. Ilustrasinya, pada 7 + 8×4 perkalian dimenangkan lebih dulu sehingga hasilnya 39.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 6 + 4×6. Pengerjaan: tandai kali lebih dulu, 4×6 = 24; lalu jumlahkan, 6 + 24 = 30. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 30 − 4×6" dan cocokkan hasilnya dengan kunci 6.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 6 + 24. Sesudah langkah itu dikuasai, terapkan pada latihan "Sinta membeli 4 bungkus berisi 6 dan 8 lepas. Berapa semuanya?" dan cocokkan hasilnya dengan kunci 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 6 + 4×6. Pengerjaan: tandai kali lebih dulu, 4×6 = 24; lalu jumlahkan, 6 + 24 = 30. Latihan: hitung 30 − 4×6. Kunci: 6.</p>
+  <p>Contoh: Sinta membeli 4 bungkus buku cerita berisi 6 tiap bungkus dan 6 buku cerita lepas. Berapa buku cerita seluruhnya? Pengerjaan: kali lebih dulu: 4x6 = 24; lalu 6 + 24 = 30. Latihan: Sinta membeli 4 bungkus berisi 6 dan 8 lepas. Berapa semuanya? Kunci: 32.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Memecah langkah pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Memecah langkah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menyusun soal serupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Memecah langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok soal dua langkah bertingkat pada subbab penerapan memecah langkah pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Memecah langkah pada soal sehari-hari ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 6 + 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat penerapan Memecah langkah pada soal sehari-hari ialah mengerjakan tambah lebih dulu daripada kali karena letaknya lebih di kiri. Karena itu hasil pengerjaan 6 + 24 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -2217,15 +2211,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>penerapan Hitung langsung pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam memilih strategi menghitung: Contoh: hitung 5 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 5 + 8 = 13. Latihan: hitung 18 − 4×2. Kunci: 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 5 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 5 + 8 = 13. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 18 − 4×2" dan cocokkan hasilnya dengan kunci 10.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 5 + 8. Sesudah langkah itu dikuasai, terapkan pada latihan "Rina membeli 4 bungkus berisi 2 dan 7 lepas. Berapa semuanya?" dan cocokkan hasilnya dengan kunci 15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 5 + 4×2. Pengerjaan: tandai kali lebih dulu, 4×2 = 8; lalu jumlahkan, 5 + 8 = 13. Latihan: hitung 18 − 4×2. Kunci: 10.</p>
+  <p>Contoh: Rina membeli 4 bungkus kerang berisi 2 tiap bungkus dan 5 kerang lepas. Berapa kerang seluruhnya? Pengerjaan: kali lebih dulu: 4x2 = 8; lalu 5 + 8 = 13. Latihan: Rina membeli 4 bungkus berisi 2 dan 7 lepas. Berapa semuanya? Kunci: 15.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang diselesaikan di sini ialah penerapan hitung langsung pada soal sehari-hari saja; begitu pembahasan menyentuh membulatkan bilangan, wilayahnya berpindah ke subbab berikutnya dalam memilih strategi menghitung.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah membandingkan strategi, pembahasan bergerak ke penerapan hitung langsung pada soal sehari-hari dan hasilnya menjadi modal memasuki membulatkan bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok memilih strategi menghitung pada subbab penerapan hitung langsung pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir pada penerapan hitung langsung pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 18 − 4×2" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 10.</p>
+  <p>Kesalahan umum Pembaca kerap tergelincir pada penerapan hitung langsung pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 18 − 5 + 8" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 10.</p>
   </details>
 
 </details>
@@ -2563,9 +2557,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kesalahan lazim urutan operasi, pokok penerapan mengerjakan dari kiri tanpa aturan pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 47x5 + 11. Pengerjaan: x dikerjakan lebih dulu: 47x5 = 235; lalu 235 + 11 = 246. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 47x5 + 11. Pengerjaan: x dikerjakan lebih dulu: 47x5 = 235; lalu 235 + 11 = 246. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 49x5 + 11" dan cocokkan hasilnya dengan kunci 256.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 235 + 11. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 47x5 + 16 untuk belanja Sari berikutnya" dan cocokkan hasilnya dengan kunci 251.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 47x5 + 11. Pengerjaan: x dikerjakan lebih dulu: 47x5 = 235; lalu 235 + 11 = 246. Latihan: hitung 49x5 + 11. Kunci: 256.</p>
+  <p>Contoh: Sari membeli 47 bungkus kerang berisi 5 tiap bungkus dan menambah 11 kerang lepas. Berapa seluruhnya? Pengerjaan: kali lebih dulu: 47x5 = 235; lalu 235 + 11 = 246. Latihan: hitung 47x5 + 16 untuk belanja Sari berikutnya. Kunci: 251.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -3344,15 +3338,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada menguji operasi campuran, pokok penerapan hitung cepat pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 44x8 + 7. Pengerjaan: x dikerjakan lebih dulu: 44x8 = 352; lalu 352 + 7 = 359. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 44x8 + 7. Pengerjaan: x dikerjakan lebih dulu: 44x8 = 352; lalu 352 + 7 = 359. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 46x8 + 7" dan cocokkan hasilnya dengan kunci 375.</p>
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 352 + 7. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 44x8 + 12 untuk belanja Eko berikutnya" dan cocokkan hasilnya dengan kunci 364.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 44x8 + 7. Pengerjaan: x dikerjakan lebih dulu: 44x8 = 352; lalu 352 + 7 = 359. Latihan: hitung 46x8 + 7. Kunci: 375.</p>
+  <p>Contoh: Eko membeli 44 bungkus apel berisi 8 tiap bungkus dan menambah 7 apel lepas. Berapa seluruhnya? Pengerjaan: kali lebih dulu: 44x8 = 352; lalu 352 + 7 = 359. Latihan: hitung 44x8 + 12 untuk belanja Eko berikutnya. Kunci: 364.</p>
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup penerapan hitung cepat pada soal sehari-hari pada menguji operasi campuran dibatasi sampai latihan berkunci 29; bahasan pemeriksaan hasil pekerjaan tentang hitung cepat dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Hasil penerapan hitung cepat pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang hitung cepat dan berdiri di atas bekal menjelaskan strategi. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab penerapan hitung cepat pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum Jebakan khas penerapan hitung cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 44x8 + 7" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 29.</p>
+  <p>Kesalahan umum Kesalahan umum Jebakan khas penerapan hitung cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 44x352 + 7" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 29.</p>
   </details>
 
   <details>
