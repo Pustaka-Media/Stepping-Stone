@@ -150,13 +150,27 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab latihan mengenali pada mengapa perlu urutan operasi, pembaca mampu menangani pokok latihan mengenali secara mandiri, dibuktikan dengan menuntaskan latihan "urutkan 24, 13, 20 dari yang terbesar" sampai memperoleh kunci 24.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab latihan mengenali pada mengapa perlu urutan operasi, pembaca mampu menangani pokok latihan mengenali secara mandiri, dibuktikan dengan menuntaskan latihan "urutkan 24, 13, 20 dari yang terbesar" sampai memperoleh kunci 24.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah latihan mengenali sebagaimana dipakai dalam mengapa perlu urutan operasi, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada latihan mengenali — latihan "urutkan 24, 13, 20 dari yang terbesar" wajib dihitung sendiri sebelum dicocokkan dengan kunci 24.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah latihan mengenali sebagaimana dipakai dalam mengapa perlu urutan operasi, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada latihan mengenali — latihan "urutkan 24, 13, 20 dari yang terbesar" wajib dihitung sendiri sebelum dicocokkan dengan kunci 24.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengapa perlu urutan operasi, latihan mengenali dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci:</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan latihan mengenali mengikuti alur contoh subbab ini: Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci: 24, 20, 13. Latihan Sesudah langkah itu dikuasai, uji diri pada latihan "urutkan 24, 13, 20 dari yang terbesar" dan berhenti hanya bila kunci 24 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada mengapa perlu urutan operasi, latihan mengenali dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci:</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan latihan mengenali mengikuti alur contoh subbab ini: Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci: 24, 20, 13. Latihan Sesudah langkah itu dikuasai, uji diri pada latihan "urutkan 24, 13, 20 dari yang terbesar" dan berhenti hanya bila kunci 24 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci: 24, 20, 13. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada latihan mengenali dalam mengapa perlu urutan operasi; pokok penerapan dua orang dua hasil berbeda pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung aturan dasar urutan yang sudah dikuasai pembaca, lalu mengarah pada penerapan dua orang dua hasil berbeda pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab latihan mengenali.</p>\n  <summary><h3>F. penerapan Dua orang dua hasil berbeda pada soal sehari-hari</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada latihan mengenali dalam mengapa perlu urutan operasi; pokok penerapan dua orang dua hasil berbeda pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung aturan dasar urutan yang sudah dikuasai pembaca, lalu mengarah pada penerapan dua orang dua hasil berbeda pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok mengapa perlu urutan operasi pada subbab latihan mengenali.</p>
+  <summary><h3>F. penerapan Dua orang dua hasil berbeda pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -990,33 +1004,81 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab pengelompokan pada sifat operasi untuk memudahkan, pembaca mampu menangani pokok pengelompokan secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 9×6 dan 6×9" sampai memperoleh kunci keduanya 54.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab pengelompokan pada sifat operasi untuk memudahkan, pembaca mampu menangani pokok pengelompokan secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 9×6 dan 6×9" sampai memperoleh kunci keduanya 54.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah pengelompokan sebagaimana dipakai dalam sifat operasi untuk memudahkan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan 9×2 dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada pengelompokan — latihan "periksa 9×6 dan 6×9" wajib dihitung sendiri sebelum dicocokkan dengan kunci keduanya 54.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah pengelompokan sebagaimana dipakai dalam sifat operasi untuk memudahkan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan 9×2 dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada pengelompokan — latihan "periksa 9×6 dan 6×9" wajib dihitung sendiri sebelum dicocokkan dengan kunci keduanya 54.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada sifat operasi untuk memudahkan, pengelompokan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan co</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan pengelompokan mengikuti alur contoh subbab ini: Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan contoh dengan angka ba Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 9×6 dan 6×9" dan berhenti hanya bila kunci keduanya 54 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada sifat operasi untuk memudahkan, pengelompokan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan co</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan pengelompokan mengikuti alur contoh subbab ini: Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan contoh dengan angka ba Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 9×6 dan 6×9" dan berhenti hanya bila kunci keduanya 54 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 9×2. Pengerjaan: 9×2 = 18 dan 2×9 = 18; kedua urutan memberi hasil yang sama. Latihan: periksa 9×6 dan 6×9. Kunci: keduanya 54. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada pengelompokan dalam sifat operasi untuk memudahkan; pokok penyebaran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung pertukaran yang sudah dikuasai pembaca, lalu mengarah pada penyebaran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab pengelompokan.</p>\n  <summary><h3>C. Penyebaran</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada pengelompokan dalam sifat operasi untuk memudahkan; pokok penyebaran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung pertukaran yang sudah dikuasai pembaca, lalu mengarah pada penyebaran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab pengelompokan.</p>
+  <summary><h3>C. Penyebaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penyebaran dalam rangkaian sifat operasi untuk memudahkan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 4×3 dan 3×4" berkunci keduanya 12 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil penyebaran dalam rangkaian sifat operasi untuk memudahkan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 4×3 dan 3×4" berkunci keduanya 12 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penyebaran: pengertian, pengerjaan, dan pemeriksaannya di dalam sifat operasi untuk memudahkan.</li>\n    <li>Latihan berjenjang memakai pengerjaan 9×6 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban penyebaran dengan jalan balik, terutama sesudah mengerjakan "periksa 4×3 dan 3×4" yang berkunci keduanya 12.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah penyebaran: pengertian, pengerjaan, dan pemeriksaannya di dalam sifat operasi untuk memudahkan.</li>
+    <li>Latihan berjenjang memakai pengerjaan 9×6 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban penyebaran dengan jalan balik, terutama sesudah mengerjakan "periksa 4×3 dan 3×4" yang berkunci keduanya 12.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Penyebaran berarti pokok yang dikerjakan pada contoh berikut dalam sifat operasi untuk memudahkan: Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan co Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penyebaran: tiru pengerjaan contohnya (Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan co), terapkan langkah yang sama pada latihan "periksa 4×3 dan 3×4", lalu cocokkan hasilnya dengan kunci keduanya 12.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebaran berarti pokok yang dikerjakan pada contoh berikut dalam sifat operasi untuk memudahkan: Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan co Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur penyebaran: tiru pengerjaan contohnya (Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan co), terapkan langkah yang sama pada latihan "periksa 4×3 dan 3×4", lalu cocokkan hasilnya dengan kunci keduanya 12.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 9×6. Pengerjaan: 9×6 = 54 dan 6×9 = 54; kedua urutan memberi hasil yang sama. Latihan: periksa 4×3 dan 3×4. Kunci: keduanya 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penyebaran saja; begitu pembahasan menyentuh memilih sifat yang membantu, wilayahnya berpindah ke subbab berikutnya dalam sifat operasi untuk memudahkan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah pengelompokan, pembahasan bergerak ke penyebaran dan hasilnya menjadi modal memasuki memilih sifat yang membantu. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab penyebaran.</p>\n  <summary><h3>D. Memilih sifat yang membantu</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah penyebaran saja; begitu pembahasan menyentuh memilih sifat yang membantu, wilayahnya berpindah ke subbab berikutnya dalam sifat operasi untuk memudahkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah pengelompokan, pembahasan bergerak ke penyebaran dan hasilnya menjadi modal memasuki memilih sifat yang membantu. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab penyebaran.</p>
+  <summary><h3>D. Memilih sifat yang membantu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan memilih sifat yang membantu diharapkan sanggup bekerja sendiri pada sifat operasi untuk memudahkan: ia menyelesaikan "periksa 12×2 dan 2×12" dan mencocokkannya dengan kunci keduanya 24.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Pembaca yang menuntaskan memilih sifat yang membantu diharapkan sanggup bekerja sendiri pada sifat operasi untuk memudahkan: ia menyelesaikan "periksa 12×2 dan 2×12" dan mencocokkannya dengan kunci keduanya 24.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah memilih sifat yang membantu pada sifat operasi untuk memudahkan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Pengerjaan 3×5 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Ketelitian membedakan contoh dan latihan pada memilih sifat yang membantu: contoh memberi jalan, sedangkan "periksa 12×2 dan 2×12" menuntut hitungan baru berkunci keduanya 24.</li>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah memilih sifat yang membantu pada sifat operasi untuk memudahkan, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Pengerjaan 3×5 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Ketelitian membedakan contoh dan latihan pada memilih sifat yang membantu: contoh memberi jalan, sedangkan "periksa 12×2 dan 2×12" menuntut hitungan baru berkunci keduanya 24.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud memilih sifat yang membantu di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan memakai bilangan lain, a — dan pengertian itu tidak dicampur dengan pokok memeriksa hasil maupun penyebaran.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok memilih sifat yang membantu ialah membaca contohnya sampai tuntas (Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan mema), mengulangi langkah yang sama pada "periksa 12×2 dan 2×12", dan memeriksa jawaban akhir terhadap kunci keduanya 24.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Yang dimaksud memilih sifat yang membantu di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan memakai bilangan lain, a — dan pengertian itu tidak dicampur dengan pokok memeriksa hasil maupun penyebaran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pokok memilih sifat yang membantu ialah membaca contohnya sampai tuntas (Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan mema), mengulangi langkah yang sama pada "periksa 12×2 dan 2×12", dan memeriksa jawaban akhir terhadap kunci keduanya 24.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa sifat pertukaran pada 3×5. Pengerjaan: 3×5 = 15 dan 5×3 = 15; kedua urutan memberi hasil yang sama. Latihan: periksa 12×2 dan 2×12. Kunci: keduanya 24. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup memilih sifat yang membantu pada sifat operasi untuk memudahkan dibatasi sampai latihan berkunci keduanya 24; bahasan memeriksa hasil dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil memilih sifat yang membantu dipakai lagi pada memeriksa hasil dan berdiri di atas bekal penyebaran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab memilih sifat yang membantu.</p>\n  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup memilih sifat yang membantu pada sifat operasi untuk memudahkan dibatasi sampai latihan berkunci keduanya 24; bahasan memeriksa hasil dibiarkan untuk subbab sesudahnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil memilih sifat yang membantu dipakai lagi pada memeriksa hasil dan berdiri di atas bekal penyebaran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok sifat operasi untuk memudahkan pada subbab memilih sifat yang membantu.</p>
+  <summary><h3>E. Memeriksa hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1090,13 +1152,29 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab mengalikan dengan nol pada operasi campuran dengan nol, pembaca mampu menangani pokok mengalikan dengan nol secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 17×0 dan 17×1" sampai memperoleh kunci 0 dan 17.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab mengalikan dengan nol pada operasi campuran dengan nol, pembaca mampu menangani pokok mengalikan dengan nol secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 17×0 dan 17×1" sampai memperoleh kunci 0 dan 17.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah mengalikan dengan nol sebagaimana dipakai dalam operasi campuran dengan nol, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 12×1 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada mengalikan dengan nol — latihan "hitung 17×0 dan 17×1" wajib dihitung sendiri sebelum dicocokkan dengan kunci 0 dan 17.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah mengalikan dengan nol sebagaimana dipakai dalam operasi campuran dengan nol, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 12×1 beserta variasinya yang sejenis</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada mengalikan dengan nol — latihan "hitung 17×0 dan 17×1" wajib dihitung sendiri sebelum dicocokkan dengan kunci 0 dan 17.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada operasi campuran dengan nol, mengalikan dengan nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. La</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan mengalikan dengan nol mengikuti alur contoh subbab ini: Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. Latihan memakai bilang Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 17×0 dan 17×1" dan berhenti hanya bila kunci 0 dan 17 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada operasi campuran dengan nol, mengalikan dengan nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. La</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan mengalikan dengan nol mengikuti alur contoh subbab ini: Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. Latihan memakai bilang Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 17×0 dan 17×1" dan berhenti hanya bila kunci 0 dan 17 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 12×1, 12×0, dan 12÷1. Pengerjaan: satu tidak mengubah bilangan, jadi 12×1 = 12 dan 12÷1 = 12; nol menghapus hasil kali, jadi 12×0 = 0. Latihan: hitung 17×0 dan 17×1. Kunci: 0 dan 17. Latihan memakai bilangan lain, antara lain 4 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada mengalikan dengan nol dalam operasi campuran dengan nol; pokok membagi dengan nol sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menambah nol yang sudah dikuasai pembaca, lalu mengarah pada membagi dengan nol. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab mengalikan dengan nol.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada mengalikan dengan nol ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 17×0 dan 17×1" dari syaratnya, lalu cocokkan dengan kunci 0 dan 17.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada mengalikan dengan nol dalam operasi campuran dengan nol; pokok membagi dengan nol sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung menambah nol yang sudah dikuasai pembaca, lalu mengarah pada membagi dengan nol. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dengan nol pada subbab mengalikan dengan nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang kerap muncul pada mengalikan dengan nol ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 17×0 dan 17×1" dari syaratnya, lalu cocokkan dengan kunci 0 dan 17.</p>
+  </details>
 
   <details>
   <summary><h3>C. Membagi dengan nol</h3></summary>
@@ -1357,13 +1435,29 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab menyusun langkah pada operasi campuran bilangan besar, pembaca mampu menangani pokok menyusun langkah secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 19 − 7×2" sampai memperoleh kunci 5.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab menyusun langkah pada operasi campuran bilangan besar, pembaca mampu menangani pokok menyusun langkah secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 19 − 7×2" sampai memperoleh kunci 5.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah menyusun langkah sebagaimana dipakai dalam operasi campuran bilangan besar, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada 5 + 7 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menyusun langkah — latihan "hitung 19 − 7×2" wajib dihitung sendiri sebelum dicocokkan dengan kunci 5.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menyusun langkah sebagaimana dipakai dalam operasi campuran bilangan besar, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Kemampuan menerapkan langkah pada 5 + 7 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menyusun langkah — latihan "hitung 19 − 7×2" wajib dihitung sendiri sebelum dicocokkan dengan kunci 5.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada operasi campuran bilangan besar, menyusun langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalny</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menyusun langkah mengikuti alur contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar kete Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 19 − 7×2" dan berhenti hanya bila kunci 5 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada operasi campuran bilangan besar, menyusun langkah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalny</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan menyusun langkah mengikuti alur contoh subbab ini: Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar kete Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 19 − 7×2" dan berhenti hanya bila kunci 5 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 7×2. Pengerjaan: tandai kali lebih dulu, 7×2 = 14; lalu jumlahkan, 5 + 14 = 19. Latihan: hitung 19 − 7×2. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menyusun langkah dalam operasi campuran bilangan besar; pokok cerita bilangan besar sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung memeriksa dengan taksiran yang sudah dikuasai pembaca, lalu mengarah pada cerita bilangan besar. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab menyusun langkah.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada menyusun langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 19 − 7×2" dari syaratnya, lalu cocokkan dengan kunci 5.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada menyusun langkah dalam operasi campuran bilangan besar; pokok cerita bilangan besar sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung memeriksa dengan taksiran yang sudah dikuasai pembaca, lalu mengarah pada cerita bilangan besar. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran bilangan besar pada subbab menyusun langkah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang kerap muncul pada menyusun langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 19 − 7×2" dari syaratnya, lalu cocokkan dengan kunci 5.</p>
+  </details>
 
   <details>
   <summary><h3>E. Cerita bilangan besar</h3></summary>
@@ -2737,13 +2831,31 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan belanja harian pada soal sehari-hari dalam rangkaian operasi campuran dalam kehidupan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 21 − 5×2" berkunci 11 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan belanja harian pada soal sehari-hari dalam rangkaian operasi campuran dalam kehidupan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 21 − 5×2" berkunci 11 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan belanja harian pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam operasi campuran dalam kehidupan.</li>\n    <li>Latihan berjenjang memakai pengerjaan 5 + 5 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan belanja harian pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 21 − 5×2" yang berkunci 11.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah penerapan belanja harian pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam operasi campuran dalam kehidupan.</li>
+    <li>Latihan berjenjang memakai pengerjaan 5 + 5 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban penerapan belanja harian pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 21 − 5×2" yang berkunci 11.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Belanja harian pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam operasi campuran dalam kehidupan: Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misaln Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan belanja harian pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misaln), terapkan langkah yang sama pada latihan "hitung 21 − 5×2", lalu cocokkan hasilnya dengan kunci 11.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>penerapan Belanja harian pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam operasi campuran dalam kehidupan: Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misaln Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur penerapan belanja harian pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misaln), terapkan langkah yang sama pada latihan "hitung 21 − 5×2", lalu cocokkan hasilnya dengan kunci 11.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 5 + 5×2. Pengerjaan: tandai kali lebih dulu, 5×2 = 10; lalu jumlahkan, 5 + 10 = 15. Latihan: hitung 21 − 5×2. Kunci: 11. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan belanja harian pada soal sehari-hari saja; begitu pembahasan menyentuh mengisi tanda operasi, wilayahnya berpindah ke subbab berikutnya dalam operasi campuran dalam kehidupan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah menulis kesimpulan, pembahasan bergerak ke penerapan belanja harian pada soal sehari-hari dan hasilnya menjadi modal memasuki mengisi tanda operasi. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab penerapan belanja harian pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan belanja harian pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 21 − 5×2" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 11.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah penerapan belanja harian pada soal sehari-hari saja; begitu pembahasan menyentuh mengisi tanda operasi, wilayahnya berpindah ke subbab berikutnya dalam operasi campuran dalam kehidupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah menulis kesimpulan, pembahasan bergerak ke penerapan belanja harian pada soal sehari-hari dan hasilnya menjadi modal memasuki mengisi tanda operasi. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok operasi campuran dalam kehidupan pada subbab penerapan belanja harian pada soal sehari-hari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap tergelincir pada penerapan belanja harian pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 21 − 5×2" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 11.</p>
+  </details>
 
 </details>
 
@@ -3069,13 +3181,33 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan mengubah soal yang ada pada soal sehari-hari diharapkan sanggup bekerja sendiri pada menyusun soal sendiri: ia menyelesaikan "hitung 30 − 4×5" dan mencocokkannya dengan kunci 10.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Pembaca yang menuntaskan penerapan mengubah soal yang ada pada soal sehari-hari diharapkan sanggup bekerja sendiri pada menyusun soal sendiri: ia menyelesaikan "hitung 30 − 4×5" dan mencocokkannya dengan kunci 10.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan mengubah soal yang ada pada soal sehari-hari pada menyusun soal sendiri, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Latihan berjenjang memakai pengerjaan 3 + 4 dan soal-soal setara dengannya</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan mengubah soal yang ada pada soal sehari-hari: contoh memberi jalan, sedangkan "hitung 30 − 4×5" menuntut hitungan baru berkunci 10.</li>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah penerapan mengubah soal yang ada pada soal sehari-hari pada menyusun soal sendiri, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Latihan berjenjang memakai pengerjaan 3 + 4 dan soal-soal setara dengannya</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan mengubah soal yang ada pada soal sehari-hari: contoh memberi jalan, sedangkan "hitung 30 − 4×5" menuntut hitungan baru berkunci 10.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan mengubah soal yang ada pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh,  — dan pengertian itu tidak dicampur dengan pokok hitung cepat maupun menilai kualitas soal.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan mengubah soal yang ada pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih b), mengulangi langkah yang sama pada "hitung 30 − 4×5", dan memeriksa jawaban akhir terhadap kunci 10.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Yang dimaksud penerapan mengubah soal yang ada pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh,  — dan pengertian itu tidak dicampur dengan pokok hitung cepat maupun menilai kualitas soal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pokok penerapan mengubah soal yang ada pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih b), mengulangi langkah yang sama pada "hitung 30 − 4×5", dan memeriksa jawaban akhir terhadap kunci 10.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 3 + 4×5. Pengerjaan: tandai kali lebih dulu, 4×5 = 20; lalu jumlahkan, 3 + 20 = 23. Latihan: hitung 30 − 4×5. Kunci: 10. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan mengubah soal yang ada pada soal sehari-hari pada menyusun soal sendiri dibatasi sampai latihan berkunci 10; bahasan hitung cepat dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan mengubah soal yang ada pada soal sehari-hari dipakai lagi pada hitung cepat dan berdiri di atas bekal menilai kualitas soal. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab penerapan mengubah soal yang ada pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan mengubah soal yang ada pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 30 − 4×5" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 10.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup penerapan mengubah soal yang ada pada soal sehari-hari pada menyusun soal sendiri dibatasi sampai latihan berkunci 10; bahasan hitung cepat dibiarkan untuk subbab sesudahnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil penerapan mengubah soal yang ada pada soal sehari-hari dipakai lagi pada hitung cepat dan berdiri di atas bekal menilai kualitas soal. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menyusun soal sendiri pada subbab penerapan mengubah soal yang ada pada soal sehari-hari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas penerapan mengubah soal yang ada pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 30 − 4×5" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 10.</p>
+  </details>
 
 </details>
 
@@ -3118,13 +3250,29 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil soal berkurung dalam rangkaian menguji operasi campuran tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 65 + 46" berkunci 111 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil soal berkurung dalam rangkaian menguji operasi campuran tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 65 + 46" berkunci 111 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah soal berkurung: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji operasi campuran.</li>\n    <li>Pengerjaan 56 + 46 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kebiasaan memeriksa kembali jawaban soal berkurung dengan jalan balik, terutama sesudah mengerjakan "periksa 65 + 46" yang berkunci 111.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah soal berkurung: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji operasi campuran.</li>
+    <li>Pengerjaan 56 + 46 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan memeriksa kembali jawaban soal berkurung dengan jalan balik, terutama sesudah mengerjakan "periksa 65 + 46" yang berkunci 111.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Soal berkurung berarti pokok yang dikerjakan pada contoh berikut dalam menguji operasi campuran: Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur soal berkurung: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m), terapkan langkah yang sama pada latihan "periksa 65 + 46", lalu cocokkan hasilnya dengan kunci 111.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal berkurung berarti pokok yang dikerjakan pada contoh berikut dalam menguji operasi campuran: Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur soal berkurung: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya m), terapkan langkah yang sama pada latihan "periksa 65 + 46", lalu cocokkan hasilnya dengan kunci 111.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 56 + 46. Pengerjaan: jumlahnya 102; pengerjaan balik 102 − 46 = 56 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 65 + 46. Kunci: 111, dan cek baliknya memberi 65. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah soal berkurung saja; begitu pembahasan menyentuh soal cerita, wilayahnya berpindah ke subbab berikutnya dalam menguji operasi campuran.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah hitung cepat, pembahasan bergerak ke soal berkurung dan hasilnya menjadi modal memasuki soal cerita. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab soal berkurung.</p>\n  <summary><h3>C. Soal cerita</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah soal berkurung saja; begitu pembahasan menyentuh soal cerita, wilayahnya berpindah ke subbab berikutnya dalam menguji operasi campuran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah hitung cepat, pembahasan bergerak ke soal berkurung dan hasilnya menjadi modal memasuki soal cerita. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab soal berkurung.</p>
+  <summary><h3>C. Soal cerita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3230,25 +3378,73 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan hitung cepat pada soal sehari-hari pada menguji operasi campuran, pembaca mampu menangani pokok penerapan hitung cepat pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 53 + 47" sampai memperoleh kunci 100.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab penerapan hitung cepat pada soal sehari-hari pada menguji operasi campuran, pembaca mampu menangani pokok penerapan hitung cepat pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 53 + 47" sampai memperoleh kunci 100.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan hitung cepat pada soal sehari-hari sebagaimana dipakai dalam menguji operasi campuran, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 44 + 47 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan hitung cepat pada soal sehari-hari — latihan "periksa 53 + 47" wajib dihitung sendiri sebelum dicocokkan dengan kunci 100.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah penerapan hitung cepat pada soal sehari-hari sebagaimana dipakai dalam menguji operasi campuran, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 44 + 47 beserta variasinya yang sejenis</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan hitung cepat pada soal sehari-hari — latihan "periksa 53 + 47" wajib dihitung sendiri sebelum dicocokkan dengan kunci 100.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada menguji operasi campuran, penerapan hitung cepat pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya mem</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan hitung cepat pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya memberi 53. Angka 4 dan Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 53 + 47" dan berhenti hanya bila kunci 100 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada menguji operasi campuran, penerapan hitung cepat pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya mem</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan penerapan hitung cepat pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya memberi 53. Angka 4 dan Sesudah langkah itu dikuasai, uji diri pada latihan "periksa 53 + 47" dan berhenti hanya bila kunci 100 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 44 + 47. Pengerjaan: jumlahnya 91; pengerjaan balik 91 − 47 = 44 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 53 + 47. Kunci: 100, dan cek baliknya memberi 53. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan hitung cepat pada soal sehari-hari dalam menguji operasi campuran; pokok pemeriksaan hasil pekerjaan tentang hitung cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menjelaskan strategi yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang hitung cepat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab penerapan hitung cepat pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan hitung cepat pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "periksa 53 + 47" dari syaratnya, lalu cocokkan dengan kunci 100.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada penerapan hitung cepat pada soal sehari-hari dalam menguji operasi campuran; pokok pemeriksaan hasil pekerjaan tentang hitung cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung menjelaskan strategi yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang hitung cepat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab penerapan hitung cepat pada soal sehari-hari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang kerap muncul pada penerapan hitung cepat pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "periksa 53 + 47" dari syaratnya, lalu cocokkan dengan kunci 100.</p>
+  </details>
 
   <details>
   <summary><h3>G. pemeriksaan hasil pekerjaan tentang Hitung cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan pemeriksaan hasil pekerjaan tentang hitung cepat diharapkan sanggup bekerja sendiri pada menguji operasi campuran: ia menyelesaikan "periksa 75 + 42" dan mencocokkannya dengan kunci 117.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Pembaca yang menuntaskan pemeriksaan hasil pekerjaan tentang hitung cepat diharapkan sanggup bekerja sendiri pada menguji operasi campuran: ia menyelesaikan "periksa 75 + 42" dan mencocokkannya dengan kunci 117.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji operasi campuran, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 66 + 42 beserta variasinya yang sejenis</li>\n    <li>Ketelitian membedakan contoh dan latihan pada pemeriksaan hasil pekerjaan tentang hitung cepat: contoh memberi jalan, sedangkan "periksa 75 + 42" menuntut hitungan baru berkunci 117.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji operasi campuran, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 66 + 42 beserta variasinya yang sejenis</li>
+    <li>Ketelitian membedakan contoh dan latihan pada pemeriksaan hasil pekerjaan tentang hitung cepat: contoh memberi jalan, sedangkan "periksa 75 + 42" menuntut hitungan baru berkunci 117.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud pemeriksaan hasil pekerjaan tentang hitung cepat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117, dan cek baliknya m — dan pengertian itu tidak dicampur dengan pokok bab berikutnya maupun penerapan hitung cepat pada soal sehari-hari.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok pemeriksaan hasil pekerjaan tentang hitung cepat ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117), mengulangi langkah yang sama pada "periksa 75 + 42", dan memeriksa jawaban akhir terhadap kunci 117.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Yang dimaksud pemeriksaan hasil pekerjaan tentang hitung cepat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117, dan cek baliknya m — dan pengertian itu tidak dicampur dengan pokok bab berikutnya maupun penerapan hitung cepat pada soal sehari-hari.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pokok pemeriksaan hasil pekerjaan tentang hitung cepat ialah membaca contohnya sampai tuntas (Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117), mengulangi langkah yang sama pada "periksa 75 + 42", dan memeriksa jawaban akhir terhadap kunci 117.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 66 + 42. Pengerjaan: jumlahnya 108; pengerjaan balik 108 − 42 = 66 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 75 + 42. Kunci: 117, dan cek baliknya memberi 75. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji operasi campuran dibatasi sampai latihan berkunci 117; bahasan bab berikutnya dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil pemeriksaan hasil pekerjaan tentang hitung cepat dipakai lagi pada bab berikutnya dan berdiri di atas bekal penerapan hitung cepat pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang hitung cepat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 75 + 42" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 117.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang hitung cepat pada menguji operasi campuran dibatasi sampai latihan berkunci 117; bahasan bab berikutnya dibiarkan untuk subbab sesudahnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil pemeriksaan hasil pekerjaan tentang hitung cepat dipakai lagi pada bab berikutnya dan berdiri di atas bekal penerapan hitung cepat pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), bagian operasi bilangan cacah dan urutan operasi, untuk pokok menguji operasi campuran pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas pemeriksaan hasil pekerjaan tentang hitung cepat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "periksa 75 + 42" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 117.</p>
+  </details>
 
 </details>

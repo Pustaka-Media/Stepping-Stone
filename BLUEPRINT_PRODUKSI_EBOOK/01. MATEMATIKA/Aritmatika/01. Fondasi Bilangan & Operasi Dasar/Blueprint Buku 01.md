@@ -150,13 +150,30 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab membilang dengan jari pada membilang benda 1 sampai 10, pembaca mampu menangani pokok membilang dengan jari secara mandiri, dibuktikan dengan menuntaskan latihan "membilang maju lima sebutan mulai dari 9" sampai memperoleh kunci 9.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab membilang dengan jari pada membilang benda 1 sampai 10, pembaca mampu menangani pokok membilang dengan jari secara mandiri, dibuktikan dengan menuntaskan latihan "membilang maju lima sebutan mulai dari 9" sampai memperoleh kunci 9.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah membilang dengan jari sebagaimana dipakai dalam membilang benda 1 sampai 10, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membilang dengan jari — latihan "membilang maju lima sebutan mulai dari 9" wajib dihitung sendiri sebelum dicocokkan dengan kunci 9.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membilang dengan jari sebagaimana dipakai dalam membilang benda 1 sampai 10, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membilang dengan jari — latihan "membilang maju lima sebutan mulai dari 9" wajib dihitung sendiri sebelum dicocokkan dengan kunci 9.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang benda 1 sampai 10, membilang dengan jari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai da</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membilang dengan jari mengikuti alur contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 9. Kunci: 9, 10,  Sesudah langkah itu dikuasai, uji diri pada latihan "membilang maju lima sebutan mulai dari 9" dan berhenti hanya bila kunci 9 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada membilang benda 1 sampai 10, membilang dengan jari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai da</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan membilang dengan jari mengikuti alur contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 9. Kunci: 9, 10,  Sesudah langkah itu dikuasai, uji diri pada latihan "membilang maju lima sebutan mulai dari 9" dan berhenti hanya bila kunci 9 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 9. Kunci: 9, 10, 11, 12, 13. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membilang dengan jari dalam membilang benda 1 sampai 10; pokok penerapan menyebut urutan bilangan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nol untuk kumpulan kosong yang sudah dikuasai pembaca, lalu mengarah pada penerapan menyebut urutan bilangan pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab membilang dengan jari.</p>\n  </details>\n\n  <details>\n  <summary><h3>F. penerapan Menyebut urutan bilangan pada soal sehari-hari</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada membilang dengan jari dalam membilang benda 1 sampai 10; pokok penerapan menyebut urutan bilangan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung nol untuk kumpulan kosong yang sudah dikuasai pembaca, lalu mengarah pada penerapan menyebut urutan bilangan pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab membilang dengan jari.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. penerapan Menyebut urutan bilangan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -455,26 +472,61 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab membandingkan dua puluhan pada membilang puluhan sampai 99, pembaca mampu menangani pokok membandingkan dua puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 33 dengan 32" sampai memperoleh kunci 33 lebih besar.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab membandingkan dua puluhan pada membilang puluhan sampai 99, pembaca mampu menangani pokok membandingkan dua puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 33 dengan 32" sampai memperoleh kunci 33 lebih besar.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah membandingkan dua puluhan sebagaimana dipakai dalam membilang puluhan sampai 99, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan dua puluhan — latihan "bandingkan 33 dengan 32" wajib dihitung sendiri sebelum dicocokkan dengan kunci 33 lebih besar.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membandingkan dua puluhan sebagaimana dipakai dalam membilang puluhan sampai 99, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan dua puluhan — latihan "bandingkan 33 dengan 32" wajib dihitung sendiri sebelum dicocokkan dengan kunci 33 lebih besar.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang puluhan sampai 99, membandingkan dua puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 le</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membandingkan dua puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 lebih besar. Latihan m Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 33 dengan 32" dan berhenti hanya bila kunci 33 lebih besar tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada membilang puluhan sampai 99, membandingkan dua puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 le</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan membandingkan dua puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 lebih besar. Latihan m Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 33 dengan 32" dan berhenti hanya bila kunci 33 lebih besar tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 lebih besar. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membandingkan dua puluhan dalam membilang puluhan sampai 99; pokok membilang lompat sepuluh sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nilai tempat pada bilangan muda yang sudah dikuasai pembaca, lalu mengarah pada membilang lompat sepuluh. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membandingkan dua puluhan.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada membandingkan dua puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 33 dengan 32" dari syaratnya, lalu cocokkan dengan kunci 33 lebih besar.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada membandingkan dua puluhan dalam membilang puluhan sampai 99; pokok membilang lompat sepuluh sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung nilai tempat pada bilangan muda yang sudah dikuasai pembaca, lalu mengarah pada membilang lompat sepuluh. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membandingkan dua puluhan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang kerap muncul pada membandingkan dua puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 33 dengan 32" dari syaratnya, lalu cocokkan dengan kunci 33 lebih besar.</p>
+  </details>
 
   <details>
   <summary><h3>E. Membilang lompat sepuluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil membilang lompat sepuluh dalam rangkaian membilang puluhan sampai 99 tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "lanjutkan dua sebutan sesudah 18" berkunci 20 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil membilang lompat sepuluh dalam rangkaian membilang puluhan sampai 99 tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "lanjutkan dua sebutan sesudah 18" berkunci 20 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah membilang lompat sepuluh: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang puluhan sampai 99.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban membilang lompat sepuluh dengan jalan balik, terutama sesudah mengerjakan "lanjutkan dua sebutan sesudah 18" yang berkunci 20.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah membilang lompat sepuluh: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang puluhan sampai 99.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
+    <li>Kebiasaan memeriksa kembali jawaban membilang lompat sepuluh dengan jalan balik, terutama sesudah mengerjakan "lanjutkan dua sebutan sesudah 18" yang berkunci 20.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Membilang lompat sepuluh berarti pokok yang dikerjakan pada contoh berikut dalam membilang puluhan sampai 99: Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur membilang lompat sepuluh: tiru pengerjaan contohnya (Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka), terapkan langkah yang sama pada latihan "lanjutkan dua sebutan sesudah 18", lalu cocokkan hasilnya dengan kunci 20.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membilang lompat sepuluh berarti pokok yang dikerjakan pada contoh berikut dalam membilang puluhan sampai 99: Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur membilang lompat sepuluh: tiru pengerjaan contohnya (Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka), terapkan langkah yang sama pada latihan "lanjutkan dua sebutan sesudah 18", lalu cocokkan hasilnya dengan kunci 20.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah membilang lompat sepuluh saja; begitu pembahasan menyentuh penerapan menyusun kelompok sepuluh pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang puluhan sampai 99.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membandingkan dua puluhan, pembahasan bergerak ke membilang lompat sepuluh dan hasilnya menjadi modal memasuki penerapan menyusun kelompok sepuluh pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membilang lompat sepuluh.</p>\n  </details>\n\n  <details>\n  <summary><h3>F. penerapan Menyusun kelompok sepuluh pada soal sehari-hari</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah membilang lompat sepuluh saja; begitu pembahasan menyentuh penerapan menyusun kelompok sepuluh pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang puluhan sampai 99.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah membandingkan dua puluhan, pembahasan bergerak ke membilang lompat sepuluh dan hasilnya menjadi modal memasuki penerapan menyusun kelompok sepuluh pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membilang lompat sepuluh.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. penerapan Menyusun kelompok sepuluh pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -606,13 +658,30 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab membaca lambang bilangan pada lambang dan nama bilangan, pembaca mampu menangani pokok membaca lambang bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan "seratus empat" sebagai lambang" sampai memperoleh kunci 104.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab membaca lambang bilangan pada lambang dan nama bilangan, pembaca mampu menangani pokok membaca lambang bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan "seratus empat" sebagai lambang" sampai memperoleh kunci 104.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah membaca lambang bilangan sebagaimana dipakai dalam lambang dan nama bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca lambang bilangan — latihan "tuliskan "seratus empat" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 104.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membaca lambang bilangan sebagaimana dipakai dalam lambang dan nama bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan urutan bilangan yang sedang dilatih dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca lambang bilangan — latihan "tuliskan "seratus empat" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 104.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada lambang dan nama bilangan, membaca lambang bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "s</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membaca lambang bilangan mengikuti alur contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan "seratus empat" sebagai lambang" dan berhenti hanya bila kunci 104 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada lambang dan nama bilangan, membaca lambang bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "s</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan membaca lambang bilangan mengikuti alur contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan "seratus empat" sebagai lambang" dan berhenti hanya bila kunci 104 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" ditulis 94. Latihan: tuliskan "seratus empat" sebagai lambang. Kunci: 104. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membaca lambang bilangan dalam lambang dan nama bilangan; pokok menulis bilangan dari ucapan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nama bilangan dalam kata yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan dari ucapan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab membaca lambang bilangan.</p>\n  </details>\n\n  <details>\n  <summary><h3>D. Menulis bilangan dari ucapan</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada membaca lambang bilangan dalam lambang dan nama bilangan; pokok menulis bilangan dari ucapan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung nama bilangan dalam kata yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan dari ucapan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab membaca lambang bilangan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menulis bilangan dari ucapan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -759,13 +828,32 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menguraikan bilangan dalam rangkaian nilai tempat satuan dan puluhan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 769" berkunci 700 + 60 + 9 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil menguraikan bilangan dalam rangkaian nilai tempat satuan dan puluhan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 769" berkunci 700 + 60 + 9 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menguraikan bilangan: pengertian, pengerjaan, dan pemeriksaannya di dalam nilai tempat satuan dan puluhan.</li>\n    <li>Latihan berjenjang memakai pengerjaan 600 + 50 dan soal-soal setara dengannya</li>\n    <li>Kebiasaan memeriksa kembali jawaban menguraikan bilangan dengan jalan balik, terutama sesudah mengerjakan "uraikan 769" yang berkunci 700 + 60 + 9.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menguraikan bilangan: pengertian, pengerjaan, dan pemeriksaannya di dalam nilai tempat satuan dan puluhan.</li>
+    <li>Latihan berjenjang memakai pengerjaan 600 + 50 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban menguraikan bilangan dengan jalan balik, terutama sesudah mengerjakan "uraikan 769" yang berkunci 700 + 60 + 9.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Menguraikan bilangan berarti pokok yang dikerjakan pada contoh berikut dalam nilai tempat satuan dan puluhan: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menguraikan bilangan: tiru pengerjaan contohnya (Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 769", lalu cocokkan hasilnya dengan kunci 700 + 60 + 9.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menguraikan bilangan berarti pokok yang dikerjakan pada contoh berikut dalam nilai tempat satuan dan puluhan: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur menguraikan bilangan: tiru pengerjaan contohnya (Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 769", lalu cocokkan hasilnya dengan kunci 700 + 60 + 9.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraikan 769. Kunci: 700 + 60 + 9. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menguraikan bilangan saja; begitu pembahasan menyentuh nol sebagai penjaga tempat, wilayahnya berpindah ke subbab berikutnya dalam nilai tempat satuan dan puluhan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah arti angka pada puluhan, pembahasan bergerak ke menguraikan bilangan dan hasilnya menjadi modal memasuki nol sebagai penjaga tempat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab menguraikan bilangan.</p>\n  </details>\n\n  <details>\n  <summary><h3>D. Nol sebagai penjaga tempat</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah menguraikan bilangan saja; begitu pembahasan menyentuh nol sebagai penjaga tempat, wilayahnya berpindah ke subbab berikutnya dalam nilai tempat satuan dan puluhan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah arti angka pada puluhan, pembahasan bergerak ke menguraikan bilangan dan hasilnya menjadi modal memasuki nol sebagai penjaga tempat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab menguraikan bilangan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Nol sebagai penjaga tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -832,13 +920,33 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan penerapan arti angka pada satuan pada soal sehari-hari diharapkan sanggup bekerja sendiri pada nilai tempat satuan dan puluhan: ia menyelesaikan "uraikan 479" dan mencocokkannya dengan kunci 400 + 70 + 9.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Pembaca yang menuntaskan penerapan arti angka pada satuan pada soal sehari-hari diharapkan sanggup bekerja sendiri pada nilai tempat satuan dan puluhan: ia menyelesaikan "uraikan 479" dan mencocokkannya dengan kunci 400 + 70 + 9.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Pengerjaan 300 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Ketelitian membedakan contoh dan latihan pada penerapan arti angka pada satuan pada soal sehari-hari: contoh memberi jalan, sedangkan "uraikan 479" menuntut hitungan baru berkunci 400 + 70 + 9.</li>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Pengerjaan 300 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan arti angka pada satuan pada soal sehari-hari: contoh memberi jalan, sedangkan "uraikan 479" menuntut hitungan baru berkunci 400 + 70 + 9.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud penerapan arti angka pada satuan pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraik — dan pengertian itu tidak dicampur dengan pokok tanda lebih besar dan lebih kecil maupun menyusun bilangan dari uraian.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok penerapan arti angka pada satuan pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 =), mengulangi langkah yang sama pada "uraikan 479", dan memeriksa jawaban akhir terhadap kunci 400 + 70 + 9.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Yang dimaksud penerapan arti angka pada satuan pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraik — dan pengertian itu tidak dicampur dengan pokok tanda lebih besar dan lebih kecil maupun menyusun bilangan dari uraian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pokok penerapan arti angka pada satuan pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 =), mengulangi langkah yang sama pada "uraikan 479", dan memeriksa jawaban akhir terhadap kunci 400 + 70 + 9.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraikan 479. Kunci: 400 + 70 + 9. Latihan memakai bilangan lain, antara lain 8 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan dibatasi sampai latihan berkunci 400 + 70 + 9; bahasan tanda lebih besar dan lebih kecil dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil penerapan arti angka pada satuan pada soal sehari-hari dipakai lagi pada tanda lebih besar dan lebih kecil dan berdiri di atas bekal menyusun bilangan dari uraian. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab penerapan arti angka pada satuan pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas penerapan arti angka pada satuan pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "uraikan 479" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 400 + 70 + 9.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan dibatasi sampai latihan berkunci 400 + 70 + 9; bahasan tanda lebih besar dan lebih kecil dibiarkan untuk subbab sesudahnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil penerapan arti angka pada satuan pada soal sehari-hari dipakai lagi pada tanda lebih besar dan lebih kecil dan berdiri di atas bekal menyusun bilangan dari uraian. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab penerapan arti angka pada satuan pada soal sehari-hari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas penerapan arti angka pada satuan pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "uraikan 479" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 400 + 70 + 9.</p>
+  </details>
 
 </details>
 
@@ -910,13 +1018,29 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab membandingkan angka puluhan pada membandingkan dua bilangan, pembaca mampu menangani pokok membandingkan angka puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 37 dengan 34" sampai memperoleh kunci 37 lebih besar.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab membandingkan angka puluhan pada membandingkan dua bilangan, pembaca mampu menangani pokok membandingkan angka puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 37 dengan 34" sampai memperoleh kunci 37 lebih besar.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah membandingkan angka puluhan sebagaimana dipakai dalam membandingkan dua bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan angka puluhan — latihan "bandingkan 37 dengan 34" wajib dihitung sendiri sebelum dicocokkan dengan kunci 37 lebih besar.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membandingkan angka puluhan sebagaimana dipakai dalam membandingkan dua bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan angka puluhan — latihan "bandingkan 37 dengan 34" wajib dihitung sendiri sebelum dicocokkan dengan kunci 37 lebih besar.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membandingkan dua bilangan, membandingkan angka puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 le</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membandingkan angka puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 lebih besar. Angka 7 d Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 37 dengan 34" dan berhenti hanya bila kunci 37 lebih besar tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada membandingkan dua bilangan, membandingkan angka puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 le</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan membandingkan angka puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 lebih besar. Angka 7 d Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 37 dengan 34" dan berhenti hanya bila kunci 37 lebih besar tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 lebih besar. Angka 7 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Lala: bandingkan 44 dengan 48. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 4 melawan 8, sehingga 48 yang lebih besar. Keadaan tambahan ini memperlihatkan bahwa membandingkan angka puluhan bekerja juga di luar soal bersimbol. Di kelas seusai pelajaran, Bima menjumpai persoalan berikut: bandingkan 24 dengan 26. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 4 melawan 6, sehingga 26 yang lebih besar. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Putri di dapur rumah: bandingkan 54 dengan 57. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 4 melawan 7, sehingga 57 yang lebih besar. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membandingkan angka puluhan tanpa bantuan lambang contoh utama.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membandingkan angka puluhan dalam membandingkan dua bilangan; pokok mengurutkan tiga bilangan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung membandingkan angka satuan yang sudah dikuasai pembaca, lalu mengarah pada mengurutkan tiga bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab membandingkan angka puluhan.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada membandingkan angka puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 37 dengan 34" dari syaratnya, lalu cocokkan dengan kunci 37 lebih besar.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada membandingkan angka puluhan dalam membandingkan dua bilangan; pokok mengurutkan tiga bilangan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung membandingkan angka satuan yang sudah dikuasai pembaca, lalu mengarah pada mengurutkan tiga bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab membandingkan angka puluhan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang kerap muncul pada membandingkan angka puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 37 dengan 34" dari syaratnya, lalu cocokkan dengan kunci 37 lebih besar.</p>
+  </details>
 
   <details>
   <summary><h3>D. Mengurutkan tiga bilangan</h3></summary>
@@ -1257,13 +1381,30 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab menandai titik bilangan pada garis bilangan sebagai peta, pembaca mampu menangani pokok menandai titik bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" sampai memperoleh kunci 14.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab menandai titik bilangan pada garis bilangan sebagai peta, pembaca mampu menangani pokok menandai titik bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" sampai memperoleh kunci 14.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah menandai titik bilangan sebagaimana dipakai dalam garis bilangan sebagai peta, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada menandai titik bilangan — latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 14.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menandai titik bilangan sebagaimana dipakai dalam garis bilangan sebagai peta, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menandai titik bilangan — latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 14.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada garis bilangan sebagai peta, menandai titik bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kan</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan menandai titik bilangan mengikuti alur contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan. Latihan: bilanga Sesudah langkah itu dikuasai, uji diri pada latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" dan berhenti hanya bila kunci 14 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada garis bilangan sebagai peta, menandai titik bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kan</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan menandai titik bilangan mengikuti alur contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan. Latihan: bilanga Sesudah langkah itu dikuasai, uji diri pada latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" dan berhenti hanya bila kunci 14 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan. Latihan: bilangan berapa yang terletak 5 langkah di kiri 19? Kunci: 14. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada menandai titik bilangan dalam garis bilangan sebagai peta; pokok melompat maju sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menggambar garis bilangan yang sudah dikuasai pembaca, lalu mengarah pada melompat maju. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menandai titik bilangan.</p>\n  </details>\n\n  <details>\n  <summary><h3>C. Melompat maju</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada menandai titik bilangan dalam garis bilangan sebagai peta; pokok melompat maju sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung menggambar garis bilangan yang sudah dikuasai pembaca, lalu mengarah pada melompat maju. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menandai titik bilangan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Melompat maju</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1296,13 +1437,31 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil melompat mundur dalam rangkaian garis bilangan sebagai peta tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan empat bilangan membilang mundur dari 12" berkunci 12 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil melompat mundur dalam rangkaian garis bilangan sebagai peta tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan empat bilangan membilang mundur dari 12" berkunci 12 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah melompat mundur: pengertian, pengerjaan, dan pemeriksaannya di dalam garis bilangan sebagai peta.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban melompat mundur dengan jalan balik, terutama sesudah mengerjakan "tuliskan empat bilangan membilang mundur dari 12" yang berkunci 12.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah melompat mundur: pengertian, pengerjaan, dan pemeriksaannya di dalam garis bilangan sebagai peta.</li>
+    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan memeriksa kembali jawaban melompat mundur dengan jalan balik, terutama sesudah mengerjakan "tuliskan empat bilangan membilang mundur dari 12" yang berkunci 12.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Melompat mundur berarti pokok yang dikerjakan pada contoh berikut dalam garis bilangan sebagai peta: Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur melompat mundur: tiru pengerjaan contohnya (Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1), terapkan langkah yang sama pada latihan "tuliskan empat bilangan membilang mundur dari 12", lalu cocokkan hasilnya dengan kunci 12.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Melompat mundur berarti pokok yang dikerjakan pada contoh berikut dalam garis bilangan sebagai peta: Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur melompat mundur: tiru pengerjaan contohnya (Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1), terapkan langkah yang sama pada latihan "tuliskan empat bilangan membilang mundur dari 12", lalu cocokkan hasilnya dengan kunci 12.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 12, 11, 10, 9. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah melompat mundur saja; begitu pembahasan menyentuh menaksir letak bilangan, wilayahnya berpindah ke subbab berikutnya dalam garis bilangan sebagai peta.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah melompat maju, pembahasan bergerak ke melompat mundur dan hasilnya menjadi modal memasuki menaksir letak bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab melompat mundur.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada melompat mundur karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan empat bilangan membilang mundur dari 12" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 12.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah melompat mundur saja; begitu pembahasan menyentuh menaksir letak bilangan, wilayahnya berpindah ke subbab berikutnya dalam garis bilangan sebagai peta.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah melompat maju, pembahasan bergerak ke melompat mundur dan hasilnya menjadi modal memasuki menaksir letak bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab melompat mundur.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap tergelincir pada melompat mundur karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan empat bilangan membilang mundur dari 12" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 12.</p>
+  </details>
 
   <details>
   <summary><h3>E. Menaksir letak bilangan</h3></summary>
@@ -1653,23 +1812,60 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab pola lompat berubah pada membilang lompat, pembaca mampu menangani pokok pola lompat berubah secara mandiri, dibuktikan dengan menuntaskan latihan "lanjutkan dua sebutan sesudah 45" sampai memperoleh kunci 50.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab pola lompat berubah pada membilang lompat, pembaca mampu menangani pokok pola lompat berubah secara mandiri, dibuktikan dengan menuntaskan latihan "lanjutkan dua sebutan sesudah 45" sampai memperoleh kunci 50.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah pola lompat berubah sebagaimana dipakai dalam membilang lompat, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada pola lompat berubah — latihan "lanjutkan dua sebutan sesudah 45" wajib dihitung sendiri sebelum dicocokkan dengan kunci 50.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah pola lompat berubah sebagaimana dipakai dalam membilang lompat, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan urutan bilangan yang sedang dilatih dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada pola lompat berubah — latihan "lanjutkan dua sebutan sesudah 45" wajib dihitung sendiri sebelum dicocokkan dengan kunci 50.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang lompat, pola lompat berubah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bah</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan pola lompat berubah mengikuti alur contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bahwa latihan tidak mem Sesudah langkah itu dikuasai, uji diri pada latihan "lanjutkan dua sebutan sesudah 45" dan berhenti hanya bila kunci 50 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada membilang lompat, pola lompat berubah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bah</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan pola lompat berubah mengikuti alur contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bahwa latihan tidak mem Sesudah langkah itu dikuasai, uji diri pada latihan "lanjutkan dua sebutan sesudah 45" dan berhenti hanya bila kunci 50 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada pola lompat berubah dalam membilang lompat; pokok melanjutkan pola lompat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung lompat sepuluh yang sudah dikuasai pembaca, lalu mengarah pada melanjutkan pola lompat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab pola lompat berubah.</p>\n  </details>\n\n  <details>\n  <summary><h3>E. Melanjutkan pola lompat</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada pola lompat berubah dalam membilang lompat; pokok melanjutkan pola lompat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung lompat sepuluh yang sudah dikuasai pembaca, lalu mengarah pada melanjutkan pola lompat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab pola lompat berubah.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Melanjutkan pola lompat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Pembaca yang menuntaskan melanjutkan pola lompat diharapkan sanggup bekerja sendiri pada membilang lompat: ia menyelesaikan "lanjutkan dua sebutan sesudah 110" dan mencocokkannya dengan kunci 120.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Pembaca yang menuntaskan melanjutkan pola lompat diharapkan sanggup bekerja sendiri pada membilang lompat: ia menyelesaikan "lanjutkan dua sebutan sesudah 110" dan mencocokkannya dengan kunci 120.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <li>Yang menjadi perhatian utama ialah melanjutkan pola lompat pada membilang lompat, dibedah dari pengerjaan contohnya sendiri.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>\n    <li>Ketelitian membedakan contoh dan latihan pada melanjutkan pola lompat: contoh memberi jalan, sedangkan "lanjutkan dua sebutan sesudah 110" menuntut hitungan baru berkunci 120.</li>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah melanjutkan pola lompat pada membilang lompat, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti urutan bilangan yang sedang dilatih beserta variasinya yang sejenis</li>
+    <li>Ketelitian membedakan contoh dan latihan pada melanjutkan pola lompat: contoh memberi jalan, sedangkan "lanjutkan dua sebutan sesudah 110" menuntut hitungan baru berkunci 120.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Yang dimaksud melanjutkan pola lompat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunci: 120, 130. Perhati — dan pengertian itu tidak dicampur dengan pokok penerapan lompat dua pada soal sehari-hari maupun pola lompat berubah.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Langkah pokok melanjutkan pola lompat ialah membaca contohnya sampai tuntas (Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunc), mengulangi langkah yang sama pada "lanjutkan dua sebutan sesudah 110", dan memeriksa jawaban akhir terhadap kunci 120.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Yang dimaksud melanjutkan pola lompat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunci: 120, 130. Perhati — dan pengertian itu tidak dicampur dengan pokok penerapan lompat dua pada soal sehari-hari maupun pola lompat berubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pokok melanjutkan pola lompat ialah membaca contohnya sampai tuntas (Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunc), mengulangi langkah yang sama pada "lanjutkan dua sebutan sesudah 110", dan memeriksa jawaban akhir terhadap kunci 120.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunci: 120, 130. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Ruang lingkup melanjutkan pola lompat pada membilang lompat dibatasi sampai latihan berkunci 120; bahasan penerapan lompat dua pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>\n  <h4>Keterkaitan</h4>\n  <p>Hasil melanjutkan pola lompat dipakai lagi pada penerapan lompat dua pada soal sehari-hari dan berdiri di atas bekal pola lompat berubah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab melanjutkan pola lompat.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Jebakan khas melanjutkan pola lompat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "lanjutkan dua sebutan sesudah 110" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 120.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup melanjutkan pola lompat pada membilang lompat dibatasi sampai latihan berkunci 120; bahasan penerapan lompat dua pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil melanjutkan pola lompat dipakai lagi pada penerapan lompat dua pada soal sehari-hari dan berdiri di atas bekal pola lompat berubah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab melanjutkan pola lompat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas melanjutkan pola lompat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "lanjutkan dua sebutan sesudah 110" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 120.</p>
+  </details>
 
   <details>
   <summary><h3>F. penerapan Lompat dua pada soal sehari-hari</h3></summary>
@@ -1775,13 +1971,29 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab mengelompokkan sepuluh untuk menaksir pada menaksir banyak benda, pembaca mampu menangani pokok mengelompokkan sepuluh untuk menaksir secara mandiri, dibuktikan dengan menuntaskan latihan "taksirlah 78 + 27" sampai memperoleh kunci sekitar 110.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab mengelompokkan sepuluh untuk menaksir pada menaksir banyak benda, pembaca mampu menangani pokok mengelompokkan sepuluh untuk menaksir secara mandiri, dibuktikan dengan menuntaskan latihan "taksirlah 78 + 27" sampai memperoleh kunci sekitar 110.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah mengelompokkan sepuluh untuk menaksir sebagaimana dipakai dalam menaksir banyak benda, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 73 + 27 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada mengelompokkan sepuluh untuk menaksir — latihan "taksirlah 78 + 27" wajib dihitung sendiri sebelum dicocokkan dengan kunci sekitar 110.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah mengelompokkan sepuluh untuk menaksir sebagaimana dipakai dalam menaksir banyak benda, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan 73 + 27 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada mengelompokkan sepuluh untuk menaksir — latihan "taksirlah 78 + 27" wajib dihitung sendiri sebelum dicocokkan dengan kunci sekitar 110.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada menaksir banyak benda, mengelompokkan sepuluh untuk menaksir dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: se</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan mengelompokkan sepuluh untuk menaksir mengikuti alur contoh subbab ini: Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: sekitar 110. Soal lati Sesudah langkah itu dikuasai, uji diri pada latihan "taksirlah 78 + 27" dan berhenti hanya bila kunci sekitar 110 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada menaksir banyak benda, mengelompokkan sepuluh untuk menaksir dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: se</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan mengelompokkan sepuluh untuk menaksir mengikuti alur contoh subbab ini: Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: sekitar 110. Soal lati Sesudah langkah itu dikuasai, uji diri pada latihan "taksirlah 78 + 27" dan berhenti hanya bila kunci sekitar 110 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: taksirlah jumlah 73 + 27. Pengerjaan: 73 dibulatkan menjadi 70 dan 27 menjadi 30, sehingga taksiran jumlahnya 70 + 30 = 100, dekat dengan hasil tepat 100. Latihan: taksirlah 78 + 27. Kunci: sekitar 110. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada mengelompokkan sepuluh untuk menaksir dalam menaksir banyak benda; pokok membandingkan dua taksiran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menaksir tanpa menghitung yang sudah dikuasai pembaca, lalu mengarah pada membandingkan dua taksiran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab mengelompokkan sepuluh untuk menaksir.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada mengelompokkan sepuluh untuk menaksir ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "taksirlah 78 + 27" dari syaratnya, lalu cocokkan dengan kunci sekitar 110.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada mengelompokkan sepuluh untuk menaksir dalam menaksir banyak benda; pokok membandingkan dua taksiran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung menaksir tanpa menghitung yang sudah dikuasai pembaca, lalu mengarah pada membandingkan dua taksiran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab mengelompokkan sepuluh untuk menaksir.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang kerap muncul pada mengelompokkan sepuluh untuk menaksir ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "taksirlah 78 + 27" dari syaratnya, lalu cocokkan dengan kunci sekitar 110.</p>
+  </details>
 
   <details>
   <summary><h3>C. Membandingkan dua taksiran</h3></summary>
@@ -1950,23 +2162,59 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab membaca bilangan ratusan pada mengenal ratusan dan ribuan, pembaca mampu menangani pokok membaca bilangan ratusan secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 974" sampai memperoleh kunci 900 + 70 + 4.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab membaca bilangan ratusan pada mengenal ratusan dan ribuan, pembaca mampu menangani pokok membaca bilangan ratusan secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 974" sampai memperoleh kunci 900 + 70 + 4.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah membaca bilangan ratusan sebagaimana dipakai dalam mengenal ratusan dan ribuan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Pengerjaan 800 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca bilangan ratusan — latihan "uraikan 974" wajib dihitung sendiri sebelum dicocokkan dengan kunci 900 + 70 + 4.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membaca bilangan ratusan sebagaimana dipakai dalam mengenal ratusan dan ribuan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan 800 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca bilangan ratusan — latihan "uraikan 974" wajib dihitung sendiri sebelum dicocokkan dengan kunci 900 + 70 + 4.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengenal ratusan dan ribuan, membaca bilangan ratusan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraik</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan membaca bilangan ratusan mengikuti alur contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraikan 974. Kunci: 900 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 974" dan berhenti hanya bila kunci 900 + 70 + 4 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada mengenal ratusan dan ribuan, membaca bilangan ratusan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraik</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan membaca bilangan ratusan mengikuti alur contoh subbab ini: Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraikan 974. Kunci: 900 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 974" dan berhenti hanya bila kunci 900 + 70 + 4 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 863 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 6 bernilai 60, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 60 + 3 = 863. Latihan: uraikan 974. Kunci: 900 + 70 + 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada membaca bilangan ratusan dalam mengenal ratusan dan ribuan; pokok menulis bilangan ratusan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung lambang ratusan yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab membaca bilangan ratusan.</p>\n  </details>\n\n  <details>\n  <summary><h3>D. Menulis bilangan ratusan</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada membaca bilangan ratusan dalam mengenal ratusan dan ribuan; pokok menulis bilangan ratusan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung lambang ratusan yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab membaca bilangan ratusan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menulis bilangan ratusan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menulis bilangan ratusan dalam rangkaian mengenal ratusan dan ribuan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 850" berkunci 800 + 50 + 0 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil menulis bilangan ratusan dalam rangkaian mengenal ratusan dan ribuan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 850" berkunci 800 + 50 + 0 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menulis bilangan ratusan: pengertian, pengerjaan, dan pemeriksaannya di dalam mengenal ratusan dan ribuan.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 30 beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban menulis bilangan ratusan dengan jalan balik, terutama sesudah mengerjakan "uraikan 850" yang berkunci 800 + 50 + 0.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menulis bilangan ratusan: pengertian, pengerjaan, dan pemeriksaannya di dalam mengenal ratusan dan ribuan.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 30 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis bilangan ratusan dengan jalan balik, terutama sesudah mengerjakan "uraikan 850" yang berkunci 800 + 50 + 0.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Menulis bilangan ratusan berarti pokok yang dikerjakan pada contoh berikut dalam mengenal ratusan dan ribuan: Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menulis bilangan ratusan: tiru pengerjaan contohnya (Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 850", lalu cocokkan hasilnya dengan kunci 800 + 50 + 0.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menulis bilangan ratusan berarti pokok yang dikerjakan pada contoh berikut dalam mengenal ratusan dan ribuan: Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur menulis bilangan ratusan: tiru pengerjaan contohnya (Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraik), terapkan langkah yang sama pada latihan "uraikan 850", lalu cocokkan hasilnya dengan kunci 800 + 50 + 0.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 739 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 3 bernilai 30, angka 9 bernilai 9; ketiganya dijumlahkan kembali menjadi 700 + 30 + 9 = 739. Latihan: uraikan 850. Kunci: 800 + 50 + 0. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menulis bilangan ratusan saja; begitu pembahasan menyentuh nilai tempat ratusan, wilayahnya berpindah ke subbab berikutnya dalam mengenal ratusan dan ribuan.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membaca bilangan ratusan, pembahasan bergerak ke menulis bilangan ratusan dan hasilnya menjadi modal memasuki nilai tempat ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab menulis bilangan ratusan.</p>\n  </details>\n\n  <details>\n  <summary><h3>E. Nilai tempat ratusan</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah menulis bilangan ratusan saja; begitu pembahasan menyentuh nilai tempat ratusan, wilayahnya berpindah ke subbab berikutnya dalam mengenal ratusan dan ribuan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah membaca bilangan ratusan, pembahasan bergerak ke menulis bilangan ratusan dan hasilnya menjadi modal memasuki nilai tempat ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab menulis bilangan ratusan.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Nilai tempat ratusan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2004,13 +2252,41 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab penerapan membilang sampai seratus pada soal sehari-hari pada mengenal ratusan dan ribuan, pembaca mampu menangani pokok penerapan membilang sampai seratus pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 855" sampai memperoleh kunci 800 + 50 + 5.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab penerapan membilang sampai seratus pada soal sehari-hari pada mengenal ratusan dan ribuan, pembaca mampu menangani pokok penerapan membilang sampai seratus pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 855" sampai memperoleh kunci 800 + 50 + 5.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Pokok yang dibahas di sini ialah penerapan membilang sampai seratus pada soal sehari-hari sebagaimana dipakai dalam mengenal ratusan dan ribuan, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 40 beserta variasinya yang sejenis</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan membilang sampai seratus pada soal sehari-hari — latihan "uraikan 855" wajib dihitung sendiri sebelum dicocokkan dengan kunci 800 + 50 + 5.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah penerapan membilang sampai seratus pada soal sehari-hari sebagaimana dipakai dalam mengenal ratusan dan ribuan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 40 beserta variasinya yang sejenis</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan membilang sampai seratus pada soal sehari-hari — latihan "uraikan 855" wajib dihitung sendiri sebelum dicocokkan dengan kunci 800 + 50 + 5.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada mengenal ratusan dan ribuan, penerapan membilang sampai seratus pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraik</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan penerapan membilang sampai seratus pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraikan 855. Kunci: 800 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 855" dan berhenti hanya bila kunci 800 + 50 + 5 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada mengenal ratusan dan ribuan, penerapan membilang sampai seratus pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraik</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan penerapan membilang sampai seratus pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraikan 855. Kunci: 800 + Sesudah langkah itu dikuasai, uji diri pada latihan "uraikan 855" dan berhenti hanya bila kunci 800 + 50 + 5 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: uraikan lambang 744 menurut nilai tempatnya. Pengerjaan: angka 7 bernilai 700, angka 4 bernilai 40, angka 4 bernilai 4; ketiganya dijumlahkan kembali menjadi 700 + 40 + 4 = 744. Latihan: uraikan 855. Kunci: 800 + 50 + 5. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada penerapan membilang sampai seratus pada soal sehari-hari dalam mengenal ratusan dan ribuan; pokok pola bertambah satu sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung nilai tempat ratusan yang sudah dikuasai pembaca, lalu mengarah pada pola bertambah satu. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab penerapan membilang sampai seratus pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Kesalahan yang kerap muncul pada penerapan membilang sampai seratus pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "uraikan 855" dari syaratnya, lalu cocokkan dengan kunci 800 + 50 + 5.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada penerapan membilang sampai seratus pada soal sehari-hari dalam mengenal ratusan dan ribuan; pokok pola bertambah satu sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung nilai tempat ratusan yang sudah dikuasai pembaca, lalu mengarah pada pola bertambah satu. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab penerapan membilang sampai seratus pada soal sehari-hari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang kerap muncul pada penerapan membilang sampai seratus pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "uraikan 855" dari syaratnya, lalu cocokkan dengan kunci 800 + 50 + 5.</p>
+  </details>
 
 </details>
 
@@ -2160,13 +2436,33 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menjelaskan aturan pola dalam rangkaian pola bilangan sederhana tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "membilang maju lima sebutan mulai dari 13" berkunci 13 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil menjelaskan aturan pola dalam rangkaian pola bilangan sederhana tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "membilang maju lima sebutan mulai dari 13" berkunci 13 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menjelaskan aturan pola: pengertian, pengerjaan, dan pemeriksaannya di dalam pola bilangan sederhana.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban menjelaskan aturan pola dengan jalan balik, terutama sesudah mengerjakan "membilang maju lima sebutan mulai dari 13" yang berkunci 13.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menjelaskan aturan pola: pengertian, pengerjaan, dan pemeriksaannya di dalam pola bilangan sederhana.</li>
+    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan memeriksa kembali jawaban menjelaskan aturan pola dengan jalan balik, terutama sesudah mengerjakan "membilang maju lima sebutan mulai dari 13" yang berkunci 13.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Menjelaskan aturan pola berarti pokok yang dikerjakan pada contoh berikut dalam pola bilangan sederhana: Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menjelaskan aturan pola: tiru pengerjaan contohnya (Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul), terapkan langkah yang sama pada latihan "membilang maju lima sebutan mulai dari 13", lalu cocokkan hasilnya dengan kunci 13.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menjelaskan aturan pola berarti pokok yang dikerjakan pada contoh berikut dalam pola bilangan sederhana: Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur menjelaskan aturan pola: tiru pengerjaan contohnya (Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul), terapkan langkah yang sama pada latihan "membilang maju lima sebutan mulai dari 13", lalu cocokkan hasilnya dengan kunci 13.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 13. Kunci: 13, 14, 15, 16, 17. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menjelaskan aturan pola saja; begitu pembahasan menyentuh nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam pola bilangan sederhana.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah melengkapi pola, pembahasan bergerak ke menjelaskan aturan pola dan hasilnya menjadi modal memasuki nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab menjelaskan aturan pola.</p>\n  </details>\n  </details>\n\n  <details>\n  <summary><h2>Bab 14: Bilangan di sekitar kita</h2></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah menjelaskan aturan pola saja; begitu pembahasan menyentuh nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam pola bilangan sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah melengkapi pola, pembahasan bergerak ke menjelaskan aturan pola dan hasilnya menjadi modal memasuki nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab menjelaskan aturan pola.</p>
+  </details>
+  </details>
+
+  <details>
+  <summary><h2>Bab 14: Bilangan di sekitar kita</h2></summary>
 
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Nomor rumah; Nomor telepon; Angka pada jam; Angka pada harga; Membaca label sederhana; penerapan Nomor rumah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Nomor rumah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan di sekitar kita sebagai benang merah bahasannya.</p>
 
@@ -2340,13 +2636,43 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil penerapan nomor rumah pada soal sehari-hari dalam rangkaian bilangan di sekitar kita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 106 + 28" berkunci 134 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan nomor rumah pada soal sehari-hari dalam rangkaian bilangan di sekitar kita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 106 + 28" berkunci 134 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah penerapan nomor rumah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam bilangan di sekitar kita.</li>\n    <li>Keterampilan mengerjakan pengerjaan seperti 93 + 32 beserta variasinya yang sejenis</li>\n    <li>Kebiasaan memeriksa kembali jawaban penerapan nomor rumah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 106 + 28" yang berkunci 134.</li>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah penerapan nomor rumah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam bilangan di sekitar kita.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 93 + 32 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan memeriksa kembali jawaban penerapan nomor rumah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 106 + 28" yang berkunci 134.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>penerapan Nomor rumah pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam bilangan di sekitar kita: Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, j Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur penerapan nomor rumah pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, j), terapkan langkah yang sama pada latihan "hitung 106 + 28", lalu cocokkan hasilnya dengan kunci 134.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>penerapan Nomor rumah pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam bilangan di sekitar kita: Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, j Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur penerapan nomor rumah pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, j), terapkan langkah yang sama pada latihan "hitung 106 + 28", lalu cocokkan hasilnya dengan kunci 134.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: hitung 93 + 32. Pengerjaan: satuan 3 + 2 = 5; puluhan 9 + 3 = 12; gabungkan menjadi 125. Latihan: hitung 106 + 28. Kunci: 134. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah penerapan nomor rumah pada soal sehari-hari saja; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam bilangan di sekitar kita.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah membaca label sederhana, pembahasan bergerak ke penerapan nomor rumah pada soal sehari-hari dan hasilnya menjadi modal memasuki pemeriksaan hasil pekerjaan tentang nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab penerapan nomor rumah pada soal sehari-hari.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada penerapan nomor rumah pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 106 + 28" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 134.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah penerapan nomor rumah pada soal sehari-hari saja; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam bilangan di sekitar kita.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah membaca label sederhana, pembahasan bergerak ke penerapan nomor rumah pada soal sehari-hari dan hasilnya menjadi modal memasuki pemeriksaan hasil pekerjaan tentang nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab penerapan nomor rumah pada soal sehari-hari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap tergelincir pada penerapan nomor rumah pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 106 + 28" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 134.</p>
+  </details>
 
   <details>
   <summary><h3>G. pemeriksaan hasil pekerjaan tentang Nomor rumah</h3></summary>
@@ -2624,13 +2950,32 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil salah urutan dalam rangkaian kesalahan lazim saat membilang tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 97 + 65" berkunci 162 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil salah urutan dalam rangkaian kesalahan lazim saat membilang tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 97 + 65" berkunci 162 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah salah urutan: pengertian, pengerjaan, dan pemeriksaannya di dalam kesalahan lazim saat membilang.</li>\n    <li>Kemampuan menerapkan langkah pada 88 + 65 tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban salah urutan dengan jalan balik, terutama sesudah mengerjakan "periksa 97 + 65" yang berkunci 162.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah salah urutan: pengertian, pengerjaan, dan pemeriksaannya di dalam kesalahan lazim saat membilang.</li>
+    <li>Kemampuan menerapkan langkah pada 88 + 65 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan memeriksa kembali jawaban salah urutan dengan jalan balik, terutama sesudah mengerjakan "periksa 97 + 65" yang berkunci 162.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Salah urutan berarti pokok yang dikerjakan pada contoh berikut dalam kesalahan lazim saat membilang: Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya m Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur salah urutan: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya m), terapkan langkah yang sama pada latihan "periksa 97 + 65", lalu cocokkan hasilnya dengan kunci 162.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Salah urutan berarti pokok yang dikerjakan pada contoh berikut dalam kesalahan lazim saat membilang: Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya m Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur salah urutan: tiru pengerjaan contohnya (Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya m), terapkan langkah yang sama pada latihan "periksa 97 + 65", lalu cocokkan hasilnya dengan kunci 162.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: periksa pengerjaan 88 + 65. Pengerjaan: jumlahnya 153; pengerjaan balik 153 − 65 = 88 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 97 + 65. Kunci: 162, dan cek baliknya memberi 97. Angka 8 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah salah urutan saja; begitu pembahasan menyentuh tertukar lambang 6 dan 9, wilayahnya berpindah ke subbab berikutnya dalam kesalahan lazim saat membilang.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah melewati satu bilangan, pembahasan bergerak ke salah urutan dan hasilnya menjadi modal memasuki tertukar lambang 6 dan 9. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab salah urutan.</p>\n  </details>\n\n  <details>\n  <summary><h3>C. Tertukar lambang 6 dan 9</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah salah urutan saja; begitu pembahasan menyentuh tertukar lambang 6 dan 9, wilayahnya berpindah ke subbab berikutnya dalam kesalahan lazim saat membilang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah melewati satu bilangan, pembahasan bergerak ke salah urutan dan hasilnya menjadi modal memasuki tertukar lambang 6 dan 9. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab salah urutan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Tertukar lambang 6 dan 9</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2801,13 +3146,30 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Di akhir subbab urutan kejadian pada membilang dalam cerita, pembaca mampu menangani pokok urutan kejadian secara mandiri, dibuktikan dengan menuntaskan latihan "urutkan 16, 5, 12 dari yang terbesar" sampai memperoleh kunci 16.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Di akhir subbab urutan kejadian pada membilang dalam cerita, pembaca mampu menangani pokok urutan kejadian secara mandiri, dibuktikan dengan menuntaskan latihan "urutkan 16, 5, 12 dari yang terbesar" sampai memperoleh kunci 16.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <li>Pokok yang dibahas di sini ialah urutan kejadian sebagaimana dipakai dalam membilang dalam cerita, bukan kedudukan subbab ini di antara tetangganya.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kewaspadaan terhadap meniru hasil contoh pada urutan kejadian — latihan "urutkan 16, 5, 12 dari yang terbesar" wajib dihitung sendiri sebelum dicocokkan dengan kunci 16.</li>\n  </ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah urutan kejadian sebagaimana dipakai dalam membilang dalam cerita, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada urutan kejadian — latihan "urutkan 16, 5, 12 dari yang terbesar" wajib dihitung sendiri sebelum dicocokkan dengan kunci 16.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Pada membilang dalam cerita, urutan kejadian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, </p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Kerjakan urutan kejadian mengikuti alur contoh subbab ini: Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, 12, 5. Perhatikan ba Sesudah langkah itu dikuasai, uji diri pada latihan "urutkan 16, 5, 12 dari yang terbesar" dan berhenti hanya bila kunci 16 tercapai.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada membilang dalam cerita, urutan kejadian dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, </p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerjakan urutan kejadian mengikuti alur contoh subbab ini: Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, 12, 5. Perhatikan ba Sesudah langkah itu dikuasai, uji diri pada latihan "urutkan 16, 5, 12 dari yang terbesar" dan berhenti hanya bila kunci 16 tercapai.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: urutkan 11, 4, 15, 7 dari yang terkecil. Pengerjaan: bilangan terkecil 4 diambil lebih dulu, disusul 7, kemudian 11, dan terakhir 15. Latihan: urutkan 16, 5, 12 dari yang terbesar. Kunci: 16, 12, 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Cakupan subbab ini berhenti pada urutan kejadian dalam membilang dalam cerita; pokok memilih informasi penting sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>\n  <h4>Keterkaitan</h4>\n  <p>Subbab ini menyambung menghitung sisa benda yang sudah dikuasai pembaca, lalu mengarah pada memilih informasi penting. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab urutan kejadian.</p>\n  </details>\n\n  <details>\n  <summary><h3>D. Memilih informasi penting</h3></summary>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan subbab ini berhenti pada urutan kejadian dalam membilang dalam cerita; pokok memilih informasi penting sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyambung menghitung sisa benda yang sudah dikuasai pembaca, lalu mengarah pada memilih informasi penting. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab urutan kejadian.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih informasi penting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2845,13 +3207,31 @@
 
   <p><strong>Brief:</strong></p>
 
-  <h4>Tujuan</h4>\n  <p>Sasaran subbab ini ialah pembaca terampil menuliskan jawaban dalam rangkaian membilang dalam cerita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan "enam puluh enam" sebagai lambang" berkunci 66 sebagai ukurannya.</p>\n  <h4>Poin bahasan</h4>
+  <h4>Tujuan</h4>
+  <p>Sasaran subbab ini ialah pembaca terampil menuliskan jawaban dalam rangkaian membilang dalam cerita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan "enam puluh enam" sebagai lambang" berkunci 66 sebagai ukurannya.</p>
+  <h4>Poin bahasan</h4>
   <ul>
-    <ul>\n    <ul>\n    <li>Inti bahasan subbab ini adalah menuliskan jawaban: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang dalam cerita.</li>\n    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>\n    <li>Kebiasaan memeriksa kembali jawaban menuliskan jawaban dengan jalan balik, terutama sesudah mengerjakan "tuliskan "enam puluh enam" sebagai lambang" yang berkunci 66.</li>\n  </ul>\n  </ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menuliskan jawaban: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang dalam cerita.</li>
+    <li>Kemampuan menerapkan langkah pada urutan bilangan yang sedang dilatih tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan memeriksa kembali jawaban menuliskan jawaban dengan jalan balik, terutama sesudah mengerjakan "tuliskan "enam puluh enam" sebagai lambang" yang berkunci 66.</li>
   </ul>
-  <h4>Definisi &amp; notasi</h4>\n  <p>Menuliskan jawaban berarti pokok yang dikerjakan pada contoh berikut dalam membilang dalam cerita: Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>\n  <h4>Rumus &amp; prosedur</h4>\n  <p>Prosedur menuliskan jawaban: tiru pengerjaan contohnya (Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima ), terapkan langkah yang sama pada latihan "tuliskan "enam puluh enam" sebagai lambang", lalu cocokkan hasilnya dengan kunci 66.</p>\n  <h4>Contoh &amp; latihan</h4>
+  </ul>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menuliskan jawaban berarti pokok yang dikerjakan pada contoh berikut dalam membilang dalam cerita: Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur menuliskan jawaban: tiru pengerjaan contohnya (Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima ), terapkan langkah yang sama pada latihan "tuliskan "enam puluh enam" sebagai lambang", lalu cocokkan hasilnya dengan kunci 66.</p>
+  <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bacalah lambang 49 lalu tuliskan sebutan "lima puluh enam" menjadi lambang. Pengerjaan: 49 dibaca "empat puluh sembilan" karena angka 4 menempati puluhan dan 9 menempati satuan; sebutan "lima puluh enam" ditulis 56. Latihan: tuliskan "enam puluh enam" sebagai lambang. Kunci: 66. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
-  <h4>Batas Cakupan</h4>\n  <p>Yang diselesaikan di sini ialah menuliskan jawaban saja; begitu pembahasan menyentuh penerapan membilang anggota kelompok pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang dalam cerita.</p>\n  <h4>Keterkaitan</h4>\n  <p>Sesudah memilih informasi penting, pembahasan bergerak ke menuliskan jawaban dan hasilnya menjadi modal memasuki penerapan membilang anggota kelompok pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab menuliskan jawaban.</p>\n  <h4>Kesalahan umum</h4>\n  <p>Pembaca kerap tergelincir pada menuliskan jawaban karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan "enam puluh enam" sebagai lambang" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 66.</p>\n  </details>
+  <h4>Batas Cakupan</h4>
+  <p>Yang diselesaikan di sini ialah menuliskan jawaban saja; begitu pembahasan menyentuh penerapan membilang anggota kelompok pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang dalam cerita.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sesudah memilih informasi penting, pembahasan bergerak ke menuliskan jawaban dan hasilnya menjadi modal memasuki penerapan membilang anggota kelompok pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab menuliskan jawaban.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap tergelincir pada menuliskan jawaban karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan "enam puluh enam" sebagai lambang" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 66.</p>
+  </details>
 
   <details>
   <summary><h3>F. penerapan Membilang anggota kelompok pada soal sehari-hari</h3></summary>
