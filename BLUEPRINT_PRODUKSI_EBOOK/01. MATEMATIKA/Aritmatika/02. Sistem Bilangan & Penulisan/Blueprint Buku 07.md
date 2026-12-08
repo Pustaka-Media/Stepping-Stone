@@ -15,19 +15,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup satuan sampai ribuan sebagai bekal menguasai nilai tempat sampai ribuan.</p>
+  <p>Subbab Mengenal satuan sampai ribuan pada bab Nilai tempat sampai ribuan melatih pembaca menyelesaikan “bacalah bilangan 5.343” sampai kunci lima ribu tiga ratus empat puluh tiga diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti nilai tempat sampai ribuan yang menjadi perhatian di sini ialah satuan sampai ribuan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 757868" sampai memperoleh kunci kelompok ribuannya 757 dan sisa satuannya 868</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Nilai tempat sampai ribuan yang menjadi perhatian di sini ialah mengenal satuan sampai ribuan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 5.343" sampai memperoleh kunci lima ribu tiga ratus empat puluh tiga</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal satuan sampai ribuan dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Dalam subbab ini pengertian tersebut difokuskan pada satuan sampai ribuan: Ilustrasinya, 535605 dibaca "lima ratus tiga puluh lima ribu enam ratus lima" dengan kelompok ribu 535.</p>
+  <p>Nilai tempat menentukan nilai sebuah angka menurut posisinya: dari kanan ialah satuan, puluhan, ratusan, lalu ribuan; bilangan empat angka diuraikan menjadi ribuan ditambah ratusan, puluhan, dan satuan. Dalam subbab mengenal satuan sampai ribuan pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.431 dibaca empat ribu empat ratus tiga puluh satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk satuan sampai ribuan, langkah yang dilatih ialah: kelompok ribuan bernilai 756 ribu = 756000, sisanya 867 diuraikan menjadi 800 + 60 + 7; dilanjutkan angka 6 pada tempat ribuan bernilai 6000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Langkah yang dilatih pada subbab mengenal satuan sampai ribuan: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.431 dibaca empat ribu empat ratus tiga puluh satu. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 3425 = 3×1000 + 4×100 + 2×10 + 5; digit 4 bernilai 400. Latihan: Uraikan 6209 menurut nilai tempat. Kunci: 6000 + 200 + 0 + 9.</p>
+  <p>Contoh: bacalah bilangan 4.431. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.431 dibaca empat ribu empat ratus tiga puluh satu. Latihan: bacalah bilangan 5.343. Kunci: lima ribu tiga ratus empat puluh tiga.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya satuan sampai ribuan. Materi "Menguraikan bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -42,19 +40,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menguraikan bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pada akhir subbab Menguraikan bilangan (Buku 07, Bab 1, bab Nilai tempat sampai ribuan), pembaca dapat menuntaskan soal “bacalah bilangan 8.353” dan memperoleh delapan ribu tiga ratus lima puluh tiga tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti nilai tempat sampai ribuan yang menjadi perhatian di sini ialah menguraikan bilangan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 270083" sampai memperoleh kunci kelompok ribuannya 270 dan sisa satuannya 83</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Nilai tempat sampai ribuan difokuskan pada menguraikan bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 8.353" sampai memperoleh kunci delapan ribu tiga ratus lima puluh tiga</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menguraikan bilangan dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menguraikan bilangan, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 835705 dibaca "delapan ratus tiga puluh lima ribu tujuh ratus lima" dengan kelompok ribu 835.</p>
+  <p>Nilai tempat menentukan nilai sebuah angka menurut posisinya: dari kanan ialah satuan, puluhan, ratusan, lalu ribuan; bilangan empat angka diuraikan menjadi ribuan ditambah ratusan, puluhan, dan satuan. Subbab menguraikan bilangan memperlihatkan pengertian itu lewat pengerjaan berikut: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 7.534 dibaca tujuh ribu lima ratus tiga puluh empat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menguraikan bilangan dapat dibaca dari contoh: pertama kelompok ribuan bernilai 269 ribu = 269000, sisanya 82 diuraikan menjadi 0 + 80 + 2; berikutnya angka 9 pada tempat ribuan bernilai 9000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pengerjaan subbab menguraikan bilangan disusun begini: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 7.534 dibaca tujuh ribu lima ratus tiga puluh empat. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 269082 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 269 ribu = 269000, sisanya 82 diuraikan menjadi 0 + 80 + 2; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 270083. Kunci: kelompok ribuannya 270 dan sisa satuannya 83.</p>
+  <p>Contoh: bacalah bilangan 7.534. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 7.534 dibaca tujuh ribu lima ratus tiga puluh empat. Latihan: bacalah bilangan 8.353. Kunci: delapan ribu tiga ratus lima puluh tiga.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menguraikan bilangan; pokok "Peran angka nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -69,19 +65,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil peran angka nol tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Mengenal peran angka nol dalam bab Nilai tempat sampai ribuan (Buku 07, Bab 1), pembaca mampu menyelesaikan soal “bacalah bilangan 3.463” hingga memperoleh tiga ribu empat ratus enam puluh tiga, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama nilai tempat sampai ribuan dibedah dari sisi peran angka nol</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 745448" sampai memperoleh kunci kelompok ribuannya 745 dan sisa satuannya 448</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Nilai tempat sampai ribuan ditinjau khusus lewat mengenal peran angka nol</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 3.463" sampai memperoleh kunci tiga ribu empat ratus enam puluh tiga</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal peran angka nol dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada peran angka nol: Ilustrasinya, 265505 dibaca "dua ratus enam puluh lima ribu lima ratus lima" dengan kelompok ribu 265.</p>
+  <p>Nilai tempat menentukan nilai sebuah angka menurut posisinya: dari kanan ialah satuan, puluhan, ratusan, lalu ribuan; bilangan empat angka diuraikan menjadi ribuan ditambah ratusan, puluhan, dan satuan. Untuk subbab mengenal peran angka nol, gambaran pemakaiannya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.647 dibaca dua ribu enam ratus empat puluh tujuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk peran angka nol, langkah yang dilatih ialah: kelompok ribuan bernilai 744 ribu = 744000, sisanya 447 diuraikan menjadi 400 + 40 + 7; dilanjutkan angka 4 pada tempat ribuan bernilai 4000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pada subbab mengenal peran angka nol, prosedur yang dipakai ialah: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.647 dibaca dua ribu enam ratus empat puluh tujuh. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 744447 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 744 ribu = 744000, sisanya 447 diuraikan menjadi 400 + 40 + 7; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 745448. Kunci: kelompok ribuannya 745 dan sisa satuannya 448.</p>
+  <p>Contoh: bacalah bilangan 2.647. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.647 dibaca dua ribu enam ratus empat puluh tujuh. Latihan: bacalah bilangan 3.463. Kunci: tiga ribu empat ratus enam puluh tiga.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada peran angka nol; pokok "Menyusun bilangan dari uraian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -96,27 +90,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun bilangan dari uraian sebagai bekal menguasai nilai tempat sampai ribuan.</p>
+  <p>Bekal dari subbab Menyusun bilangan dari uraian dalam bab Nilai tempat sampai ribuan ialah kemampuan menyelesaikan soal “bacalah bilangan 6.473” hingga kunci enam ribu empat ratus tujuh puluh tiga, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama nilai tempat sampai ribuan dibedah dari sisi menyusun bilangan dari uraian</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 839989" sampai memperoleh kunci kelompok ribuannya 839 dan sisa satuannya 989</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Nilai tempat sampai ribuan dipersempit pada pokok menyusun bilangan dari uraian</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 6.473" sampai memperoleh kunci enam ribu empat ratus tujuh puluh tiga</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menyusun bilangan dari uraian dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menyusun bilangan dari uraian, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 766606 dibaca "tujuh ratus enam puluh enam ribu enam ratus enam" dengan kelompok ribu 766.</p>
+  <p>Nilai tempat menentukan nilai sebuah angka menurut posisinya: dari kanan ialah satuan, puluhan, ratusan, lalu ribuan; bilangan empat angka diuraikan menjadi ribuan ditambah ratusan, puluhan, dan satuan. Pada subbab menyusun bilangan dari uraian, ilustrasinya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.741 dibaca lima ribu tujuh ratus empat puluh satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menyusun bilangan dari uraian berjalan runtut: diawali kelompok ribuan bernilai 838 ribu = 838000, sisanya 988 diuraikan menjadi 900 + 80 + 8; diteruskan angka 8 pada tempat ribuan bernilai 8000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab menyusun bilangan dari uraian berjalan sebagai berikut: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.741 dibaca lima ribu tujuh ratus empat puluh satu. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 838988 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 838 ribu = 838000, sisanya 988 diuraikan menjadi 900 + 80 + 8; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 839989. Kunci: kelompok ribuannya 839 dan sisa satuannya 989.</p>
+  <p>Contoh: bacalah bilangan 5.741. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.741 dibaca lima ribu tujuh ratus empat puluh satu. Latihan: bacalah bilangan 6.473. Kunci: enam ribu empat ratus tujuh puluh tiga.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyusun bilangan dari uraian; pokok "Membaca bilangan ribuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Peran angka nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca bilangan ribuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menyusun bilangan dari uraian karena membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Pada pengerjaan 900 + 80 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena membaca 5.741 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Contoh subbab ini menunjukkan cara yang benar: bacalah bilangan 5.741 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.741 dibaca lima ribu tujuh ratus empat puluh satu.</p>
   </details>
 
   <details>
@@ -125,23 +115,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca bilangan ribuan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Subbab Membaca bilangan ribuan pada bab Nilai tempat sampai ribuan melatih pembaca menyelesaikan “bacalah bilangan 9.583” sampai kunci sembilan ribu lima ratus delapan puluh tiga diperoleh lewat langkah subbab ini sendiri. Pada subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 9.583” hingga memperoleh sembilan ribu lima ratus delapan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Berbeda dari subbab tetangganya, subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 9.583” yang berakhir pada sembilan ribu lima ratus delapan puluh tiga, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti nilai tempat sampai ribuan yang menjadi perhatian di sini ialah membaca bilangan ribuan</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 225002042" sampai memperoleh kunci "dua ratus dua puluh lima juta dua ribu empat puluh dua"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Nilai tempat sampai ribuan yang menjadi perhatian di sini ialah membaca bilangan ribuan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 9.583" sampai memperoleh kunci sembilan ribu lima ratus delapan puluh tiga</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membaca bilangan ribuan dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membaca bilangan ribuan, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 357407 dibaca "tiga ratus lima puluh tujuh ribu empat ratus tujuh" dengan kelompok ribu 357.</p>
+  <p>Nilai tempat menentukan nilai sebuah angka menurut posisinya: dari kanan ialah satuan, puluhan, ratusan, lalu ribuan; bilangan empat angka diuraikan menjadi ribuan ditambah ratusan, puluhan, dan satuan. Dalam subbab membaca bilangan ribuan pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.854 dibaca delapan ribu delapan ratus lima puluh empat. Pada subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 9.583” hingga memperoleh sembilan ribu lima ratus delapan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Berbeda dari subbab tetangganya, subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 9.583” yang berakhir pada sembilan ribu lima ratus delapan puluh tiga, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membaca bilangan ribuan berjalan runtut: diawali pecah menjadi kelompok 224 juta, 902 ribu, dan 42 satuan; diteruskan bacanya "dua ratus dua puluh empat juta sembilan ratus dua ribu empat puluh dua"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab membaca bilangan ribuan: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.854 dibaca delapan ribu delapan ratus lima puluh empat. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 9.583” hingga memperoleh sembilan ribu lima ratus delapan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Berbeda dari subbab tetangganya, subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 9.583” yang berakhir pada sembilan ribu lima ratus delapan puluh tiga, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 224902042. Pengerjaan: pecah menjadi kelompok 224 juta, 902 ribu, dan 42 satuan; bacanya "dua ratus dua puluh empat juta sembilan ratus dua ribu empat puluh dua". Latihan: bacalah 225002042. Kunci: "dua ratus dua puluh lima juta dua ribu empat puluh dua".</p>
+  <p>Contoh: bacalah bilangan 8.854. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.854 dibaca delapan ribu delapan ratus lima puluh empat. Latihan: bacalah bilangan 9.583. Kunci: sembilan ribu lima ratus delapan puluh tiga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya membaca bilangan ribuan. Materi "penerapan Satuan sampai ribuan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya membaca bilangan ribuan. Materi "penerapan Satuan sampai ribuan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya. Pada subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 9.583” hingga memperoleh sembilan ribu lima ratus delapan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Berbeda dari subbab tetangganya, subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 9.583” yang berakhir pada sembilan ribu lima ratus delapan puluh tiga, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menyusun bilangan dari uraian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Satuan sampai ribuan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Menyusun bilangan dari uraian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Satuan sampai ribuan pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 9.583” hingga memperoleh sembilan ribu lima ratus delapan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Berbeda dari subbab tetangganya, subbab Membaca bilangan ribuan (Bab 1E, bab “Nilai tempat sampai ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 9.583” yang berakhir pada sembilan ribu lima ratus delapan puluh tiga, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Menyusun bilangan dari uraian” dan mendahului “Menerapkan Satuan sampai ribuan pada soal sehari-hari”, sehingga latihan “bacalah bilangan 9.583” berkunci sembilan ribu lima ratus delapan puluh tiga menjadi penanda khasnya.</p>
   
 
   </details>
@@ -152,27 +140,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Satuan sampai ribuan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan nilai tempat sampai ribuan.</p>
+  <p>Pada akhir subbab Menerapkan Satuan sampai ribuan pada soal sehari-hari (Buku 07, Bab 1, bab Nilai tempat sampai ribuan), pembaca dapat menuntaskan soal “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” dan memperoleh empat ribu enam ratus sembilan puluh tiga tanpa menyalin contoh. Pada subbab Menerapkan Satuan sampai ribuan pada soal sehari-hari (Bab 1F, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” hingga memperoleh empat ribu enam ratus sembilan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Membaca bilangan ribuan” dan mendahului “bab berikutnya”, sehingga latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama nilai tempat sampai ribuan dibedah dari sisi penerapan Satuan sampai ribuan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 656857" sampai memperoleh kunci kelompok ribuannya 656 dan sisa satuannya 857</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Pengertian pokok bab Nilai tempat sampai ribuan difokuskan pada menerapkan Satuan sampai ribuan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693" sampai memperoleh kunci empat ribu enam ratus sembilan puluh tiga</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Satuan sampai ribuan pada soal sehari-hari dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Satuan sampai ribuan pada soal sehari-hari, pengertian pokok nilai tempat sampai ribuan perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 554804 dibaca "lima ratus lima puluh empat ribu delapan ratus empat" dengan kelompok ribu 554.</p>
+  <p>Nilai tempat menentukan nilai sebuah angka menurut posisinya: dari kanan ialah satuan, puluhan, ratusan, lalu ribuan; bilangan empat angka diuraikan menjadi ribuan ditambah ratusan, puluhan, dan satuan. Subbab menerapkan Satuan sampai ribuan pada soal sehari-hari memperlihatkan pengertian itu lewat pengerjaan berikut: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.967 dibaca tiga ribu sembilan ratus enam puluh tujuh. Pada subbab Menerapkan Satuan sampai ribuan pada soal sehari-hari (Bab 1F, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” hingga memperoleh empat ribu enam ratus sembilan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Membaca bilangan ribuan” dan mendahului “bab berikutnya”, sehingga latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Satuan sampai ribuan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 655 ribu = 655000, sisanya 856 diuraikan menjadi 800 + 50 + 6; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab menerapkan Satuan sampai ribuan pada soal sehari-hari disusun begini: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.967 dibaca tiga ribu sembilan ratus enam puluh tujuh. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik. Pada subbab Menerapkan Satuan sampai ribuan pada soal sehari-hari (Bab 1F, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” hingga memperoleh empat ribu enam ratus sembilan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Membaca bilangan ribuan” dan mendahului “bab berikutnya”, sehingga latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 655856 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 655 ribu = 655000, sisanya 856 diuraikan menjadi 800 + 50 + 6; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 656857. Kunci: kelompok ribuannya 656 dan sisa satuannya 857.</p>
+  <p>Contoh: Fajar di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: bacalah bilangan 3.967. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.967 dibaca tiga ribu sembilan ratus enam puluh tujuh. Latihan: Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693. Kunci: empat ribu enam ratus sembilan puluh tiga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Satuan sampai ribuan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Puluh ribuan dan ratus ribuan".</p>
+  <p>Pembahasan berhenti pada penerapan Satuan sampai ribuan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Puluh ribuan dan ratus ribuan". Pada subbab Menerapkan Satuan sampai ribuan pada soal sehari-hari (Bab 1F, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” hingga memperoleh empat ribu enam ratus sembilan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Membaca bilangan ribuan” dan mendahului “bab berikutnya”, sehingga latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Membaca bilangan ribuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Puluh ribuan dan ratus ribuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Membaca bilangan ribuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Puluh ribuan dan ratus ribuan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Menerapkan Satuan sampai ribuan pada soal sehari-hari (Bab 1F, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” hingga memperoleh empat ribu enam ratus sembilan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Membaca bilangan ribuan” dan mendahului “bab berikutnya”, sehingga latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Satuan sampai ribuan pada soal sehari-hari adalah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 800 + 50 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah membaca 3.967 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: Fajar di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: bacalah bilangan 3.967 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.967 dibaca tiga ribu sembilan ratus enam puluh tujuh. Pada subbab Menerapkan Satuan sampai ribuan pada soal sehari-hari (Bab 1F, bab “Nilai tempat sampai ribuan”), pembaca diajak menelaah latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” hingga memperoleh empat ribu enam ratus sembilan puluh tiga, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga. Dalam rangkaian bab Nilai tempat sampai ribuan, subbab ini menyambung “Membaca bilangan ribuan” dan mendahului “bab berikutnya”, sehingga latihan “Sari di pasar pagi menjumpai keadaan serupa: bacalah bilangan 4.693” berkunci empat ribu enam ratus sembilan puluh tiga menjadi penanda khasnya.</p>
   </details>
 
 </details>
@@ -188,27 +172,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup kelompok ribuan sebagai bekal menguasai puluh ribuan dan ratus ribuan.</p>
+  <p>Pada akhir subbab Kelompok ribuan (Buku 07, Bab 2, bab Puluh ribuan dan ratus ribuan), pembaca dapat menuntaskan soal “bacalah bilangan 37.416” dan memperoleh tiga puluh tujuh ribu empat ratus enam belas tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti puluh ribuan dan ratus ribuan yang menjadi perhatian di sini ialah kelompok ribuan</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 437565" sampai memperoleh kunci kelompok ribuannya 437 dan sisa satuannya 565</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Puluh ribuan dan ratus ribuan difokuskan pada kelompok ribuan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 37.416" sampai memperoleh kunci tiga puluh tujuh ribu empat ratus enam belas</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok kelompok ribuan dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami kelompok ribuan, pengertian pokok puluh ribuan dan ratus ribuan perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 546606 dibaca "lima ratus empat puluh enam ribu enam ratus enam" dengan kelompok ribu 546.</p>
+  <p>Sesudah ribuan, nilai tempat berlanjut ke puluh ribuan dan ratus ribuan; kelompok ribuan membantu membaca bilangan lima dan enam angka dengan memisahkan tiga angka dari kanan. Subbab kelompok ribuan memperlihatkan pengertian itu lewat pengerjaan berikut: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 36.405 dibaca tiga puluh enam ribu empat ratus lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kelompok ribuan berjalan runtut: diawali kelompok ribuan bernilai 436 ribu = 436000, sisanya 564 diuraikan menjadi 500 + 60 + 4; diteruskan angka 6 pada tempat ribuan bernilai 6000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan subbab kelompok ribuan disusun begini: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 36.405 dibaca tiga puluh enam ribu empat ratus lima. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 436564 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 436 ribu = 436000, sisanya 564 diuraikan menjadi 500 + 60 + 4; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 437565. Kunci: kelompok ribuannya 437 dan sisa satuannya 565.</p>
+  <p>Contoh: bacalah bilangan 36.405. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 36.405 dibaca tiga puluh enam ribu empat ratus lima. Latihan: bacalah bilangan 37.416. Kunci: tiga puluh tujuh ribu empat ratus enam belas.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kelompok ribuan; pokok "Membaca bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat kelompok ribuan ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Karena itu hasil pengerjaan 500 + 60 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah membaca 36.405 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bacalah bilangan 36.405 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 36.405 dibaca tiga puluh enam ribu empat ratus lima.</p>
   </details>
 
   <details>
@@ -217,19 +197,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membaca bilangan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Setelah mempelajari subbab Membaca bilangan dalam bab Puluh ribuan dan ratus ribuan (Buku 07, Bab 2), pembaca mampu menyelesaikan soal “bacalah bilangan 68.516” hingga memperoleh enam puluh delapan ribu lima ratus enam belas, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti puluh ribuan dan ratus ribuan yang menjadi perhatian di sini ialah membaca bilangan</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 269602096" sampai memperoleh kunci "dua ratus enam puluh sembilan juta enam ratus dua ribu sembilan puluh enam"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Puluh ribuan dan ratus ribuan ditinjau khusus lewat membaca bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 68.516" sampai memperoleh kunci enam puluh delapan ribu lima ratus enam belas</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membaca bilangan dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada membaca bilangan: Ilustrasinya, 655405 dibaca "enam ratus lima puluh lima ribu empat ratus lima" dengan kelompok ribu 655.</p>
+  <p>Sesudah ribuan, nilai tempat berlanjut ke puluh ribuan dan ratus ribuan; kelompok ribuan membantu membaca bilangan lima dan enam angka dengan memisahkan tiga angka dari kanan. Untuk subbab membaca bilangan, gambaran pemakaiannya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 67.505 dibaca enam puluh tujuh ribu lima ratus lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membaca bilangan, langkah yang dilatih ialah: pecah menjadi kelompok 269 juta, 502 ribu, dan 96 satuan; dilanjutkan bacanya "dua ratus enam puluh sembilan juta lima ratus dua ribu sembilan puluh enam"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pada subbab membaca bilangan, prosedur yang dipakai ialah: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 67.505 dibaca enam puluh tujuh ribu lima ratus lima. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 269502096. Pengerjaan: pecah menjadi kelompok 269 juta, 502 ribu, dan 96 satuan; bacanya "dua ratus enam puluh sembilan juta lima ratus dua ribu sembilan puluh enam". Latihan: bacalah 269602096. Kunci: "dua ratus enam puluh sembilan juta enam ratus dua ribu sembilan puluh enam".</p>
+  <p>Contoh: bacalah bilangan 67.505. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 67.505 dibaca enam puluh tujuh ribu lima ratus lima. Latihan: bacalah bilangan 68.516. Kunci: enam puluh delapan ribu lima ratus enam belas.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membaca bilangan; kelanjutannya pada "Menulis bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -244,19 +222,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis bilangan sebagai bekal menguasai puluh ribuan dan ratus ribuan.</p>
+  <p>Bekal dari subbab Menulis bilangan dalam bab Puluh ribuan dan ratus ribuan ialah kemampuan menyelesaikan soal “bacalah bilangan 99.516” hingga kunci sembilan puluh sembilan ribu lima ratus enam belas, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama puluh ribuan dan ratus ribuan dibedah dari sisi menulis bilangan</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "empat puluh lima juta tiga ratus dua belas ribu tiga puluh lima" sebagai lambang" sampai memperoleh kunci 45312035</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Puluh ribuan dan ratus ribuan dipersempit pada pokok menulis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 99.516" sampai memperoleh kunci sembilan puluh sembilan ribu lima ratus enam belas</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menulis bilangan dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis bilangan, pengertian pokok puluh ribuan dan ratus ribuan perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 546706 dibaca "lima ratus empat puluh enam ribu tujuh ratus enam" dengan kelompok ribu 546.</p>
+  <p>Sesudah ribuan, nilai tempat berlanjut ke puluh ribuan dan ratus ribuan; kelompok ribuan membantu membaca bilangan lima dan enam angka dengan memisahkan tiga angka dari kanan. Pada subbab menulis bilangan, ilustrasinya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 98.505 dibaca sembilan puluh delapan ribu lima ratus lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 45, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 035; sesudah itu hasilnya 45310035; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Urutan pengerjaan subbab menulis bilangan berjalan sebagai berikut: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 98.505 dibaca sembilan puluh delapan ribu lima ratus lima. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "empat puluh lima juta tiga ratus sepuluh ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 45, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 035; hasilnya 45310035. Latihan: tuliskan "empat puluh lima juta tiga ratus dua belas ribu tiga puluh lima" sebagai lambang. Kunci: 45312035.</p>
+  <p>Contoh: bacalah bilangan 98.505. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 98.505 dibaca sembilan puluh delapan ribu lima ratus lima. Latihan: bacalah bilangan 99.516. Kunci: sembilan puluh sembilan ribu lima ratus enam belas.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis bilangan. Materi "Nol di tengah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -271,19 +247,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup nol di tengah sebagai bekal menguasai puluh ribuan dan ratus ribuan.</p>
+  <p>Subbab Mengenal nol di tengah pada bab Puluh ribuan dan ratus ribuan melatih pembaca menyelesaikan “bacalah bilangan 50.616” sampai kunci lima puluh ribu enam ratus enam belas diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok puluh ribuan dan ratus ribuan ditinjau khusus lewat nol di tengah</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 571096" sampai memperoleh kunci kelompok ribuannya 571 dan sisa satuannya 96</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Puluh ribuan dan ratus ribuan yang menjadi perhatian di sini ialah mengenal nol di tengah</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 50.616" sampai memperoleh kunci lima puluh ribu enam ratus enam belas</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal nol di tengah dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Dalam subbab ini pengertian tersebut difokuskan pada nol di tengah: Ilustrasinya, 865004 dibaca "delapan ratus enam puluh lima ribu empat" dengan kelompok ribu 865.</p>
+  <p>Sesudah ribuan, nilai tempat berlanjut ke puluh ribuan dan ratus ribuan; kelompok ribuan membantu membaca bilangan lima dan enam angka dengan memisahkan tiga angka dari kanan. Dalam subbab mengenal nol di tengah pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 49.605 dibaca empat puluh sembilan ribu enam ratus lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan nol di tengah berjalan runtut: diawali kelompok ribuan bernilai 570 ribu = 570000, sisanya 95 diuraikan menjadi 0 + 90 + 5; diteruskan angka 0 pada tempat ribuan bernilai 0; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab mengenal nol di tengah: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 49.605 dibaca empat puluh sembilan ribu enam ratus lima. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 570095 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 570 ribu = 570000, sisanya 95 diuraikan menjadi 0 + 90 + 5; angka 0 pada tempat ribuan bernilai 0. Latihan: uraikan 571096. Kunci: kelompok ribuannya 571 dan sisa satuannya 96.</p>
+  <p>Contoh: bacalah bilangan 49.605. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 49.605 dibaca empat puluh sembilan ribu enam ratus lima. Latihan: bacalah bilangan 50.616. Kunci: lima puluh ribu enam ratus enam belas.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nol di tengah. Materi "Membandingkan dua bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -298,27 +272,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pada akhir subbab Membandingkan dua bilangan (Buku 07, Bab 2, bab Puluh ribuan dan ratus ribuan), pembaca dapat menuntaskan soal “bacalah bilangan 72.616” dan memperoleh tujuh puluh dua ribu enam ratus enam belas tanpa menyalin contoh. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 72.616” yang berakhir pada tujuh puluh dua ribu enam ratus enam belas, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 72.616” hingga memperoleh tujuh puluh dua ribu enam ratus enam belas, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama puluh ribuan dan ratus ribuan dibedah dari sisi membandingkan dua bilangan</li>
-    <li>Keterampilan menyelesaikan soal "bandingkan 511705 dan 506816" sampai memperoleh kunci 511705 lebih besar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Puluh ribuan dan ratus ribuan difokuskan pada membandingkan dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 72.616" sampai memperoleh kunci tujuh puluh dua ribu enam ratus enam belas</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membandingkan dua bilangan dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan dua bilangan: Ilustrasinya, 230109 dibaca "dua ratus tiga puluh ribu seratus sembilan" dengan kelompok ribu 230.</p>
+  <p>Sesudah ribuan, nilai tempat berlanjut ke puluh ribuan dan ratus ribuan; kelompok ribuan membantu membaca bilangan lima dan enam angka dengan memisahkan tiga angka dari kanan. Subbab membandingkan dua bilangan memperlihatkan pengertian itu lewat pengerjaan berikut: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 71.605 dibaca tujuh puluh satu ribu enam ratus lima. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 72.616” yang berakhir pada tujuh puluh dua ribu enam ratus enam belas, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 72.616” hingga memperoleh tujuh puluh dua ribu enam ratus enam belas, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan dua bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 816 lebih besar daripada 705, jadi 506816 lebih besar dari 506705; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab membandingkan dua bilangan disusun begini: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 71.605 dibaca tujuh puluh satu ribu enam ratus lima. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 72.616” yang berakhir pada tujuh puluh dua ribu enam ratus enam belas, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 72.616” hingga memperoleh tujuh puluh dua ribu enam ratus enam belas, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 506705 dan 506816. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 816 lebih besar daripada 705, jadi 506816 lebih besar dari 506705. Latihan: bandingkan 511705 dan 506816. Kunci: 511705 lebih besar.</p>
+  <p>Contoh: bacalah bilangan 71.605. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 71.605 dibaca tujuh puluh satu ribu enam ratus lima. Latihan: bacalah bilangan 72.616. Kunci: tujuh puluh dua ribu enam ratus enam belas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Jutaan dan miliaran".</p>
+  <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Jutaan dan miliaran". Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 72.616” yang berakhir pada tujuh puluh dua ribu enam ratus enam belas, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 72.616” hingga memperoleh tujuh puluh dua ribu enam ratus enam belas, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Nol di tengah" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Jutaan dan miliaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Nol di tengah" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Jutaan dan miliaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 72.616” yang berakhir pada tujuh puluh dua ribu enam ratus enam belas, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 72.616” hingga memperoleh tujuh puluh dua ribu enam ratus enam belas, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua bilangan ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah membaca 71.605 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bacalah bilangan 71.605 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 71.605 dibaca tujuh puluh satu ribu enam ratus lima. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”) menutup pembahasan lewat latihan “bacalah bilangan 72.616” yang berakhir pada tujuh puluh dua ribu enam ratus enam belas, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 2E, bab “Puluh ribuan dan ratus ribuan”), pembaca diajak menelaah latihan “bacalah bilangan 72.616” hingga memperoleh tujuh puluh dua ribu enam ratus enam belas, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas. Dalam rangkaian bab Puluh ribuan dan ratus ribuan, subbab ini menyambung “Mengenal nol di tengah” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 72.616” berkunci tujuh puluh dua ribu enam ratus enam belas menjadi penanda khasnya.</p>
   </details>
 
 </details>
@@ -334,19 +304,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu kelompok tiga angka sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Setelah mempelajari subbab Kelompok tiga angka dalam bab Jutaan dan miliaran (Buku 07, Bab 3), pembaca mampu menyelesaikan soal “bacalah bilangan 3.061.250” hingga memperoleh tiga juta enam puluh satu ribu dua ratus lima puluh, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama jutaan dan miliaran dibedah dari sisi kelompok tiga angka</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 360494" sampai memperoleh kunci kelompok ribuannya 360 dan sisa satuannya 494</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Jutaan dan miliaran ditinjau khusus lewat kelompok tiga angka</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 3.061.250" sampai memperoleh kunci tiga juta enam puluh satu ribu dua ratus lima puluh</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok kelompok tiga angka dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada kelompok tiga angka: Ilustrasinya, 848207 dibaca "delapan ratus empat puluh delapan ribu dua ratus tujuh" dengan kelompok ribu 848.</p>
+  <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Untuk subbab kelompok tiga angka, gambaran pemakaiannya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.950.250 dibaca dua juta sembilan ratus lima puluh ribu dua ratus lima puluh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada kelompok tiga angka dapat dibaca dari contoh: pertama kelompok ribuan bernilai 359 ribu = 359000, sisanya 493 diuraikan menjadi 400 + 90 + 3; berikutnya angka 9 pada tempat ribuan bernilai 9000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pada subbab kelompok tiga angka, prosedur yang dipakai ialah: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.950.250 dibaca dua juta sembilan ratus lima puluh ribu dua ratus lima puluh. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 359493 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 359 ribu = 359000, sisanya 493 diuraikan menjadi 400 + 90 + 3; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 360494. Kunci: kelompok ribuannya 360 dan sisa satuannya 494.</p>
+  <p>Contoh: bacalah bilangan 2.950.250. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.950.250 dibaca dua juta sembilan ratus lima puluh ribu dua ratus lima puluh. Latihan: bacalah bilangan 3.061.250. Kunci: tiga juta enam puluh satu ribu dua ratus lima puluh.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kelompok tiga angka; pokok "Membaca bilangan juta" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -361,19 +329,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membaca bilangan juta tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Membaca bilangan juta dalam bab Jutaan dan miliaran ialah kemampuan menyelesaikan soal “bacalah bilangan 5.271.250” hingga kunci lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama jutaan dan miliaran dibedah dari sisi membaca bilangan juta</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 736907063" sampai memperoleh kunci "tujuh ratus tiga puluh enam juta sembilan ratus tujuh ribu enam puluh tiga"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Jutaan dan miliaran dipersempit pada pokok membaca bilangan juta</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 5.271.250" sampai memperoleh kunci lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membaca bilangan juta dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada membaca bilangan juta: Ilustrasinya, 434003 dibaca "empat ratus tiga puluh empat ribu tiga" dengan kelompok ribu 434.</p>
+  <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Pada subbab membaca bilangan juta, ilustrasinya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.160.250 dibaca lima juta seratus enam puluh ribu dua ratus lima puluh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada membaca bilangan juta dapat dibaca dari contoh: pertama pecah menjadi kelompok 736 juta, 807 ribu, dan 63 satuan; berikutnya bacanya "tujuh ratus tiga puluh enam juta delapan ratus tujuh ribu enam puluh tiga"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan subbab membaca bilangan juta berjalan sebagai berikut: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.160.250 dibaca lima juta seratus enam puluh ribu dua ratus lima puluh. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 736807063. Pengerjaan: pecah menjadi kelompok 736 juta, 807 ribu, dan 63 satuan; bacanya "tujuh ratus tiga puluh enam juta delapan ratus tujuh ribu enam puluh tiga". Latihan: bacalah 736907063. Kunci: "tujuh ratus tiga puluh enam juta sembilan ratus tujuh ribu enam puluh tiga".</p>
+  <p>Contoh: bacalah bilangan 5.160.250. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.160.250 dibaca lima juta seratus enam puluh ribu dua ratus lima puluh. Latihan: bacalah bilangan 5.271.250. Kunci: lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membaca bilangan juta; kelanjutannya pada "Menulis bilangan miliar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -388,27 +354,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis bilangan miliar dengan tepat, sebagai bagian dari penguasaan jutaan dan miliaran.</p>
+  <p>Subbab Menulis bilangan miliar pada bab Jutaan dan miliaran melatih pembaca menyelesaikan “bacalah bilangan 8.381.250” sampai kunci delapan juta tiga ratus delapan puluh satu ribu dua ratus lima puluh diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama jutaan dan miliaran dibedah dari sisi menulis bilangan miliar</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh lima juta tiga ratus enam ribu tiga puluh lima" sebagai lambang" sampai memperoleh kunci 35306035</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Jutaan dan miliaran yang menjadi perhatian di sini ialah menulis bilangan miliar</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 8.381.250" sampai memperoleh kunci delapan juta tiga ratus delapan puluh satu ribu dua ratus lima puluh</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menulis bilangan miliar dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis bilangan miliar, pengertian pokok jutaan dan miliaran perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 648908 dibaca "enam ratus empat puluh delapan ribu sembilan ratus delapan" dengan kelompok ribu 648.</p>
+  <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Dalam subbab menulis bilangan miliar pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.270.250 dibaca delapan juta dua ratus tujuh puluh ribu dua ratus lima puluh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis bilangan miliar berjalan runtut: diawali kelompok juta berisi 35, kelompok ribu berisi 304 yang ditulis 304 agar tiga angka, kelompok satuan 035; diteruskan hasilnya 35304035; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab menulis bilangan miliar: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.270.250 dibaca delapan juta dua ratus tujuh puluh ribu dua ratus lima puluh. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh lima juta tiga ratus empat ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 304 yang ditulis 304 agar tiga angka, kelompok satuan 035; hasilnya 35304035. Latihan: tuliskan "tiga puluh lima juta tiga ratus enam ribu tiga puluh lima" sebagai lambang. Kunci: 35306035.</p>
+  <p>Contoh: bacalah bilangan 8.270.250. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.270.250 dibaca delapan juta dua ratus tujuh puluh ribu dua ratus lima puluh. Latihan: bacalah bilangan 8.381.250. Kunci: delapan juta tiga ratus delapan puluh satu ribu dua ratus lima puluh.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis bilangan miliar. Materi "Nol berderet" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Membaca bilangan juta" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Nol berderet". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis bilangan miliar karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah membaca 8.270.250 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bacalah bilangan 8.270.250 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 8.270.250 dibaca delapan juta dua ratus tujuh puluh ribu dua ratus lima puluh.</p>
   </details>
 
   <details>
@@ -417,27 +379,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil nol berderet tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pada akhir subbab Mengenal nol berderet (Buku 07, Bab 3, bab Jutaan dan miliaran), pembaca dapat menuntaskan soal “bacalah bilangan 3.481.250” dan memperoleh tiga juta empat ratus delapan puluh satu ribu dua ratus lima puluh tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah nol berderet</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 834939" sampai memperoleh kunci kelompok ribuannya 834 dan sisa satuannya 939</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Jutaan dan miliaran difokuskan pada mengenal nol berderet</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 3.481.250" sampai memperoleh kunci tiga juta empat ratus delapan puluh satu ribu dua ratus lima puluh</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal nol berderet dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami nol berderet, pengertian pokok jutaan dan miliaran perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 449509 dibaca "empat ratus empat puluh sembilan ribu lima ratus sembilan" dengan kelompok ribu 449.</p>
+  <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Subbab mengenal nol berderet memperlihatkan pengertian itu lewat pengerjaan berikut: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.370.250 dibaca tiga juta tiga ratus tujuh puluh ribu dua ratus lima puluh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur nol berderet mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 833 ribu = 833000, sisanya 938 diuraikan menjadi 900 + 30 + 8; sesudah itu angka 3 pada tempat ribuan bernilai 3000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab mengenal nol berderet disusun begini: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.370.250 dibaca tiga juta tiga ratus tujuh puluh ribu dua ratus lima puluh. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 833938 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 833 ribu = 833000, sisanya 938 diuraikan menjadi 900 + 30 + 8; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 834939. Kunci: kelompok ribuannya 834 dan sisa satuannya 939.</p>
+  <p>Contoh: bacalah bilangan 3.370.250. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.370.250 dibaca tiga juta tiga ratus tujuh puluh ribu dua ratus lima puluh. Latihan: bacalah bilangan 3.481.250. Kunci: tiga juta empat ratus delapan puluh satu ribu dua ratus lima puluh.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas nol berderet; kelanjutannya pada "Contoh jumlah penduduk" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Menulis bilangan miliar", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Contoh jumlah penduduk". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nol berderet ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 900 + 30 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah membaca 3.370.250 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bacalah bilangan 3.370.250 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.370.250 dibaca tiga juta tiga ratus tujuh puluh ribu dua ratus lima puluh.</p>
   </details>
 
   <details>
@@ -446,23 +404,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh jumlah penduduk secara berurutan dan tidak melompat langkah.</p>
+  <p>Setelah mempelajari subbab Mengenal contoh jumlah penduduk dalam bab Jutaan dan miliaran (Buku 07, Bab 3), pembaca mampu menyelesaikan soal “bacalah bilangan 6.591.250” hingga memperoleh enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh, dengan langkah yang sesuai pokok subbab ini. Fokus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) adalah menguji latihan “bacalah bilangan 6.591.250” dengan kunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Khusus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “bacalah bilangan 6.591.250” yang kunci akhirnya enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Berbeda dari subbab tetangganya, subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) menutup pembahasan lewat latihan “bacalah bilangan 6.591.250” yang berakhir pada enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah contoh jumlah penduduk</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 328874" sampai memperoleh kunci kelompok ribuannya 328 dan sisa satuannya 874</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Jutaan dan miliaran ditinjau khusus lewat mengenal contoh jumlah penduduk</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 6.591.250" sampai memperoleh kunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal contoh jumlah penduduk dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada contoh jumlah penduduk: Ilustrasinya, 239208 dibaca "dua ratus tiga puluh sembilan ribu dua ratus delapan" dengan kelompok ribu 239.</p>
+  <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Untuk subbab mengenal contoh jumlah penduduk, gambaran pemakaiannya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 6.480.250 dibaca enam juta empat ratus delapan puluh ribu dua ratus lima puluh. Fokus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) adalah menguji latihan “bacalah bilangan 6.591.250” dengan kunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Khusus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “bacalah bilangan 6.591.250” yang kunci akhirnya enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Berbeda dari subbab tetangganya, subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) menutup pembahasan lewat latihan “bacalah bilangan 6.591.250” yang berakhir pada enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh jumlah penduduk mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 327 ribu = 327000, sisanya 873 diuraikan menjadi 800 + 70 + 3; sesudah itu angka 7 pada tempat ribuan bernilai 7000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab mengenal contoh jumlah penduduk, prosedur yang dipakai ialah: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 6.480.250 dibaca enam juta empat ratus delapan puluh ribu dua ratus lima puluh. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai. Fokus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) adalah menguji latihan “bacalah bilangan 6.591.250” dengan kunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Khusus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “bacalah bilangan 6.591.250” yang kunci akhirnya enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Berbeda dari subbab tetangganya, subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) menutup pembahasan lewat latihan “bacalah bilangan 6.591.250” yang berakhir pada enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 327873 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 327 ribu = 327000, sisanya 873 diuraikan menjadi 800 + 70 + 3; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 328874. Kunci: kelompok ribuannya 328 dan sisa satuannya 874.</p>
+  <p>Contoh: bacalah bilangan 6.480.250. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 6.480.250 dibaca enam juta empat ratus delapan puluh ribu dua ratus lima puluh. Latihan: bacalah bilangan 6.591.250. Kunci: enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh jumlah penduduk; pokok "penerapan Kelompok tiga angka pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada contoh jumlah penduduk; pokok "penerapan Kelompok tiga angka pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Fokus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) adalah menguji latihan “bacalah bilangan 6.591.250” dengan kunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Khusus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “bacalah bilangan 6.591.250” yang kunci akhirnya enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Berbeda dari subbab tetangganya, subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) menutup pembahasan lewat latihan “bacalah bilangan 6.591.250” yang berakhir pada enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Nol berderet" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Kelompok tiga angka pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Nol berderet" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Kelompok tiga angka pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) adalah menguji latihan “bacalah bilangan 6.591.250” dengan kunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Khusus subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “bacalah bilangan 6.591.250” yang kunci akhirnya enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Berbeda dari subbab tetangganya, subbab Mengenal contoh jumlah penduduk (Bab 3E, bab “Jutaan dan miliaran”) menutup pembahasan lewat latihan “bacalah bilangan 6.591.250” yang berakhir pada enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal nol berderet” dan mendahului “Menerapkan Kelompok tiga angka pada soal sehari-hari”, sehingga latihan “bacalah bilangan 6.591.250” berkunci enam juta lima ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   
 
   </details>
@@ -473,27 +429,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu penerapan Kelompok tiga angka pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Bekal dari subbab Menerapkan Kelompok tiga angka pada soal sehari-hari dalam bab Jutaan dan miliaran ialah kemampuan menyelesaikan soal “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” hingga kunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh, dikerjakan runtut sesuai pokoknya. Khusus subbab Menerapkan Kelompok tiga angka pada soal sehari-hari (Bab 3F, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” yang kunci akhirnya sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal contoh jumlah penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Kelompok tiga angka”, sehingga latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah penerapan Kelompok tiga angka pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 664437" sampai memperoleh kunci kelompok ribuannya 664 dan sisa satuannya 437</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Bahasan bab Jutaan dan miliaran dipersempit pada pokok menerapkan Kelompok tiga angka pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250" sampai memperoleh kunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Kelompok tiga angka pada soal sehari-hari dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada penerapan Kelompok tiga angka pada soal sehari-hari: Ilustrasinya, 739108 dibaca "tujuh ratus tiga puluh sembilan ribu seratus delapan" dengan kelompok ribu 739. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 635405 dibaca "enam ratus tiga puluh lima ribu empat ratus lima" dengan kelompok ribu 635, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Pada subbab menerapkan Kelompok tiga angka pada soal sehari-hari, ilustrasinya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.580.250 dibaca sembilan juta lima ratus delapan puluh ribu dua ratus lima puluh. Khusus subbab Menerapkan Kelompok tiga angka pada soal sehari-hari (Bab 3F, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” yang kunci akhirnya sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal contoh jumlah penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Kelompok tiga angka”, sehingga latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Kelompok tiga angka pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 663 ribu = 663000, sisanya 436 diuraikan menjadi 400 + 30 + 6; sesudah itu angka 3 pada tempat ribuan bernilai 3000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Urutan pengerjaan subbab menerapkan Kelompok tiga angka pada soal sehari-hari berjalan sebagai berikut: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.580.250 dibaca sembilan juta lima ratus delapan puluh ribu dua ratus lima puluh. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Khusus subbab Menerapkan Kelompok tiga angka pada soal sehari-hari (Bab 3F, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” yang kunci akhirnya sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal contoh jumlah penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Kelompok tiga angka”, sehingga latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 663436 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 663 ribu = 663000, sisanya 436 diuraikan menjadi 400 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 664437. Kunci: kelompok ribuannya 664 dan sisa satuannya 437.</p>
+  <p>Contoh: Dimas di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: bacalah bilangan 9.580.250. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.580.250 dibaca sembilan juta lima ratus delapan puluh ribu dua ratus lima puluh. Latihan: Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250. Kunci: sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Kelompok tiga angka pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada penerapan Kelompok tiga angka pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Menerapkan Kelompok tiga angka pada soal sehari-hari (Bab 3F, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” yang kunci akhirnya sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal contoh jumlah penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Kelompok tiga angka”, sehingga latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Contoh jumlah penduduk" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Contoh jumlah penduduk" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menerapkan Kelompok tiga angka pada soal sehari-hari (Bab 3F, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” yang kunci akhirnya sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal contoh jumlah penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Kelompok tiga angka”, sehingga latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Kelompok tiga angka pada soal sehari-hari ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 400 + 30 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena membaca 9.580.250 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Contoh subbab ini menunjukkan cara yang benar: Dimas di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: bacalah bilangan 9.580.250 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.580.250 dibaca sembilan juta lima ratus delapan puluh ribu dua ratus lima puluh. Khusus subbab Menerapkan Kelompok tiga angka pada soal sehari-hari (Bab 3F, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” yang kunci akhirnya sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal contoh jumlah penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Kelompok tiga angka”, sehingga latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   </details>
 
   <details>
@@ -502,23 +454,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Kelompok tiga angka sebagai bekal menguasai jutaan dan miliaran.</p>
+  <p>Subbab Memeriksa hasil pekerjaan tentang Kelompok tiga angka pada bab Jutaan dan miliaran melatih pembaca menyelesaikan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” sampai kunci empat juta delapan ratus satu ribu dua ratus lima puluh diperoleh lewat langkah subbab ini sendiri. Khusus subbab Memeriksa hasil pekerjaan tentang Kelompok tiga angka (Bab 3G, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” yang kunci akhirnya empat juta delapan ratus satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Menerapkan Kelompok tiga angka pada soal sehari-hari” dan mendahului “bab berikutnya”, sehingga latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti jutaan dan miliaran yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Kelompok tiga angka</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 647867" sampai memperoleh kunci kelompok ribuannya 647 dan sisa satuannya 867</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Inti bab Jutaan dan miliaran yang menjadi perhatian di sini ialah memeriksa hasil pekerjaan tentang Kelompok tiga angka</li>
+    <li>Keterampilan menyelesaikan soal "periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250" sampai memperoleh kunci empat juta delapan ratus satu ribu dua ratus lima puluh</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil pekerjaan tentang Kelompok tiga angka dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Kelompok tiga angka, pengertian pokok jutaan dan miliaran perlu ditegaskan lebih dulu. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Ilustrasinya, 333603 dibaca "tiga ratus tiga puluh tiga ribu enam ratus tiga" dengan kelompok ribu 333.</p>
+  <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Dalam subbab memeriksa hasil pekerjaan tentang Kelompok tiga angka pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.690.250 dibaca empat juta enam ratus sembilan puluh ribu dua ratus lima puluh; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar. Khusus subbab Memeriksa hasil pekerjaan tentang Kelompok tiga angka (Bab 3G, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” yang kunci akhirnya empat juta delapan ratus satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Menerapkan Kelompok tiga angka pada soal sehari-hari” dan mendahului “bab berikutnya”, sehingga latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Kelompok tiga angka berjalan runtut: diawali kelompok ribuan bernilai 646 ribu = 646000, sisanya 866 diuraikan menjadi 800 + 60 + 6; diteruskan angka 6 pada tempat ribuan bernilai 6000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab memeriksa hasil pekerjaan tentang Kelompok tiga angka: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.690.250 dibaca empat juta enam ratus sembilan puluh ribu dua ratus lima puluh. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Khusus subbab Memeriksa hasil pekerjaan tentang Kelompok tiga angka (Bab 3G, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” yang kunci akhirnya empat juta delapan ratus satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Menerapkan Kelompok tiga angka pada soal sehari-hari” dan mendahului “bab berikutnya”, sehingga latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 646866 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 646 ribu = 646000, sisanya 866 diuraikan menjadi 800 + 60 + 6; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 647867. Kunci: kelompok ribuannya 647 dan sisa satuannya 867.</p>
+  <p>Contoh: periksa pengerjaan siswa berikut tentang pokok subbab ini: bacalah bilangan 4.690.250. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.690.250 dibaca empat juta enam ratus sembilan puluh ribu dua ratus lima puluh; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar. Latihan: periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250. Kunci: empat juta delapan ratus satu ribu dua ratus lima puluh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka; sambungan materinya diteruskan pada bab berikutnya, "Membaca bilangan berpanjang banyak".</p>
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka; sambungan materinya diteruskan pada bab berikutnya, "Membaca bilangan berpanjang banyak". Khusus subbab Memeriksa hasil pekerjaan tentang Kelompok tiga angka (Bab 3G, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” yang kunci akhirnya empat juta delapan ratus satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Menerapkan Kelompok tiga angka pada soal sehari-hari” dan mendahului “bab berikutnya”, sehingga latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Kelompok tiga angka pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca bilangan berpanjang banyak". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "penerapan Kelompok tiga angka pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca bilangan berpanjang banyak". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Memeriksa hasil pekerjaan tentang Kelompok tiga angka (Bab 3G, bab “Jutaan dan miliaran”), penekanannya terletak pada latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” yang kunci akhirnya empat juta delapan ratus satu ribu dua ratus lima puluh; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Menerapkan Kelompok tiga angka pada soal sehari-hari” dan mendahului “bab berikutnya”, sehingga latihan “periksa pengerjaan siswa berikut: bacalah bilangan 4.801.250” berkunci empat juta delapan ratus satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
   
 
   </details>
@@ -536,19 +486,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memecah menjadi kelompok sebagai bekal menguasai membaca bilangan berpanjang banyak.</p>
+  <p>Bekal dari subbab Memecah menjadi kelompok dalam bab Membaca bilangan berpanjang banyak ialah kemampuan menyelesaikan soal “bacalah bilangan 9.002.118.075” hingga kunci sembilan miliar dua juta seratus delapan belas ribu tujuh puluh lima, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membaca bilangan berpanjang banyak dibedah dari sisi memecah menjadi kelompok</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 758907085" sampai memperoleh kunci "tujuh ratus lima puluh delapan juta sembilan ratus tujuh ribu delapan puluh lima"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Membaca bilangan berpanjang banyak dipersempit pada pokok memecah menjadi kelompok</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 9.002.118.075" sampai memperoleh kunci sembilan miliar dua juta seratus delapan belas ribu tujuh puluh lima</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memecah menjadi kelompok dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada memecah menjadi kelompok: Ilustrasinya, 259709 dibaca "dua ratus lima puluh sembilan ribu tujuh ratus sembilan" dengan kelompok ribu 259.</p>
+  <p>Membaca bilangan berpanjang banyak dikerjakan dengan memecahnya menjadi kelompok tiga angka dari kanan, membaca tiap kelompok, lalu menyebut nama kelompoknya (ribu, juta, miliar). Pada subbab memecah menjadi kelompok, ilustrasinya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.002.007.075 dibaca sembilan miliar dua juta tujuh ribu tujuh puluh lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memecah menjadi kelompok berjalan runtut: diawali pecah menjadi kelompok 758 juta, 807 ribu, dan 85 satuan; diteruskan bacanya "tujuh ratus lima puluh delapan juta delapan ratus tujuh ribu delapan puluh lima"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab memecah menjadi kelompok berjalan sebagai berikut: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.002.007.075 dibaca sembilan miliar dua juta tujuh ribu tujuh puluh lima. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 758807085. Pengerjaan: pecah menjadi kelompok 758 juta, 807 ribu, dan 85 satuan; bacanya "tujuh ratus lima puluh delapan juta delapan ratus tujuh ribu delapan puluh lima". Latihan: bacalah 758907085. Kunci: "tujuh ratus lima puluh delapan juta sembilan ratus tujuh ribu delapan puluh lima".</p>
+  <p>Contoh: bacalah bilangan 9.002.007.075. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.002.007.075 dibaca sembilan miliar dua juta tujuh ribu tujuh puluh lima. Latihan: bacalah bilangan 9.002.118.075. Kunci: sembilan miliar dua juta seratus delapan belas ribu tujuh puluh lima.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memecah menjadi kelompok; kelanjutannya pada "Kata ribu, juta, miliar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -563,27 +511,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu kata ribu, juta, miliar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Subbab Mengenal kata ribu, juta, miliar pada bab Membaca bilangan berpanjang banyak melatih pembaca menyelesaikan “bacalah bilangan 4.003.118.075” sampai kunci empat miliar tiga juta seratus delapan belas ribu tujuh puluh lima diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti membaca bilangan berpanjang banyak yang menjadi perhatian di sini ialah kata ribu, juta, miliar</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 635106043" sampai memperoleh kunci "enam ratus tiga puluh lima juta seratus enam ribu empat puluh tiga"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Membaca bilangan berpanjang banyak yang menjadi perhatian di sini ialah mengenal kata ribu, juta, miliar</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 4.003.118.075" sampai memperoleh kunci empat miliar tiga juta seratus delapan belas ribu tujuh puluh lima</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal kata ribu, juta, miliar dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami kata ribu, juta, miliar, pengertian pokok membaca bilangan berpanjang banyak perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 537106 dibaca "lima ratus tiga puluh tujuh ribu seratus enam" dengan kelompok ribu 537.</p>
+  <p>Membaca bilangan berpanjang banyak dikerjakan dengan memecahnya menjadi kelompok tiga angka dari kanan, membaca tiap kelompok, lalu menyebut nama kelompoknya (ribu, juta, miliar). Dalam subbab mengenal kata ribu, juta, miliar pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.003.007.075 dibaca empat miliar tiga juta tujuh ribu tujuh puluh lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kata ribu, juta, miliar berjalan runtut: diawali pecah menjadi kelompok 635 juta, 6 ribu, dan 43 satuan; diteruskan bacanya "enam ratus tiga puluh lima juta enam ribu empat puluh tiga"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab mengenal kata ribu, juta, miliar: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.003.007.075 dibaca empat miliar tiga juta tujuh ribu tujuh puluh lima. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 635006043. Pengerjaan: pecah menjadi kelompok 635 juta, 6 ribu, dan 43 satuan; bacanya "enam ratus tiga puluh lima juta enam ribu empat puluh tiga". Latihan: bacalah 635106043. Kunci: "enam ratus tiga puluh lima juta seratus enam ribu empat puluh tiga".</p>
+  <p>Contoh: bacalah bilangan 4.003.007.075. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.003.007.075 dibaca empat miliar tiga juta tujuh ribu tujuh puluh lima. Latihan: bacalah bilangan 4.003.118.075. Kunci: empat miliar tiga juta seratus delapan belas ribu tujuh puluh lima.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kata ribu, juta, miliar. Materi "Latihan membaca" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Memecah menjadi kelompok" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan membaca". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat kata ribu, juta, miliar karena melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah membaca 4.003.007.075 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bacalah bilangan 4.003.007.075 — pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.003.007.075 dibaca empat miliar tiga juta tujuh ribu tujuh puluh lima.</p>
   </details>
 
   <details>
@@ -592,19 +536,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup latihan membaca sebagai bekal menguasai membaca bilangan berpanjang banyak.</p>
+  <p>Pada akhir subbab Mengenal latihan membaca (Buku 07, Bab 4, bab Membaca bilangan berpanjang banyak), pembaca dapat menuntaskan soal “bacalah bilangan 7.004.119.075” dan memperoleh tujuh miliar empat juta seratus sembilan belas ribu tujuh puluh lima tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membaca bilangan berpanjang banyak dibedah dari sisi latihan membaca</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 749207084" sampai memperoleh kunci "tujuh ratus empat puluh sembilan juta dua ratus tujuh ribu delapan puluh empat"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Membaca bilangan berpanjang banyak difokuskan pada mengenal latihan membaca</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 7.004.119.075" sampai memperoleh kunci tujuh miliar empat juta seratus sembilan belas ribu tujuh puluh lima</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal latihan membaca dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada latihan membaca: Ilustrasinya, 864504 dibaca "delapan ratus enam puluh empat ribu lima ratus empat" dengan kelompok ribu 864.</p>
+  <p>Membaca bilangan berpanjang banyak dikerjakan dengan memecahnya menjadi kelompok tiga angka dari kanan, membaca tiap kelompok, lalu menyebut nama kelompoknya (ribu, juta, miliar). Subbab mengenal latihan membaca memperlihatkan pengertian itu lewat pengerjaan berikut: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 7.004.008.075 dibaca tujuh miliar empat juta delapan ribu tujuh puluh lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk latihan membaca, langkah yang dilatih ialah: pecah menjadi kelompok 749 juta, 107 ribu, dan 84 satuan; dilanjutkan bacanya "tujuh ratus empat puluh sembilan juta seratus tujuh ribu delapan puluh empat"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pengerjaan subbab mengenal latihan membaca disusun begini: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 7.004.008.075 dibaca tujuh miliar empat juta delapan ribu tujuh puluh lima. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 749107084. Pengerjaan: pecah menjadi kelompok 749 juta, 107 ribu, dan 84 satuan; bacanya "tujuh ratus empat puluh sembilan juta seratus tujuh ribu delapan puluh empat". Latihan: bacalah 749207084. Kunci: "tujuh ratus empat puluh sembilan juta dua ratus tujuh ribu delapan puluh empat".</p>
+  <p>Contoh: bacalah bilangan 7.004.008.075. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 7.004.008.075 dibaca tujuh miliar empat juta delapan ribu tujuh puluh lima. Latihan: bacalah bilangan 7.004.119.075. Kunci: tujuh miliar empat juta seratus sembilan belas ribu tujuh puluh lima.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya latihan membaca. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -619,19 +561,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat kesalahan lazim secara berurutan dan tidak melompat langkah.</p>
+  <p>Setelah mempelajari subbab Kesalahan lazim dalam bab Membaca bilangan berpanjang banyak (Buku 07, Bab 4), pembaca mampu menyelesaikan soal “bacalah bilangan 2.005.120.075” hingga memperoleh dua miliar lima juta seratus dua puluh ribu tujuh puluh lima, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok membaca bilangan berpanjang banyak ditinjau khusus lewat kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 233902033" sampai memperoleh kunci "dua ratus tiga puluh tiga juta sembilan ratus dua ribu tiga puluh tiga"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
+  <li>Gagasan utama bab Membaca bilangan berpanjang banyak ditinjau khusus lewat kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 2.005.120.075" sampai memperoleh kunci dua miliar lima juta seratus dua puluh ribu tujuh puluh lima</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok kesalahan lazim dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Tekanan subbab ini ada pada kesalahan lazim: Ilustrasinya, 529909 dibaca "lima ratus dua puluh sembilan ribu sembilan ratus sembilan" dengan kelompok ribu 529.</p>
+  <p>Membaca bilangan berpanjang banyak dikerjakan dengan memecahnya menjadi kelompok tiga angka dari kanan, membaca tiap kelompok, lalu menyebut nama kelompoknya (ribu, juta, miliar). Untuk subbab kesalahan lazim, gambaran pemakaiannya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.005.009.075 dibaca dua miliar lima juta sembilan ribu tujuh puluh lima.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan kesalahan lazim berjalan runtut: diawali pecah menjadi kelompok 233 juta, 802 ribu, dan 33 satuan; diteruskan bacanya "dua ratus tiga puluh tiga juta delapan ratus dua ribu tiga puluh tiga"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab kesalahan lazim, prosedur yang dipakai ialah: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.005.009.075 dibaca dua miliar lima juta sembilan ribu tujuh puluh lima. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 233802033. Pengerjaan: pecah menjadi kelompok 233 juta, 802 ribu, dan 33 satuan; bacanya "dua ratus tiga puluh tiga juta delapan ratus dua ribu tiga puluh tiga". Latihan: bacalah 233902033. Kunci: "dua ratus tiga puluh tiga juta sembilan ratus dua ribu tiga puluh tiga".</p>
+  <p>Contoh: bacalah bilangan 2.005.009.075. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 2.005.009.075 dibaca dua miliar lima juta sembilan ribu tujuh puluh lima. Latihan: bacalah bilangan 2.005.120.075. Kunci: dua miliar lima juta seratus dua puluh ribu tujuh puluh lima.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -646,23 +586,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Bekal dari subbab Memeriksa hasil memecah menjadi kelompok dalam bab Membaca bilangan berpanjang banyak ialah kemampuan menyelesaikan soal “bacalah bilangan 5.006.120.075” hingga kunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima, dikerjakan runtut sesuai pokoknya. Berbeda dari subbab tetangganya, subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) menutup pembahasan lewat latihan “bacalah bilangan 5.006.120.075” yang berakhir pada lima miliar enam juta seratus dua puluh ribu tujuh puluh lima, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Khusus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”), penekanannya terletak pada latihan “bacalah bilangan 5.006.120.075” yang kunci akhirnya lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Fokus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) adalah menguji latihan “bacalah bilangan 5.006.120.075” dengan kunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok membaca bilangan berpanjang banyak ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 548305074" sampai memperoleh kunci "lima ratus empat puluh delapan juta tiga ratus lima ribu tujuh puluh empat"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Membaca bilangan berpanjang banyak dipersempit pada pokok memeriksa hasil memecah menjadi kelompok</li>
+    <li>Keterampilan menyelesaikan soal "bacalah bilangan 5.006.120.075" sampai memperoleh kunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil memecah menjadi kelompok dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 246806 dibaca "dua ratus empat puluh enam ribu delapan ratus enam" dengan kelompok ribu 246.</p>
+  <p>Membaca bilangan berpanjang banyak dikerjakan dengan memecahnya menjadi kelompok tiga angka dari kanan, membaca tiap kelompok, lalu menyebut nama kelompoknya (ribu, juta, miliar). Pada subbab memeriksa hasil memecah menjadi kelompok, ilustrasinya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.006.009.075 dibaca lima miliar enam juta sembilan ribu tujuh puluh lima; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Berbeda dari subbab tetangganya, subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) menutup pembahasan lewat latihan “bacalah bilangan 5.006.120.075” yang berakhir pada lima miliar enam juta seratus dua puluh ribu tujuh puluh lima, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Khusus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”), penekanannya terletak pada latihan “bacalah bilangan 5.006.120.075” yang kunci akhirnya lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Fokus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) adalah menguji latihan “bacalah bilangan 5.006.120.075” dengan kunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama pecah menjadi kelompok 548 juta, 205 ribu, dan 74 satuan; berikutnya bacanya "lima ratus empat puluh delapan juta dua ratus lima ribu tujuh puluh empat"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan subbab memeriksa hasil memecah menjadi kelompok berjalan sebagai berikut: pertama pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.006.009.075 dibaca lima miliar enam juta sembilan ribu tujuh puluh lima. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Berbeda dari subbab tetangganya, subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) menutup pembahasan lewat latihan “bacalah bilangan 5.006.120.075” yang berakhir pada lima miliar enam juta seratus dua puluh ribu tujuh puluh lima, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Khusus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”), penekanannya terletak pada latihan “bacalah bilangan 5.006.120.075” yang kunci akhirnya lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Fokus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) adalah menguji latihan “bacalah bilangan 5.006.120.075” dengan kunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 548205074. Pengerjaan: pecah menjadi kelompok 548 juta, 205 ribu, dan 74 satuan; bacanya "lima ratus empat puluh delapan juta dua ratus lima ribu tujuh puluh empat". Latihan: bacalah 548305074. Kunci: "lima ratus empat puluh delapan juta tiga ratus lima ribu tujuh puluh empat".</p>
+  <p>Contoh: bacalah bilangan 5.006.009.075. Pengerjaan: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.006.009.075 dibaca lima miliar enam juta sembilan ribu tujuh puluh lima; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: bacalah bilangan 5.006.120.075. Kunci: lima miliar enam juta seratus dua puluh ribu tujuh puluh lima.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Menulis bilangan dari ucapan".</p>
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Menulis bilangan dari ucapan". Berbeda dari subbab tetangganya, subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) menutup pembahasan lewat latihan “bacalah bilangan 5.006.120.075” yang berakhir pada lima miliar enam juta seratus dua puluh ribu tujuh puluh lima, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Khusus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”), penekanannya terletak pada latihan “bacalah bilangan 5.006.120.075” yang kunci akhirnya lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Fokus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) adalah menguji latihan “bacalah bilangan 5.006.120.075” dengan kunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Kesalahan lazim", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menulis bilangan dari ucapan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Kesalahan lazim", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menulis bilangan dari ucapan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Berbeda dari subbab tetangganya, subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) menutup pembahasan lewat latihan “bacalah bilangan 5.006.120.075” yang berakhir pada lima miliar enam juta seratus dua puluh ribu tujuh puluh lima, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Khusus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”), penekanannya terletak pada latihan “bacalah bilangan 5.006.120.075” yang kunci akhirnya lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Fokus subbab Memeriksa hasil memecah menjadi kelompok (Bab 4E, bab “Membaca bilangan berpanjang banyak”) adalah menguji latihan “bacalah bilangan 5.006.120.075” dengan kunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima. Dalam rangkaian bab Membaca bilangan berpanjang banyak, subbab ini menyambung “Kesalahan lazim” dan mendahului “bab berikutnya”, sehingga latihan “bacalah bilangan 5.006.120.075” berkunci lima miliar enam juta seratus dua puluh ribu tujuh puluh lima menjadi penanda khasnya.</p>
   
 
   </details>
@@ -680,19 +618,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mendengar lalu menulis sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Subbab Mendengar lalu menulis pada bab Menulis bilangan dari ucapan melatih pembaca menyelesaikan “tuliskan bilangan dari ucapan 'sembilan ratus delapan ribu empat ratus'” sampai kunci 908.400 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat mendengar lalu menulis</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh enam juta lima ratus tujuh ribu lima puluh enam" sebagai lambang" sampai memperoleh kunci 56507056</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Menulis bilangan dari ucapan yang menjadi perhatian di sini ialah mendengar lalu menulis</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'sembilan ratus delapan ribu empat ratus'" sampai memperoleh kunci 908.400</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mendengar lalu menulis dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mendengar lalu menulis, pengertian pokok menulis bilangan dari ucapan perlu ditegaskan lebih dulu. Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Ilustrasinya, 234203 dibaca "dua ratus tiga puluh empat ribu dua ratus tiga" dengan kelompok ribu 234.</p>
+  <p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Dalam subbab mendengar lalu menulis pengertian tersebut dipakai seperti ini: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: delapan ratus empat ribu delapan puluh ditulis 804.080.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada mendengar lalu menulis dapat dibaca dari contoh: pertama kelompok juta berisi 56, kelompok ribu berisi 505 yang ditulis 505 agar tiga angka, kelompok satuan 056; berikutnya hasilnya 56505056; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Langkah yang dilatih pada subbab mendengar lalu menulis: pertama tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: delapan ratus empat ribu delapan puluh ditulis 804.080. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh enam juta lima ratus lima ribu lima puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 56, kelompok ribu berisi 505 yang ditulis 505 agar tiga angka, kelompok satuan 056; hasilnya 56505056. Latihan: tuliskan "lima puluh enam juta lima ratus tujuh ribu lima puluh enam" sebagai lambang. Kunci: 56507056.</p>
+  <p>Contoh: tuliskan bilangan dari ucapan 'delapan ratus empat ribu delapan puluh'. Pengerjaan: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: delapan ratus empat ribu delapan puluh ditulis 804.080. Latihan: tuliskan bilangan dari ucapan 'sembilan ratus delapan ribu empat ratus'. Kunci: 908.400.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mendengar lalu menulis; kelanjutannya pada "Menandai kelompok" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -707,19 +643,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menandai kelompok tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pada akhir subbab Menandai kelompok (Buku 07, Bab 5, bab Menulis bilangan dari ucapan), pembaca dapat menuntaskan soal “tuliskan bilangan dari ucapan 'empat ratus sembilan ribu lima ratus'” dan memperoleh 409.500 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat menandai kelompok</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh tiga juta tujuh ratus sebelas ribu tujuh puluh tiga" sebagai lambang" sampai memperoleh kunci 33711073</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Menulis bilangan dari ucapan difokuskan pada menandai kelompok</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'empat ratus sembilan ribu lima ratus'" sampai memperoleh kunci 409.500</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menandai kelompok dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Tekanan subbab ini ada pada menandai kelompok: Ilustrasinya, 854103 dibaca "delapan ratus lima puluh empat ribu seratus tiga" dengan kelompok ribu 854.</p>
+  <p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Subbab menandai kelompok memperlihatkan pengertian itu lewat pengerjaan berikut: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tiga ratus lima ribu sembilan puluh ditulis 305.090.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menandai kelompok dapat dibaca dari contoh: pertama kelompok juta berisi 33, kelompok ribu berisi 709 yang ditulis 709 agar tiga angka, kelompok satuan 073; berikutnya hasilnya 33709073; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pengerjaan subbab menandai kelompok disusun begini: pertama tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tiga ratus lima ribu sembilan puluh ditulis 305.090. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh tiga juta tujuh ratus sembilan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 33, kelompok ribu berisi 709 yang ditulis 709 agar tiga angka, kelompok satuan 073; hasilnya 33709073. Latihan: tuliskan "tiga puluh tiga juta tujuh ratus sebelas ribu tujuh puluh tiga" sebagai lambang. Kunci: 33711073.</p>
+  <p>Contoh: tuliskan bilangan dari ucapan 'tiga ratus lima ribu sembilan puluh'. Pengerjaan: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tiga ratus lima ribu sembilan puluh ditulis 305.090. Latihan: tuliskan bilangan dari ucapan 'empat ratus sembilan ribu lima ratus'. Kunci: 409.500.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menandai kelompok; kelanjutannya pada "Menempatkan nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -734,27 +668,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menempatkan nol tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Menempatkan nol dalam bab Menulis bilangan dari ucapan (Buku 07, Bab 5), pembaca mampu menyelesaikan soal “tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu enam ratus'” hingga memperoleh 709.600, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menulis bilangan dari ucapan dibedah dari sisi menempatkan nol</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh sembilan juta enam ratus empat belas ribu enam puluh sembilan" sebagai lambang" sampai memperoleh kunci 69614069</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Menulis bilangan dari ucapan ditinjau khusus lewat menempatkan nol</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu enam ratus'" sampai memperoleh kunci 709.600</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menempatkan nol dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Dalam subbab ini pengertian tersebut difokuskan pada menempatkan nol: Ilustrasinya, 769709 dibaca "tujuh ratus enam puluh sembilan ribu tujuh ratus sembilan" dengan kelompok ribu 769.</p>
+  <p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Untuk subbab menempatkan nol, gambaran pemakaiannya ialah: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: enam ratus enam ribu sembilan puluh ditulis 606.090.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menempatkan nol berjalan runtut: diawali kelompok juta berisi 69, kelompok ribu berisi 612 yang ditulis 612 agar tiga angka, kelompok satuan 069; diteruskan hasilnya 69612069; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab menempatkan nol, prosedur yang dipakai ialah: pertama tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: enam ratus enam ribu sembilan puluh ditulis 606.090. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh sembilan juta enam ratus dua belas ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 612 yang ditulis 612 agar tiga angka, kelompok satuan 069; hasilnya 69612069. Latihan: tuliskan "enam puluh sembilan juta enam ratus empat belas ribu enam puluh sembilan" sebagai lambang. Kunci: 69614069.</p>
+  <p>Contoh: tuliskan bilangan dari ucapan 'enam ratus enam ribu sembilan puluh'. Pengerjaan: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: enam ratus enam ribu sembilan puluh ditulis 606.090. Latihan: tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu enam ratus'. Kunci: 709.600.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menempatkan nol. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menandai kelompok" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menempatkan nol ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menghilangkan nol pada posisi yang tidak disebut dalam ucapan. Cara yang benar diperlihatkan contoh subbab ini: tuliskan bilangan dari ucapan 'enam ratus enam ribu sembilan puluh' — tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: enam ratus enam ribu sembilan puluh ditulis 606.090.</p>
   </details>
 
   <details>
@@ -763,19 +693,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Memeriksa hasil mendengar lalu menulis dalam bab Menulis bilangan dari ucapan ialah kemampuan menyelesaikan soal “tuliskan bilangan dari ucapan 'satu juta seribu tujuh ratus'” hingga kunci 1.001.700, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh lima juta enam ratus sebelas ribu enam puluh lima" sebagai lambang" sampai memperoleh kunci 35611065</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Menulis bilangan dari ucapan dipersempit pada pokok memeriksa hasil mendengar lalu menulis</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'satu juta seribu tujuh ratus'" sampai memperoleh kunci 1.001.700</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil mendengar lalu menulis dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 825405 dibaca "delapan ratus dua puluh lima ribu empat ratus lima" dengan kelompok ribu 825.</p>
+  <p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Pada subbab memeriksa hasil mendengar lalu menulis, ilustrasinya ialah: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: sembilan ratus tujuh ribu sepuluh ditulis 907.010; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama kelompok juta berisi 35, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 065; berikutnya hasilnya 35609065; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan subbab memeriksa hasil mendengar lalu menulis berjalan sebagai berikut: pertama tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: sembilan ratus tujuh ribu sepuluh ditulis 907.010. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh lima juta enam ratus sembilan ribu enam puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 065; hasilnya 35609065. Latihan: tuliskan "tiga puluh lima juta enam ratus sebelas ribu enam puluh lima" sebagai lambang. Kunci: 35611065.</p>
+  <p>Contoh: tuliskan bilangan dari ucapan 'sembilan ratus tujuh ribu sepuluh'. Pengerjaan: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: sembilan ratus tujuh ribu sepuluh ditulis 907.010; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: tuliskan bilangan dari ucapan 'satu juta seribu tujuh ratus'. Kunci: 1.001.700.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -790,23 +718,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup latihan bertingkat sebagai bekal menguasai menulis bilangan dari ucapan.</p>
+  <p>Subbab Mengenal latihan bertingkat pada bab Menulis bilangan dari ucapan melatih pembaca menyelesaikan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” sampai kunci 502.800 diperoleh lewat langkah subbab ini sendiri. Pada subbab Mengenal latihan bertingkat (Bab 5E, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” hingga memperoleh 502.800, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Memeriksa hasil mendengar lalu menulis” dan mendahului “Menerapkan Mendengar lalu menulis pada soal sehari-hari”, sehingga latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menulis bilangan dari ucapan ditinjau khusus lewat latihan bertingkat</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh tiga juta delapan ratus sebelas ribu delapan puluh tiga" sebagai lambang" sampai memperoleh kunci 53811083</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Menulis bilangan dari ucapan yang menjadi perhatian di sini ialah mengenal latihan bertingkat</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'" sampai memperoleh kunci 502.800</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal latihan bertingkat dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, 859909 dibaca "delapan ratus lima puluh sembilan ribu sembilan ratus sembilan" dengan kelompok ribu 859.</p>
+  <p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Dalam subbab mengenal latihan bertingkat pengertian tersebut dipakai seperti ini: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: empat ratus delapan ribu dua puluh ditulis 408.020. Pada subbab Mengenal latihan bertingkat (Bab 5E, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” hingga memperoleh 502.800, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Memeriksa hasil mendengar lalu menulis” dan mendahului “Menerapkan Mendengar lalu menulis pada soal sehari-hari”, sehingga latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan latihan bertingkat berjalan runtut: diawali kelompok juta berisi 53, kelompok ribu berisi 809 yang ditulis 809 agar tiga angka, kelompok satuan 083; diteruskan hasilnya 53809083; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab mengenal latihan bertingkat: pertama tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: empat ratus delapan ribu dua puluh ditulis 408.020. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Mengenal latihan bertingkat (Bab 5E, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” hingga memperoleh 502.800, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Memeriksa hasil mendengar lalu menulis” dan mendahului “Menerapkan Mendengar lalu menulis pada soal sehari-hari”, sehingga latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh tiga juta delapan ratus sembilan ribu delapan puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 809 yang ditulis 809 agar tiga angka, kelompok satuan 083; hasilnya 53809083. Latihan: tuliskan "lima puluh tiga juta delapan ratus sebelas ribu delapan puluh tiga" sebagai lambang. Kunci: 53811083.</p>
+  <p>Contoh: tuliskan bilangan dari ucapan 'empat ratus delapan ribu dua puluh'. Pengerjaan: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: empat ratus delapan ribu dua puluh ditulis 408.020. Latihan: tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'. Kunci: 502.800.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya latihan bertingkat. Materi "penerapan Mendengar lalu menulis pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya latihan bertingkat. Materi "penerapan Mendengar lalu menulis pada soal sehari-hari" sengaja ditunda ke subbab berikutnya. Pada subbab Mengenal latihan bertingkat (Bab 5E, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” hingga memperoleh 502.800, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Memeriksa hasil mendengar lalu menulis” dan mendahului “Menerapkan Mendengar lalu menulis pada soal sehari-hari”, sehingga latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Mendengar lalu menulis pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Mendengar lalu menulis pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Mengenal latihan bertingkat (Bab 5E, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” hingga memperoleh 502.800, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Memeriksa hasil mendengar lalu menulis” dan mendahului “Menerapkan Mendengar lalu menulis pada soal sehari-hari”, sehingga latihan “tuliskan bilangan dari ucapan 'lima ratus dua ribu delapan ratus'” berkunci 502.800 menjadi penanda khasnya.</p>
   
 
   </details>
@@ -817,27 +743,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Mendengar lalu menulis pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan menulis bilangan dari ucapan.</p>
+  <p>Pada akhir subbab Menerapkan Mendengar lalu menulis pada soal sehari-hari (Buku 07, Bab 5, bab Menulis bilangan dari ucapan), pembaca dapat menuntaskan soal “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” dan memperoleh 802.900 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menulis bilangan dari ucapan yang menjadi perhatian di sini ialah penerapan Mendengar lalu menulis pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh delapan juta lima ratus sebelas ribu lima puluh delapan" sebagai lambang" sampai memperoleh kunci 68511058</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Pengertian pokok bab Menulis bilangan dari ucapan difokuskan pada menerapkan Mendengar lalu menulis pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'" sampai memperoleh kunci 802.900</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Mendengar lalu menulis pada soal sehari-hari dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Mendengar lalu menulis pada soal sehari-hari, pengertian pokok menulis bilangan dari ucapan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 735004 dibaca "tujuh ratus tiga puluh lima ribu empat" dengan kelompok ribu 735.</p>
+  <p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Subbab menerapkan Mendengar lalu menulis pada soal sehari-hari memperlihatkan pengertian itu lewat pengerjaan berikut: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tujuh ratus sembilan ribu dua puluh ditulis 709.020.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Mendengar lalu menulis pada soal sehari-hari berjalan runtut: diawali kelompok juta berisi 68, kelompok ribu berisi 509 yang ditulis 509 agar tiga angka, kelompok satuan 058; diteruskan hasilnya 68509058; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan subbab menerapkan Mendengar lalu menulis pada soal sehari-hari disusun begini: pertama tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tujuh ratus sembilan ribu dua puluh ditulis 709.020. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh delapan juta lima ratus sembilan ribu lima puluh delapan" sebagai lambang. Pengerjaan: kelompok juta berisi 68, kelompok ribu berisi 509 yang ditulis 509 agar tiga angka, kelompok satuan 058; hasilnya 68509058. Latihan: tuliskan "enam puluh delapan juta lima ratus sebelas ribu lima puluh delapan" sebagai lambang. Kunci: 68511058.</p>
+  <p>Contoh: Bima di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu dua puluh'. Pengerjaan: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tujuh ratus sembilan ribu dua puluh ditulis 709.020. Latihan: Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'. Kunci: 802.900.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Mendengar lalu menulis pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan bilangan besar".</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Latihan bertingkat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan bilangan besar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Mendengar lalu menulis pada soal sehari-hari karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah menghilangkan nol pada posisi yang tidak disebut dalam ucapan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: Bima di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu dua puluh' — tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tujuh ratus sembilan ribu dua puluh ditulis 709.020.</p>
   </details>
 
 </details>
@@ -853,27 +775,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menghitung banyak angka dulu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pada akhir subbab Menghitung banyak angka dulu (Buku 07, Bab 6, bab Membandingkan bilangan besar), pembaca dapat menuntaskan soal “bandingkan 801.100 dan 807.900” dan memperoleh 801.100 < 807.900 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi menghitung banyak angka dulu</li>
-    <li>Keterampilan menyelesaikan soal "bandingkan 608502 dan 603613" sampai memperoleh kunci 608502 lebih besar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Membandingkan bilangan besar difokuskan pada menghitung banyak angka dulu</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 801.100 dan 807.900" sampai memperoleh kunci 801.100 < 807.900</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menghitung banyak angka dulu dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Tekanan subbab ini ada pada menghitung banyak angka dulu: Ilustrasinya, 26500 lebih besar daripada 26100 karena kelompok satuannya lebih besar.</p>
+  <p>Membandingkan bilangan besar dimulai dari banyak angka: bilangan yang lebih banyak angkanya lebih besar; bila sama banyak, bandingkan angka dari paling kiri ke kanan. Subbab menghitung banyak angka dulu memperlihatkan pengertian itu lewat pengerjaan berikut: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 701.750 < 707.250.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menghitung banyak angka dulu mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 613 lebih besar daripada 502, jadi 603613 lebih besar dari 603502; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab menghitung banyak angka dulu disusun begini: pertama banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 701.750 < 707.250. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 603502 dan 603613. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 613 lebih besar daripada 502, jadi 603613 lebih besar dari 603502. Latihan: bandingkan 608502 dan 603613. Kunci: 608502 lebih besar.</p>
+  <p>Contoh: bandingkan 707.250 dan 701.750. Pengerjaan: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 701.750 < 707.250. Latihan: bandingkan 801.100 dan 807.900. Kunci: 801.100 < 807.900.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menghitung banyak angka dulu. Materi "Membandingkan angka paling kiri" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membandingkan angka paling kiri". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menghitung banyak angka dulu adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah membandingkan angka paling kanan lebih dulu pada bilangan besar. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bandingkan 707.250 dan 701.750 — banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 701.750 < 707.250.</p>
   </details>
 
   <details>
@@ -882,27 +800,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membandingkan angka paling kiri sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Setelah mempelajari subbab Membandingkan angka paling kiri dalam bab Membandingkan bilangan besar (Buku 07, Bab 6), pembaca mampu menyelesaikan soal “bandingkan 301.100 dan 308.900” hingga memperoleh 301.100 < 308.900, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi membandingkan angka paling kiri</li>
-    <li>Keterampilan menyelesaikan soal "bandingkan 613006 dan 608117" sampai memperoleh kunci 613006 lebih besar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Membandingkan bilangan besar ditinjau khusus lewat membandingkan angka paling kiri</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 301.100 dan 308.900" sampai memperoleh kunci 301.100 < 308.900</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membandingkan angka paling kiri dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Pada subbab ini tekanan diberikan pada membandingkan angka paling kiri: Ilustrasinya, 34500 lebih besar daripada 34100 karena kelompok satuannya lebih besar.</p>
+  <p>Membandingkan bilangan besar dimulai dari banyak angka: bilangan yang lebih banyak angkanya lebih besar; bila sama banyak, bandingkan angka dari paling kiri ke kanan. Untuk subbab membandingkan angka paling kiri, gambaran pemakaiannya ialah: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 201.750 < 208.250.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membandingkan angka paling kiri mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 117 lebih besar daripada 6, jadi 608117 lebih besar dari 608006; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab membandingkan angka paling kiri, prosedur yang dipakai ialah: pertama banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 201.750 < 208.250. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 608006 dan 608117. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 117 lebih besar daripada 6, jadi 608117 lebih besar dari 608006. Latihan: bandingkan 613006 dan 608117. Kunci: 613006 lebih besar.</p>
+  <p>Contoh: bandingkan 208.250 dan 201.750. Pengerjaan: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 201.750 < 208.250. Latihan: bandingkan 301.100 dan 308.900. Kunci: 301.100 < 308.900.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membandingkan angka paling kiri; kelanjutannya pada "Memakai tanda" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menghitung banyak angka dulu" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai tanda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan angka paling kiri karena membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah membandingkan angka paling kanan lebih dulu pada bilangan besar. Cara yang benar diperlihatkan contoh subbab ini: bandingkan 208.250 dan 201.750 — banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 201.750 < 208.250.</p>
   </details>
 
   <details>
@@ -911,27 +825,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memakai tanda sebagai bekal menguasai membandingkan bilangan besar.</p>
+  <p>Bekal dari subbab Memakai tanda dalam bab Membandingkan bilangan besar ialah kemampuan menyelesaikan soal “bandingkan 602.100 dan 609.900” hingga kunci 602.100 < 609.900, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi memakai tanda</li>
-    <li>Keterampilan menyelesaikan soal "bandingkan 613603 dan 608714" sampai memperoleh kunci 613603 lebih besar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Membandingkan bilangan besar dipersempit pada pokok memakai tanda</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 602.100 dan 609.900" sampai memperoleh kunci 602.100 < 609.900</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memakai tanda dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua bilangan besar dibandingkan mulai dari banyak angkanya, lalu dari angka paling kiri yang berbeda. Pada subbab ini tekanan diberikan pada memakai tanda: Ilustrasinya, 26500 lebih besar daripada 26100 karena kelompok satuannya lebih besar.</p>
+  <p>Membandingkan bilangan besar dimulai dari banyak angka: bilangan yang lebih banyak angkanya lebih besar; bila sama banyak, bandingkan angka dari paling kiri ke kanan. Pada subbab memakai tanda, ilustrasinya ialah: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 502.750 < 509.250.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memakai tanda, langkah yang dilatih ialah: banyak angka keduanya sama, kelompok ribuan sama; dilanjutkan pada kelompok satuan 714 lebih besar daripada 603, jadi 608714 lebih besar dari 608603; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Urutan pengerjaan subbab memakai tanda berjalan sebagai berikut: pertama banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 502.750 < 509.250. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 608603 dan 608714. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 714 lebih besar daripada 603, jadi 608714 lebih besar dari 608603. Latihan: bandingkan 613603 dan 608714. Kunci: 613603 lebih besar.</p>
+  <p>Contoh: bandingkan 509.250 dan 502.750. Pengerjaan: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 502.750 < 509.250. Latihan: bandingkan 602.100 dan 609.900. Kunci: 602.100 < 609.900.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memakai tanda. Materi "Mengurutkan tiga bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Membandingkan angka paling kiri" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengurutkan tiga bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat memakai tanda ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena membandingkan angka paling kanan lebih dulu pada bilangan besar. Contoh subbab ini menunjukkan cara yang benar: bandingkan 509.250 dan 502.750 — banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 502.750 < 509.250.</p>
   </details>
 
   <details>
@@ -940,27 +850,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa mengurutkan tiga bilangan dengan tepat, sebagai bagian dari penguasaan membandingkan bilangan besar.</p>
+  <p>Subbab Mengurutkan tiga bilangan pada bab Membandingkan bilangan besar melatih pembaca menyelesaikan “bandingkan 902.100 dan 901.900” sampai kunci 901.900 < 902.100 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok membandingkan bilangan besar ditinjau khusus lewat mengurutkan tiga bilangan</li>
-    <li>Keterampilan menyelesaikan soal "bandingkan 708802 dan 703913" sampai memperoleh kunci 708802 lebih besar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Membandingkan bilangan besar yang menjadi perhatian di sini ialah mengurutkan tiga bilangan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 902.100 dan 901.900" sampai memperoleh kunci 901.900 < 902.100</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengurutkan tiga bilangan dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Pada subbab ini tekanan diberikan pada mengurutkan tiga bilangan: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar.</p>
+  <p>Membandingkan bilangan besar dimulai dari banyak angka: bilangan yang lebih banyak angkanya lebih besar; bila sama banyak, bandingkan angka dari paling kiri ke kanan. Dalam subbab mengurutkan tiga bilangan pengertian tersebut dipakai seperti ini: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 801.250 < 802.750.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengurutkan tiga bilangan, langkah yang dilatih ialah: banyak angka keduanya sama, kelompok ribuan sama; dilanjutkan pada kelompok satuan 913 lebih besar daripada 802, jadi 703913 lebih besar dari 703802; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Langkah yang dilatih pada subbab mengurutkan tiga bilangan: pertama banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 801.250 < 802.750. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 703802 dan 703913. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 913 lebih besar daripada 802, jadi 703913 lebih besar dari 703802. Latihan: bandingkan 708802 dan 703913. Kunci: 708802 lebih besar.</p>
+  <p>Contoh: bandingkan 801.250 dan 802.750. Pengerjaan: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 801.250 < 802.750. Latihan: bandingkan 902.100 dan 901.900. Kunci: 901.900 < 902.100.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengurutkan tiga bilangan; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Memakai tanda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab mengurutkan tiga bilangan adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah membandingkan angka paling kanan lebih dulu pada bilangan besar. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bandingkan 801.250 dan 802.750 — banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 801.250 < 802.750.</p>
   </details>
 
   <details>
@@ -969,23 +875,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai membandingkan bilangan besar.</p>
+  <p>Pada akhir subbab Memeriksa hasil menghitung banyak angka dulu (Buku 07, Bab 6, bab Membandingkan bilangan besar), pembaca dapat menuntaskan soal “bandingkan 403.100 dan 402.900” dan memperoleh 402.900 < 403.100 tanpa menyalin contoh. Berbeda dari subbab tetangganya, subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”) menutup pembahasan lewat latihan “bandingkan 302.250 dan 303.750” yang berakhir pada jawaban yang tertera pada kunci latihan subbab ini, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya. Khusus subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”), penekanannya terletak pada latihan “bandingkan 302.250 dan 303.750” yang kunci akhirnya jawaban yang tertera pada kunci latihan subbab ini; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama membandingkan bilangan besar dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "bandingkan 613704 dan 608815" sampai memperoleh kunci 613704 lebih besar</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Pengertian pokok bab Membandingkan bilangan besar difokuskan pada memeriksa hasil menghitung banyak angka dulu</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 403.100 dan 402.900" sampai memperoleh kunci 402.900 < 403.100</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil menghitung banyak angka dulu dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bilangan dengan angka lebih banyak pasti lebih besar, berapa pun angka-angkanya. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 58500 lebih besar daripada 58100 karena kelompok satuannya lebih besar.</p>
+  <p>Membandingkan bilangan besar dimulai dari banyak angka: bilangan yang lebih banyak angkanya lebih besar; bila sama banyak, bandingkan angka dari paling kiri ke kanan. Subbab memeriksa hasil menghitung banyak angka dulu memperlihatkan pengertian itu lewat pengerjaan berikut: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 302.250 < 303.750; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Berbeda dari subbab tetangganya, subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”) menutup pembahasan lewat latihan “bandingkan 302.250 dan 303.750” yang berakhir pada jawaban yang tertera pada kunci latihan subbab ini, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya. Khusus subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”), penekanannya terletak pada latihan “bandingkan 302.250 dan 303.750” yang kunci akhirnya jawaban yang tertera pada kunci latihan subbab ini; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama banyak angka keduanya sama, kelompok ribuan sama; berikutnya pada kelompok satuan 815 lebih besar daripada 704, jadi 608815 lebih besar dari 608704; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pengerjaan subbab memeriksa hasil menghitung banyak angka dulu disusun begini: pertama banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 302.250 < 303.750. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik. Berbeda dari subbab tetangganya, subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”) menutup pembahasan lewat latihan “bandingkan 302.250 dan 303.750” yang berakhir pada jawaban yang tertera pada kunci latihan subbab ini, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya. Khusus subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”), penekanannya terletak pada latihan “bandingkan 302.250 dan 303.750” yang kunci akhirnya jawaban yang tertera pada kunci latihan subbab ini; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 608704 dan 608815. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 815 lebih besar daripada 704, jadi 608815 lebih besar dari 608704. Latihan: bandingkan 613704 dan 608815. Kunci: 613704 lebih besar.</p>
+  <p>Contoh: bandingkan 302.250 dan 303.750. Pengerjaan: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 302.250 < 303.750; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: bandingkan 403.100 dan 402.900. Kunci: 402.900 < 403.100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Mengurutkan bilangan besar".</p>
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Mengurutkan bilangan besar". Berbeda dari subbab tetangganya, subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”) menutup pembahasan lewat latihan “bandingkan 302.250 dan 303.750” yang berakhir pada jawaban yang tertera pada kunci latihan subbab ini, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya. Khusus subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”), penekanannya terletak pada latihan “bandingkan 302.250 dan 303.750” yang kunci akhirnya jawaban yang tertera pada kunci latihan subbab ini; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengurutkan tiga bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengurutkan bilangan besar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Mengurutkan tiga bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengurutkan bilangan besar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Berbeda dari subbab tetangganya, subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”) menutup pembahasan lewat latihan “bandingkan 302.250 dan 303.750” yang berakhir pada jawaban yang tertera pada kunci latihan subbab ini, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya. Khusus subbab Memeriksa hasil menghitung banyak angka dulu (Bab 6E, bab “Membandingkan bilangan besar”), penekanannya terletak pada latihan “bandingkan 302.250 dan 303.750” yang kunci akhirnya jawaban yang tertera pada kunci latihan subbab ini; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini. Dalam rangkaian bab Membandingkan bilangan besar, subbab ini menyambung “Mengurutkan tiga bilangan” dan mendahului “bab berikutnya”, sehingga latihan “bandingkan 302.250 dan 303.750” berkunci jawaban yang tertera pada kunci latihan subbab ini menjadi penanda khasnya.</p>
   
 
   </details>
@@ -1003,19 +907,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat urutan naik secara berurutan dan tidak melompat langkah.</p>
+  <p>Setelah mempelajari subbab Urutan naik dalam bab Mengurutkan bilangan besar (Buku 07, Bab 7), pembaca mampu menyelesaikan soal “urutkan 709.000, 702.000, 700.900 dari terkecil” hingga memperoleh 700.900, 702.000, 709.000, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengurutkan bilangan besar dibedah dari sisi urutan naik</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 51207, 45057 dari terbesar" sampai memperoleh kunci 51207, 45057</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Mengurutkan bilangan besar ditinjau khusus lewat urutan naik</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 709.000, 702.000, 700.900 dari terkecil" sampai memperoleh kunci 700.900, 702.000, 709.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok urutan naik dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan bilangan besar ditentukan dari kelompok tertinggi yang nilainya berbeda. Pada subbab ini tekanan diberikan pada urutan naik: Ilustrasinya, 38500 lebih besar daripada 38100 karena kelompok satuannya lebih besar.</p>
+  <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Untuk subbab urutan naik, gambaran pemakaiannya ialah: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 602.750, 605.090, 609.250.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan urutan naik berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 45050, 50100, 51200; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab urutan naik, prosedur yang dipakai ialah: pertama bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 602.750, 605.090, 609.250. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 50100, 51200, 45050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 45050, 50100, 51200. Latihan: urutkan 51207, 45057 dari terbesar. Kunci: 51207, 45057.</p>
+  <p>Contoh: urutkan 602.750, 605.090, 609.250 dari terkecil. Pengerjaan: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 602.750, 605.090, 609.250. Latihan: urutkan 709.000, 702.000, 700.900 dari terkecil. Kunci: 700.900, 702.000, 709.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas urutan naik; kelanjutannya pada "Urutan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1030,19 +932,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa urutan turun dengan tepat, sebagai bagian dari penguasaan mengurutkan bilangan besar.</p>
+  <p>Bekal dari subbab Urutan turun dalam bab Mengurutkan bilangan besar ialah kemampuan menyelesaikan soal “urutkan 1.009.000, 1.003.000, 1.000.100 dari terkecil” hingga kunci 1.000.100, 1.003.000, 1.009.000, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengurutkan bilangan besar yang menjadi perhatian di sini ialah urutan turun</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 34807, 32057 dari terbesar" sampai memperoleh kunci 34807, 32057</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Mengurutkan bilangan besar dipersempit pada pokok urutan turun</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 1.009.000, 1.003.000, 1.000.100 dari terkecil" sampai memperoleh kunci 1.000.100, 1.003.000, 1.009.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok urutan turun dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Dalam subbab ini pengertian tersebut difokuskan pada urutan turun: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 64500 lebih besar daripada 64100 karena kelompok satuannya lebih besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Pada subbab urutan turun, ilustrasinya ialah: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 901.250, 903.750, 905.010.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk urutan turun, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 32050, 33700, 34800; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Urutan pengerjaan subbab urutan turun berjalan sebagai berikut: pertama bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 901.250, 903.750, 905.010. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 33700, 34800, 32050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 32050, 33700, 34800. Latihan: urutkan 34807, 32057 dari terbesar. Kunci: 34807, 32057.</p>
+  <p>Contoh: urutkan 903.750, 905.010, 901.250 dari terkecil. Pengerjaan: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 901.250, 903.750, 905.010. Latihan: urutkan 1.009.000, 1.003.000, 1.000.100 dari terkecil. Kunci: 1.000.100, 1.003.000, 1.009.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya urutan turun. Materi "Mengurutkan lima bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1057,27 +957,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengurutkan lima bilangan sebagai bekal menguasai mengurutkan bilangan besar.</p>
+  <p>Subbab Mengurutkan lima bilangan pada bab Mengurutkan bilangan besar melatih pembaca menyelesaikan “urutkan 509.000, 503.000, 500.200 dari terkecil” sampai kunci 500.200, 503.000, 509.000 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengurutkan bilangan besar yang menjadi perhatian di sini ialah mengurutkan lima bilangan</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 36507, 34057 dari terbesar" sampai memperoleh kunci 36507, 34057</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Mengurutkan bilangan besar yang menjadi perhatian di sini ialah mengurutkan lima bilangan</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 509.000, 503.000, 500.200 dari terkecil" sampai memperoleh kunci 500.200, 503.000, 509.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengurutkan lima bilangan dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan bilangan besar ditentukan dari kelompok tertinggi yang nilainya berbeda. Pada subbab ini tekanan diberikan pada mengurutkan lima bilangan: Ilustrasinya, 37500 lebih besar daripada 37100 karena kelompok satuannya lebih besar.</p>
+  <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Dalam subbab mengurutkan lima bilangan pengertian tersebut dipakai seperti ini: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 402.250, 403.750, 405.020.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada mengurutkan lima bilangan dapat dibaca dari contoh: pertama membandingkan kelompok ribu lalu satuan memberi urutan 34050, 35400, 36500; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Langkah yang dilatih pada subbab mengurutkan lima bilangan: pertama bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 402.250, 403.750, 405.020. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 35400, 36500, 34050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 34050, 35400, 36500. Latihan: urutkan 36507, 34057 dari terbesar. Kunci: 36507, 34057.</p>
+  <p>Contoh: urutkan 403.750, 405.020, 402.250 dari terkecil. Pengerjaan: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 402.250, 403.750, 405.020. Latihan: urutkan 509.000, 503.000, 500.200 dari terkecil. Kunci: 500.200, 503.000, 509.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengurutkan lima bilangan; pokok "Bilangan di antara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Urutan turun" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Bilangan di antara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengurutkan lima bilangan ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah mengurutkan bilangan besar hanya dari angka satuannya. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: urutkan 403.750, 405.020, 402.250 dari terkecil — bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 402.250, 403.750, 405.020.</p>
   </details>
 
   <details>
@@ -1086,19 +982,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu bilangan di antara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pada akhir subbab Mengenal bilangan di antara (Buku 07, Bab 7, bab Mengurutkan bilangan besar), pembaca dapat menuntaskan soal “urutkan 809.000, 804.000, 800.300 dari terkecil” dan memperoleh 800.300, 804.000, 809.000 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok mengurutkan bilangan besar ditinjau khusus lewat bilangan di antara</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 48807, 47707 dari terbesar" sampai memperoleh kunci 48807, 47707</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Mengurutkan bilangan besar difokuskan pada mengenal bilangan di antara</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 809.000, 804.000, 800.300 dari terkecil" sampai memperoleh kunci 800.300, 804.000, 809.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal bilangan di antara dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Dalam subbab ini pengertian tersebut difokuskan pada bilangan di antara: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar. Catatan pembeda subbab ini: 56500 lebih besar daripada 56100 karena kelompok satuannya lebih besar; gambaran itu menegaskan sisi bilangan di antara yang tidak ditekankan subbab lain. Pada subbab Mengenal bilangan di antara (Bab 7D, bab “Mengurutkan bilangan besar”), pembaca diajak menelaah latihan “urutkan 48807, 47707 dari terbesar” hingga memperoleh 48807, 47707, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
+  <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Subbab mengenal bilangan di antara memperlihatkan pengertian itu lewat pengerjaan berikut: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 703.250, 704.750, 705.030.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk bilangan di antara, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Pada subbab Mengenal bilangan di antara (Bab 7D, bab “Mengurutkan bilangan besar”), pembaca diajak menelaah latihan “urutkan 48807, 47707 dari terbesar” hingga memperoleh 48807, 47707, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
+  <p>Pengerjaan subbab mengenal bilangan di antara disusun begini: pertama bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 703.250, 704.750, 705.030. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 48050, 48800, 47700 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800. Latihan: urutkan 48807, 47707 dari terbesar. Kunci: 48807, 47707.</p>
+  <p>Contoh: urutkan 704.750, 705.030, 703.250 dari terkecil. Pengerjaan: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 703.250, 704.750, 705.030. Latihan: urutkan 809.000, 804.000, 800.300 dari terkecil. Kunci: 800.300, 804.000, 809.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas bilangan di antara; kelanjutannya pada "Konteks data penduduk" dibiarkan untuk subbab sesudahnya. Pada subbab Mengenal bilangan di antara (Bab 7D, bab “Mengurutkan bilangan besar”), pembaca diajak menelaah latihan “urutkan 48807, 47707 dari terbesar” hingga memperoleh 48807, 47707, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1113,23 +1007,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup konteks data penduduk sebagai bekal menguasai mengurutkan bilangan besar.</p>
+  <p>Setelah mempelajari subbab Mengenal konteks data penduduk dalam bab Mengurutkan bilangan besar (Buku 07, Bab 7), pembaca mampu menyelesaikan soal “urutkan 309.000, 304.000, 300.400 dari terkecil” hingga memperoleh 300.400, 304.000, 309.000, dengan langkah yang sesuai pokok subbab ini. Khusus subbab Mengenal konteks data penduduk (Bab 7E, bab “Mengurutkan bilangan besar”), penekanannya terletak pada latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” yang kunci akhirnya 300.400, 304.000, 309.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000. Dalam rangkaian bab Mengurutkan bilangan besar, subbab ini menyambung “Mengenal bilangan di antara” dan mendahului “Menerapkan Urutan naik pada soal sehari-hari”, sehingga latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengurutkan bilangan besar dibedah dari sisi konteks data penduduk</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 41107, 36057 dari terbesar" sampai memperoleh kunci 41107, 36057</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Mengurutkan bilangan besar ditinjau khusus lewat mengenal konteks data penduduk</li>
+    <li>Keterampilan menyelesaikan soal "urutkan 309.000, 304.000, 300.400 dari terkecil" sampai memperoleh kunci 300.400, 304.000, 309.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal konteks data penduduk dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami konteks data penduduk, pengertian pokok mengurutkan bilangan besar perlu ditegaskan lebih dulu. Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Ilustrasinya, 23500 lebih besar daripada 23100 karena kelompok satuannya lebih besar.</p>
+  <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Untuk subbab mengenal konteks data penduduk, gambaran pemakaiannya ialah: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 204.250, 204.750, 205.040. Khusus subbab Mengenal konteks data penduduk (Bab 7E, bab “Mengurutkan bilangan besar”), penekanannya terletak pada latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” yang kunci akhirnya 300.400, 304.000, 309.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000. Dalam rangkaian bab Mengurutkan bilangan besar, subbab ini menyambung “Mengenal bilangan di antara” dan mendahului “Menerapkan Urutan naik pada soal sehari-hari”, sehingga latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan konteks data penduduk berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 36050, 40000, 41100; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab mengenal konteks data penduduk, prosedur yang dipakai ialah: pertama bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 204.250, 204.750, 205.040. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai. Khusus subbab Mengenal konteks data penduduk (Bab 7E, bab “Mengurutkan bilangan besar”), penekanannya terletak pada latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” yang kunci akhirnya 300.400, 304.000, 309.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000. Dalam rangkaian bab Mengurutkan bilangan besar, subbab ini menyambung “Mengenal bilangan di antara” dan mendahului “Menerapkan Urutan naik pada soal sehari-hari”, sehingga latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 40000, 41100, 36050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 36050, 40000, 41100. Latihan: urutkan 41107, 36057 dari terbesar. Kunci: 41107, 36057.</p>
+  <p>Contoh: urutkan 204.750, 205.040, 204.250 dari terkecil. Pengerjaan: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 204.250, 204.750, 205.040. Latihan: urutkan 309.000, 304.000, 300.400 dari terkecil. Kunci: 300.400, 304.000, 309.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya konteks data penduduk. Materi "penerapan Urutan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya konteks data penduduk. Materi "penerapan Urutan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya. Khusus subbab Mengenal konteks data penduduk (Bab 7E, bab “Mengurutkan bilangan besar”), penekanannya terletak pada latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” yang kunci akhirnya 300.400, 304.000, 309.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000. Dalam rangkaian bab Mengurutkan bilangan besar, subbab ini menyambung “Mengenal bilangan di antara” dan mendahului “Menerapkan Urutan naik pada soal sehari-hari”, sehingga latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Bilangan di antara", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Urutan naik pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Bilangan di antara", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Urutan naik pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Mengenal konteks data penduduk (Bab 7E, bab “Mengurutkan bilangan besar”), penekanannya terletak pada latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” yang kunci akhirnya 300.400, 304.000, 309.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000. Dalam rangkaian bab Mengurutkan bilangan besar, subbab ini menyambung “Mengenal bilangan di antara” dan mendahului “Menerapkan Urutan naik pada soal sehari-hari”, sehingga latihan “urutkan 309.000, 304.000, 300.400 dari terkecil” berkunci 300.400, 304.000, 309.000 menjadi penanda khasnya.</p>
   
 
   </details>
@@ -1140,27 +1032,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Urutan naik pada soal sehari-hari sebagai bekal menguasai mengurutkan bilangan besar.</p>
+  <p>Bekal dari subbab Menerapkan Urutan naik pada soal sehari-hari dalam bab Mengurutkan bilangan besar ialah kemampuan menyelesaikan soal “Nia di warung ibu menjumpai keadaan serupa: urutkan 609.000, 605.000, 600.500 dari terkecil” hingga kunci 600.500, 605.000, 609.000, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti mengurutkan bilangan besar yang menjadi perhatian di sini ialah penerapan Urutan naik pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 58007, 56907 dari terbesar" sampai memperoleh kunci 58007, 56907</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Bahasan bab Mengurutkan bilangan besar dipersempit pada pokok menerapkan Urutan naik pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Nia di warung ibu menjumpai keadaan serupa: urutkan 609.000, 605.000, 600.500 dari terkecil" sampai memperoleh kunci 600.500, 605.000, 609.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Urutan naik pada soal sehari-hari dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Pada subbab ini tekanan diberikan pada penerapan Urutan naik pada soal sehari-hari: Ilustrasinya, 39500 lebih besar daripada 39100 karena kelompok satuannya lebih besar.</p>
+  <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Pada subbab menerapkan Urutan naik pada soal sehari-hari, ilustrasinya ialah: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 505.050, 505.250, 505.750.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Urutan naik pada soal sehari-hari, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 56900, 57050, 58000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Urutan pengerjaan subbab menerapkan Urutan naik pada soal sehari-hari berjalan sebagai berikut: pertama bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 505.050, 505.250, 505.750. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 57050, 58000, 56900 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 56900, 57050, 58000. Latihan: urutkan 58007, 56907 dari terbesar. Kunci: 58007, 56907.</p>
+  <p>Contoh: Andi di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: urutkan 505.750, 505.050, 505.250 dari terkecil. Pengerjaan: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 505.050, 505.250, 505.750. Latihan: Nia di warung ibu menjumpai keadaan serupa: urutkan 609.000, 605.000, 600.500 dari terkecil. Kunci: 600.500, 605.000, 609.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Urutan naik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Urutan naik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Konteks data penduduk", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Urutan naik". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Urutan naik pada soal sehari-hari ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena mengurutkan bilangan besar hanya dari angka satuannya. Contoh subbab ini menunjukkan cara yang benar: Andi di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: urutkan 505.750, 505.050, 505.250 dari terkecil — bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 505.050, 505.250, 505.750.</p>
   </details>
 
   <details>
@@ -1169,19 +1057,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Urutan naik sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Subbab Memeriksa hasil pekerjaan tentang Urutan naik pada bab Mengurutkan bilangan besar melatih pembaca menyelesaikan “periksa pengerjaan siswa berikut: urutkan 909.000, 906.000, 900.600 dari terkecil” sampai kunci 900.600, 906.000, 909.000 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama mengurutkan bilangan besar dibedah dari sisi pemeriksaan hasil pekerjaan tentang Urutan naik</li>
-    <li>Keterampilan menyelesaikan soal "urutkan 30507, 25057 dari terbesar" sampai memperoleh kunci 30507, 25057</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Inti bab Mengurutkan bilangan besar yang menjadi perhatian di sini ialah memeriksa hasil pekerjaan tentang Urutan naik</li>
+    <li>Keterampilan menyelesaikan soal "periksa pengerjaan siswa berikut: urutkan 909.000, 906.000, 900.600 dari terkecil" sampai memperoleh kunci 900.600, 906.000, 909.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil pekerjaan tentang Urutan naik dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan bilangan besar ditentukan dari kelompok tertinggi yang nilainya berbeda. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Urutan naik: Ilustrasinya, 65500 lebih besar daripada 65100 karena kelompok satuannya lebih besar.</p>
+  <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Dalam subbab memeriksa hasil pekerjaan tentang Urutan naik pengertian tersebut dipakai seperti ini: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 805.060, 806.250, 806.750; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Urutan naik berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 25050, 29400, 30500; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab memeriksa hasil pekerjaan tentang Urutan naik: pertama bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 805.060, 806.250, 806.750. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 29400, 30500, 25050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 25050, 29400, 30500. Latihan: urutkan 30507, 25057 dari terbesar. Kunci: 30507, 25057.</p>
+  <p>Contoh: periksa pengerjaan siswa berikut tentang pokok subbab ini: urutkan 806.750, 805.060, 806.250 dari terkecil. Pengerjaan: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 805.060, 806.250, 806.750; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar. Latihan: periksa pengerjaan siswa berikut: urutkan 909.000, 906.000, 900.600 dari terkecil. Kunci: 900.600, 906.000, 909.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Urutan naik; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan ke ribuan".</p>
   <h4>Keterkaitan</h4>
@@ -1203,27 +1089,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu aturan pembulatan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Bekal dari subbab Mengenal aturan pembulatan dalam bab Pembulatan ke ribuan ialah kemampuan menyelesaikan soal “bulatkan 6.320 ke ribuan terdekat” hingga kunci 6.000, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pembulatan ke ribuan ditinjau khusus lewat aturan pembulatan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 56093 ke ribuan terdekat" sampai memperoleh kunci 56000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Pembulatan ke ribuan dipersempit pada pokok mengenal aturan pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 6.320 ke ribuan terdekat" sampai memperoleh kunci 6.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal aturan pembulatan dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rangkaian pembulatan ke ribuan, subbab aturan pembulatan bertumpu pada pengertian berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Wujudnya terlihat ketika 56600 dibulatkan ke ribuan menjadi 57000 sebab sisanya melewati 500; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
+  <p>Pembulatan ke ribuan terdekat melihat angka ratusan: bila 5 atau lebih, ribuan naik satu; bila kurang dari 5, ribuan tetap dan angka sesudahnya menjadi nol. Pada subbab mengenal aturan pembulatan, ilustrasinya ialah: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan aturan pembulatan berjalan runtut: diawali sisa sesudah ribuan ialah 493; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 53000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab mengenal aturan pembulatan berjalan sebagai berikut: pertama lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 5.000. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh dalam kisah: Maya berada di perpustakaan kecil dan menjumpai persoalan bulatkan 29729 ke ribuan terdekat. Ia menanganinya selangkah demi selangkah: sisa sesudah ribuan ialah 729; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 30000. Sesudah berhasil, ia berlatih sendiri dengan soal bulatkan 32329 ke ribuan terdekat. Jawaban yang benar: 32000.</p>
+  <p>Contoh: bulatkan 5.240 ke ribuan terdekat. Pengerjaan: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000. Latihan: bulatkan 6.320 ke ribuan terdekat. Kunci: 6.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas aturan pembulatan; kelanjutannya pada "Contoh pembulatan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh pembulatan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena membulatkan 5.240 tanpa melihat angka tepat di kanan tempat ribuan. Contoh subbab ini menunjukkan cara yang benar: bulatkan 5.240 ke ribuan terdekat — lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000.</p>
   </details>
 
   <details>
@@ -1232,27 +1114,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh pembulatan secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab Mengenal contoh pembulatan pada bab Pembulatan ke ribuan melatih pembaca menyelesaikan “bulatkan 9.430 ke ribuan terdekat” sampai kunci 9.000 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembulatan ke ribuan yang menjadi perhatian di sini ialah contoh pembulatan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 67895 ke ribuan terdekat" sampai memperoleh kunci 68000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Pembulatan ke ribuan yang menjadi perhatian di sini ialah mengenal contoh pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 9.430 ke ribuan terdekat" sampai memperoleh kunci 9.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal contoh pembulatan dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Tekanan subbab ini ada pada contoh pembulatan: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke ribuan terdekat melihat angka ratusan: bila 5 atau lebih, ribuan naik satu; bila kurang dari 5, ribuan tetap dan angka sesudahnya menjadi nol. Dalam subbab mengenal contoh pembulatan pengertian tersebut dipakai seperti ini: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 8.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh pembulatan mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 295; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 65000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah yang dilatih pada subbab mengenal contoh pembulatan: pertama lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 8.000. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 65295 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 295; karena di bawah 500, ribuan dipertahankan, hasilnya 65000. Latihan: bulatkan 67895 ke ribuan terdekat. Kunci: 68000.</p>
+  <p>Contoh: bulatkan 8.350 ke ribuan terdekat. Pengerjaan: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 8.000. Latihan: bulatkan 9.430 ke ribuan terdekat. Kunci: 9.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas contoh pembulatan; kelanjutannya pada "Pengaruh pada jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Aturan pembulatan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pengaruh pada jumlah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembulatan ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah membulatkan 8.350 tanpa melihat angka tepat di kanan tempat ribuan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bulatkan 8.350 ke ribuan terdekat — lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 8.000.</p>
   </details>
 
   <details>
@@ -1261,19 +1139,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu pengaruh pada jumlah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pada akhir subbab Mengenal pengaruh pada jumlah (Buku 07, Bab 8, bab Pembulatan ke ribuan), pembaca dapat menuntaskan soal “bulatkan 4.540 ke ribuan terdekat” dan memperoleh 5.000 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembulatan ke ribuan yang menjadi perhatian di sini ialah pengaruh pada jumlah</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 27224 ke ribuan terdekat" sampai memperoleh kunci 27000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Pembulatan ke ribuan difokuskan pada mengenal pengaruh pada jumlah</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 4.540 ke ribuan terdekat" sampai memperoleh kunci 5.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal pengaruh pada jumlah dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pengaruh pada jumlah, pengertian pokok pembulatan ke ribuan perlu ditegaskan lebih dulu. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Ilustrasinya, 57600 dibulatkan ke ribuan menjadi 58000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke ribuan terdekat melihat angka ratusan: bila 5 atau lebih, ribuan naik satu; bila kurang dari 5, ribuan tetap dan angka sesudahnya menjadi nol. Subbab mengenal pengaruh pada jumlah memperlihatkan pengertian itu lewat pengerjaan berikut: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 3.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pengaruh pada jumlah berjalan runtut: diawali sisa sesudah ribuan ialah 624; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 25000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan subbab mengenal pengaruh pada jumlah disusun begini: pertama lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 3.000. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 24624 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 624; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 25000. Latihan: bulatkan 27224 ke ribuan terdekat. Kunci: 27000.</p>
+  <p>Contoh: bulatkan 3.460 ke ribuan terdekat. Pengerjaan: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 3.000. Latihan: bulatkan 4.540 ke ribuan terdekat. Kunci: 5.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya pengaruh pada jumlah. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1288,19 +1164,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Memeriksa hasil aturan pembulatan dalam bab Pembulatan ke ribuan (Buku 07, Bab 8), pembaca mampu menyelesaikan soal “bulatkan 7.550 ke ribuan terdekat” hingga memperoleh 8.000, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pembulatan ke ribuan dibedah dari sisi memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 37905 ke ribuan terdekat" sampai memperoleh kunci 38000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Gagasan utama bab Pembulatan ke ribuan ditinjau khusus lewat memeriksa hasil aturan pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 7.550 ke ribuan terdekat" sampai memperoleh kunci 8.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil aturan pembulatan dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 53600 dibulatkan ke ribuan menjadi 54000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke ribuan terdekat melihat angka ratusan: bila 5 atau lebih, ribuan naik satu; bila kurang dari 5, ribuan tetap dan angka sesudahnya menjadi nol. Untuk subbab memeriksa hasil aturan pembulatan, gambaran pemakaiannya ialah: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 7.000; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali sisa sesudah ribuan ialah 305; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 35000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab memeriksa hasil aturan pembulatan, prosedur yang dipakai ialah: pertama lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 7.000. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 35305 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 305; karena di bawah 500, ribuan dipertahankan, hasilnya 35000. Latihan: bulatkan 37905 ke ribuan terdekat. Kunci: 38000.</p>
+  <p>Contoh: bulatkan 6.560 ke ribuan terdekat. Pengerjaan: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 7.000; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: bulatkan 7.550 ke ribuan terdekat. Kunci: 8.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Konteks laporan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1315,23 +1189,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup konteks laporan sebagai bekal menguasai pembulatan ke ribuan.</p>
+  <p>Bekal dari subbab Mengenal konteks laporan dalam bab Pembulatan ke ribuan ialah kemampuan menyelesaikan soal “bulatkan 10.660 ke ribuan terdekat” hingga kunci 11.000, dikerjakan runtut sesuai pokoknya. Pada subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”), pembaca diajak menelaah latihan “bulatkan 10.660 ke ribuan terdekat” hingga memperoleh 11.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”) adalah menguji latihan “bulatkan 10.660 ke ribuan terdekat” dengan kunci 11.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pembulatan ke ribuan ditinjau khusus lewat konteks laporan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 31098 ke ribuan terdekat" sampai memperoleh kunci 31000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Pembulatan ke ribuan dipersempit pada pokok mengenal konteks laporan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 10.660 ke ribuan terdekat" sampai memperoleh kunci 11.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal konteks laporan dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Tekanan subbab ini ada pada konteks laporan: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke ribuan terdekat melihat angka ratusan: bila 5 atau lebih, ribuan naik satu; bila kurang dari 5, ribuan tetap dan angka sesudahnya menjadi nol. Pada subbab mengenal konteks laporan, ilustrasinya ialah: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 10.000. Pada subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”), pembaca diajak menelaah latihan “bulatkan 10.660 ke ribuan terdekat” hingga memperoleh 11.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”) adalah menguji latihan “bulatkan 10.660 ke ribuan terdekat” dengan kunci 11.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan konteks laporan berjalan runtut: diawali sisa sesudah ribuan ialah 498; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 28000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab mengenal konteks laporan berjalan sebagai berikut: pertama lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 10.000. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Pada subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”), pembaca diajak menelaah latihan “bulatkan 10.660 ke ribuan terdekat” hingga memperoleh 11.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”) adalah menguji latihan “bulatkan 10.660 ke ribuan terdekat” dengan kunci 11.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 28498 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 498; karena di bawah 500, ribuan dipertahankan, hasilnya 28000. Latihan: bulatkan 31098 ke ribuan terdekat. Kunci: 31000.</p>
+  <p>Contoh: bulatkan 9.670 ke ribuan terdekat. Pengerjaan: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 10.000. Latihan: bulatkan 10.660 ke ribuan terdekat. Kunci: 11.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas konteks laporan; kelanjutannya pada "penerapan Aturan pembulatan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas konteks laporan; kelanjutannya pada "penerapan Aturan pembulatan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya. Pada subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”), pembaca diajak menelaah latihan “bulatkan 10.660 ke ribuan terdekat” hingga memperoleh 11.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”) adalah menguji latihan “bulatkan 10.660 ke ribuan terdekat” dengan kunci 11.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Aturan pembulatan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Aturan pembulatan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”), pembaca diajak menelaah latihan “bulatkan 10.660 ke ribuan terdekat” hingga memperoleh 11.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks laporan (Bab 8E, bab “Pembulatan ke ribuan”) adalah menguji latihan “bulatkan 10.660 ke ribuan terdekat” dengan kunci 11.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Memeriksa hasil aturan pembulatan” dan mendahului “Menerapkan Aturan pembulatan pada soal sehari-hari”, sehingga latihan “bulatkan 10.660 ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
   
 
   </details>
@@ -1342,27 +1214,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa penerapan Aturan pembulatan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pembulatan ke ribuan.</p>
+  <p>Subbab Menerapkan Aturan pembulatan pada soal sehari-hari pada bab Pembulatan ke ribuan melatih pembaca menyelesaikan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” sampai kunci 6.000 diperoleh lewat langkah subbab ini sendiri. Khusus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”), penekanannya terletak pada latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” yang kunci akhirnya 6.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya. Fokus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”) adalah menguji latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” dengan kunci 6.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pembulatan ke ribuan dibedah dari sisi penerapan Aturan pembulatan pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 25953 ke ribuan terdekat" sampai memperoleh kunci 26000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Inti bab Pembulatan ke ribuan yang menjadi perhatian di sini ialah menerapkan Aturan pembulatan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat" sampai memperoleh kunci 6.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Aturan pembulatan pada soal sehari-hari dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Tekanan subbab ini ada pada penerapan Aturan pembulatan pada soal sehari-hari: Ilustrasinya, 24600 dibulatkan ke ribuan menjadi 25000 sebab sisanya melewati 500. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 25600 dibulatkan ke ribuan menjadi 26000 sebab sisanya melewati 500; keadaan tersebut menjadi ciri penerapan Aturan pembulatan pada soal sehari-hari pada bab ini.</p>
+  <p>Pembulatan ke ribuan terdekat melihat angka ratusan: bila 5 atau lebih, ribuan naik satu; bila kurang dari 5, ribuan tetap dan angka sesudahnya menjadi nol. Dalam subbab menerapkan Aturan pembulatan pada soal sehari-hari pengertian tersebut dipakai seperti ini: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000. Khusus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”), penekanannya terletak pada latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” yang kunci akhirnya 6.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya. Fokus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”) adalah menguji latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” dengan kunci 6.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Aturan pembulatan pada soal sehari-hari berjalan runtut: diawali sisa sesudah ribuan ialah 353; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 23000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab menerapkan Aturan pembulatan pada soal sehari-hari: pertama lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 5.000. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Khusus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”), penekanannya terletak pada latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” yang kunci akhirnya 6.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya. Fokus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”) adalah menguji latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” dengan kunci 6.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 23353 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 353; karena di bawah 500, ribuan dipertahankan, hasilnya 23000. Latihan: bulatkan 25953 ke ribuan terdekat. Kunci: 26000.</p>
+  <p>Contoh: Lala di taman kota menjumpai keadaan yang berkaitan dengan subbab ini: bulatkan 4.770 ke ribuan terdekat. Pengerjaan: lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000. Latihan: Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat. Kunci: 6.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Aturan pembulatan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan ke jutaan".</p>
+  <p>Pembahasan berhenti pada penerapan Aturan pembulatan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan ke jutaan". Khusus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”), penekanannya terletak pada latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” yang kunci akhirnya 6.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya. Fokus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”) adalah menguji latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” dengan kunci 6.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Konteks laporan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan ke jutaan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Konteks laporan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan ke jutaan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”), penekanannya terletak pada latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” yang kunci akhirnya 6.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya. Fokus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”) adalah menguji latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” dengan kunci 6.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Aturan pembulatan pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah membulatkan 4.770 tanpa melihat angka tepat di kanan tempat ribuan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: Lala di taman kota menjumpai keadaan yang berkaitan dengan subbab ini: bulatkan 4.770 ke ribuan terdekat — lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000. Khusus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”), penekanannya terletak pada latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” yang kunci akhirnya 6.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya. Fokus subbab Menerapkan Aturan pembulatan pada soal sehari-hari (Bab 8F, bab “Pembulatan ke ribuan”) adalah menguji latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” dengan kunci 6.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000. Dalam rangkaian bab Pembulatan ke ribuan, subbab ini menyambung “Mengenal konteks laporan” dan mendahului “bab berikutnya”, sehingga latihan “Rizki di perpustakaan kecil menjumpai keadaan serupa: bulatkan 5.670 ke ribuan terdekat” berkunci 6.000 menjadi penanda khasnya.</p>
   </details>
 
 </details>
@@ -1378,27 +1246,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa aturan pembulatan dengan tepat, sebagai bagian dari penguasaan pembulatan ke jutaan.</p>
+  <p>Subbab Mengenal aturan pembulatan pada bab Pembulatan ke jutaan melatih pembaca menyelesaikan “bulatkan 5.550.000 ke jutaan terdekat” sampai kunci 6.000.000 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pembulatan ke jutaan dibedah dari sisi aturan pembulatan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 36143 ke ribuan terdekat" sampai memperoleh kunci 36000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Pembulatan ke jutaan yang menjadi perhatian di sini ialah mengenal aturan pembulatan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 5.550.000 ke jutaan terdekat" sampai memperoleh kunci 6.000.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal aturan pembulatan dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Pada subbab aturan pembulatan, pengertian bab pembulatan ke jutaan itu dipakai dalam keadaan khusus: 63600 dibulatkan ke ribuan menjadi 64000 sebab sisanya melewati 500. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
+  <p>Pembulatan ke jutaan terdekat melihat angka ratus ribuan: bila 5 atau lebih, jutaan naik satu; bila kurang, jutaan tetap dan seluruh angka sesudahnya menjadi nol. Dalam subbab mengenal aturan pembulatan pengertian tersebut dipakai seperti ini: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur aturan pembulatan mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 543; sesudah itu karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 34000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah yang dilatih pada subbab mengenal aturan pembulatan: pertama lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 5.000.000. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bayangkan Lala di dapur rumah menghadapi soal bulatkan 36366 ke ribuan terdekat. Penyelesaiannya berjalan sebagai berikut: sisa sesudah ribuan ialah 366; karena di bawah 500, ribuan dipertahankan, hasilnya 36000. Soal latihan yang sejajar dengannya ialah bulatkan 38966 ke ribuan terdekat. Kunci: 39000.</p>
+  <p>Contoh: bulatkan 4.560.000 ke jutaan terdekat. Pengerjaan: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000.000. Latihan: bulatkan 5.550.000 ke jutaan terdekat. Kunci: 6.000.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya aturan pembulatan. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah membulatkan 4.560.000 tanpa melihat angka tepat di kanan tempat jutaan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bulatkan 4.560.000 ke jutaan terdekat — lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000.000.</p>
   </details>
 
   <details>
@@ -1407,19 +1271,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
+  <p>Pada akhir subbab Mengenal contoh (Buku 07, Bab 9, bab Pembulatan ke jutaan), pembaca dapat menuntaskan soal “bulatkan 8.560.000 ke jutaan terdekat” dan memperoleh 9.000.000 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pembulatan ke jutaan ditinjau khusus lewat contoh</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 37384 ke ribuan terdekat" sampai memperoleh kunci 37000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Pembulatan ke jutaan difokuskan pada mengenal contoh</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 8.560.000 ke jutaan terdekat" sampai memperoleh kunci 9.000.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal contoh dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Tekanan subbab ini ada pada contoh: Ilustrasinya, 47600 dibulatkan ke ribuan menjadi 48000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke jutaan terdekat melihat angka ratus ribuan: bila 5 atau lebih, jutaan naik satu; bila kurang, jutaan tetap dan seluruh angka sesudahnya menjadi nol. Subbab mengenal contoh memperlihatkan pengertian itu lewat pengerjaan berikut: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 8.000.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan contoh berjalan runtut: diawali sisa sesudah ribuan ialah 784; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 35000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan subbab mengenal contoh disusun begini: pertama lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 8.000.000. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 34784 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 784; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 35000. Latihan: bulatkan 37384 ke ribuan terdekat. Kunci: 37000.</p>
+  <p>Contoh: bulatkan 7.660.000 ke jutaan terdekat. Pengerjaan: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 8.000.000. Latihan: bulatkan 8.560.000 ke jutaan terdekat. Kunci: 9.000.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Pengaruh pada laporan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1434,19 +1296,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa pengaruh pada laporan dengan tepat, sebagai bagian dari penguasaan pembulatan ke jutaan.</p>
+  <p>Setelah mempelajari subbab Mengenal pengaruh pada laporan dalam bab Pembulatan ke jutaan (Buku 07, Bab 9), pembaca mampu menyelesaikan soal “bulatkan 3.670.000 ke jutaan terdekat” hingga memperoleh 4.000.000, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pembulatan ke jutaan dibedah dari sisi pengaruh pada laporan</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 67194 ke ribuan terdekat" sampai memperoleh kunci 67000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Pembulatan ke jutaan ditinjau khusus lewat mengenal pengaruh pada laporan</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 3.670.000 ke jutaan terdekat" sampai memperoleh kunci 4.000.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal pengaruh pada laporan dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada pengaruh pada laporan: Ilustrasinya, 59600 dibulatkan ke ribuan menjadi 60000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke jutaan terdekat melihat angka ratus ribuan: bila 5 atau lebih, jutaan naik satu; bila kurang, jutaan tetap dan seluruh angka sesudahnya menjadi nol. Untuk subbab mengenal pengaruh pada laporan, gambaran pemakaiannya ialah: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 3.000.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pengaruh pada laporan berjalan runtut: diawali sisa sesudah ribuan ialah 594; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 65000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab mengenal pengaruh pada laporan, prosedur yang dipakai ialah: pertama lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 3.000.000. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 64594 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 594; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 65000. Latihan: bulatkan 67194 ke ribuan terdekat. Kunci: 67000.</p>
+  <p>Contoh: bulatkan 2.770.000 ke jutaan terdekat. Pengerjaan: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 3.000.000. Latihan: bulatkan 3.670.000 ke jutaan terdekat. Kunci: 4.000.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pengaruh pada laporan; kelanjutannya pada "Memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1461,19 +1321,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Bekal dari subbab Memeriksa dalam bab Pembulatan ke jutaan ialah kemampuan menyelesaikan soal “bulatkan 6.780.000 ke jutaan terdekat” hingga kunci 7.000.000, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembulatan ke jutaan yang menjadi perhatian di sini ialah memeriksa</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 28886 ke ribuan terdekat" sampai memperoleh kunci 29000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Pembulatan ke jutaan dipersempit pada pokok memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 6.780.000 ke jutaan terdekat" sampai memperoleh kunci 7.000.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa: Ilustrasinya, 54600 dibulatkan ke ribuan menjadi 55000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke jutaan terdekat melihat angka ratus ribuan: bila 5 atau lebih, jutaan naik satu; bila kurang, jutaan tetap dan seluruh angka sesudahnya menjadi nol. Pada subbab memeriksa, ilustrasinya ialah: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 6.000.000; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 286; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 26000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Urutan pengerjaan subbab memeriksa berjalan sebagai berikut: pertama lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 6.000.000. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 26286 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 286; karena di bawah 500, ribuan dipertahankan, hasilnya 26000. Latihan: bulatkan 28886 ke ribuan terdekat. Kunci: 29000.</p>
+  <p>Contoh: bulatkan 5.880.000 ke jutaan terdekat. Pengerjaan: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 6.000.000; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: bulatkan 6.780.000 ke jutaan terdekat. Kunci: 7.000.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa; kelanjutannya pada "Konteks statistik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1488,23 +1346,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa konteks statistik dengan tepat, sebagai bagian dari penguasaan pembulatan ke jutaan.</p>
+  <p>Subbab Mengenal konteks statistik pada bab Pembulatan ke jutaan melatih pembaca menyelesaikan “bulatkan 9.790.000 ke jutaan terdekat” sampai kunci 10.000.000 diperoleh lewat langkah subbab ini sendiri. Berbeda dari subbab tetangganya, subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) menutup pembahasan lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” yang berakhir pada 10.000.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) adalah menguji latihan “bulatkan 9.790.000 ke jutaan terdekat” dengan kunci 10.000.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Khusus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”), penekanannya terletak pada latihan “bulatkan 9.790.000 ke jutaan terdekat” yang kunci akhirnya 10.000.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pembulatan ke jutaan yang menjadi perhatian di sini ialah konteks statistik</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 39907 ke ribuan terdekat" sampai memperoleh kunci 40000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Pembulatan ke jutaan yang menjadi perhatian di sini ialah mengenal konteks statistik</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan 9.790.000 ke jutaan terdekat" sampai memperoleh kunci 10.000.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal konteks statistik dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada konteks statistik: Ilustrasinya, 55600 dibulatkan ke ribuan menjadi 56000 sebab sisanya melewati 500.</p>
+  <p>Pembulatan ke jutaan terdekat melihat angka ratus ribuan: bila 5 atau lebih, jutaan naik satu; bila kurang, jutaan tetap dan seluruh angka sesudahnya menjadi nol. Dalam subbab mengenal konteks statistik pengertian tersebut dipakai seperti ini: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 9.000.000. Berbeda dari subbab tetangganya, subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) menutup pembahasan lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” yang berakhir pada 10.000.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) adalah menguji latihan “bulatkan 9.790.000 ke jutaan terdekat” dengan kunci 10.000.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Khusus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”), penekanannya terletak pada latihan “bulatkan 9.790.000 ke jutaan terdekat” yang kunci akhirnya 10.000.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur konteks statistik mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 307; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 37000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah yang dilatih pada subbab mengenal konteks statistik: pertama lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; berikutnya hasil pembulatannya 9.000.000. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Berbeda dari subbab tetangganya, subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) menutup pembahasan lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” yang berakhir pada 10.000.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) adalah menguji latihan “bulatkan 9.790.000 ke jutaan terdekat” dengan kunci 10.000.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Khusus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”), penekanannya terletak pada latihan “bulatkan 9.790.000 ke jutaan terdekat” yang kunci akhirnya 10.000.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 37307 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 307; karena di bawah 500, ribuan dipertahankan, hasilnya 37000. Latihan: bulatkan 39907 ke ribuan terdekat. Kunci: 40000.</p>
+  <p>Contoh: bulatkan 8.980.000 ke jutaan terdekat. Pengerjaan: lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 9.000.000. Latihan: bulatkan 9.790.000 ke jutaan terdekat. Kunci: 10.000.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada konteks statistik; sambungan materinya diteruskan pada bab berikutnya, "Taksiran dengan pembulatan".</p>
+  <p>Pembahasan berhenti pada konteks statistik; sambungan materinya diteruskan pada bab berikutnya, "Taksiran dengan pembulatan". Berbeda dari subbab tetangganya, subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) menutup pembahasan lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” yang berakhir pada 10.000.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) adalah menguji latihan “bulatkan 9.790.000 ke jutaan terdekat” dengan kunci 10.000.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Khusus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”), penekanannya terletak pada latihan “bulatkan 9.790.000 ke jutaan terdekat” yang kunci akhirnya 10.000.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran dengan pembulatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Memeriksa", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Taksiran dengan pembulatan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Berbeda dari subbab tetangganya, subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) menutup pembahasan lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” yang berakhir pada 10.000.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Fokus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”) adalah menguji latihan “bulatkan 9.790.000 ke jutaan terdekat” dengan kunci 10.000.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya. Khusus subbab Mengenal konteks statistik (Bab 9E, bab “Pembulatan ke jutaan”), penekanannya terletak pada latihan “bulatkan 9.790.000 ke jutaan terdekat” yang kunci akhirnya 10.000.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000. Dalam rangkaian bab Pembulatan ke jutaan, subbab ini menyambung “Memeriksa” dan mendahului “bab berikutnya”, sehingga latihan “bulatkan 9.790.000 ke jutaan terdekat” berkunci 10.000.000 menjadi penanda khasnya.</p>
   
 
   </details>
@@ -1522,27 +1378,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menaksir jumlah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pada akhir subbab Menaksir jumlah (Buku 07, Bab 10, bab Taksiran dengan pembulatan), pembaca dapat menuntaskan soal “taksir jumlah 6.266 + 7.340 dengan membulatkan ke ribuan terdekat” dan memperoleh 13.000 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok taksiran dengan pembulatan ditinjau khusus lewat menaksir jumlah</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 61959 ke ribuan terdekat" sampai memperoleh kunci 62000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Taksiran dengan pembulatan difokuskan pada menaksir jumlah</li>
+    <li>Keterampilan menyelesaikan soal "taksir jumlah 6.266 + 7.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 13.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menaksir jumlah dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada menaksir jumlah: Ilustrasinya, 36600 dibulatkan ke ribuan menjadi 37000 sebab sisanya melewati 500. Catatan pembeda subbab ini: 53600 dibulatkan ke ribuan menjadi 54000 sebab sisanya melewati 500; gambaran itu menegaskan sisi menaksir jumlah yang tidak ditekankan subbab lain.</p>
+  <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Subbab menaksir jumlah memperlihatkan pengertian itu lewat pengerjaan berikut: 3.959 dibulatkan menjadi 4.000 dan 6.267 menjadi 6.000; taksiran jumlahnya 10.000, dekat dengan hasil sebenarnya 10.226.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir jumlah, langkah yang dilatih ialah: sisa sesudah ribuan ialah 359; dilanjutkan karena di bawah 500, ribuan dipertahankan, hasilnya 59000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pengerjaan subbab menaksir jumlah disusun begini: pertama 3.959 dibulatkan menjadi 4.000 dan 6.267 menjadi 6.000; berikutnya taksiran jumlahnya 10.000, dekat dengan hasil sebenarnya 10.226. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 59359 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 359; karena di bawah 500, ribuan dipertahankan, hasilnya 59000. Latihan: bulatkan 61959 ke ribuan terdekat. Kunci: 62000.</p>
+  <p>Contoh: taksir jumlah 3.959 + 6.267 dengan membulatkan ke ribuan terdekat. Pengerjaan: 3.959 dibulatkan menjadi 4.000 dan 6.267 menjadi 6.000; taksiran jumlahnya 10.000, dekat dengan hasil sebenarnya 10.226. Latihan: taksir jumlah 6.266 + 7.340 dengan membulatkan ke ribuan terdekat. Kunci: 13.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir jumlah; pokok "Menaksir selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menaksir selisih". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: taksir jumlah 3.959 + 6.267 dengan membulatkan ke ribuan terdekat — 3.959 dibulatkan menjadi 4.000 dan 6.267 menjadi 6.000; taksiran jumlahnya 10.000, dekat dengan hasil sebenarnya 10.226.</p>
   </details>
 
   <details>
@@ -1551,27 +1403,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menaksir selisih sebagai bekal menguasai taksiran dengan pembulatan.</p>
+  <p>Setelah mempelajari subbab Menaksir selisih dalam bab Taksiran dengan pembulatan (Buku 07, Bab 10), pembaca mampu menyelesaikan soal “taksir jumlah 9.477 + 8.340 dengan membulatkan ke ribuan terdekat” hingga memperoleh 17.000, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti taksiran dengan pembulatan yang menjadi perhatian di sini ialah menaksir selisih</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 69516 ke ribuan terdekat" sampai memperoleh kunci 70000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Taksiran dengan pembulatan ditinjau khusus lewat menaksir selisih</li>
+    <li>Keterampilan menyelesaikan soal "taksir jumlah 9.477 + 8.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 17.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menaksir selisih dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Tekanan subbab ini ada pada menaksir selisih: Ilustrasinya, 48600 dibulatkan ke ribuan menjadi 49000 sebab sisanya melewati 500. Sisi khas menaksir selisih tampak ketika 47600 dibulatkan ke ribuan menjadi 48000 sebab sisanya melewati 500. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Untuk subbab menaksir selisih, gambaran pemakaiannya ialah: 7.096 dibulatkan menjadi 7.000 dan 7.534 menjadi 8.000; taksiran jumlahnya 15.000, dekat dengan hasil sebenarnya 14.630.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir selisih, langkah yang dilatih ialah: sisa sesudah ribuan ialah 916; dilanjutkan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 67000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pada subbab menaksir selisih, prosedur yang dipakai ialah: pertama 7.096 dibulatkan menjadi 7.000 dan 7.534 menjadi 8.000; berikutnya taksiran jumlahnya 15.000, dekat dengan hasil sebenarnya 14.630. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 66916 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 916; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 67000. Latihan: bulatkan 69516 ke ribuan terdekat. Kunci: 70000.</p>
+  <p>Contoh: taksir jumlah 7.096 + 7.534 dengan membulatkan ke ribuan terdekat. Pengerjaan: 7.096 dibulatkan menjadi 7.000 dan 7.534 menjadi 8.000; taksiran jumlahnya 15.000, dekat dengan hasil sebenarnya 14.630. Latihan: taksir jumlah 9.477 + 8.340 dengan membulatkan ke ribuan terdekat. Kunci: 17.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir selisih; pokok "Menilai kewajaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menaksir jumlah" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai kewajaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir selisih ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Cara yang benar diperlihatkan contoh subbab ini: taksir jumlah 7.096 + 7.534 dengan membulatkan ke ribuan terdekat — 7.096 dibulatkan menjadi 7.000 dan 7.534 menjadi 8.000; taksiran jumlahnya 15.000, dekat dengan hasil sebenarnya 14.630.</p>
   </details>
 
   <details>
@@ -1580,19 +1428,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menilai kewajaran sebagai bekal menguasai taksiran dengan pembulatan.</p>
+  <p>Bekal dari subbab Menilai kewajaran dalam bab Taksiran dengan pembulatan ialah kemampuan menyelesaikan soal “taksir jumlah 12.477 + 9.340 dengan membulatkan ke ribuan terdekat” hingga kunci 21.000, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti taksiran dengan pembulatan yang menjadi perhatian di sini ialah menilai kewajaran</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 70377 ke ribuan terdekat" sampai memperoleh kunci 70000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Taksiran dengan pembulatan dipersempit pada pokok menilai kewajaran</li>
+    <li>Keterampilan menyelesaikan soal "taksir jumlah 12.477 + 9.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 21.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menilai kewajaran dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Dalam subbab ini pengertian tersebut difokuskan pada menilai kewajaran: Ilustrasinya, 49600 dibulatkan ke ribuan menjadi 50000 sebab sisanya melewati 500.</p>
+  <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Pada subbab menilai kewajaran, ilustrasinya ialah: 10.233 dibulatkan menjadi 10.000 dan 7.801 menjadi 8.000; taksiran jumlahnya 18.000, dekat dengan hasil sebenarnya 18.034.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menilai kewajaran dapat dibaca dari contoh: pertama sisa sesudah ribuan ialah 777; berikutnya karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 68000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan subbab menilai kewajaran berjalan sebagai berikut: pertama 10.233 dibulatkan menjadi 10.000 dan 7.801 menjadi 8.000; berikutnya taksiran jumlahnya 18.000, dekat dengan hasil sebenarnya 18.034. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 67777 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 777; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 68000. Latihan: bulatkan 70377 ke ribuan terdekat. Kunci: 70000.</p>
+  <p>Contoh: taksir jumlah 10.233 + 7.801 dengan membulatkan ke ribuan terdekat. Pengerjaan: 10.233 dibulatkan menjadi 10.000 dan 7.801 menjadi 8.000; taksiran jumlahnya 18.000, dekat dengan hasil sebenarnya 18.034. Latihan: taksir jumlah 12.477 + 9.340 dengan membulatkan ke ribuan terdekat. Kunci: 21.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Memilih taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1607,27 +1453,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memilih taksiran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Subbab Memilih taksiran pada bab Taksiran dengan pembulatan melatih pembaca menyelesaikan “taksir jumlah 7.688 + 1.340 dengan membulatkan ke ribuan terdekat” sampai kunci 9.000 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok taksiran dengan pembulatan ditinjau khusus lewat memilih taksiran</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 58445 ke ribuan terdekat" sampai memperoleh kunci 58000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Taksiran dengan pembulatan yang menjadi perhatian di sini ialah memilih taksiran</li>
+    <li>Keterampilan menyelesaikan soal "taksir jumlah 7.688 + 1.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 9.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memilih taksiran dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada memilih taksiran: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Pembeda nyatanya terletak pada keadaan berikut: 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Keadaan itu dipakai untuk menunjukkan maksud memilih taksiran secara khusus. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
+  <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Dalam subbab memilih taksiran pengertian tersebut dipakai seperti ini: 4.137 dibulatkan menjadi 4.000 dan 8.356 menjadi 8.000; taksiran jumlahnya 12.000, dekat dengan hasil sebenarnya 12.493.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memilih taksiran, langkah yang dilatih ialah: sisa sesudah ribuan ialah 845; dilanjutkan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
+  <p>Langkah yang dilatih pada subbab memilih taksiran: pertama 4.137 dibulatkan menjadi 4.000 dan 8.356 menjadi 8.000; berikutnya taksiran jumlahnya 12.000, dekat dengan hasil sebenarnya 12.493. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 55845 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 845; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000. Latihan: bulatkan 58445 ke ribuan terdekat. Kunci: 58000.</p>
+  <p>Contoh: taksir jumlah 4.137 + 8.356 dengan membulatkan ke ribuan terdekat. Pengerjaan: 4.137 dibulatkan menjadi 4.000 dan 8.356 menjadi 8.000; taksiran jumlahnya 12.000, dekat dengan hasil sebenarnya 12.493. Latihan: taksir jumlah 7.688 + 1.340 dengan membulatkan ke ribuan terdekat. Kunci: 9.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memilih taksiran. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menilai kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih taksiran ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: taksir jumlah 4.137 + 8.356 dengan membulatkan ke ribuan terdekat — 4.137 dibulatkan menjadi 4.000 dan 8.356 menjadi 8.000; taksiran jumlahnya 12.000, dekat dengan hasil sebenarnya 12.493.</p>
   </details>
 
   <details>
@@ -1636,23 +1478,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pada akhir subbab Memeriksa hasil menaksir jumlah (Buku 07, Bab 10, bab Taksiran dengan pembulatan), pembaca dapat menuntaskan soal “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” dan memperoleh 13.000 tanpa menyalin contoh. Pada subbab Memeriksa hasil menaksir jumlah (Bab 10E, bab “Taksiran dengan pembulatan”), pembaca diajak menelaah latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” hingga memperoleh 13.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memilih taksiran” dan mendahului “Menerapkan Menaksir jumlah pada soal sehari-hari”, sehingga latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti taksiran dengan pembulatan yang menjadi perhatian di sini ialah memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 28065 ke ribuan terdekat" sampai memperoleh kunci 28000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Pengertian pokok bab Taksiran dengan pembulatan difokuskan pada memeriksa hasil menaksir jumlah</li>
+    <li>Keterampilan menyelesaikan soal "taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 13.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil menaksir jumlah dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hasil, pengertian pokok taksiran dengan pembulatan perlu ditegaskan lebih dulu. Pembulatan ke tempat tertentu melihat angka tepat di kanannya: lima atau lebih menaikkan, di bawah lima menurunkan. Ilustrasinya, 58600 dibulatkan ke ribuan menjadi 59000 sebab sisanya melewati 500.</p>
+  <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Subbab memeriksa hasil menaksir jumlah memperlihatkan pengertian itu lewat pengerjaan berikut: 7.274 dibulatkan menjadi 7.000 dan 9.623 menjadi 10.000; taksiran jumlahnya 17.000, dekat dengan hasil sebenarnya 16.897; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Pada subbab Memeriksa hasil menaksir jumlah (Bab 10E, bab “Taksiran dengan pembulatan”), pembaca diajak menelaah latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” hingga memperoleh 13.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memilih taksiran” dan mendahului “Menerapkan Menaksir jumlah pada soal sehari-hari”, sehingga latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: sisa sesudah ribuan ialah 465; dilanjutkan karena di bawah 500, ribuan dipertahankan, hasilnya 25000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pengerjaan subbab memeriksa hasil menaksir jumlah disusun begini: pertama 7.274 dibulatkan menjadi 7.000 dan 9.623 menjadi 10.000; berikutnya taksiran jumlahnya 17.000, dekat dengan hasil sebenarnya 16.897. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik. Pada subbab Memeriksa hasil menaksir jumlah (Bab 10E, bab “Taksiran dengan pembulatan”), pembaca diajak menelaah latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” hingga memperoleh 13.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memilih taksiran” dan mendahului “Menerapkan Menaksir jumlah pada soal sehari-hari”, sehingga latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 25465 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 465; karena di bawah 500, ribuan dipertahankan, hasilnya 25000. Latihan: bulatkan 28065 ke ribuan terdekat. Kunci: 28000.</p>
+  <p>Contoh: taksir jumlah 7.274 + 9.623 dengan membulatkan ke ribuan terdekat. Pengerjaan: 7.274 dibulatkan menjadi 7.000 dan 9.623 menjadi 10.000; taksiran jumlahnya 17.000, dekat dengan hasil sebenarnya 16.897; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat. Kunci: 13.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Menaksir jumlah pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Menaksir jumlah pada soal sehari-hari" sengaja ditunda ke subbab berikutnya. Pada subbab Memeriksa hasil menaksir jumlah (Bab 10E, bab “Taksiran dengan pembulatan”), pembaca diajak menelaah latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” hingga memperoleh 13.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memilih taksiran” dan mendahului “Menerapkan Menaksir jumlah pada soal sehari-hari”, sehingga latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memilih taksiran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Menaksir jumlah pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Memilih taksiran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Menaksir jumlah pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Memeriksa hasil menaksir jumlah (Bab 10E, bab “Taksiran dengan pembulatan”), pembaca diajak menelaah latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” hingga memperoleh 13.000, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memilih taksiran” dan mendahului “Menerapkan Menaksir jumlah pada soal sehari-hari”, sehingga latihan “taksir jumlah 10.899 + 2.340 dengan membulatkan ke ribuan terdekat” berkunci 13.000 menjadi penanda khasnya.</p>
   
 
   </details>
@@ -1663,27 +1503,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menaksir jumlah pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Menerapkan Menaksir jumlah pada soal sehari-hari dalam bab Taksiran dengan pembulatan (Buku 07, Bab 10), pembaca mampu menyelesaikan soal “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” hingga memperoleh 9.000, dengan langkah yang sesuai pokok subbab ini. Khusus subbab Menerapkan Menaksir jumlah pada soal sehari-hari (Bab 10F, bab “Taksiran dengan pembulatan”), penekanannya terletak pada latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” yang kunci akhirnya 9.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memeriksa hasil menaksir jumlah” dan mendahului “Memeriksa hasil pekerjaan tentang Menaksir jumlah”, sehingga latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok taksiran dengan pembulatan ditinjau khusus lewat penerapan Menaksir jumlah pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 50087 ke ribuan terdekat" sampai memperoleh kunci 50000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Gagasan utama bab Taksiran dengan pembulatan ditinjau khusus lewat menerapkan Menaksir jumlah pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 9.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Menaksir jumlah pada soal sehari-hari dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menaksir jumlah pada soal sehari-hari: Ilustrasinya, 56600 dibulatkan ke ribuan menjadi 57000 sebab sisanya melewati 500. Pembeda nyatanya terletak pada keadaan berikut: 27600 dibulatkan ke ribuan menjadi 28000 sebab sisanya melewati 500. Keadaan itu dipakai untuk menunjukkan maksud penerapan Menaksir jumlah pada soal sehari-hari secara khusus.</p>
+  <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Untuk subbab menerapkan Menaksir jumlah pada soal sehari-hari, gambaran pemakaiannya ialah: 2.411 dibulatkan menjadi 2.000 dan 9.178 menjadi 9.000; taksiran jumlahnya 11.000, dekat dengan hasil sebenarnya 11.589. Khusus subbab Menerapkan Menaksir jumlah pada soal sehari-hari (Bab 10F, bab “Taksiran dengan pembulatan”), penekanannya terletak pada latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” yang kunci akhirnya 9.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memeriksa hasil menaksir jumlah” dan mendahului “Memeriksa hasil pekerjaan tentang Menaksir jumlah”, sehingga latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Menaksir jumlah pada soal sehari-hari berjalan runtut: diawali sisa sesudah ribuan ialah 487; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 47000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab menerapkan Menaksir jumlah pada soal sehari-hari, prosedur yang dipakai ialah: pertama 2.411 dibulatkan menjadi 2.000 dan 9.178 menjadi 9.000; berikutnya taksiran jumlahnya 11.000, dekat dengan hasil sebenarnya 11.589. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai. Khusus subbab Menerapkan Menaksir jumlah pada soal sehari-hari (Bab 10F, bab “Taksiran dengan pembulatan”), penekanannya terletak pada latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” yang kunci akhirnya 9.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memeriksa hasil menaksir jumlah” dan mendahului “Memeriksa hasil pekerjaan tentang Menaksir jumlah”, sehingga latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 47487 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 487; karena di bawah 500, ribuan dipertahankan, hasilnya 47000. Latihan: bulatkan 50087 ke ribuan terdekat. Kunci: 50000.</p>
+  <p>Contoh: Nia di kebun sekolah menjumpai keadaan yang berkaitan dengan subbab ini: taksir jumlah 2.411 + 9.178 dengan membulatkan ke ribuan terdekat. Pengerjaan: 2.411 dibulatkan menjadi 2.000 dan 9.178 menjadi 9.000; taksiran jumlahnya 11.000, dekat dengan hasil sebenarnya 11.589. Latihan: Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat. Kunci: 9.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Menaksir jumlah pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menaksir jumlah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada penerapan Menaksir jumlah pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menaksir jumlah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Menerapkan Menaksir jumlah pada soal sehari-hari (Bab 10F, bab “Taksiran dengan pembulatan”), penekanannya terletak pada latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” yang kunci akhirnya 9.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memeriksa hasil menaksir jumlah” dan mendahului “Memeriksa hasil pekerjaan tentang Menaksir jumlah”, sehingga latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menaksir jumlah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menaksir jumlah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menerapkan Menaksir jumlah pada soal sehari-hari (Bab 10F, bab “Taksiran dengan pembulatan”), penekanannya terletak pada latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” yang kunci akhirnya 9.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memeriksa hasil menaksir jumlah” dan mendahului “Memeriksa hasil pekerjaan tentang Menaksir jumlah”, sehingga latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000 menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menaksir jumlah pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Cara yang benar diperlihatkan contoh subbab ini: Nia di kebun sekolah menjumpai keadaan yang berkaitan dengan subbab ini: taksir jumlah 2.411 + 9.178 dengan membulatkan ke ribuan terdekat — 2.411 dibulatkan menjadi 2.000 dan 9.178 menjadi 9.000; taksiran jumlahnya 11.000, dekat dengan hasil sebenarnya 11.589. Khusus subbab Menerapkan Menaksir jumlah pada soal sehari-hari (Bab 10F, bab “Taksiran dengan pembulatan”), penekanannya terletak pada latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” yang kunci akhirnya 9.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memeriksa hasil menaksir jumlah” dan mendahului “Memeriksa hasil pekerjaan tentang Menaksir jumlah”, sehingga latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000 menjadi penanda khasnya.</p>
   </details>
 
   <details>
@@ -1692,27 +1528,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Menaksir jumlah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Memeriksa hasil pekerjaan tentang Menaksir jumlah dalam bab Taksiran dengan pembulatan ialah kemampuan menyelesaikan soal “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” hingga kunci 11.000, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama taksiran dengan pembulatan dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menaksir jumlah</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 39206 ke ribuan terdekat" sampai memperoleh kunci 39000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Taksiran dengan pembulatan dipersempit pada pokok memeriksa hasil pekerjaan tentang Menaksir jumlah</li>
+    <li>Keterampilan menyelesaikan soal "periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 11.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil pekerjaan tentang Menaksir jumlah dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Menaksir jumlah, pengertian pokok taksiran dengan pembulatan perlu ditegaskan lebih dulu. Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Ilustrasinya, 57600 dibulatkan ke ribuan menjadi 58000 sebab sisanya melewati 500.</p>
+  <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Pada subbab memeriksa hasil pekerjaan tentang Menaksir jumlah, ilustrasinya ialah: 5.548 dibulatkan menjadi 6.000 dan 1.445 menjadi 1.000; taksiran jumlahnya 7.000, dekat dengan hasil sebenarnya 6.993; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Menaksir jumlah berjalan runtut: diawali sisa sesudah ribuan ialah 606; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 37000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab memeriksa hasil pekerjaan tentang Menaksir jumlah berjalan sebagai berikut: pertama 5.548 dibulatkan menjadi 6.000 dan 1.445 menjadi 1.000; berikutnya taksiran jumlahnya 7.000, dekat dengan hasil sebenarnya 6.993. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 36606 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 606; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 37000. Latihan: bulatkan 39206 ke ribuan terdekat. Kunci: 39000.</p>
+  <p>Contoh: periksa pengerjaan siswa berikut tentang pokok subbab ini: taksir jumlah 5.548 + 1.445 dengan membulatkan ke ribuan terdekat. Pengerjaan: 5.548 dibulatkan menjadi 6.000 dan 1.445 menjadi 1.000; taksiran jumlahnya 7.000, dekat dengan hasil sebenarnya 6.993; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar. Latihan: periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat. Kunci: 11.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah; sambungan materinya diteruskan pada bab berikutnya, "Pengenalan notasi ilmiah".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "penerapan Menaksir jumlah pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengenalan notasi ilmiah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Contoh subbab ini menunjukkan cara yang benar: periksa pengerjaan siswa berikut tentang pokok subbab ini: taksir jumlah 5.548 + 1.445 dengan membulatkan ke ribuan terdekat — 5.548 dibulatkan menjadi 6.000 dan 1.445 menjadi 1.000; taksiran jumlahnya 7.000, dekat dengan hasil sebenarnya 6.993; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar.</p>
   </details>
 
 </details>
@@ -1728,27 +1560,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pangkat sepuluh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Mengenal pangkat sepuluh dalam bab Pengenalan notasi ilmiah (Buku 07, Bab 11), pembaca mampu menyelesaikan soal “tuliskan 300.000.000.000 dalam notasi ilmiah” hingga memperoleh 3 × 10^11, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pengenalan notasi ilmiah dibedah dari sisi pangkat sepuluh</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 35000000 dalam notasi ilmiah" sampai memperoleh kunci 3</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Pengenalan notasi ilmiah ditinjau khusus lewat mengenal pangkat sepuluh</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 300.000.000.000 dalam notasi ilmiah" sampai memperoleh kunci 3 × 10^11</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal pangkat sepuluh dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Dalam subbab ini pengertian tersebut difokuskan pada pangkat sepuluh: Ilustrasinya, 5600000 ditulis 5.6×10 pangkat 6.</p>
+  <p>Notasi ilmiah menulis bilangan besar sebagai hasil kali bilangan antara 1 dan 10 dengan pangkat sepuluh, misalnya 4.500.000 = 4,5 × 10^6; banyak angka sesudah koma menunjukkan pangkatnya. Untuk subbab mengenal pangkat sepuluh, gambaran pemakaiannya ialah: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 2.000.000.000.000 = 2 × 10^12.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pangkat sepuluh mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma sampai diperoleh 3.5 yang terletak antara 1 dan 10; sesudah itu koma bergeser 6 tempat, jadi 3500000 = 3.5×10 pangkat 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab mengenal pangkat sepuluh, prosedur yang dipakai ialah: pertama geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 2.000.000.000.000 = 2 × 10^12. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 3500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 3.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 3500000 = 3.5×10 pangkat 6. Latihan: tuliskan 35000000 dalam notasi ilmiah. Kunci: 3.5×10 pangkat 7.</p>
+  <p>Contoh: tuliskan 2.000.000.000.000 dalam notasi ilmiah. Pengerjaan: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 2.000.000.000.000 = 2 × 10^12. Latihan: tuliskan 300.000.000.000 dalam notasi ilmiah. Kunci: 3 × 10^11.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya pangkat sepuluh. Materi "Menulis bilangan besar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menulis bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pangkat sepuluh ialah menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Obatnya, pengerjaan 5×10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menulis pangkat sepuluh dari banyaknya nol saja tanpa memeriksa posisi koma pada 2.000.000.000.000. Cara yang benar diperlihatkan contoh subbab ini: tuliskan 2.000.000.000.000 dalam notasi ilmiah — geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 2.000.000.000.000 = 2 × 10^12.</p>
   </details>
 
   <details>
@@ -1757,19 +1585,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis bilangan besar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Bekal dari subbab Menulis bilangan besar dalam bab Pengenalan notasi ilmiah ialah kemampuan menyelesaikan soal “tuliskan 600.000.000.000 dalam notasi ilmiah” hingga kunci 6 × 10^11, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pengenalan notasi ilmiah yang menjadi perhatian di sini ialah menulis bilangan besar</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 57000000 dalam notasi ilmiah" sampai memperoleh kunci 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Pengenalan notasi ilmiah dipersempit pada pokok menulis bilangan besar</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 600.000.000.000 dalam notasi ilmiah" sampai memperoleh kunci 6 × 10^11</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menulis bilangan besar dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bilangan sangat besar dan sangat kecil dipadatkan penulisannya memakai pangkat sepuluh. Pada subbab ini tekanan diberikan pada menulis bilangan besar: Ilustrasinya, 4900000 ditulis 4.9×10 pangkat 6.</p>
+  <p>Notasi ilmiah menulis bilangan besar sebagai hasil kali bilangan antara 1 dan 10 dengan pangkat sepuluh, misalnya 4.500.000 = 4,5 × 10^6; banyak angka sesudah koma menunjukkan pangkatnya. Pada subbab menulis bilangan besar, ilustrasinya ialah: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 50.000 = 5 × 10^4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis bilangan besar dapat dibaca dari contoh: pertama geser koma sampai diperoleh 5.7 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 5700000 = 5.7×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan subbab menulis bilangan besar berjalan sebagai berikut: pertama geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 50.000 = 5 × 10^4. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 5700000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.7 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5700000 = 5.7×10 pangkat 6. Latihan: tuliskan 57000000 dalam notasi ilmiah. Kunci: 5.7×10 pangkat 7.</p>
+  <p>Contoh: tuliskan 50.000 dalam notasi ilmiah. Pengerjaan: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 50.000 = 5 × 10^4. Latihan: tuliskan 600.000.000.000 dalam notasi ilmiah. Kunci: 6 × 10^11.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis bilangan besar; pokok "Menulis bilangan kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1784,27 +1610,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis bilangan kecil secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab Menulis bilangan kecil pada bab Pengenalan notasi ilmiah melatih pembaca menyelesaikan “tuliskan 9.000.000.000.000 dalam notasi ilmiah” sampai kunci 9 × 10^12 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok pengenalan notasi ilmiah ditinjau khusus lewat menulis bilangan kecil</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 55000000 dalam notasi ilmiah" sampai memperoleh kunci 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Pengenalan notasi ilmiah yang menjadi perhatian di sini ialah menulis bilangan kecil</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 9.000.000.000.000 dalam notasi ilmiah" sampai memperoleh kunci 9 × 10^12</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menulis bilangan kecil dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis bilangan kecil, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Ilustrasinya, 2800000 ditulis 2.8×10 pangkat 6. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
+  <p>Notasi ilmiah menulis bilangan besar sebagai hasil kali bilangan antara 1 dan 10 dengan pangkat sepuluh, misalnya 4.500.000 = 4,5 × 10^6; banyak angka sesudah koma menunjukkan pangkatnya. Dalam subbab menulis bilangan kecil pengertian tersebut dipakai seperti ini: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 800.000 = 8 × 10^5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis bilangan kecil mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; sesudah itu koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
+  <p>Langkah yang dilatih pada subbab menulis bilangan kecil: pertama geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 800.000 = 8 × 10^5. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 5500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6. Latihan: tuliskan 55000000 dalam notasi ilmiah. Kunci: 5.5×10 pangkat 7.</p>
+  <p>Contoh: tuliskan 800.000 dalam notasi ilmiah. Pengerjaan: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 800.000 = 8 × 10^5. Latihan: tuliskan 9.000.000.000.000 dalam notasi ilmiah. Kunci: 9 × 10^12.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis bilangan kecil; pokok "Mengubah ke bentuk biasa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menulis bilangan besar" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengubah ke bentuk biasa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis bilangan kecil karena menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Pada pengerjaan 5×10 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah menulis pangkat sepuluh dari banyaknya nol saja tanpa memeriksa posisi koma pada 800.000. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: tuliskan 800.000 dalam notasi ilmiah — geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 800.000 = 8 × 10^5.</p>
   </details>
 
   <details>
@@ -1813,27 +1635,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil mengubah ke bentuk biasa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pada akhir subbab Mengubah ke bentuk biasa (Buku 07, Bab 11, bab Pengenalan notasi ilmiah), pembaca dapat menuntaskan soal “tuliskan 4.000.000.000.000 dalam notasi ilmiah” dan memperoleh 4 × 10^12 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama pengenalan notasi ilmiah dibedah dari sisi mengubah ke bentuk biasa</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 59000000 dalam notasi ilmiah" sampai memperoleh kunci 5</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Pengenalan notasi ilmiah difokuskan pada mengubah ke bentuk biasa</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 4.000.000.000.000 dalam notasi ilmiah" sampai memperoleh kunci 4 × 10^12</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengubah ke bentuk biasa dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami mengubah ke bentuk biasa, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Bilangan sangat besar dan sangat kecil dipadatkan penulisannya memakai pangkat sepuluh. Ilustrasinya, 3400000 ditulis 3.4×10 pangkat 6.</p>
+  <p>Notasi ilmiah menulis bilangan besar sebagai hasil kali bilangan antara 1 dan 10 dengan pangkat sepuluh, misalnya 4.500.000 = 4,5 × 10^6; banyak angka sesudah koma menunjukkan pangkatnya. Subbab mengubah ke bentuk biasa memperlihatkan pengertian itu lewat pengerjaan berikut: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 3.000.000 = 3 × 10^6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada mengubah ke bentuk biasa dapat dibaca dari contoh: pertama geser koma sampai diperoleh 5.9 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 5900000 = 5.9×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pengerjaan subbab mengubah ke bentuk biasa disusun begini: pertama geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 3.000.000 = 3 × 10^6. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 5900000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.9 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5900000 = 5.9×10 pangkat 6. Latihan: tuliskan 59000000 dalam notasi ilmiah. Kunci: 5.9×10 pangkat 7.</p>
+  <p>Contoh: tuliskan 3.000.000 dalam notasi ilmiah. Pengerjaan: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 3.000.000 = 3 × 10^6. Latihan: tuliskan 4.000.000.000.000 dalam notasi ilmiah. Kunci: 4 × 10^12.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengubah ke bentuk biasa; kelanjutannya pada "Membandingkan dua bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Menulis bilangan kecil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dua bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab mengubah ke bentuk biasa adalah menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9×10 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah menulis pangkat sepuluh dari banyaknya nol saja tanpa memeriksa posisi koma pada 3.000.000. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: tuliskan 3.000.000 dalam notasi ilmiah — geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 3.000.000 = 3 × 10^6.</p>
   </details>
 
   <details>
@@ -1842,27 +1660,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membandingkan dua bilangan secara berurutan dan tidak melompat langkah.</p>
+  <p>Setelah mempelajari subbab Membandingkan dua bilangan dalam bab Pengenalan notasi ilmiah (Buku 07, Bab 11), pembaca mampu menyelesaikan soal “tuliskan 70.000 dalam notasi ilmiah” hingga memperoleh 7 × 10^4, dengan langkah yang sesuai pokok subbab ini. Fokus subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) adalah menguji latihan “tuliskan 70.000 dalam notasi ilmiah” dengan kunci 7 × 10^4; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) menutup pembahasan lewat latihan “tuliskan 70.000 dalam notasi ilmiah” yang berakhir pada 7 × 10^4, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”), pembaca diajak menelaah latihan “tuliskan 70.000 dalam notasi ilmiah” hingga memperoleh 7 × 10^4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti pengenalan notasi ilmiah yang menjadi perhatian di sini ialah membandingkan dua bilangan</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan 63000000 dalam notasi ilmiah" sampai memperoleh kunci 6</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Pengenalan notasi ilmiah ditinjau khusus lewat membandingkan dua bilangan</li>
+    <li>Keterampilan menyelesaikan soal "tuliskan 70.000 dalam notasi ilmiah" sampai memperoleh kunci 7 × 10^4</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membandingkan dua bilangan dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membandingkan dua bilangan, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Ilustrasinya, 5400000 ditulis 5.4×10 pangkat 6.</p>
+  <p>Notasi ilmiah menulis bilangan besar sebagai hasil kali bilangan antara 1 dan 10 dengan pangkat sepuluh, misalnya 4.500.000 = 4,5 × 10^6; banyak angka sesudah koma menunjukkan pangkatnya. Untuk subbab membandingkan dua bilangan, gambaran pemakaiannya ialah: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 60.000.000 = 6 × 10^7. Fokus subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) adalah menguji latihan “tuliskan 70.000 dalam notasi ilmiah” dengan kunci 7 × 10^4; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) menutup pembahasan lewat latihan “tuliskan 70.000 dalam notasi ilmiah” yang berakhir pada 7 × 10^4, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”), pembaca diajak menelaah latihan “tuliskan 70.000 dalam notasi ilmiah” hingga memperoleh 7 × 10^4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada membandingkan dua bilangan dapat dibaca dari contoh: pertama geser koma sampai diperoleh 6.3 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 6300000 = 6.3×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pada subbab membandingkan dua bilangan, prosedur yang dipakai ialah: pertama geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 60.000.000 = 6 × 10^7. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai. Fokus subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) adalah menguji latihan “tuliskan 70.000 dalam notasi ilmiah” dengan kunci 7 × 10^4; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) menutup pembahasan lewat latihan “tuliskan 70.000 dalam notasi ilmiah” yang berakhir pada 7 × 10^4, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”), pembaca diajak menelaah latihan “tuliskan 70.000 dalam notasi ilmiah” hingga memperoleh 7 × 10^4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 6300000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 6.3 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 6300000 = 6.3×10 pangkat 6. Latihan: tuliskan 63000000 dalam notasi ilmiah. Kunci: 6.3×10 pangkat 7.</p>
+  <p>Contoh: tuliskan 60.000.000 dalam notasi ilmiah. Pengerjaan: geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 60.000.000 = 6 × 10^7. Latihan: tuliskan 70.000 dalam notasi ilmiah. Kunci: 7 × 10^4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada tabel dan laporan".</p>
+  <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada tabel dan laporan". Fokus subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) adalah menguji latihan “tuliskan 70.000 dalam notasi ilmiah” dengan kunci 7 × 10^4; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) menutup pembahasan lewat latihan “tuliskan 70.000 dalam notasi ilmiah” yang berakhir pada 7 × 10^4, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”), pembaca diajak menelaah latihan “tuliskan 70.000 dalam notasi ilmiah” hingga memperoleh 7 × 10^4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengubah ke bentuk biasa" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan pada tabel dan laporan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Mengubah ke bentuk biasa" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan pada tabel dan laporan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) adalah menguji latihan “tuliskan 70.000 dalam notasi ilmiah” dengan kunci 7 × 10^4; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) menutup pembahasan lewat latihan “tuliskan 70.000 dalam notasi ilmiah” yang berakhir pada 7 × 10^4, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”), pembaca diajak menelaah latihan “tuliskan 70.000 dalam notasi ilmiah” hingga memperoleh 7 × 10^4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua bilangan ialah menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Karena itu hasil pengerjaan 3×10 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menulis pangkat sepuluh dari banyaknya nol saja tanpa memeriksa posisi koma pada 60.000.000. Cara yang benar diperlihatkan contoh subbab ini: tuliskan 60.000.000 dalam notasi ilmiah — geser koma sesudah angka pertama dan hitung banyak lompatan tempatnya: 60.000.000 = 6 × 10^7. Fokus subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) adalah menguji latihan “tuliskan 70.000 dalam notasi ilmiah” dengan kunci 7 × 10^4; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”) menutup pembahasan lewat latihan “tuliskan 70.000 dalam notasi ilmiah” yang berakhir pada 7 × 10^4, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Pada subbab Membandingkan dua bilangan (Bab 11E, bab “Pengenalan notasi ilmiah”), pembaca diajak menelaah latihan “tuliskan 70.000 dalam notasi ilmiah” hingga memperoleh 7 × 10^4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4. Dalam rangkaian bab Pengenalan notasi ilmiah, subbab ini menyambung “Mengubah ke bentuk biasa” dan mendahului “bab berikutnya”, sehingga latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “tuliskan 70.000 dalam notasi ilmiah” berkunci 7 × 10^4.</p>
   </details>
 
 </details>
@@ -1878,19 +1692,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca tabel dengan tepat, sebagai bagian dari penguasaan bilangan pada tabel dan laporan.</p>
+  <p>Bekal dari subbab Membaca tabel dalam bab Bilangan pada tabel dan laporan ialah kemampuan menyelesaikan soal “pada tabel tertulis 10.900 kg dan 3.025 kg; berapa selisihnya” hingga kunci 7.875 kg, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama bilangan pada tabel dan laporan dibedah dari sisi membaca tabel</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 827308062" sampai memperoleh kunci "delapan ratus dua puluh tujuh juta tiga ratus delapan ribu enam puluh dua"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
-  </ul>
+  <li>Bahasan bab Bilangan pada tabel dan laporan dipersempit pada pokok membaca tabel</li>
+    <li>Keterampilan menyelesaikan soal "pada tabel tertulis 10.900 kg dan 3.025 kg; berapa selisihnya" sampai memperoleh kunci 7.875 kg</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membaca tabel dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami membaca tabel, pengertian pokok bilangan pada tabel dan laporan perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 544203 dibaca "lima ratus empat puluh empat ribu dua ratus tiga" dengan kelompok ribu 544.</p>
+  <p>Bilangan pada tabel dan laporan dibaca dengan memperhatikan satuan pada kepala kolom; angka yang sama dapat berarti ribu atau juta bergantung satuan yang tertulis. Pada subbab membaca tabel, ilustrasinya ialah: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 9.300 − 9.450 = -150 kg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membaca tabel mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 827 juta, 208 ribu, dan 62 satuan; sesudah itu bacanya "delapan ratus dua puluh tujuh juta dua ratus delapan ribu enam puluh dua"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Urutan pengerjaan subbab membaca tabel berjalan sebagai berikut: pertama perhatikan satuan kg pada kepala kolom, lalu kurangkan: 9.300 − 9.450 = -150 kg. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 827208062. Pengerjaan: pecah menjadi kelompok 827 juta, 208 ribu, dan 62 satuan; bacanya "delapan ratus dua puluh tujuh juta dua ratus delapan ribu enam puluh dua". Latihan: bacalah 827308062. Kunci: "delapan ratus dua puluh tujuh juta tiga ratus delapan ribu enam puluh dua".</p>
+  <p>Contoh: pada tabel tertulis hasil panen 9.300 kg dan 9.450 kg; berapa selisihnya. Pengerjaan: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 9.300 − 9.450 = -150 kg. Latihan: pada tabel tertulis 10.900 kg dan 3.025 kg; berapa selisihnya. Kunci: 7.875 kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca tabel; pokok "Memperhatikan satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1905,19 +1717,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa memperhatikan satuan dengan tepat, sebagai bagian dari penguasaan bilangan pada tabel dan laporan.</p>
+  <p>Subbab Memperhatikan satuan pada bab Bilangan pada tabel dan laporan melatih pembaca menyelesaikan “pada tabel tertulis 5.100 kg dan 4.025 kg; berapa selisihnya” sampai kunci 1.075 kg diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti bilangan pada tabel dan laporan yang menjadi perhatian di sini ialah memperhatikan satuan</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 348203074" sampai memperoleh kunci "tiga ratus empat puluh delapan juta dua ratus tiga ribu tujuh puluh empat"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Bilangan pada tabel dan laporan yang menjadi perhatian di sini ialah memperhatikan satuan</li>
+    <li>Keterampilan menyelesaikan soal "pada tabel tertulis 5.100 kg dan 4.025 kg; berapa selisihnya" sampai memperoleh kunci 1.075 kg</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memperhatikan satuan dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Dalam subbab ini pengertian tersebut difokuskan pada memperhatikan satuan: Ilustrasinya, 527707 dibaca "lima ratus dua puluh tujuh ribu tujuh ratus tujuh" dengan kelompok ribu 527.</p>
+  <p>Bilangan pada tabel dan laporan dibaca dengan memperhatikan satuan pada kepala kolom; angka yang sama dapat berarti ribu atau juta bergantung satuan yang tertulis. Dalam subbab memperhatikan satuan pengertian tersebut dipakai seperti ini: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 4.400 − 1.200 = 3.200 kg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memperhatikan satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 348 juta, 103 ribu, dan 74 satuan; sesudah itu bacanya "tiga ratus empat puluh delapan juta seratus tiga ribu tujuh puluh empat"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah yang dilatih pada subbab memperhatikan satuan: pertama perhatikan satuan kg pada kepala kolom, lalu kurangkan: 4.400 − 1.200 = 3.200 kg. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 348103074. Pengerjaan: pecah menjadi kelompok 348 juta, 103 ribu, dan 74 satuan; bacanya "tiga ratus empat puluh delapan juta seratus tiga ribu tujuh puluh empat". Latihan: bacalah 348203074. Kunci: "tiga ratus empat puluh delapan juta dua ratus tiga ribu tujuh puluh empat".</p>
+  <p>Contoh: pada tabel tertulis hasil panen 4.400 kg dan 1.200 kg; berapa selisihnya. Pengerjaan: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 4.400 − 1.200 = 3.200 kg. Latihan: pada tabel tertulis 5.100 kg dan 4.025 kg; berapa selisihnya. Kunci: 1.075 kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memperhatikan satuan; pokok "Angka nol pada tabel" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1932,19 +1742,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup angka nol pada tabel sebagai bekal menguasai bilangan pada tabel dan laporan.</p>
+  <p>Pada akhir subbab Mengenal angka nol pada tabel (Buku 07, Bab 12, bab Bilangan pada tabel dan laporan), pembaca dapat menuntaskan soal “pada tabel tertulis 8.100 kg dan 5.025 kg; berapa selisihnya” dan memperoleh 3.075 kg tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok bilangan pada tabel dan laporan ditinjau khusus lewat angka nol pada tabel</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 853808035" sampai memperoleh kunci "delapan ratus lima puluh tiga juta delapan ratus delapan ribu tiga puluh lima"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
-  </ul>
+  <li>Pengertian pokok bab Bilangan pada tabel dan laporan difokuskan pada mengenal angka nol pada tabel</li>
+    <li>Keterampilan menyelesaikan soal "pada tabel tertulis 8.100 kg dan 5.025 kg; berapa selisihnya" sampai memperoleh kunci 3.075 kg</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal angka nol pada tabel dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada angka nol pada tabel: Ilustrasinya, 348608 dibaca "tiga ratus empat puluh delapan ribu enam ratus delapan" dengan kelompok ribu 348.</p>
+  <p>Bilangan pada tabel dan laporan dibaca dengan memperhatikan satuan pada kepala kolom; angka yang sama dapat berarti ribu atau juta bergantung satuan yang tertulis. Subbab mengenal angka nol pada tabel memperlihatkan pengertian itu lewat pengerjaan berikut: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 7.500 − 1.350 = 6.150 kg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada angka nol pada tabel dapat dibaca dari contoh: pertama pecah menjadi kelompok 853 juta, 708 ribu, dan 35 satuan; berikutnya bacanya "delapan ratus lima puluh tiga juta tujuh ratus delapan ribu tiga puluh lima"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pengerjaan subbab mengenal angka nol pada tabel disusun begini: pertama perhatikan satuan kg pada kepala kolom, lalu kurangkan: 7.500 − 1.350 = 6.150 kg. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 853708035. Pengerjaan: pecah menjadi kelompok 853 juta, 708 ribu, dan 35 satuan; bacanya "delapan ratus lima puluh tiga juta tujuh ratus delapan ribu tiga puluh lima". Latihan: bacalah 853808035. Kunci: "delapan ratus lima puluh tiga juta delapan ratus delapan ribu tiga puluh lima".</p>
+  <p>Contoh: pada tabel tertulis hasil panen 7.500 kg dan 1.350 kg; berapa selisihnya. Pengerjaan: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 7.500 − 1.350 = 6.150 kg. Latihan: pada tabel tertulis 8.100 kg dan 5.025 kg; berapa selisihnya. Kunci: 3.075 kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya angka nol pada tabel. Materi "Kesalahan membaca" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1959,19 +1767,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa kesalahan membaca dengan tepat, sebagai bagian dari penguasaan bilangan pada tabel dan laporan.</p>
+  <p>Setelah mempelajari subbab Kesalahan membaca dalam bab Bilangan pada tabel dan laporan (Buku 07, Bab 12), pembaca mampu menyelesaikan soal “pada tabel tertulis 3.200 kg dan 6.025 kg; berapa selisihnya” hingga memperoleh -2.825 kg, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti bilangan pada tabel dan laporan yang menjadi perhatian di sini ialah kesalahan membaca</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 429904092" sampai memperoleh kunci "empat ratus dua puluh sembilan juta sembilan ratus empat ribu sembilan puluh dua"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
+  <li>Gagasan utama bab Bilangan pada tabel dan laporan ditinjau khusus lewat kesalahan membaca</li>
+    <li>Keterampilan menyelesaikan soal "pada tabel tertulis 3.200 kg dan 6.025 kg; berapa selisihnya" sampai memperoleh kunci -2.825 kg</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok kesalahan membaca dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami kesalahan membaca, pengertian pokok bilangan pada tabel dan laporan perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 845605 dibaca "delapan ratus empat puluh lima ribu enam ratus lima" dengan kelompok ribu 845.</p>
+  <p>Bilangan pada tabel dan laporan dibaca dengan memperhatikan satuan pada kepala kolom; angka yang sama dapat berarti ribu atau juta bergantung satuan yang tertulis. Untuk subbab kesalahan membaca, gambaran pemakaiannya ialah: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 2.600 − 2.100 = 500 kg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur kesalahan membaca mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 429 juta, 804 ribu, dan 92 satuan; sesudah itu bacanya "empat ratus dua puluh sembilan juta delapan ratus empat ribu sembilan puluh dua"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab kesalahan membaca, prosedur yang dipakai ialah: pertama perhatikan satuan kg pada kepala kolom, lalu kurangkan: 2.600 − 2.100 = 500 kg. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 429804092. Pengerjaan: pecah menjadi kelompok 429 juta, 804 ribu, dan 92 satuan; bacanya "empat ratus dua puluh sembilan juta delapan ratus empat ribu sembilan puluh dua". Latihan: bacalah 429904092. Kunci: "empat ratus dua puluh sembilan juta sembilan ratus empat ribu sembilan puluh dua".</p>
+  <p>Contoh: pada tabel tertulis hasil panen 2.600 kg dan 2.100 kg; berapa selisihnya. Pengerjaan: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 2.600 − 2.100 = 500 kg. Latihan: pada tabel tertulis 3.200 kg dan 6.025 kg; berapa selisihnya. Kunci: -2.825 kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kesalahan membaca. Materi "Menulis ringkas" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1986,23 +1792,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menulis ringkas secara berurutan dan tidak melompat langkah.</p>
+  <p>Bekal dari subbab Menulis ringkas dalam bab Bilangan pada tabel dan laporan ialah kemampuan menyelesaikan soal “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” hingga kunci -825 kg, dikerjakan runtut sesuai pokoknya. Khusus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), penekanannya terletak pada latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” yang kunci akhirnya -825 kg; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Pada subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), pembaca diajak menelaah latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” hingga memperoleh -825 kg, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Fokus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”) adalah menguji latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” dengan kunci -825 kg; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama bilangan pada tabel dan laporan dibedah dari sisi menulis ringkas</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh enam juta empat ratus sebelas ribu empat puluh enam" sebagai lambang" sampai memperoleh kunci 36411046</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Bilangan pada tabel dan laporan dipersempit pada pokok menulis ringkas</li>
+    <li>Keterampilan menyelesaikan soal "pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya" sampai memperoleh kunci -825 kg</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menulis ringkas dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Pada subbab ini tekanan diberikan pada menulis ringkas: Ilustrasinya, 728608 dibaca "tujuh ratus dua puluh delapan ribu enam ratus delapan" dengan kelompok ribu 728.</p>
+  <p>Bilangan pada tabel dan laporan dibaca dengan memperhatikan satuan pada kepala kolom; angka yang sama dapat berarti ribu atau juta bergantung satuan yang tertulis. Pada subbab menulis ringkas, ilustrasinya ialah: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 5.700 − 2.250 = 3.450 kg. Khusus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), penekanannya terletak pada latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” yang kunci akhirnya -825 kg; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Pada subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), pembaca diajak menelaah latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” hingga memperoleh -825 kg, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Fokus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”) adalah menguji latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” dengan kunci -825 kg; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis ringkas, langkah yang dilatih ialah: kelompok juta berisi 36, kelompok ribu berisi 409 yang ditulis 409 agar tiga angka, kelompok satuan 046; dilanjutkan hasilnya 36409046; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Urutan pengerjaan subbab menulis ringkas berjalan sebagai berikut: pertama perhatikan satuan kg pada kepala kolom, lalu kurangkan: 5.700 − 2.250 = 3.450 kg. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Khusus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), penekanannya terletak pada latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” yang kunci akhirnya -825 kg; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Pada subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), pembaca diajak menelaah latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” hingga memperoleh -825 kg, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Fokus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”) adalah menguji latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” dengan kunci -825 kg; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh enam juta empat ratus sembilan ribu empat puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 36, kelompok ribu berisi 409 yang ditulis 409 agar tiga angka, kelompok satuan 046; hasilnya 36409046. Latihan: tuliskan "tiga puluh enam juta empat ratus sebelas ribu empat puluh enam" sebagai lambang. Kunci: 36411046.</p>
+  <p>Contoh: pada tabel tertulis hasil panen 5.700 kg dan 2.250 kg; berapa selisihnya. Pengerjaan: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 5.700 − 2.250 = 3.450 kg. Latihan: pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya. Kunci: -825 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis ringkas; pokok "penerapan Membaca tabel pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada menulis ringkas; pokok "penerapan Membaca tabel pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), penekanannya terletak pada latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” yang kunci akhirnya -825 kg; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Pada subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), pembaca diajak menelaah latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” hingga memperoleh -825 kg, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Fokus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”) adalah menguji latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” dengan kunci -825 kg; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Kesalahan membaca" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Membaca tabel pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Kesalahan membaca" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Membaca tabel pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), penekanannya terletak pada latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” yang kunci akhirnya -825 kg; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Pada subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”), pembaca diajak menelaah latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” hingga memperoleh -825 kg, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Fokus subbab Menulis ringkas (Bab 12E, bab “Bilangan pada tabel dan laporan”) adalah menguji latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” dengan kunci -825 kg; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Kesalahan membaca” dan mendahului “Menerapkan Membaca tabel pada soal sehari-hari”, sehingga latihan “pada tabel tertulis 6.200 kg dan 7.025 kg; berapa selisihnya” berkunci -825 kg menjadi penanda khasnya.</p>
   
 
   </details>
@@ -2013,27 +1817,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Membaca tabel pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Subbab Menerapkan Membaca tabel pada soal sehari-hari pada bab Bilangan pada tabel dan laporan melatih pembaca menyelesaikan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” sampai kunci 1.275 kg diperoleh lewat langkah subbab ini sendiri. Berbeda dari subbab tetangganya, subbab Menerapkan Membaca tabel pada soal sehari-hari (Bab 12F, bab “Bilangan pada tabel dan laporan”) menutup pembahasan lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” yang berakhir pada 1.275 kg, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Menulis ringkas” dan mendahului “bab berikutnya”, sehingga latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok bilangan pada tabel dan laporan ditinjau khusus lewat penerapan Membaca tabel pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 846608064" sampai memperoleh kunci "delapan ratus empat puluh enam juta enam ratus delapan ribu enam puluh empat"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Inti bab Bilangan pada tabel dan laporan yang menjadi perhatian di sini ialah menerapkan Membaca tabel pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya" sampai memperoleh kunci 1.275 kg</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Membaca tabel pada soal sehari-hari dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Membaca tabel pada soal sehari-hari, pengertian pokok bilangan pada tabel dan laporan perlu ditegaskan lebih dulu. Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Ilustrasinya, 566506 dibaca "lima ratus enam puluh enam ribu lima ratus enam" dengan kelompok ribu 566.</p>
+  <p>Bilangan pada tabel dan laporan dibaca dengan memperhatikan satuan pada kepala kolom; angka yang sama dapat berarti ribu atau juta bergantung satuan yang tertulis. Dalam subbab menerapkan Membaca tabel pada soal sehari-hari pengertian tersebut dipakai seperti ini: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 8.800 − 3.400 = 5.400 kg. Berbeda dari subbab tetangganya, subbab Menerapkan Membaca tabel pada soal sehari-hari (Bab 12F, bab “Bilangan pada tabel dan laporan”) menutup pembahasan lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” yang berakhir pada 1.275 kg, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Menulis ringkas” dan mendahului “bab berikutnya”, sehingga latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan penerapan Membaca tabel pada soal sehari-hari berjalan runtut: diawali pecah menjadi kelompok 846 juta, 508 ribu, dan 64 satuan; diteruskan bacanya "delapan ratus empat puluh enam juta lima ratus delapan ribu enam puluh empat"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab menerapkan Membaca tabel pada soal sehari-hari: pertama perhatikan satuan kg pada kepala kolom, lalu kurangkan: 8.800 − 3.400 = 5.400 kg. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Berbeda dari subbab tetangganya, subbab Menerapkan Membaca tabel pada soal sehari-hari (Bab 12F, bab “Bilangan pada tabel dan laporan”) menutup pembahasan lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” yang berakhir pada 1.275 kg, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Menulis ringkas” dan mendahului “bab berikutnya”, sehingga latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 846508064. Pengerjaan: pecah menjadi kelompok 846 juta, 508 ribu, dan 64 satuan; bacanya "delapan ratus empat puluh enam juta lima ratus delapan ribu enam puluh empat". Latihan: bacalah 846608064. Kunci: "delapan ratus empat puluh enam juta enam ratus delapan ribu enam puluh empat".</p>
+  <p>Contoh: Tania di taman kota menjumpai keadaan yang berkaitan dengan subbab ini: pada tabel tertulis hasil panen 8.800 kg dan 3.400 kg; berapa selisihnya. Pengerjaan: perhatikan satuan kg pada kepala kolom, lalu kurangkan: 8.800 − 3.400 = 5.400 kg. Latihan: Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya. Kunci: 1.275 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Membaca tabel pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada dokumen resmi".</p>
+  <p>Pembahasan berhenti pada penerapan Membaca tabel pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada dokumen resmi". Berbeda dari subbab tetangganya, subbab Menerapkan Membaca tabel pada soal sehari-hari (Bab 12F, bab “Bilangan pada tabel dan laporan”) menutup pembahasan lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” yang berakhir pada 1.275 kg, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Menulis ringkas” dan mendahului “bab berikutnya”, sehingga latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis ringkas", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan pada dokumen resmi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menulis ringkas", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan pada dokumen resmi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Berbeda dari subbab tetangganya, subbab Menerapkan Membaca tabel pada soal sehari-hari (Bab 12F, bab “Bilangan pada tabel dan laporan”) menutup pembahasan lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” yang berakhir pada 1.275 kg, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Menulis ringkas” dan mendahului “bab berikutnya”, sehingga latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Membaca tabel pada soal sehari-hari ialah melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah mengabaikan satuan pada kepala kolom tabel saat membaca bilangan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: Tania di taman kota menjumpai keadaan yang berkaitan dengan subbab ini: pada tabel tertulis hasil panen 8.800 kg dan 3.400 kg; berapa selisihnya — perhatikan satuan kg pada kepala kolom, lalu kurangkan: 8.800 − 3.400 = 5.400 kg. Berbeda dari subbab tetangganya, subbab Menerapkan Membaca tabel pada soal sehari-hari (Bab 12F, bab “Bilangan pada tabel dan laporan”) menutup pembahasan lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” yang berakhir pada 1.275 kg, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg. Dalam rangkaian bab Bilangan pada tabel dan laporan, subbab ini menyambung “Menulis ringkas” dan mendahului “bab berikutnya”, sehingga latihan “Dimas di bengkel ayah menjumpai keadaan serupa: pada tabel tertulis 9.300 kg dan 8.025 kg; berapa selisihnya” berkunci 1.275 kg menjadi penanda khasnya.</p>
   </details>
 
 </details>
@@ -2049,19 +1849,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu nomor identitas sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Subbab Mengenal nomor identitas pada bab Bilangan pada dokumen resmi melatih pembaca menyelesaikan “bacalah nomor dokumen 518-10518-185 per kelompok tanda hubung” sampai kunci 518, lalu 10518, lalu 185 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok bilangan pada dokumen resmi ditinjau khusus lewat nomor identitas</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 228702082" sampai memperoleh kunci "dua ratus dua puluh delapan juta tujuh ratus dua ribu delapan puluh dua"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Bilangan pada dokumen resmi yang menjadi perhatian di sini ialah mengenal nomor identitas</li>
+    <li>Keterampilan menyelesaikan soal "bacalah nomor dokumen 518-10518-185 per kelompok tanda hubung" sampai memperoleh kunci 518, lalu 10518, lalu 185</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal nomor identitas dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Pada subbab ini tekanan diberikan pada nomor identitas: Ilustrasinya, 746706 dibaca "tujuh ratus empat puluh enam ribu tujuh ratus enam" dengan kelompok ribu 746.</p>
+  <p>Bilangan pada dokumen resmi seperti nomor identitas, kode pos, dan nomor rekening adalah lambang kelompok angka yang dibaca per kelompok dan tidak dihitung nilai tempatnya seperti bilangan cacah biasa. Dalam subbab mengenal nomor identitas pengertian tersebut dipakai seperti ini: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 8519, lalu 518, lalu 15101; nomor ini lambang identitas, bukan bilangan untuk dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan nomor identitas berjalan runtut: diawali pecah menjadi kelompok 228 juta, 602 ribu, dan 82 satuan; diteruskan bacanya "dua ratus dua puluh delapan juta enam ratus dua ribu delapan puluh dua"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab mengenal nomor identitas: pertama nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 8519, lalu 518, lalu 15101; berikutnya nomor ini lambang identitas, bukan bilangan untuk dihitung. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 228602082. Pengerjaan: pecah menjadi kelompok 228 juta, 602 ribu, dan 82 satuan; bacanya "dua ratus dua puluh delapan juta enam ratus dua ribu delapan puluh dua". Latihan: bacalah 228702082. Kunci: "dua ratus dua puluh delapan juta tujuh ratus dua ribu delapan puluh dua".</p>
+  <p>Contoh: bacalah nomor dokumen 8519-518-15101 per kelompok tanda hubung. Pengerjaan: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 8519, lalu 518, lalu 15101; nomor ini lambang identitas, bukan bilangan untuk dihitung. Latihan: bacalah nomor dokumen 518-10518-185 per kelompok tanda hubung. Kunci: 518, lalu 10518, lalu 185.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada nomor identitas; pokok "Kode pos" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2076,19 +1874,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa kode pos dengan tepat, sebagai bagian dari penguasaan bilangan pada dokumen resmi.</p>
+  <p>Pada akhir subbab Mengenal kode pos (Buku 07, Bab 13, bab Bilangan pada dokumen resmi), pembaca dapat menuntaskan soal “bacalah nomor dokumen 623-5623-236 per kelompok tanda hubung” dan memperoleh 623, lalu 5623, lalu 236 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti bilangan pada dokumen resmi yang menjadi perhatian di sini ialah kode pos</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 735507053" sampai memperoleh kunci "tujuh ratus tiga puluh lima juta lima ratus tujuh ribu lima puluh tiga"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Bilangan pada dokumen resmi difokuskan pada mengenal kode pos</li>
+    <li>Keterampilan menyelesaikan soal "bacalah nomor dokumen 623-5623-236 per kelompok tanda hubung" sampai memperoleh kunci 623, lalu 5623, lalu 236</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal kode pos dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Pada subbab ini tekanan diberikan pada kode pos: Ilustrasinya, 657106 dibaca "enam ratus lima puluh tujuh ribu seratus enam" dengan kelompok ribu 657.</p>
+  <p>Bilangan pada dokumen resmi seperti nomor identitas, kode pos, dan nomor rekening adalah lambang kelompok angka yang dibaca per kelompok dan tidak dihitung nilai tempatnya seperti bilangan cacah biasa. Subbab mengenal kode pos memperlihatkan pengertian itu lewat pengerjaan berikut: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 3624, lalu 623, lalu 2652; nomor ini lambang identitas, bukan bilangan untuk dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur kode pos mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 735 juta, 407 ribu, dan 53 satuan; sesudah itu bacanya "tujuh ratus tiga puluh lima juta empat ratus tujuh ribu lima puluh tiga"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab mengenal kode pos disusun begini: pertama nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 3624, lalu 623, lalu 2652; berikutnya nomor ini lambang identitas, bukan bilangan untuk dihitung. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 735407053. Pengerjaan: pecah menjadi kelompok 735 juta, 407 ribu, dan 53 satuan; bacanya "tujuh ratus tiga puluh lima juta empat ratus tujuh ribu lima puluh tiga". Latihan: bacalah 735507053. Kunci: "tujuh ratus tiga puluh lima juta lima ratus tujuh ribu lima puluh tiga".</p>
+  <p>Contoh: bacalah nomor dokumen 3624-623-2652 per kelompok tanda hubung. Pengerjaan: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 3624, lalu 623, lalu 2652; nomor ini lambang identitas, bukan bilangan untuk dihitung. Latihan: bacalah nomor dokumen 623-5623-236 per kelompok tanda hubung. Kunci: 623, lalu 5623, lalu 236.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kode pos; pokok "Nomor rekening" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2103,19 +1899,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil nomor rekening tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Mengenal nomor rekening dalam bab Bilangan pada dokumen resmi (Buku 07, Bab 13), pembaca mampu menyelesaikan soal “bacalah nomor dokumen 736-8736-367 per kelompok tanda hubung” hingga memperoleh 736, lalu 8736, lalu 367, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok bilangan pada dokumen resmi ditinjau khusus lewat nomor rekening</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 455604055" sampai memperoleh kunci "empat ratus lima puluh lima juta enam ratus empat ribu lima puluh lima"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Bilangan pada dokumen resmi ditinjau khusus lewat mengenal nomor rekening</li>
+    <li>Keterampilan menyelesaikan soal "bacalah nomor dokumen 736-8736-367 per kelompok tanda hubung" sampai memperoleh kunci 736, lalu 8736, lalu 367</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal nomor rekening dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membaca bilangan besar dilakukan kelompok tiga angka demi kelompok, menyebut satuan kelompoknya tiap selesai. Tekanan subbab ini ada pada nomor rekening: Ilustrasinya, 848508 dibaca "delapan ratus empat puluh delapan ribu lima ratus delapan" dengan kelompok ribu 848.</p>
+  <p>Bilangan pada dokumen resmi seperti nomor identitas, kode pos, dan nomor rekening adalah lambang kelompok angka yang dibaca per kelompok dan tidak dihitung nilai tempatnya seperti bilangan cacah biasa. Untuk subbab mengenal nomor rekening, gambaran pemakaiannya ialah: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 6737, lalu 736, lalu 3783; nomor ini lambang identitas, bukan bilangan untuk dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur nomor rekening mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 455 juta, 504 ribu, dan 55 satuan; sesudah itu bacanya "empat ratus lima puluh lima juta lima ratus empat ribu lima puluh lima"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab mengenal nomor rekening, prosedur yang dipakai ialah: pertama nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 6737, lalu 736, lalu 3783; berikutnya nomor ini lambang identitas, bukan bilangan untuk dihitung. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 455504055. Pengerjaan: pecah menjadi kelompok 455 juta, 504 ribu, dan 55 satuan; bacanya "empat ratus lima puluh lima juta lima ratus empat ribu lima puluh lima". Latihan: bacalah 455604055. Kunci: "empat ratus lima puluh lima juta enam ratus empat ribu lima puluh lima".</p>
+  <p>Contoh: bacalah nomor dokumen 6737-736-3783 per kelompok tanda hubung. Pengerjaan: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 6737, lalu 736, lalu 3783; nomor ini lambang identitas, bukan bilangan untuk dihitung. Latihan: bacalah nomor dokumen 736-8736-367 per kelompok tanda hubung. Kunci: 736, lalu 8736, lalu 367.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas nomor rekening; kelanjutannya pada "Membaca kelompok angka" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2130,19 +1924,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca kelompok angka dengan tepat, sebagai bagian dari penguasaan bilangan pada dokumen resmi.</p>
+  <p>Bekal dari subbab Membaca kelompok angka dalam bab Bilangan pada dokumen resmi ialah kemampuan menyelesaikan soal “bacalah nomor dokumen 839-11839-398 per kelompok tanda hubung” hingga kunci 839, lalu 11839, lalu 398, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti bilangan pada dokumen resmi yang menjadi perhatian di sini ialah membaca kelompok angka</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 329803092" sampai memperoleh kunci "tiga ratus dua puluh sembilan juta delapan ratus tiga ribu sembilan puluh dua"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Bilangan pada dokumen resmi dipersempit pada pokok membaca kelompok angka</li>
+    <li>Keterampilan menyelesaikan soal "bacalah nomor dokumen 839-11839-398 per kelompok tanda hubung" sampai memperoleh kunci 839, lalu 11839, lalu 398</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membaca kelompok angka dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Dalam subbab ini pengertian tersebut difokuskan pada membaca kelompok angka: Ilustrasinya, 448207 dibaca "empat ratus empat puluh delapan ribu dua ratus tujuh" dengan kelompok ribu 448.</p>
+  <p>Bilangan pada dokumen resmi seperti nomor identitas, kode pos, dan nomor rekening adalah lambang kelompok angka yang dibaca per kelompok dan tidak dihitung nilai tempatnya seperti bilangan cacah biasa. Pada subbab membaca kelompok angka, ilustrasinya ialah: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 98310, lalu 839, lalu 38113; nomor ini lambang identitas, bukan bilangan untuk dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk membaca kelompok angka, langkah yang dilatih ialah: pecah menjadi kelompok 329 juta, 703 ribu, dan 92 satuan; dilanjutkan bacanya "tiga ratus dua puluh sembilan juta tujuh ratus tiga ribu sembilan puluh dua"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Urutan pengerjaan subbab membaca kelompok angka berjalan sebagai berikut: pertama nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 98310, lalu 839, lalu 38113; berikutnya nomor ini lambang identitas, bukan bilangan untuk dihitung. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 329703092. Pengerjaan: pecah menjadi kelompok 329 juta, 703 ribu, dan 92 satuan; bacanya "tiga ratus dua puluh sembilan juta tujuh ratus tiga ribu sembilan puluh dua". Latihan: bacalah 329803092. Kunci: "tiga ratus dua puluh sembilan juta delapan ratus tiga ribu sembilan puluh dua".</p>
+  <p>Contoh: bacalah nomor dokumen 98310-839-38113 per kelompok tanda hubung. Pengerjaan: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 98310, lalu 839, lalu 38113; nomor ini lambang identitas, bukan bilangan untuk dihitung. Latihan: bacalah nomor dokumen 839-11839-398 per kelompok tanda hubung. Kunci: 839, lalu 11839, lalu 398.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca kelompok angka; pokok "Kesalahan lazim" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2157,23 +1949,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa kesalahan lazim dengan tepat, sebagai bagian dari penguasaan bilangan pada dokumen resmi.</p>
+  <p>Subbab Kesalahan lazim pada bab Bilangan pada dokumen resmi melatih pembaca menyelesaikan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” sampai kunci 944, lalu 6944, lalu 449 diperoleh lewat langkah subbab ini sendiri. Pada subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), pembaca diajak menelaah latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” hingga memperoleh 944, lalu 6944, lalu 449, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Fokus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”) adalah menguji latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” dengan kunci 944, lalu 6944, lalu 449; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Khusus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), penekanannya terletak pada latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” yang kunci akhirnya 944, lalu 6944, lalu 449; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti bilangan pada dokumen resmi yang menjadi perhatian di sini ialah kesalahan lazim</li>
-    <li>Keterampilan menyelesaikan soal "bacalah 537805073" sampai memperoleh kunci "lima ratus tiga puluh tujuh juta delapan ratus lima ribu tujuh puluh tiga"</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
-  </ul>
+  <li>Inti bab Bilangan pada dokumen resmi yang menjadi perhatian di sini ialah kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung" sampai memperoleh kunci 944, lalu 6944, lalu 449</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok kesalahan lazim dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Agar tidak keliru, bilangan besar dibaca per kelompok tiga angka dari kiri ke kanan. Dalam subbab ini pengertian tersebut difokuskan pada kesalahan lazim: Ilustrasinya, 649509 dibaca "enam ratus empat puluh sembilan ribu lima ratus sembilan" dengan kelompok ribu 649.</p>
+  <p>Bilangan pada dokumen resmi seperti nomor identitas, kode pos, dan nomor rekening adalah lambang kelompok angka yang dibaca per kelompok dan tidak dihitung nilai tempatnya seperti bilangan cacah biasa. Dalam subbab kesalahan lazim pengertian tersebut dipakai seperti ini: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 4945, lalu 944, lalu 4964; nomor ini lambang identitas, bukan bilangan untuk dihitung. Pada subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), pembaca diajak menelaah latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” hingga memperoleh 944, lalu 6944, lalu 449, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Fokus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”) adalah menguji latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” dengan kunci 944, lalu 6944, lalu 449; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Khusus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), penekanannya terletak pada latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” yang kunci akhirnya 944, lalu 6944, lalu 449; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada kesalahan lazim dapat dibaca dari contoh: pertama pecah menjadi kelompok 537 juta, 705 ribu, dan 73 satuan; berikutnya bacanya "lima ratus tiga puluh tujuh juta tujuh ratus lima ribu tujuh puluh tiga"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Langkah yang dilatih pada subbab kesalahan lazim: pertama nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 4945, lalu 944, lalu 4964; berikutnya nomor ini lambang identitas, bukan bilangan untuk dihitung. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), pembaca diajak menelaah latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” hingga memperoleh 944, lalu 6944, lalu 449, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Fokus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”) adalah menguji latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” dengan kunci 944, lalu 6944, lalu 449; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Khusus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), penekanannya terletak pada latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” yang kunci akhirnya 944, lalu 6944, lalu 449; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 537705073. Pengerjaan: pecah menjadi kelompok 537 juta, 705 ribu, dan 73 satuan; bacanya "lima ratus tiga puluh tujuh juta tujuh ratus lima ribu tujuh puluh tiga". Latihan: bacalah 537805073. Kunci: "lima ratus tiga puluh tujuh juta delapan ratus lima ribu tujuh puluh tiga".</p>
+  <p>Contoh: bacalah nomor dokumen 4945-944-4964 per kelompok tanda hubung. Pengerjaan: nomor dokumen dibaca kelompok demi kelompok mengikuti tanda hubung: 4945, lalu 944, lalu 4964; nomor ini lambang identitas, bukan bilangan untuk dihitung. Latihan: bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung. Kunci: 944, lalu 6944, lalu 449.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada kesalahan lazim; sambungan materinya diteruskan pada bab berikutnya, "Satuan kelompok angka".</p>
+  <p>Pembahasan berhenti pada kesalahan lazim; sambungan materinya diteruskan pada bab berikutnya, "Satuan kelompok angka". Pada subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), pembaca diajak menelaah latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” hingga memperoleh 944, lalu 6944, lalu 449, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Fokus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”) adalah menguji latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” dengan kunci 944, lalu 6944, lalu 449; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Khusus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), penekanannya terletak pada latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” yang kunci akhirnya 944, lalu 6944, lalu 449; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membaca kelompok angka" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Satuan kelompok angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Membaca kelompok angka" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Satuan kelompok angka". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), pembaca diajak menelaah latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” hingga memperoleh 944, lalu 6944, lalu 449, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Fokus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”) adalah menguji latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” dengan kunci 944, lalu 6944, lalu 449; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya. Khusus subbab Kesalahan lazim (Bab 13E, bab “Bilangan pada dokumen resmi”), penekanannya terletak pada latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” yang kunci akhirnya 944, lalu 6944, lalu 449; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449. Dalam rangkaian bab Bilangan pada dokumen resmi, subbab ini menyambung “Membaca kelompok angka” dan mendahului “bab berikutnya”, sehingga latihan “bacalah nomor dokumen 944-6944-449 per kelompok tanda hubung” berkunci 944, lalu 6944, lalu 449 menjadi penanda khasnya.</p>
   
 
   </details>
@@ -2191,19 +1981,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat ribu secara berurutan dan tidak melompat langkah.</p>
+  <p>Pada akhir subbab Mengenal ribu (Buku 07, Bab 14, bab Satuan kelompok angka), pembaca dapat menuntaskan soal “ubahlah 8.300 ribu ke dalam juta” dan memperoleh 8,3 juta tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah ribu</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 265033" sampai memperoleh kunci kelompok ribuannya 265 dan sisa satuannya 33</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Satuan kelompok angka difokuskan pada mengenal ribu</li>
+    <li>Keterampilan menyelesaikan soal "ubahlah 8.300 ribu ke dalam juta" sampai memperoleh kunci 8,3 juta</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal ribu dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada ribu: Ilustrasinya, 343703 dibaca "tiga ratus empat puluh tiga ribu tujuh ratus tiga" dengan kelompok ribu 343.</p>
+  <p>Satuan kata ribu, juta, miliar, dan triliun adalah nama kelompok tiga angka; mengubah antarsatuan kata berarti menggeser kelompok, misalnya 2.500 ribu = 2,5 juta. Subbab mengenal ribu memperlihatkan pengertian itu lewat pengerjaan berikut: 7,700 ribu = 7,700,000; dalam juta menjadi 7 juta lebih 700 ribu, ditulis 7,7 juta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada ribu dapat dibaca dari contoh: pertama kelompok ribuan bernilai 264 ribu = 264000, sisanya 32 diuraikan menjadi 0 + 30 + 2; berikutnya angka 4 pada tempat ribuan bernilai 4000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pengerjaan subbab mengenal ribu disusun begini: pertama 7,700 ribu = 7,700,000; berikutnya dalam juta menjadi 7 juta lebih 700 ribu, ditulis 7,7 juta. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 264032 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 264 ribu = 264000, sisanya 32 diuraikan menjadi 0 + 30 + 2; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 265033. Kunci: kelompok ribuannya 265 dan sisa satuannya 33.</p>
+  <p>Contoh: ubahlah 7.700 ribu ke dalam juta. Pengerjaan: 7,700 ribu = 7,700,000; dalam juta menjadi 7 juta lebih 700 ribu, ditulis 7,7 juta. Latihan: ubahlah 8.300 ribu ke dalam juta. Kunci: 8,3 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas ribu; kelanjutannya pada "Juta" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2218,19 +2006,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa juta dengan tepat, sebagai bagian dari penguasaan satuan kelompok angka.</p>
+  <p>Setelah mempelajari subbab Mengenal juta dalam bab Satuan kelompok angka (Buku 07, Bab 14), pembaca mampu menyelesaikan soal “ubahlah 3.300 ribu ke dalam juta” hingga memperoleh 3,3 juta, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok satuan kelompok angka ditinjau khusus lewat juta</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 629887" sampai memperoleh kunci kelompok ribuannya 629 dan sisa satuannya 887</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Satuan kelompok angka ditinjau khusus lewat mengenal juta</li>
+    <li>Keterampilan menyelesaikan soal "ubahlah 3.300 ribu ke dalam juta" sampai memperoleh kunci 3,3 juta</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal juta dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada juta: Ilustrasinya, 529208 dibaca "lima ratus dua puluh sembilan ribu dua ratus delapan" dengan kelompok ribu 529.</p>
+  <p>Satuan kata ribu, juta, miliar, dan triliun adalah nama kelompok tiga angka; mengubah antarsatuan kata berarti menggeser kelompok, misalnya 2.500 ribu = 2,5 juta. Untuk subbab mengenal juta, gambaran pemakaiannya ialah: 2,800 ribu = 2,800,000; dalam juta menjadi 2 juta lebih 800 ribu, ditulis 2,8 juta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur juta mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 628 ribu = 628000, sisanya 886 diuraikan menjadi 800 + 80 + 6; sesudah itu angka 8 pada tempat ribuan bernilai 8000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab mengenal juta, prosedur yang dipakai ialah: pertama 2,800 ribu = 2,800,000; berikutnya dalam juta menjadi 2 juta lebih 800 ribu, ditulis 2,8 juta. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 628886 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 628 ribu = 628000, sisanya 886 diuraikan menjadi 800 + 80 + 6; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 629887. Kunci: kelompok ribuannya 629 dan sisa satuannya 887.</p>
+  <p>Contoh: ubahlah 2.800 ribu ke dalam juta. Pengerjaan: 2,800 ribu = 2,800,000; dalam juta menjadi 2 juta lebih 800 ribu, ditulis 2,8 juta. Latihan: ubahlah 3.300 ribu ke dalam juta. Kunci: 3,3 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya juta. Materi "Miliar dan triliun" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2245,19 +2031,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup miliar dan triliun sebagai bekal menguasai satuan kelompok angka.</p>
+  <p>Bekal dari subbab Mengenal miliar dan triliun dalam bab Satuan kelompok angka ialah kemampuan menyelesaikan soal “ubahlah 6.400 ribu ke dalam juta” hingga kunci 6,4 juta, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama satuan kelompok angka dibedah dari sisi miliar dan triliun</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 654837" sampai memperoleh kunci kelompok ribuannya 654 dan sisa satuannya 837</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Satuan kelompok angka dipersempit pada pokok mengenal miliar dan triliun</li>
+    <li>Keterampilan menyelesaikan soal "ubahlah 6.400 ribu ke dalam juta" sampai memperoleh kunci 6,4 juta</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal miliar dan triliun dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada miliar dan triliun: Ilustrasinya, 533703 dibaca "lima ratus tiga puluh tiga ribu tujuh ratus tiga" dengan kelompok ribu 533.</p>
+  <p>Satuan kata ribu, juta, miliar, dan triliun adalah nama kelompok tiga angka; mengubah antarsatuan kata berarti menggeser kelompok, misalnya 2.500 ribu = 2,5 juta. Pada subbab mengenal miliar dan triliun, ilustrasinya ialah: 5,900 ribu = 5,900,000; dalam juta menjadi 5 juta lebih 900 ribu, ditulis 5,9 juta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk miliar dan triliun, langkah yang dilatih ialah: kelompok ribuan bernilai 653 ribu = 653000, sisanya 836 diuraikan menjadi 800 + 30 + 6; dilanjutkan angka 3 pada tempat ribuan bernilai 3000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Urutan pengerjaan subbab mengenal miliar dan triliun berjalan sebagai berikut: pertama 5,900 ribu = 5,900,000; berikutnya dalam juta menjadi 5 juta lebih 900 ribu, ditulis 5,9 juta. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 653836 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 653 ribu = 653000, sisanya 836 diuraikan menjadi 800 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 654837. Kunci: kelompok ribuannya 654 dan sisa satuannya 837.</p>
+  <p>Contoh: ubahlah 5.900 ribu ke dalam juta. Pengerjaan: 5,900 ribu = 5,900,000; dalam juta menjadi 5 juta lebih 900 ribu, ditulis 5,9 juta. Latihan: ubahlah 6.400 ribu ke dalam juta. Kunci: 6,4 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas miliar dan triliun; kelanjutannya pada "Mengubah antar satuan kata" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2272,27 +2056,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengubah antar satuan kata sebagai bekal menguasai satuan kelompok angka.</p>
+  <p>Subbab Mengubah antar satuan kata pada bab Satuan kelompok angka melatih pembaca menyelesaikan “ubahlah 9.500 ribu ke dalam juta” sampai kunci 9,5 juta diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah mengubah antar satuan kata</li>
-    <li>Keterampilan menyelesaikan soal "nyatakan 26 juta dalam ribu" sampai memperoleh kunci 26000 ribu</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Satuan kelompok angka yang menjadi perhatian di sini ialah mengubah antar satuan kata</li>
+    <li>Keterampilan menyelesaikan soal "ubahlah 9.500 ribu ke dalam juta" sampai memperoleh kunci 9,5 juta</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengubah antar satuan kata dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Tekanan subbab ini ada pada mengubah antar satuan kata: Ilustrasinya, 244404 dibaca "dua ratus empat puluh empat ribu empat ratus empat" dengan kelompok ribu 244.</p>
+  <p>Satuan kata ribu, juta, miliar, dan triliun adalah nama kelompok tiga angka; mengubah antarsatuan kata berarti menggeser kelompok, misalnya 2.500 ribu = 2,5 juta. Dalam subbab mengubah antar satuan kata pengertian tersebut dipakai seperti ini: 8,100 ribu = 8,100,000; dalam juta menjadi 8 juta lebih 100 ribu, ditulis 8,1 juta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan mengubah antar satuan kata berjalan runtut: diawali satu juta sama dengan seribu ribu, jadi 23 juta = 23×1000 ribu = 23000 ribu; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab mengubah antar satuan kata: pertama 8,100 ribu = 8,100,000; berikutnya dalam juta menjadi 8 juta lebih 100 ribu, ditulis 8,1 juta. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 23 juta dalam satuan ribu. Pengerjaan: satu juta sama dengan seribu ribu, jadi 23 juta = 23×1000 ribu = 23000 ribu. Latihan: nyatakan 26 juta dalam ribu. Kunci: 26000 ribu.</p>
+  <p>Contoh: ubahlah 8.100 ribu ke dalam juta. Pengerjaan: 8,100 ribu = 8,100,000; dalam juta menjadi 8 juta lebih 100 ribu, ditulis 8,1 juta. Latihan: ubahlah 9.500 ribu ke dalam juta. Kunci: 9,5 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengubah antar satuan kata; pokok "Contoh pada berita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Miliar dan triliun" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Contoh pada berita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab mengubah antar satuan kata adalah mengira satu miliar sama dengan seratus juta, kurang satu kelompok nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 23×1000 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah menggeser kelompok satuan kata tanpa mengubah banyaknya nol. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: ubahlah 8.100 ribu ke dalam juta — 8,100 ribu = 8,100,000; dalam juta menjadi 8 juta lebih 100 ribu, ditulis 8,1 juta.</p>
   </details>
 
   <details>
@@ -2301,23 +2081,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa contoh pada berita dengan tepat, sebagai bagian dari penguasaan satuan kelompok angka.</p>
+  <p>Pada akhir subbab Mengenal contoh pada berita (Buku 07, Bab 14, bab Satuan kelompok angka), pembaca dapat menuntaskan soal “ubahlah 4.500 ribu ke dalam juta” dan memperoleh 4,5 juta tanpa menyalin contoh. Fokus subbab Mengenal contoh pada berita (Bab 14E, bab “Satuan kelompok angka”) adalah menguji latihan “ubahlah 4.500 ribu ke dalam juta” dengan kunci 4,5 juta; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta. Dalam rangkaian bab Satuan kelompok angka, subbab ini menyambung “Mengubah antar satuan kata” dan mendahului “Menerapkan Ribu pada soal sehari-hari”, sehingga latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah contoh pada berita</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 757058" sampai memperoleh kunci kelompok ribuannya 757 dan sisa satuannya 58</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Satuan kelompok angka difokuskan pada mengenal contoh pada berita</li>
+    <li>Keterampilan menyelesaikan soal "ubahlah 4.500 ribu ke dalam juta" sampai memperoleh kunci 4,5 juta</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal contoh pada berita dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh pada berita, pengertian pokok satuan kelompok angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 628107 dibaca "enam ratus dua puluh delapan ribu seratus tujuh" dengan kelompok ribu 628.</p>
+  <p>Satuan kata ribu, juta, miliar, dan triliun adalah nama kelompok tiga angka; mengubah antarsatuan kata berarti menggeser kelompok, misalnya 2.500 ribu = 2,5 juta. Subbab mengenal contoh pada berita memperlihatkan pengertian itu lewat pengerjaan berikut: 3,200 ribu = 3,200,000; dalam juta menjadi 3 juta lebih 200 ribu, ditulis 3,2 juta. Fokus subbab Mengenal contoh pada berita (Bab 14E, bab “Satuan kelompok angka”) adalah menguji latihan “ubahlah 4.500 ribu ke dalam juta” dengan kunci 4,5 juta; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta. Dalam rangkaian bab Satuan kelompok angka, subbab ini menyambung “Mengubah antar satuan kata” dan mendahului “Menerapkan Ribu pada soal sehari-hari”, sehingga latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh pada berita dapat dibaca dari contoh: pertama kelompok ribuan bernilai 756 ribu = 756000, sisanya 57 diuraikan menjadi 0 + 50 + 7; berikutnya angka 6 pada tempat ribuan bernilai 6000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pengerjaan subbab mengenal contoh pada berita disusun begini: pertama 3,200 ribu = 3,200,000; berikutnya dalam juta menjadi 3 juta lebih 200 ribu, ditulis 3,2 juta. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik. Fokus subbab Mengenal contoh pada berita (Bab 14E, bab “Satuan kelompok angka”) adalah menguji latihan “ubahlah 4.500 ribu ke dalam juta” dengan kunci 4,5 juta; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta. Dalam rangkaian bab Satuan kelompok angka, subbab ini menyambung “Mengubah antar satuan kata” dan mendahului “Menerapkan Ribu pada soal sehari-hari”, sehingga latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 756057 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 756 ribu = 756000, sisanya 57 diuraikan menjadi 0 + 50 + 7; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 757058. Kunci: kelompok ribuannya 757 dan sisa satuannya 58.</p>
+  <p>Contoh: ubahlah 3.200 ribu ke dalam juta. Pengerjaan: 3,200 ribu = 3,200,000; dalam juta menjadi 3 juta lebih 200 ribu, ditulis 3,2 juta. Latihan: ubahlah 4.500 ribu ke dalam juta. Kunci: 4,5 juta.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh pada berita. Materi "penerapan Ribu pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya contoh pada berita. Materi "penerapan Ribu pada soal sehari-hari" sengaja ditunda ke subbab berikutnya. Fokus subbab Mengenal contoh pada berita (Bab 14E, bab “Satuan kelompok angka”) adalah menguji latihan “ubahlah 4.500 ribu ke dalam juta” dengan kunci 4,5 juta; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta. Dalam rangkaian bab Satuan kelompok angka, subbab ini menyambung “Mengubah antar satuan kata” dan mendahului “Menerapkan Ribu pada soal sehari-hari”, sehingga latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengubah antar satuan kata" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Ribu pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Mengubah antar satuan kata" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Ribu pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Mengenal contoh pada berita (Bab 14E, bab “Satuan kelompok angka”) adalah menguji latihan “ubahlah 4.500 ribu ke dalam juta” dengan kunci 4,5 juta; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta. Dalam rangkaian bab Satuan kelompok angka, subbab ini menyambung “Mengubah antar satuan kata” dan mendahului “Menerapkan Ribu pada soal sehari-hari”, sehingga latihan “ubahlah 4.500 ribu ke dalam juta” berkunci 4,5 juta menjadi penanda khasnya.</p>
   
 
   </details>
@@ -2328,27 +2106,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Ribu pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Menerapkan Ribu pada soal sehari-hari dalam bab Satuan kelompok angka (Buku 07, Bab 14), pembaca mampu menyelesaikan soal “Bima di taman kota menjumpai keadaan serupa: ubahlah 7.600 ribu ke dalam juta” hingga memperoleh 7,6 juta, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah penerapan Ribu pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 428165" sampai memperoleh kunci kelompok ribuannya 428 dan sisa satuannya 165</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Gagasan utama bab Satuan kelompok angka ditinjau khusus lewat menerapkan Ribu pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Bima di taman kota menjumpai keadaan serupa: ubahlah 7.600 ribu ke dalam juta" sampai memperoleh kunci 7,6 juta</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Ribu pada soal sehari-hari dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Ribu pada soal sehari-hari, pengertian pokok satuan kelompok angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 738007 dibaca "tujuh ratus tiga puluh delapan ribu tujuh" dengan kelompok ribu 738. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 334804 dibaca "tiga ratus tiga puluh empat ribu delapan ratus empat" dengan kelompok ribu 334; keadaan tersebut menjadi ciri penerapan Ribu pada soal sehari-hari pada bab ini.</p>
+  <p>Satuan kata ribu, juta, miliar, dan triliun adalah nama kelompok tiga angka; mengubah antarsatuan kata berarti menggeser kelompok, misalnya 2.500 ribu = 2,5 juta. Untuk subbab menerapkan Ribu pada soal sehari-hari, gambaran pemakaiannya ialah: 6,300 ribu = 6,300,000; dalam juta menjadi 6 juta lebih 300 ribu, ditulis 6,3 juta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Ribu pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 427 ribu = 427000, sisanya 164 diuraikan menjadi 100 + 60 + 4; sesudah itu angka 7 pada tempat ribuan bernilai 7000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab menerapkan Ribu pada soal sehari-hari, prosedur yang dipakai ialah: pertama 6,300 ribu = 6,300,000; berikutnya dalam juta menjadi 6 juta lebih 300 ribu, ditulis 6,3 juta. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 427164 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 427 ribu = 427000, sisanya 164 diuraikan menjadi 100 + 60 + 4; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 428165. Kunci: kelompok ribuannya 428 dan sisa satuannya 165.</p>
+  <p>Contoh: Rani di kebun sekolah menjumpai keadaan yang berkaitan dengan subbab ini: ubahlah 6.300 ribu ke dalam juta. Pengerjaan: 6,300 ribu = 6,300,000; dalam juta menjadi 6 juta lebih 300 ribu, ditulis 6,3 juta. Latihan: Bima di taman kota menjumpai keadaan serupa: ubahlah 7.600 ribu ke dalam juta. Kunci: 7,6 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Ribu pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Ribu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Contoh pada berita" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Ribu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Ribu pada soal sehari-hari ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Karena itu hasil pengerjaan 100 + 60 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menggeser kelompok satuan kata tanpa mengubah banyaknya nol. Cara yang benar diperlihatkan contoh subbab ini: Rani di kebun sekolah menjumpai keadaan yang berkaitan dengan subbab ini: ubahlah 6.300 ribu ke dalam juta — 6,300 ribu = 6,300,000; dalam juta menjadi 6 juta lebih 300 ribu, ditulis 6,3 juta.</p>
   </details>
 
   <details>
@@ -2357,19 +2131,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Ribu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Memeriksa hasil pekerjaan tentang Ribu dalam bab Satuan kelompok angka ialah kemampuan menyelesaikan soal “periksa pengerjaan siswa berikut: ubahlah 10.600 ribu ke dalam juta” hingga kunci 10,6 juta, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti satuan kelompok angka yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Ribu</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 239583" sampai memperoleh kunci kelompok ribuannya 239 dan sisa satuannya 583</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Satuan kelompok angka dipersempit pada pokok memeriksa hasil pekerjaan tentang Ribu</li>
+    <li>Keterampilan menyelesaikan soal "periksa pengerjaan siswa berikut: ubahlah 10.600 ribu ke dalam juta" sampai memperoleh kunci 10,6 juta</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil pekerjaan tentang Ribu dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Ribu, pengertian pokok satuan kelompok angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 429008 dibaca "empat ratus dua puluh sembilan ribu delapan" dengan kelompok ribu 429.</p>
+  <p>Satuan kata ribu, juta, miliar, dan triliun adalah nama kelompok tiga angka; mengubah antarsatuan kata berarti menggeser kelompok, misalnya 2.500 ribu = 2,5 juta. Pada subbab memeriksa hasil pekerjaan tentang Ribu, ilustrasinya ialah: 9,400 ribu = 9,400,000; dalam juta menjadi 9 juta lebih 400 ribu, ditulis 9,4 juta; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Ribu berjalan runtut: diawali kelompok ribuan bernilai 238 ribu = 238000, sisanya 582 diuraikan menjadi 500 + 80 + 2; diteruskan angka 8 pada tempat ribuan bernilai 8000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab memeriksa hasil pekerjaan tentang Ribu berjalan sebagai berikut: pertama 9,400 ribu = 9,400,000; berikutnya dalam juta menjadi 9 juta lebih 400 ribu, ditulis 9,4 juta. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 238582 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 238 ribu = 238000, sisanya 582 diuraikan menjadi 500 + 80 + 2; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 239583. Kunci: kelompok ribuannya 239 dan sisa satuannya 583.</p>
+  <p>Contoh: periksa pengerjaan siswa berikut tentang pokok subbab ini: ubahlah 9.400 ribu ke dalam juta. Pengerjaan: 9,400 ribu = 9,400,000; dalam juta menjadi 9 juta lebih 400 ribu, ditulis 9,4 juta; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar. Latihan: periksa pengerjaan siswa berikut: ubahlah 10.600 ribu ke dalam juta. Kunci: 10,6 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Ribu; sambungan materinya diteruskan pada bab berikutnya, "Ketelitian angka".</p>
   <h4>Keterkaitan</h4>
@@ -2391,19 +2163,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu angka penting sederhana sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Setelah mempelajari subbab Mengenal angka penting sederhana dalam bab Ketelitian angka (Buku 07, Bab 15), pembaca mampu menyelesaikan soal “bulatkan hasil pengukuran 7.364 gram ke ribuan terdekat” hingga memperoleh 7.000 gram, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama ketelitian angka dibedah dari sisi angka penting sederhana</li>
-    <li>Keterampilan menyelesaikan soal "taksirlah 79900 + 33300" sampai memperoleh kunci sekitar 113000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Ketelitian angka ditinjau khusus lewat mengenal angka penting sederhana</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan hasil pengukuran 7.364 gram ke ribuan terdekat" sampai memperoleh kunci 7.000 gram</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal angka penting sederhana dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada angka penting sederhana: Ilustrasinya, 329409 dibaca "tiga ratus dua puluh sembilan ribu empat ratus sembilan" dengan kelompok ribu 329.</p>
+  <p>Ketelitian angka berkaitan dengan angka penting: hasil pengukuran ditulis secukupnya, pembulatan hasil mengikuti tempat terakhir yang masih dapat dipercaya, dan kewajaran hasil akhir perlu dinilai. Untuk subbab mengenal angka penting sederhana, gambaran pemakaiannya ialah: angka ratusan menentukan pembulatan ke ribuan: hasilnya 6.000 gram; nilai itu wajar karena dekat dengan 6.089 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada angka penting sederhana dapat dibaca dari contoh: pertama bulatkan keduanya ke ribuan, 79000 + 33000 = 112000; berikutnya hasil tepatnya 112000, jadi taksiran dekat; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pada subbab mengenal angka penting sederhana, prosedur yang dipakai ialah: pertama angka ratusan menentukan pembulatan ke ribuan: hasilnya 6.000 gram; berikutnya nilai itu wajar karena dekat dengan 6.089 gram. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 78700 + 33300. Pengerjaan: bulatkan keduanya ke ribuan, 79000 + 33000 = 112000; hasil tepatnya 112000, jadi taksiran dekat. Latihan: taksirlah 79900 + 33300. Kunci: sekitar 113000.</p>
+  <p>Contoh: bulatkan hasil pengukuran 6.089 gram ke ribuan terdekat dan nilai kewajarannya. Pengerjaan: angka ratusan menentukan pembulatan ke ribuan: hasilnya 6.000 gram; nilai itu wajar karena dekat dengan 6.089 gram. Latihan: bulatkan hasil pengukuran 7.364 gram ke ribuan terdekat. Kunci: 7.000 gram.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada angka penting sederhana; pokok "Membulatkan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2418,27 +2188,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membulatkan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Membulatkan hasil dalam bab Ketelitian angka ialah kemampuan menyelesaikan soal “bulatkan hasil pengukuran 10.455 gram ke ribuan terdekat” hingga kunci 10.000 gram, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok ketelitian angka ditinjau khusus lewat membulatkan hasil</li>
-    <li>Keterampilan menyelesaikan soal "bulatkan 48966 ke ribuan terdekat" sampai memperoleh kunci 49000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Ketelitian angka dipersempit pada pokok membulatkan hasil</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan hasil pengukuran 10.455 gram ke ribuan terdekat" sampai memperoleh kunci 10.000 gram</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membulatkan hasil dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Tekanan subbab ini ada pada membulatkan hasil: Ilustrasinya, 643803 dibaca "enam ratus empat puluh tiga ribu delapan ratus tiga" dengan kelompok ribu 643.</p>
+  <p>Ketelitian angka berkaitan dengan angka penting: hasil pengukuran ditulis secukupnya, pembulatan hasil mengikuti tempat terakhir yang masih dapat dipercaya, dan kewajaran hasil akhir perlu dinilai. Pada subbab membulatkan hasil, ilustrasinya ialah: angka ratusan menentukan pembulatan ke ribuan: hasilnya 9.000 gram; nilai itu wajar karena dekat dengan 9.169 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan membulatkan hasil berjalan runtut: diawali sisa sesudah ribuan ialah 366; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 46000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab membulatkan hasil berjalan sebagai berikut: pertama angka ratusan menentukan pembulatan ke ribuan: hasilnya 9.000 gram; berikutnya nilai itu wajar karena dekat dengan 9.169 gram. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 46366 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 366; karena di bawah 500, ribuan dipertahankan, hasilnya 46000. Latihan: bulatkan 48966 ke ribuan terdekat. Kunci: 49000.</p>
+  <p>Contoh: bulatkan hasil pengukuran 9.169 gram ke ribuan terdekat dan nilai kewajarannya. Pengerjaan: angka ratusan menentukan pembulatan ke ribuan: hasilnya 9.000 gram; nilai itu wajar karena dekat dengan 9.169 gram. Latihan: bulatkan hasil pengukuran 10.455 gram ke ribuan terdekat. Kunci: 10.000 gram.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membulatkan hasil. Materi "Menjumlah angka penting" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Angka penting sederhana" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjumlah angka penting". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membulatkan hasil adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Contoh subbab ini menunjukkan cara yang benar: bulatkan hasil pengukuran 9.169 gram ke ribuan terdekat dan nilai kewajarannya — angka ratusan menentukan pembulatan ke ribuan: hasilnya 9.000 gram; nilai itu wajar karena dekat dengan 9.169 gram.</p>
   </details>
 
   <details>
@@ -2447,27 +2213,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menjumlah angka penting tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Subbab Menjumlah angka penting pada bab Ketelitian angka melatih pembaca menyelesaikan “bulatkan hasil pengukuran 5.455 gram ke ribuan terdekat” sampai kunci 5.000 gram diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok ketelitian angka ditinjau khusus lewat menjumlah angka penting</li>
-    <li>Keterampilan menyelesaikan soal "taksirlah 88900 + 55300" sampai memperoleh kunci sekitar 144000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Ketelitian angka yang menjadi perhatian di sini ialah menjumlah angka penting</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan hasil pengukuran 5.455 gram ke ribuan terdekat" sampai memperoleh kunci 5.000 gram</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menjumlah angka penting dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah angka penting: Ilustrasinya, 834604 dibaca "delapan ratus tiga puluh empat ribu enam ratus empat" dengan kelompok ribu 834.</p>
+  <p>Ketelitian angka berkaitan dengan angka penting: hasil pengukuran ditulis secukupnya, pembulatan hasil mengikuti tempat terakhir yang masih dapat dipercaya, dan kewajaran hasil akhir perlu dinilai. Dalam subbab menjumlah angka penting pengertian tersebut dipakai seperti ini: angka ratusan menentukan pembulatan ke ribuan: hasilnya 4.000 gram; nilai itu wajar karena dekat dengan 4.246 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menjumlah angka penting berjalan runtut: diawali bulatkan keduanya ke ribuan, 88000 + 55000 = 143000; diteruskan hasil tepatnya 143000, jadi taksiran dekat; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Langkah yang dilatih pada subbab menjumlah angka penting: pertama angka ratusan menentukan pembulatan ke ribuan: hasilnya 4.000 gram; berikutnya nilai itu wajar karena dekat dengan 4.246 gram. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 87700 + 55300. Pengerjaan: bulatkan keduanya ke ribuan, 88000 + 55000 = 143000; hasil tepatnya 143000, jadi taksiran dekat. Latihan: taksirlah 88900 + 55300. Kunci: sekitar 144000.</p>
+  <p>Contoh: bulatkan hasil pengukuran 4.246 gram ke ribuan terdekat dan nilai kewajarannya. Pengerjaan: angka ratusan menentukan pembulatan ke ribuan: hasilnya 4.000 gram; nilai itu wajar karena dekat dengan 4.246 gram. Latihan: bulatkan hasil pengukuran 5.455 gram ke ribuan terdekat. Kunci: 5.000 gram.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menjumlah angka penting. Materi "Menilai kewajaran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Membulatkan hasil" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menilai kewajaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menjumlah angka penting adalah menaksir dengan bilangan tepat satu per satu sehingga taksiran sama lambatnya dengan hitungan tepat. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 87700 + 55300 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bulatkan hasil pengukuran 4.246 gram ke ribuan terdekat dan nilai kewajarannya — angka ratusan menentukan pembulatan ke ribuan: hasilnya 4.000 gram; nilai itu wajar karena dekat dengan 4.246 gram.</p>
   </details>
 
   <details>
@@ -2476,27 +2238,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menilai kewajaran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Pada akhir subbab Menilai kewajaran (Buku 07, Bab 15, bab Ketelitian angka), pembaca dapat menuntaskan soal “bulatkan hasil pengukuran 8.546 gram ke ribuan terdekat” dan memperoleh 9.000 gram tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama ketelitian angka dibedah dari sisi menilai kewajaran</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 850699" sampai memperoleh kunci kelompok ribuannya 850 dan sisa satuannya 699</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Ketelitian angka difokuskan pada menilai kewajaran</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan hasil pengukuran 8.546 gram ke ribuan terdekat" sampai memperoleh kunci 9.000 gram</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menilai kewajaran dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Pada subbab ini tekanan diberikan pada menilai kewajaran: Ilustrasinya, 648908 dibaca "enam ratus empat puluh delapan ribu sembilan ratus delapan" dengan kelompok ribu 648.</p>
+  <p>Ketelitian angka berkaitan dengan angka penting: hasil pengukuran ditulis secukupnya, pembulatan hasil mengikuti tempat terakhir yang masih dapat dipercaya, dan kewajaran hasil akhir perlu dinilai. Subbab menilai kewajaran memperlihatkan pengertian itu lewat pengerjaan berikut: angka ratusan menentukan pembulatan ke ribuan: hasilnya 7.000 gram; nilai itu wajar karena dekat dengan 7.326 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menilai kewajaran mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 849 ribu = 849000, sisanya 698 diuraikan menjadi 600 + 90 + 8; sesudah itu angka 9 pada tempat ribuan bernilai 9000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab menilai kewajaran disusun begini: pertama angka ratusan menentukan pembulatan ke ribuan: hasilnya 7.000 gram; berikutnya nilai itu wajar karena dekat dengan 7.326 gram. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 849698 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 849 ribu = 849000, sisanya 698 diuraikan menjadi 600 + 90 + 8; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 850699. Kunci: kelompok ribuannya 850 dan sisa satuannya 699.</p>
+  <p>Contoh: bulatkan hasil pengukuran 7.326 gram ke ribuan terdekat dan nilai kewajarannya. Pengerjaan: angka ratusan menentukan pembulatan ke ribuan: hasilnya 7.000 gram; nilai itu wajar karena dekat dengan 7.326 gram. Latihan: bulatkan hasil pengukuran 8.546 gram ke ribuan terdekat. Kunci: 9.000 gram.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Menulis hasil akhir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menjumlah angka penting" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menulis hasil akhir". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menilai kewajaran ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 600 + 90 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bulatkan hasil pengukuran 7.326 gram ke ribuan terdekat dan nilai kewajarannya — angka ratusan menentukan pembulatan ke ribuan: hasilnya 7.000 gram; nilai itu wajar karena dekat dengan 7.326 gram.</p>
   </details>
 
   <details>
@@ -2505,23 +2263,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menulis hasil akhir dengan tepat, sebagai bagian dari penguasaan ketelitian angka.</p>
+  <p>Setelah mempelajari subbab Menulis hasil akhir dalam bab Ketelitian angka (Buku 07, Bab 15), pembaca mampu menyelesaikan soal “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” hingga memperoleh 4.000 gram, dengan langkah yang sesuai pokok subbab ini. Khusus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”), penekanannya terletak pada latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” yang kunci akhirnya 4.000 gram; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Fokus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”) adalah menguji latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” dengan kunci 4.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama ketelitian angka dibedah dari sisi menulis hasil akhir</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh empat juta enam ratus tujuh ribu enam puluh empat" sebagai lambang" sampai memperoleh kunci 24607064</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Ketelitian angka ditinjau khusus lewat menulis hasil akhir</li>
+    <li>Keterampilan menyelesaikan soal "bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat" sampai memperoleh kunci 4.000 gram</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menulis hasil akhir dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada menulis hasil akhir: Ilustrasinya, 728107 dibaca "tujuh ratus dua puluh delapan ribu seratus tujuh" dengan kelompok ribu 728.</p>
+  <p>Ketelitian angka berkaitan dengan angka penting: hasil pengukuran ditulis secukupnya, pembulatan hasil mengikuti tempat terakhir yang masih dapat dipercaya, dan kewajaran hasil akhir perlu dinilai. Untuk subbab menulis hasil akhir, gambaran pemakaiannya ialah: angka ratusan menentukan pembulatan ke ribuan: hasilnya 2.000 gram; nilai itu wajar karena dekat dengan 2.406 gram. Khusus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”), penekanannya terletak pada latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” yang kunci akhirnya 4.000 gram; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Fokus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”) adalah menguji latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” dengan kunci 4.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan menulis hasil akhir berjalan runtut: diawali kelompok juta berisi 24, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 064; diteruskan hasilnya 24605064; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pada subbab menulis hasil akhir, prosedur yang dipakai ialah: pertama angka ratusan menentukan pembulatan ke ribuan: hasilnya 2.000 gram; berikutnya nilai itu wajar karena dekat dengan 2.406 gram. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai. Khusus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”), penekanannya terletak pada latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” yang kunci akhirnya 4.000 gram; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Fokus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”) adalah menguji latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” dengan kunci 4.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh empat juta enam ratus lima ribu enam puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 24, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 064; hasilnya 24605064. Latihan: tuliskan "dua puluh empat juta enam ratus tujuh ribu enam puluh empat" sebagai lambang. Kunci: 24607064.</p>
+  <p>Contoh: bulatkan hasil pengukuran 2.406 gram ke ribuan terdekat dan nilai kewajarannya. Pengerjaan: angka ratusan menentukan pembulatan ke ribuan: hasilnya 2.000 gram; nilai itu wajar karena dekat dengan 2.406 gram. Latihan: bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat. Kunci: 4.000 gram.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menulis hasil akhir. Materi "penerapan Angka penting sederhana pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya menulis hasil akhir. Materi "penerapan Angka penting sederhana pada soal sehari-hari" sengaja ditunda ke subbab berikutnya. Khusus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”), penekanannya terletak pada latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” yang kunci akhirnya 4.000 gram; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Fokus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”) adalah menguji latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” dengan kunci 4.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menilai kewajaran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Angka penting sederhana pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Menilai kewajaran" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Angka penting sederhana pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”), penekanannya terletak pada latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” yang kunci akhirnya 4.000 gram; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Fokus subbab Menulis hasil akhir (Bab 15E, bab “Ketelitian angka”) adalah menguji latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” dengan kunci 4.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menilai kewajaran” dan mendahului “Menerapkan Angka penting sederhana pada soal sehari-hari”, sehingga latihan “bulatkan hasil pengukuran 3.637 gram ke ribuan terdekat” berkunci 4.000 gram menjadi penanda khasnya.</p>
   
 
   </details>
@@ -2532,27 +2288,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Angka penting sederhana pada soal sehari-hari sebagai bekal menguasai ketelitian angka.</p>
+  <p>Bekal dari subbab Menerapkan Angka penting sederhana pada soal sehari-hari dalam bab Ketelitian angka ialah kemampuan menyelesaikan soal “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” hingga kunci 7.000 gram, dikerjakan runtut sesuai pokoknya. Fokus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) adalah menguji latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” dengan kunci 7.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) menutup pembahasan lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” yang berakhir pada 7.000 gram, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Pada subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”), pembaca diajak menelaah latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” hingga memperoleh 7.000 gram, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok ketelitian angka ditinjau khusus lewat penerapan Angka penting sederhana pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "taksirlah 118900 + 67300" sampai memperoleh kunci sekitar 186000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Bahasan bab Ketelitian angka dipersempit pada pokok menerapkan Angka penting sederhana pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat" sampai memperoleh kunci 7.000 gram</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Angka penting sederhana pada soal sehari-hari dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Angka penting sederhana pada soal sehari-hari, pengertian pokok ketelitian angka perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 243903 dibaca "dua ratus empat puluh tiga ribu sembilan ratus tiga" dengan kelompok ribu 243.</p>
+  <p>Ketelitian angka berkaitan dengan angka penting: hasil pengukuran ditulis secukupnya, pembulatan hasil mengikuti tempat terakhir yang masih dapat dipercaya, dan kewajaran hasil akhir perlu dinilai. Pada subbab menerapkan Angka penting sederhana pada soal sehari-hari, ilustrasinya ialah: angka ratusan menentukan pembulatan ke ribuan: hasilnya 5.000 gram; nilai itu wajar karena dekat dengan 5.483 gram. Fokus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) adalah menguji latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” dengan kunci 7.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) menutup pembahasan lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” yang berakhir pada 7.000 gram, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Pada subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”), pembaca diajak menelaah latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” hingga memperoleh 7.000 gram, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Angka penting sederhana pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula bulatkan keduanya ke ribuan, 118000 + 67000 = 185000; sesudah itu hasil tepatnya 185000, jadi taksiran dekat; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Urutan pengerjaan subbab menerapkan Angka penting sederhana pada soal sehari-hari berjalan sebagai berikut: pertama angka ratusan menentukan pembulatan ke ribuan: hasilnya 5.000 gram; berikutnya nilai itu wajar karena dekat dengan 5.483 gram. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Fokus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) adalah menguji latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” dengan kunci 7.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) menutup pembahasan lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” yang berakhir pada 7.000 gram, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Pada subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”), pembaca diajak menelaah latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” hingga memperoleh 7.000 gram, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 117700 + 67300. Pengerjaan: bulatkan keduanya ke ribuan, 118000 + 67000 = 185000; hasil tepatnya 185000, jadi taksiran dekat. Latihan: taksirlah 118900 + 67300. Kunci: sekitar 186000.</p>
+  <p>Contoh: Dimas di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: bulatkan hasil pengukuran 5.483 gram ke ribuan terdekat dan nilai kewajarannya. Pengerjaan: angka ratusan menentukan pembulatan ke ribuan: hasilnya 5.000 gram; nilai itu wajar karena dekat dengan 5.483 gram. Latihan: Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat. Kunci: 7.000 gram.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Angka penting sederhana pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim menulis bilangan besar".</p>
+  <p>Pembahasan berhenti pada penerapan Angka penting sederhana pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim menulis bilangan besar". Fokus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) adalah menguji latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” dengan kunci 7.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) menutup pembahasan lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” yang berakhir pada 7.000 gram, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Pada subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”), pembaca diajak menelaah latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” hingga memperoleh 7.000 gram, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis hasil akhir" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim menulis bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Menulis hasil akhir" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim menulis bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) adalah menguji latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” dengan kunci 7.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) menutup pembahasan lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” yang berakhir pada 7.000 gram, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Pada subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”), pembaca diajak menelaah latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” hingga memperoleh 7.000 gram, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Angka penting sederhana pada soal sehari-hari ialah menaksir dengan bilangan tepat satu per satu sehingga taksiran sama lambatnya dengan hitungan tepat. Obatnya, pengerjaan 117700 + 67300 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Contoh subbab ini menunjukkan cara yang benar: Dimas di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: bulatkan hasil pengukuran 5.483 gram ke ribuan terdekat dan nilai kewajarannya — angka ratusan menentukan pembulatan ke ribuan: hasilnya 5.000 gram; nilai itu wajar karena dekat dengan 5.483 gram. Fokus subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) adalah menguji latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” dengan kunci 7.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Berbeda dari subbab tetangganya, subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”) menutup pembahasan lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” yang berakhir pada 7.000 gram, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Pada subbab Menerapkan Angka penting sederhana pada soal sehari-hari (Bab 15F, bab “Ketelitian angka”), pembaca diajak menelaah latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” hingga memperoleh 7.000 gram, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menulis hasil akhir” dan mendahului “bab berikutnya”, sehingga latihan “Putri di warung ibu menjumpai keadaan serupa: bulatkan hasil pengukuran 6.637 gram ke ribuan terdekat” berkunci 7.000 gram menjadi penanda khasnya.</p>
   </details>
 
 </details>
@@ -2568,19 +2320,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat kurang satu nol secara berurutan dan tidak melompat langkah.</p>
+  <p>Bekal dari subbab Mengenal kurang satu nol dalam bab Kesalahan lazim menulis bilangan besar ialah kemampuan menyelesaikan soal “seorang siswa menulis 'enam ratus enam ribu' sebagai 66.000; tunjukkan kesalahannya dan betulkan” hingga kunci kurang satu nol; yang benar 606.000, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim menulis bilangan besar ditinjau khusus lewat kurang satu nol</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh sembilan juta enam ratus tujuh ribu enam puluh sembilan" sebagai lambang" sampai memperoleh kunci 29607069</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Bahasan bab Kesalahan lazim menulis bilangan besar dipersempit pada pokok mengenal kurang satu nol</li>
+    <li>Keterampilan menyelesaikan soal "seorang siswa menulis 'enam ratus enam ribu' sebagai 66.000; tunjukkan kesalahannya dan betulkan" sampai memperoleh kunci kurang satu nol; yang benar 606.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal kurang satu nol dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada kurang satu nol: Ilustrasinya, 536806 dibaca "lima ratus tiga puluh enam ribu delapan ratus enam" dengan kelompok ribu 536.</p>
+  <p>Kesalahan lazim menulis bilangan besar ialah kurang satu nol, kelebihan nol, salah memecah kelompok tiga angka, atau salah menyebut satuan kata kelompoknya. Pada subbab mengenal kurang satu nol, ilustrasinya ialah: tulisannya kurang satu nol pada kelompok ribuan; yang benar lima ratus tiga ribu ditulis 503.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada kurang satu nol dapat dibaca dari contoh: pertama kelompok juta berisi 29, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 069; berikutnya hasilnya 29605069; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan subbab mengenal kurang satu nol berjalan sebagai berikut: pertama tulisannya kurang satu nol pada kelompok ribuan; berikutnya yang benar lima ratus tiga ribu ditulis 503.000. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh sembilan juta enam ratus lima ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 29, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 069; hasilnya 29605069. Latihan: tuliskan "dua puluh sembilan juta enam ratus tujuh ribu enam puluh sembilan" sebagai lambang. Kunci: 29607069.</p>
+  <p>Contoh: seorang siswa menulis 'lima ratus tiga ribu' sebagai 53.000; tunjukkan kesalahannya dan betulkan. Pengerjaan: tulisannya kurang satu nol pada kelompok ribuan; yang benar lima ratus tiga ribu ditulis 503.000. Latihan: seorang siswa menulis 'enam ratus enam ribu' sebagai 66.000; tunjukkan kesalahannya dan betulkan. Kunci: kurang satu nol; yang benar 606.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kurang satu nol; pokok "Kelebihan nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2595,19 +2345,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup kelebihan nol sebagai bekal menguasai kesalahan lazim menulis bilangan besar.</p>
+  <p>Subbab Mengenal kelebihan nol pada bab Kesalahan lazim menulis bilangan besar melatih pembaca menyelesaikan “seorang siswa menulis 'sembilan ratus enam ribu' sebagai 96.000; tunjukkan kesalahannya dan betulkan” sampai kunci kurang satu nol; yang benar 906.000 diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok kesalahan lazim menulis bilangan besar ditinjau khusus lewat kelebihan nol</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh tiga juta tiga ratus empat belas ribu tiga puluh tiga" sebagai lambang" sampai memperoleh kunci 23314033</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Kesalahan lazim menulis bilangan besar yang menjadi perhatian di sini ialah mengenal kelebihan nol</li>
+    <li>Keterampilan menyelesaikan soal "seorang siswa menulis 'sembilan ratus enam ribu' sebagai 96.000; tunjukkan kesalahannya dan betulkan" sampai memperoleh kunci kurang satu nol; yang benar 906.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal kelebihan nol dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Menulis bilangan dari ucapan dilakukan dengan mengisi tiap kelompok tiga angka, termasuk nol pengisi kelompok kosong. Dalam subbab ini pengertian tersebut difokuskan pada kelebihan nol: Ilustrasinya, 337407 dibaca "tiga ratus tiga puluh tujuh ribu empat ratus tujuh" dengan kelompok ribu 337.</p>
+  <p>Kesalahan lazim menulis bilangan besar ialah kurang satu nol, kelebihan nol, salah memecah kelompok tiga angka, atau salah menyebut satuan kata kelompoknya. Dalam subbab mengenal kelebihan nol pengertian tersebut dipakai seperti ini: tulisannya kurang satu nol pada kelompok ribuan; yang benar delapan ratus empat ribu ditulis 804.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada kelebihan nol dapat dibaca dari contoh: pertama kelompok juta berisi 23, kelompok ribu berisi 312 yang ditulis 312 agar tiga angka, kelompok satuan 033; berikutnya hasilnya 23312033; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Langkah yang dilatih pada subbab mengenal kelebihan nol: pertama tulisannya kurang satu nol pada kelompok ribuan; berikutnya yang benar delapan ratus empat ribu ditulis 804.000. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh tiga juta tiga ratus dua belas ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 312 yang ditulis 312 agar tiga angka, kelompok satuan 033; hasilnya 23312033. Latihan: tuliskan "dua puluh tiga juta tiga ratus empat belas ribu tiga puluh tiga" sebagai lambang. Kunci: 23314033.</p>
+  <p>Contoh: seorang siswa menulis 'delapan ratus empat ribu' sebagai 84.000; tunjukkan kesalahannya dan betulkan. Pengerjaan: tulisannya kurang satu nol pada kelompok ribuan; yang benar delapan ratus empat ribu ditulis 804.000. Latihan: seorang siswa menulis 'sembilan ratus enam ribu' sebagai 96.000; tunjukkan kesalahannya dan betulkan. Kunci: kurang satu nol; yang benar 906.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kelebihan nol; pokok "Salah memecah kelompok" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2622,19 +2370,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah memecah kelompok sebagai bekal menguasai kesalahan lazim menulis bilangan besar.</p>
+  <p>Pada akhir subbab Mengenal salah memecah kelompok (Buku 07, Bab 16, bab Kesalahan lazim menulis bilangan besar), pembaca dapat menuntaskan soal “seorang siswa menulis 'empat ratus tujuh ribu' sebagai 47.000; tunjukkan kesalahannya dan betulkan” dan memperoleh kurang satu nol; yang benar 407.000 tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti kesalahan lazim menulis bilangan besar yang menjadi perhatian di sini ialah salah memecah kelompok</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang" sampai memperoleh kunci 39510059</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Kesalahan lazim menulis bilangan besar difokuskan pada mengenal salah memecah kelompok</li>
+    <li>Keterampilan menyelesaikan soal "seorang siswa menulis 'empat ratus tujuh ribu' sebagai 47.000; tunjukkan kesalahannya dan betulkan" sampai memperoleh kunci kurang satu nol; yang benar 407.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal salah memecah kelompok dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada salah memecah kelompok: Ilustrasinya, 544904 dibaca "lima ratus empat puluh empat ribu sembilan ratus empat" dengan kelompok ribu 544.</p>
+  <p>Kesalahan lazim menulis bilangan besar ialah kurang satu nol, kelebihan nol, salah memecah kelompok tiga angka, atau salah menyebut satuan kata kelompoknya. Subbab mengenal salah memecah kelompok memperlihatkan pengertian itu lewat pengerjaan berikut: tulisannya kurang satu nol pada kelompok ribuan; yang benar tiga ratus lima ribu ditulis 305.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan salah memecah kelompok berjalan runtut: diawali kelompok juta berisi 39, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; diteruskan hasilnya 39508059; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan subbab mengenal salah memecah kelompok disusun begini: pertama tulisannya kurang satu nol pada kelompok ribuan; berikutnya yang benar tiga ratus lima ribu ditulis 305.000. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 39, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 39508059. Latihan: tuliskan "tiga puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 39510059.</p>
+  <p>Contoh: seorang siswa menulis 'tiga ratus lima ribu' sebagai 35.000; tunjukkan kesalahannya dan betulkan. Pengerjaan: tulisannya kurang satu nol pada kelompok ribuan; yang benar tiga ratus lima ribu ditulis 305.000. Latihan: seorang siswa menulis 'empat ratus tujuh ribu' sebagai 47.000; tunjukkan kesalahannya dan betulkan. Kunci: kurang satu nol; yang benar 407.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah memecah kelompok; pokok "Salah satuan kata" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2649,19 +2395,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa salah satuan kata dengan tepat, sebagai bagian dari penguasaan kesalahan lazim menulis bilangan besar.</p>
+  <p>Setelah mempelajari subbab Mengenal salah satuan kata dalam bab Kesalahan lazim menulis bilangan besar (Buku 07, Bab 16), pembaca mampu menyelesaikan soal “seorang siswa menulis 'tujuh ratus tujuh ribu' sebagai 77.000; tunjukkan kesalahannya dan betulkan” hingga memperoleh kurang satu nol; yang benar 707.000, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama kesalahan lazim menulis bilangan besar dibedah dari sisi salah satuan kata</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh sembilan juta tiga ratus delapan ribu tiga puluh sembilan" sebagai lambang" sampai memperoleh kunci 59308039</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Kesalahan lazim menulis bilangan besar ditinjau khusus lewat mengenal salah satuan kata</li>
+    <li>Keterampilan menyelesaikan soal "seorang siswa menulis 'tujuh ratus tujuh ribu' sebagai 77.000; tunjukkan kesalahannya dan betulkan" sampai memperoleh kunci kurang satu nol; yang benar 707.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal salah satuan kata dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Pada subbab ini tekanan diberikan pada salah satuan kata: Ilustrasinya, 453403 dibaca "empat ratus lima puluh tiga ribu empat ratus tiga" dengan kelompok ribu 453.</p>
+  <p>Kesalahan lazim menulis bilangan besar ialah kurang satu nol, kelebihan nol, salah memecah kelompok tiga angka, atau salah menyebut satuan kata kelompoknya. Untuk subbab mengenal salah satuan kata, gambaran pemakaiannya ialah: tulisannya kurang satu nol pada kelompok ribuan; yang benar enam ratus enam ribu ditulis 606.000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur salah satuan kata mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 59, kelompok ribu berisi 306 yang ditulis 306 agar tiga angka, kelompok satuan 039; sesudah itu hasilnya 59306039; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pada subbab mengenal salah satuan kata, prosedur yang dipakai ialah: pertama tulisannya kurang satu nol pada kelompok ribuan; berikutnya yang benar enam ratus enam ribu ditulis 606.000. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh sembilan juta tiga ratus enam ribu tiga puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 59, kelompok ribu berisi 306 yang ditulis 306 agar tiga angka, kelompok satuan 039; hasilnya 59306039. Latihan: tuliskan "lima puluh sembilan juta tiga ratus delapan ribu tiga puluh sembilan" sebagai lambang. Kunci: 59308039.</p>
+  <p>Contoh: seorang siswa menulis 'enam ratus enam ribu' sebagai 66.000; tunjukkan kesalahannya dan betulkan. Pengerjaan: tulisannya kurang satu nol pada kelompok ribuan; yang benar enam ratus enam ribu ditulis 606.000. Latihan: seorang siswa menulis 'tujuh ratus tujuh ribu' sebagai 77.000; tunjukkan kesalahannya dan betulkan. Kunci: kurang satu nol; yang benar 707.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah satuan kata; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2676,23 +2420,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu cara memeriksa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Bekal dari subbab Mengenal cara memeriksa dalam bab Kesalahan lazim menulis bilangan besar ialah kemampuan menyelesaikan soal “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” hingga kunci kurang satu nol; yang benar 1.008.000, dikerjakan runtut sesuai pokoknya. Fokus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) adalah menguji latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” dengan kunci kurang satu nol; yang benar 1.008.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Khusus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”), penekanannya terletak pada latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang kunci akhirnya kurang satu nol; yang benar 1.008.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Berbeda dari subbab tetangganya, subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) menutup pembahasan lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang berakhir pada kurang satu nol; yang benar 1.008.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama kesalahan lazim menulis bilangan besar dibedah dari sisi cara memeriksa</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh tiga juta tujuh ratus sepuluh ribu tujuh puluh tiga" sebagai lambang" sampai memperoleh kunci 63710073</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Kesalahan lazim menulis bilangan besar dipersempit pada pokok mengenal cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan" sampai memperoleh kunci kurang satu nol; yang benar 1.008.000</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal cara memeriksa dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami cara memeriksa, pengertian pokok kesalahan lazim menulis bilangan besar perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 329909 dibaca "tiga ratus dua puluh sembilan ribu sembilan ratus sembilan" dengan kelompok ribu 329.</p>
+  <p>Kesalahan lazim menulis bilangan besar ialah kurang satu nol, kelebihan nol, salah memecah kelompok tiga angka, atau salah menyebut satuan kata kelompoknya. Pada subbab mengenal cara memeriksa, ilustrasinya ialah: tulisannya kurang satu nol pada kelompok ribuan; yang benar sembilan ratus tujuh ribu ditulis 907.000; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Fokus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) adalah menguji latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” dengan kunci kurang satu nol; yang benar 1.008.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Khusus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”), penekanannya terletak pada latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang kunci akhirnya kurang satu nol; yang benar 1.008.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Berbeda dari subbab tetangganya, subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) menutup pembahasan lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang berakhir pada kurang satu nol; yang benar 1.008.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur cara memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 63, kelompok ribu berisi 708 yang ditulis 708 agar tiga angka, kelompok satuan 073; sesudah itu hasilnya 63708073; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Urutan pengerjaan subbab mengenal cara memeriksa berjalan sebagai berikut: pertama tulisannya kurang satu nol pada kelompok ribuan; berikutnya yang benar sembilan ratus tujuh ribu ditulis 907.000. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Fokus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) adalah menguji latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” dengan kunci kurang satu nol; yang benar 1.008.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Khusus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”), penekanannya terletak pada latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang kunci akhirnya kurang satu nol; yang benar 1.008.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Berbeda dari subbab tetangganya, subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) menutup pembahasan lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang berakhir pada kurang satu nol; yang benar 1.008.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh tiga juta tujuh ratus delapan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 63, kelompok ribu berisi 708 yang ditulis 708 agar tiga angka, kelompok satuan 073; hasilnya 63708073. Latihan: tuliskan "enam puluh tiga juta tujuh ratus sepuluh ribu tujuh puluh tiga" sebagai lambang. Kunci: 63710073.</p>
+  <p>Contoh: seorang siswa menulis 'sembilan ratus tujuh ribu' sebagai 97.000; tunjukkan kesalahannya dan betulkan. Pengerjaan: tulisannya kurang satu nol pada kelompok ribuan; yang benar sembilan ratus tujuh ribu ditulis 907.000; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan. Kunci: kurang satu nol; yang benar 1.008.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada cara memeriksa; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita bilangan besar".</p>
+  <p>Pembahasan berhenti pada cara memeriksa; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita bilangan besar". Fokus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) adalah menguji latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” dengan kunci kurang satu nol; yang benar 1.008.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Khusus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”), penekanannya terletak pada latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang kunci akhirnya kurang satu nol; yang benar 1.008.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Berbeda dari subbab tetangganya, subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) menutup pembahasan lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang berakhir pada kurang satu nol; yang benar 1.008.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Salah satuan kata" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Salah satuan kata" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita bilangan besar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) adalah menguji latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” dengan kunci kurang satu nol; yang benar 1.008.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Khusus subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”), penekanannya terletak pada latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang kunci akhirnya kurang satu nol; yang benar 1.008.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Berbeda dari subbab tetangganya, subbab Mengenal cara memeriksa (Bab 16E, bab “Kesalahan lazim menulis bilangan besar”) menutup pembahasan lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” yang berakhir pada kurang satu nol; yang benar 1.008.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pembacaan lambangnya lewat latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000. Dalam rangkaian bab Kesalahan lazim menulis bilangan besar, subbab ini menyambung “Mengenal salah satuan kata” dan mendahului “bab berikutnya”, sehingga latihan “seorang siswa menulis 'satu juta delapan ribu' sebagai 108.000; tunjukkan kesalahannya dan betulkan” berkunci kurang satu nol; yang benar 1.008.000 menjadi penanda khasnya.</p>
   
 
   </details>
@@ -2710,19 +2452,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memilih data yang dipakai tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Subbab Memilih data yang dipakai pada bab Soal cerita bilangan besar melatih pembaca menyelesaikan “penduduk kota pertama 521.000 jiwa dan kota kedua 504.200 jiwa; berapa selisih penduduknya” sampai kunci 16.800 jiwa diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat memilih data yang dipakai</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 566856" sampai memperoleh kunci kelompok ribuannya 566 dan sisa satuannya 856</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Inti bab Soal cerita bilangan besar yang menjadi perhatian di sini ialah memilih data yang dipakai</li>
+    <li>Keterampilan menyelesaikan soal "penduduk kota pertama 521.000 jiwa dan kota kedua 504.200 jiwa; berapa selisih penduduknya" sampai memperoleh kunci 16.800 jiwa</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memilih data yang dipakai dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setiap kelompok tiga angka pada bilangan besar mempunyai nama: ribu, juta, miliar, triliun. Tekanan subbab ini ada pada memilih data yang dipakai: Ilustrasinya, 727206 dibaca "tujuh ratus dua puluh tujuh ribu dua ratus enam" dengan kelompok ribu 727.</p>
+  <p>Soal cerita bilangan besar diselesaikan dengan memilih data yang dipakai dari bacaan, menulis operasi yang sesuai, menghitung, lalu memeriksa dan menulis kesimpulan. Dalam subbab memilih data yang dipakai pengertian tersebut dipakai seperti ini: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 707.000 − 412.500 = 294.500 jiwa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memilih data yang dipakai mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 565 ribu = 565000, sisanya 855 diuraikan menjadi 800 + 50 + 5; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Langkah yang dilatih pada subbab memilih data yang dipakai: pertama pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 707.000 − 412.500 = 294.500 jiwa. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 565855 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 565 ribu = 565000, sisanya 855 diuraikan menjadi 800 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 566856. Kunci: kelompok ribuannya 566 dan sisa satuannya 856.</p>
+  <p>Contoh: penduduk kota pertama 412.500 jiwa dan kota kedua 707.000 jiwa; berapa selisih penduduknya. Pengerjaan: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 707.000 − 412.500 = 294.500 jiwa. Latihan: penduduk kota pertama 521.000 jiwa dan kota kedua 504.200 jiwa; berapa selisih penduduknya. Kunci: 16.800 jiwa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih data yang dipakai; pokok "Menghitung selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2737,27 +2477,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menghitung selisih dengan tepat, sebagai bagian dari penguasaan soal cerita bilangan besar.</p>
+  <p>Pada akhir subbab Menghitung selisih (Buku 07, Bab 17, bab Soal cerita bilangan besar), pembaca dapat menuntaskan soal “penduduk kota pertama 824.000 jiwa dan kota kedua 604.200 jiwa; berapa selisih penduduknya” dan memperoleh 219.800 jiwa tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat menghitung selisih</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 345744" sampai memperoleh kunci kelompok ribuannya 345 dan sisa satuannya 744</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Pengertian pokok bab Soal cerita bilangan besar difokuskan pada menghitung selisih</li>
+    <li>Keterampilan menyelesaikan soal "penduduk kota pertama 824.000 jiwa dan kota kedua 604.200 jiwa; berapa selisih penduduknya" sampai memperoleh kunci 219.800 jiwa</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menghitung selisih dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada menghitung selisih: Ilustrasinya, 549509 dibaca "lima ratus empat puluh sembilan ribu lima ratus sembilan" dengan kelompok ribu 549.</p>
+  <p>Soal cerita bilangan besar diselesaikan dengan memilih data yang dipakai dari bacaan, menulis operasi yang sesuai, menghitung, lalu memeriksa dan menulis kesimpulan. Subbab menghitung selisih memperlihatkan pengertian itu lewat pengerjaan berikut: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 812.250 − 715.000 = 97.250 jiwa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menghitung selisih mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 344 ribu = 344000, sisanya 743 diuraikan menjadi 700 + 40 + 3; sesudah itu angka 4 pada tempat ribuan bernilai 4000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab menghitung selisih disusun begini: pertama pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 812.250 − 715.000 = 97.250 jiwa. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 344743 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 344 ribu = 344000, sisanya 743 diuraikan menjadi 700 + 40 + 3; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 345744. Kunci: kelompok ribuannya 345 dan sisa satuannya 744.</p>
+  <p>Contoh: penduduk kota pertama 715.000 jiwa dan kota kedua 812.250 jiwa; berapa selisih penduduknya. Pengerjaan: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 812.250 − 715.000 = 97.250 jiwa. Latihan: penduduk kota pertama 824.000 jiwa dan kota kedua 604.200 jiwa; berapa selisih penduduknya. Kunci: 219.800 jiwa.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung selisih; kelanjutannya pada "Menaksir total" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Memilih data yang dipakai" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menaksir total". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menghitung selisih adalah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 700 + 40 dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah memakai data lain dari bacaan yang tidak ditanyakan soal cerita. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: penduduk kota pertama 715.000 jiwa dan kota kedua 812.250 jiwa; berapa selisih penduduknya — pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 812.250 − 715.000 = 97.250 jiwa.</p>
   </details>
 
   <details>
@@ -2766,27 +2502,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menaksir total dengan tepat, sebagai bagian dari penguasaan soal cerita bilangan besar.</p>
+  <p>Setelah mempelajari subbab Menaksir total dalam bab Soal cerita bilangan besar (Buku 07, Bab 17), pembaca mampu menyelesaikan soal “penduduk kota pertama 324.000 jiwa dan kota kedua 704.200 jiwa; berapa selisih penduduknya” hingga memperoleh 380.200 jiwa, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat menaksir total</li>
-    <li>Keterampilan menyelesaikan soal "taksirlah 59900 + 34300" sampai memperoleh kunci sekitar 94000</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
-  </ul>
+  <li>Gagasan utama bab Soal cerita bilangan besar ditinjau khusus lewat menaksir total</li>
+    <li>Keterampilan menyelesaikan soal "penduduk kota pertama 324.000 jiwa dan kota kedua 704.200 jiwa; berapa selisih penduduknya" sampai memperoleh kunci 380.200 jiwa</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menaksir total dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada menaksir total: Ilustrasinya, 264504 dibaca "dua ratus enam puluh empat ribu lima ratus empat" dengan kelompok ribu 264.</p>
+  <p>Soal cerita bilangan besar diselesaikan dengan memilih data yang dipakai dari bacaan, menulis operasi yang sesuai, menghitung, lalu memeriksa dan menulis kesimpulan. Untuk subbab menaksir total, gambaran pemakaiannya ialah: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 803.500 − 217.500 = 586.000 jiwa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menaksir total, langkah yang dilatih ialah: bulatkan keduanya ke ribuan, 59000 + 34000 = 93000; dilanjutkan hasil tepatnya 93000, jadi taksiran dekat; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pada subbab menaksir total, prosedur yang dipakai ialah: pertama pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 803.500 − 217.500 = 586.000 jiwa. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 58700 + 34300. Pengerjaan: bulatkan keduanya ke ribuan, 59000 + 34000 = 93000; hasil tepatnya 93000, jadi taksiran dekat. Latihan: taksirlah 59900 + 34300. Kunci: sekitar 94000.</p>
+  <p>Contoh: penduduk kota pertama 217.500 jiwa dan kota kedua 803.500 jiwa; berapa selisih penduduknya. Pengerjaan: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 803.500 − 217.500 = 586.000 jiwa. Latihan: penduduk kota pertama 324.000 jiwa dan kota kedua 704.200 jiwa; berapa selisih penduduknya. Kunci: 380.200 jiwa.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menaksir total; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menghitung selisih" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menaksir total karena menaksir dengan bilangan tepat satu per satu sehingga taksiran sama lambatnya dengan hitungan tepat. Pada pengerjaan 58700 + 34300 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah memakai data lain dari bacaan yang tidak ditanyakan soal cerita. Cara yang benar diperlihatkan contoh subbab ini: penduduk kota pertama 217.500 jiwa dan kota kedua 803.500 jiwa; berapa selisih penduduknya — pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 803.500 − 217.500 = 586.000 jiwa.</p>
   </details>
 
   <details>
@@ -2795,19 +2527,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Memeriksa hasil memilih data yang dipakai dalam bab Soal cerita bilangan besar ialah kemampuan menyelesaikan soal “penduduk kota pertama 627.000 jiwa dan kota kedua 804.200 jiwa; berapa selisih penduduknya” hingga kunci 177.200 jiwa, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti soal cerita bilangan besar yang menjadi perhatian di sini ialah memeriksa hasil</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 445645" sampai memperoleh kunci kelompok ribuannya 445 dan sisa satuannya 645</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Soal cerita bilangan besar dipersempit pada pokok memeriksa hasil memilih data yang dipakai</li>
+    <li>Keterampilan menyelesaikan soal "penduduk kota pertama 627.000 jiwa dan kota kedua 804.200 jiwa; berapa selisih penduduknya" sampai memperoleh kunci 177.200 jiwa</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil memilih data yang dipakai dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hasil, pengertian pokok soal cerita bilangan besar perlu ditegaskan lebih dulu. Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Ilustrasinya, 269409 dibaca "dua ratus enam puluh sembilan ribu empat ratus sembilan" dengan kelompok ribu 269.</p>
+  <p>Soal cerita bilangan besar diselesaikan dengan memilih data yang dipakai dari bacaan, menulis operasi yang sesuai, menghitung, lalu memeriksa dan menulis kesimpulan. Pada subbab memeriksa hasil memilih data yang dipakai, ilustrasinya ialah: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 908.750 − 520.000 = 388.750 jiwa; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 444 ribu = 444000, sisanya 644 diuraikan menjadi 600 + 40 + 4; sesudah itu angka 4 pada tempat ribuan bernilai 4000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Urutan pengerjaan subbab memeriksa hasil memilih data yang dipakai berjalan sebagai berikut: pertama pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 908.750 − 520.000 = 388.750 jiwa. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 444644 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 444 ribu = 444000, sisanya 644 diuraikan menjadi 600 + 40 + 4; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 445645. Kunci: kelompok ribuannya 445 dan sisa satuannya 645.</p>
+  <p>Contoh: penduduk kota pertama 520.000 jiwa dan kota kedua 908.750 jiwa; berapa selisih penduduknya. Pengerjaan: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 908.750 − 520.000 = 388.750 jiwa; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: penduduk kota pertama 627.000 jiwa dan kota kedua 804.200 jiwa; berapa selisih penduduknya. Kunci: 177.200 jiwa.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2822,27 +2552,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup menulis kesimpulan sebagai bekal menguasai soal cerita bilangan besar.</p>
+  <p>Subbab Menulis kesimpulan tentang memilih data yang dipakai pada bab Soal cerita bilangan besar melatih pembaca menyelesaikan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” sampai kunci 22.800 jiwa diperoleh lewat langkah subbab ini sendiri. Fokus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) adalah menguji latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” dengan kunci 22.800 jiwa; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Pada subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” hingga memperoleh 22.800 jiwa, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) menutup pembahasan lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang berakhir pada 22.800 jiwa, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Khusus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 22.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat menulis kesimpulan</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh lima juta lima ratus sepuluh ribu lima puluh lima" sebagai lambang" sampai memperoleh kunci 35510055</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
-  </ul>
+  <li>Inti bab Soal cerita bilangan besar yang menjadi perhatian di sini ialah menulis kesimpulan tentang memilih data yang dipakai</li>
+    <li>Keterampilan menyelesaikan soal "penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya" sampai memperoleh kunci 22.800 jiwa</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menulis kesimpulan tentang memilih data yang dipakai dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, 640209 dibaca "enam ratus empat puluh ribu dua ratus sembilan" dengan kelompok ribu 640.</p>
+  <p>Soal cerita bilangan besar diselesaikan dengan memilih data yang dipakai dari bacaan, menulis operasi yang sesuai, menghitung, lalu memeriksa dan menulis kesimpulan. Dalam subbab menulis kesimpulan tentang memilih data yang dipakai pengertian tersebut dipakai seperti ini: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 914.000 − 822.500 = 91.500 jiwa; kesimpulannya, jawaban akhir yang ditulis ialah 22.800 jiwa. Fokus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) adalah menguji latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” dengan kunci 22.800 jiwa; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Pada subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” hingga memperoleh 22.800 jiwa, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) menutup pembahasan lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang berakhir pada 22.800 jiwa, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Khusus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 22.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama kelompok juta berisi 35, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 055; berikutnya hasilnya 35508055; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Langkah yang dilatih pada subbab menulis kesimpulan tentang memilih data yang dipakai: pertama pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 914.000 − 822.500 = 91.500 jiwa. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Fokus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) adalah menguji latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” dengan kunci 22.800 jiwa; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Pada subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” hingga memperoleh 22.800 jiwa, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) menutup pembahasan lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang berakhir pada 22.800 jiwa, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Khusus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 22.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh lima juta lima ratus delapan ribu lima puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 055; hasilnya 35508055. Latihan: tuliskan "tiga puluh lima juta lima ratus sepuluh ribu lima puluh lima" sebagai lambang. Kunci: 35510055.</p>
+  <p>Contoh: penduduk kota pertama 822.500 jiwa dan kota kedua 914.000 jiwa; berapa selisih penduduknya. Pengerjaan: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 914.000 − 822.500 = 91.500 jiwa; kesimpulannya, jawaban akhir yang ditulis ialah 22.800 jiwa. Latihan: penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya. Kunci: 22.800 jiwa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Memilih data yang dipakai pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Memilih data yang dipakai pada soal sehari-hari" dibiarkan untuk subbab sesudahnya. Fokus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) adalah menguji latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” dengan kunci 22.800 jiwa; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Pada subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” hingga memperoleh 22.800 jiwa, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) menutup pembahasan lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang berakhir pada 22.800 jiwa, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Khusus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 22.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memilih data yang dipakai pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memilih data yang dipakai pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) adalah menguji latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” dengan kunci 22.800 jiwa; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Pada subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” hingga memperoleh 22.800 jiwa, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) menutup pembahasan lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang berakhir pada 22.800 jiwa, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Khusus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 22.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menulis kesimpulan ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
-  
-
+  <p>Kekeliruan yang kerap muncul pada subbab ini ialah memakai data lain dari bacaan yang tidak ditanyakan soal cerita. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: penduduk kota pertama 822.500 jiwa dan kota kedua 914.000 jiwa; berapa selisih penduduknya — pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 914.000 − 822.500 = 91.500 jiwa; kesimpulannya, jawaban akhir yang ditulis ialah 22.800 jiwa. Fokus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) adalah menguji latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” dengan kunci 22.800 jiwa; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Pada subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” hingga memperoleh 22.800 jiwa, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”) menutup pembahasan lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang berakhir pada 22.800 jiwa, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya. Khusus subbab Menulis kesimpulan tentang memilih data yang dipakai (Bab 17E, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 22.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Memeriksa hasil memilih data yang dipakai” dan mendahului “Menerapkan Memilih data yang dipakai pada soal sehari-hari”, sehingga latihan “penduduk kota pertama 927.000 jiwa dan kota kedua 904.200 jiwa; berapa selisih penduduknya” berkunci 22.800 jiwa menjadi penanda khasnya.</p>
   </details>
 
   <details>
@@ -2851,27 +2577,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Memilih data yang dipakai pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Pada akhir subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Buku 07, Bab 17, bab Soal cerita bilangan besar), pembaca dapat menuntaskan soal “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” dan memperoleh 298.800 jiwa tanpa menyalin contoh. Khusus subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 298.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Menulis kesimpulan tentang memilih data yang dipakai” dan mendahului “bab berikutnya”, sehingga latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok soal cerita bilangan besar ditinjau khusus lewat penerapan Memilih data yang dipakai pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "uraikan 526756" sampai memperoleh kunci kelompok ribuannya 526 dan sisa satuannya 756</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Pengertian pokok bab Soal cerita bilangan besar difokuskan pada menerapkan Memilih data yang dipakai pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya" sampai memperoleh kunci 298.800 jiwa</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Memilih data yang dipakai pada soal sehari-hari dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Memilih data yang dipakai pada soal sehari-hari: Ilustrasinya, 357707 dibaca "tiga ratus lima puluh tujuh ribu tujuh ratus tujuh" dengan kelompok ribu 357. Satu gambaran yang hanya dibahas di sini: 366806 dibaca "tiga ratus enam puluh enam ribu delapan ratus enam" dengan kelompok ribu 366. Dari gambaran itu pembaca melihat wujud nyata penerapan Memilih data yang dipakai pada soal sehari-hari dalam bab ini. Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
+  <p>Soal cerita bilangan besar diselesaikan dengan memilih data yang dipakai dari bacaan, menulis operasi yang sesuai, menghitung, lalu memeriksa dan menulis kesimpulan. Subbab menerapkan Memilih data yang dipakai pada soal sehari-hari memperlihatkan pengertian itu lewat pengerjaan berikut: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 302.500 − 105.250 = 197.250 jiwa. Khusus subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 298.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Menulis kesimpulan tentang memilih data yang dipakai” dan mendahului “bab berikutnya”, sehingga latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Memilih data yang dipakai pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
+  <p>Pengerjaan subbab menerapkan Memilih data yang dipakai pada soal sehari-hari disusun begini: pertama pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 302.500 − 105.250 = 197.250 jiwa. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik. Khusus subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 298.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Menulis kesimpulan tentang memilih data yang dipakai” dan mendahului “bab berikutnya”, sehingga latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 525755 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 526756. Kunci: kelompok ribuannya 526 dan sisa satuannya 756.</p>
+  <p>Contoh: Bima di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: penduduk kota pertama 302.500 jiwa dan kota kedua 105.250 jiwa; berapa selisih penduduknya. Pengerjaan: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 302.500 − 105.250 = 197.250 jiwa. Latihan: Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya. Kunci: 298.800 jiwa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Memilih data yang dipakai pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji membaca dan menulis bilangan". Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
+  <p>Pembahasan berhenti pada penerapan Memilih data yang dipakai pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji membaca dan menulis bilangan". Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Khusus subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 298.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Menulis kesimpulan tentang memilih data yang dipakai” dan mendahului “bab berikutnya”, sehingga latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji membaca dan menulis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji membaca dan menulis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Khusus subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 298.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Menulis kesimpulan tentang memilih data yang dipakai” dan mendahului “bab berikutnya”, sehingga latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Memilih data yang dipakai pada soal sehari-hari ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 700 + 50 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
-  
-
+  <p>Kesalahan khas subbab ini adalah memakai data lain dari bacaan yang tidak ditanyakan soal cerita. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: Bima di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: penduduk kota pertama 302.500 jiwa dan kota kedua 105.250 jiwa; berapa selisih penduduknya — pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 302.500 − 105.250 = 197.250 jiwa. Khusus subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), penekanannya terletak pada latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” yang kunci akhirnya 298.800 jiwa; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa. Dalam rangkaian bab Soal cerita bilangan besar, subbab ini menyambung “Menulis kesimpulan tentang memilih data yang dipakai” dan mendahului “bab berikutnya”, sehingga latihan “Lala di pasar pagi menjumpai keadaan serupa: penduduk kota pertama 403.000 jiwa dan kota kedua 104.200 jiwa; berapa selisih penduduknya” berkunci 298.800 jiwa menjadi penanda khasnya.</p>
   </details>
 
 </details>
@@ -2887,19 +2609,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menuntaskan subbab ini, pembaca sanggup soal cepat sebagai bekal menguasai menguji membaca dan menulis bilangan.</p>
+  <p>Pada akhir subbab Mengenal soal cepat (Buku 07, Bab 18, bab Menguji membaca dan menulis bilangan), pembaca dapat menuntaskan soal “bacalah lalu tuliskan kembali bilangan 48.084 dengan kata-kata” dan memperoleh empat puluh delapan ribu delapan puluh empat tanpa menyalin contoh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gagasan utama menguji membaca dan menulis bilangan dibedah dari sisi soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh empat juta tujuh ratus delapan ribu tujuh puluh empat" sebagai lambang" sampai memperoleh kunci 64708074</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
-  </ul>
+  <li>Pengertian pokok bab Menguji membaca dan menulis bilangan difokuskan pada mengenal soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "bacalah lalu tuliskan kembali bilangan 48.084 dengan kata-kata" sampai memperoleh kunci empat puluh delapan ribu delapan puluh empat</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal soal cepat dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada soal cepat: Ilustrasinya, 735905 dibaca "tujuh ratus tiga puluh lima ribu sembilan ratus lima" dengan kelompok ribu 735.</p>
+  <p>Pada bab pengujian, soal cepat, tabel, dan soal cerita bilangan besar dikerjakan dengan strategi membaca kelompok tiga angka dan memeriksa penulisan nol. Subbab mengenal soal cepat memperlihatkan pengertian itu lewat pengerjaan berikut: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 38.807 dibaca tiga puluh delapan ribu delapan ratus tujuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 64, kelompok ribu berisi 706 yang ditulis 706 agar tiga angka, kelompok satuan 074; sesudah itu hasilnya 64706074; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Pengerjaan subbab mengenal soal cepat disusun begini: pertama kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 38.807 dibaca tiga puluh delapan ribu delapan ratus tujuh. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh empat juta tujuh ratus enam ribu tujuh puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 64, kelompok ribu berisi 706 yang ditulis 706 agar tiga angka, kelompok satuan 074; hasilnya 64706074. Latihan: tuliskan "enam puluh empat juta tujuh ratus delapan ribu tujuh puluh empat" sebagai lambang. Kunci: 64708074.</p>
+  <p>Contoh: bacalah lalu tuliskan kembali bilangan 38.807 dengan kata-kata. Pengerjaan: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 38.807 dibaca tiga puluh delapan ribu delapan ratus tujuh. Latihan: bacalah lalu tuliskan kembali bilangan 48.084 dengan kata-kata. Kunci: empat puluh delapan ribu delapan puluh empat.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal cepat. Materi "Membaca tabel" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2914,27 +2634,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa membaca tabel dengan tepat, sebagai bagian dari penguasaan menguji membaca dan menulis bilangan.</p>
+  <p>Setelah mempelajari subbab Membaca tabel dalam bab Menguji membaca dan menulis bilangan (Buku 07, Bab 18), pembaca mampu menyelesaikan soal “bacalah lalu tuliskan kembali bilangan 79.094 dengan kata-kata” hingga memperoleh tujuh puluh sembilan ribu sembilan puluh empat, dengan langkah yang sesuai pokok subbab ini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji membaca dan menulis bilangan yang menjadi perhatian di sini ialah membaca tabel</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "empat puluh sembilan juta enam ratus sebelas ribu enam puluh sembilan" sebagai lambang" sampai memperoleh kunci 49611069</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
-  </ul>
+  <li>Gagasan utama bab Menguji membaca dan menulis bilangan ditinjau khusus lewat membaca tabel</li>
+    <li>Keterampilan menyelesaikan soal "bacalah lalu tuliskan kembali bilangan 79.094 dengan kata-kata" sampai memperoleh kunci tujuh puluh sembilan ribu sembilan puluh empat</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok membaca tabel dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Dalam subbab ini pengertian tersebut difokuskan pada membaca tabel: Ilustrasinya, 655805 dibaca "enam ratus lima puluh lima ribu delapan ratus lima" dengan kelompok ribu 655.</p>
+  <p>Pada bab pengujian, soal cepat, tabel, dan soal cerita bilangan besar dikerjakan dengan strategi membaca kelompok tiga angka dan memeriksa penulisan nol. Untuk subbab membaca tabel, gambaran pemakaiannya ialah: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 69.907 dibaca enam puluh sembilan ribu sembilan ratus tujuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada membaca tabel dapat dibaca dari contoh: pertama kelompok juta berisi 49, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 069; berikutnya hasilnya 49609069; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pada subbab membaca tabel, prosedur yang dipakai ialah: pertama kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 69.907 dibaca enam puluh sembilan ribu sembilan ratus tujuh. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "empat puluh sembilan juta enam ratus sembilan ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 49, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 069; hasilnya 49609069. Latihan: tuliskan "empat puluh sembilan juta enam ratus sebelas ribu enam puluh sembilan" sebagai lambang. Kunci: 49611069.</p>
+  <p>Contoh: bacalah lalu tuliskan kembali bilangan 69.907 dengan kata-kata. Pengerjaan: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 69.907 dibaca enam puluh sembilan ribu sembilan ratus tujuh. Latihan: bacalah lalu tuliskan kembali bilangan 79.094 dengan kata-kata. Kunci: tujuh puluh sembilan ribu sembilan puluh empat.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca tabel; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membaca tabel adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menyalin bilangan besar tanpa memeriksa kelompok tiga angkanya. Cara yang benar diperlihatkan contoh subbab ini: bacalah lalu tuliskan kembali bilangan 69.907 dengan kata-kata — kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 69.907 dibaca enam puluh sembilan ribu sembilan ratus tujuh.</p>
   </details>
 
   <details>
@@ -2943,27 +2659,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil soal cerita tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Mengenal soal cerita dalam bab Menguji membaca dan menulis bilangan ialah kemampuan menyelesaikan soal “Putri di warung ibu menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 101.014 dengan kata-kata” hingga kunci seratus satu ribu empat belas, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inti menguji membaca dan menulis bilangan yang menjadi perhatian di sini ialah soal cerita</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "enam puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang" sampai memperoleh kunci 69510059</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
-  </ul>
+  <li>Bahasan bab Menguji membaca dan menulis bilangan dipersempit pada pokok mengenal soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "Putri di warung ibu menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 101.014 dengan kata-kata" sampai memperoleh kunci seratus satu ribu empat belas</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok mengenal soal cerita dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami soal cerita, pengertian pokok menguji membaca dan menulis bilangan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 366506 dibaca "tiga ratus enam puluh enam ribu lima ratus enam" dengan kelompok ribu 366.</p>
+  <p>Pada bab pengujian, soal cepat, tabel, dan soal cerita bilangan besar dikerjakan dengan strategi membaca kelompok tiga angka dan memeriksa penulisan nol. Pada subbab mengenal soal cerita, ilustrasinya ialah: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 91.107 dibaca sembilan puluh satu ribu seratus tujuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan soal cerita berjalan runtut: diawali kelompok juta berisi 69, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; diteruskan hasilnya 69508059; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Urutan pengerjaan subbab mengenal soal cerita berjalan sebagai berikut: pertama kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 91.107 dibaca sembilan puluh satu ribu seratus tujuh. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 69508059. Latihan: tuliskan "enam puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 69510059.</p>
+  <p>Contoh: Dimas di warung ibu menjumpai keadaan yang berkaitan dengan subbab ini: bacalah lalu tuliskan kembali bilangan 91.107 dengan kata-kata. Pengerjaan: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 91.107 dibaca sembilan puluh satu ribu seratus tujuh. Latihan: Putri di warung ibu menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 101.014 dengan kata-kata. Kunci: seratus satu ribu empat belas.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Membaca tabel", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat soal cerita karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
-  
-
+  <p>Pembaca kerap tergelincir pada subbab ini karena menyalin bilangan besar tanpa memeriksa kelompok tiga angkanya. Contoh subbab ini menunjukkan cara yang benar: Dimas di warung ibu menjumpai keadaan yang berkaitan dengan subbab ini: bacalah lalu tuliskan kembali bilangan 91.107 dengan kata-kata — kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 91.107 dibaca sembilan puluh satu ribu seratus tujuh.</p>
   </details>
 
   <details>
@@ -2972,19 +2684,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Subbab Memeriksa jawaban pada bab Menguji membaca dan menulis bilangan melatih pembaca menyelesaikan “bacalah lalu tuliskan kembali bilangan 51.024 dengan kata-kata” sampai kunci lima puluh satu ribu dua puluh empat diperoleh lewat langkah subbab ini sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat memeriksa jawaban</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "tiga puluh empat juta dua ratus sembilan ribu dua puluh empat" sebagai lambang" sampai memperoleh kunci 34209024</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Inti bab Menguji membaca dan menulis bilangan yang menjadi perhatian di sini ialah memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "bacalah lalu tuliskan kembali bilangan 51.024 dengan kata-kata" sampai memperoleh kunci lima puluh satu ribu dua puluh empat</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa jawaban dengan menimbang kewajaran hasilnya terhadap soal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Pada subbab ini tekanan diberikan pada memeriksa jawaban: Ilustrasinya, 526806 dibaca "lima ratus dua puluh enam ribu delapan ratus enam" dengan kelompok ribu 526.</p>
+  <p>Pada bab pengujian, soal cepat, tabel, dan soal cerita bilangan besar dikerjakan dengan strategi membaca kelompok tiga angka dan memeriksa penulisan nol. Dalam subbab memeriksa jawaban pengertian tersebut dipakai seperti ini: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 42.107 dibaca empat puluh dua ribu seratus tujuh; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa jawaban dapat dibaca dari contoh: pertama kelompok juta berisi 34, kelompok ribu berisi 207 yang ditulis 207 agar tiga angka, kelompok satuan 024; berikutnya hasilnya 34207024; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Langkah yang dilatih pada subbab memeriksa jawaban: pertama kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 42.107 dibaca empat puluh dua ribu seratus tujuh. Sesudah itu hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh empat juta dua ratus tujuh ribu dua puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 34, kelompok ribu berisi 207 yang ditulis 207 agar tiga angka, kelompok satuan 024; hasilnya 34207024. Latihan: tuliskan "tiga puluh empat juta dua ratus sembilan ribu dua puluh empat" sebagai lambang. Kunci: 34209024.</p>
+  <p>Contoh: bacalah lalu tuliskan kembali bilangan 42.107 dengan kata-kata. Pengerjaan: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 42.107 dibaca empat puluh dua ribu seratus tujuh; kemudian hasilnya diperiksa dengan pengerjaan balik dan terbukti cocok. Latihan: bacalah lalu tuliskan kembali bilangan 51.024 dengan kata-kata. Kunci: lima puluh satu ribu dua puluh empat.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan strategi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2999,23 +2709,21 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca diharapkan bisa menjelaskan strategi dengan tepat, sebagai bagian dari penguasaan menguji membaca dan menulis bilangan.</p>
+  <p>Pada akhir subbab Menjelaskan strategi (Buku 07, Bab 18, bab Menguji membaca dan menulis bilangan), pembaca dapat menuntaskan soal “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” dan memperoleh delapan puluh dua ribu tiga puluh empat tanpa menyalin contoh. Khusus subbab Menjelaskan strategi (Bab 18E, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” yang kunci akhirnya delapan puluh dua ribu tiga puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Memeriksa jawaban” dan mendahului “Menerapkan Soal cepat pada soal sehari-hari”, sehingga latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat menjelaskan strategi</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "empat puluh tujuh juta tiga ratus dua belas ribu tiga puluh tujuh" sebagai lambang" sampai memperoleh kunci 47312037</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
-  </ul>
+  <li>Pengertian pokok bab Menguji membaca dan menulis bilangan difokuskan pada menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata" sampai memperoleh kunci delapan puluh dua ribu tiga puluh empat</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menjelaskan strategi dengan mengulang langkah tandanya dari awal</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menjelaskan strategi, pengertian pokok menguji membaca dan menulis bilangan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 749709 dibaca "tujuh ratus empat puluh sembilan ribu tujuh ratus sembilan" dengan kelompok ribu 749.</p>
+  <p>Pada bab pengujian, soal cepat, tabel, dan soal cerita bilangan besar dikerjakan dengan strategi membaca kelompok tiga angka dan memeriksa penulisan nol. Subbab menjelaskan strategi memperlihatkan pengertian itu lewat pengerjaan berikut: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 73.207 dibaca tujuh puluh tiga ribu dua ratus tujuh; kesimpulannya, jawaban akhir yang ditulis ialah delapan puluh dua ribu tiga puluh empat. Khusus subbab Menjelaskan strategi (Bab 18E, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” yang kunci akhirnya delapan puluh dua ribu tiga puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Memeriksa jawaban” dan mendahului “Menerapkan Soal cepat pada soal sehari-hari”, sehingga latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menjelaskan strategi, langkah yang dilatih ialah: kelompok juta berisi 47, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 037; dilanjutkan hasilnya 47310037; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Pengerjaan subbab menjelaskan strategi disusun begini: pertama kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 73.207 dibaca tujuh puluh tiga ribu dua ratus tujuh. Langkah terakhir selalu memeriksa jawaban dengan pengerjaan balik. Khusus subbab Menjelaskan strategi (Bab 18E, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” yang kunci akhirnya delapan puluh dua ribu tiga puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Memeriksa jawaban” dan mendahului “Menerapkan Soal cepat pada soal sehari-hari”, sehingga latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "empat puluh tujuh juta tiga ratus sepuluh ribu tiga puluh tujuh" sebagai lambang. Pengerjaan: kelompok juta berisi 47, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 037; hasilnya 47310037. Latihan: tuliskan "empat puluh tujuh juta tiga ratus dua belas ribu tiga puluh tujuh" sebagai lambang. Kunci: 47312037.</p>
+  <p>Contoh: bacalah lalu tuliskan kembali bilangan 73.207 dengan kata-kata. Pengerjaan: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 73.207 dibaca tujuh puluh tiga ribu dua ratus tujuh; kesimpulannya, jawaban akhir yang ditulis ialah delapan puluh dua ribu tiga puluh empat. Latihan: bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata. Kunci: delapan puluh dua ribu tiga puluh empat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya. Khusus subbab Menjelaskan strategi (Bab 18E, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” yang kunci akhirnya delapan puluh dua ribu tiga puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Memeriksa jawaban” dan mendahului “Menerapkan Soal cepat pada soal sehari-hari”, sehingga latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menjelaskan strategi (Bab 18E, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” yang kunci akhirnya delapan puluh dua ribu tiga puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada penulisan hasilnya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Memeriksa jawaban” dan mendahului “Menerapkan Soal cepat pada soal sehari-hari”, sehingga latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “bacalah lalu tuliskan kembali bilangan 82.034 dengan kata-kata” berkunci delapan puluh dua ribu tiga puluh empat.</p>
   
 
   </details>
@@ -3026,27 +2734,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil penerapan Soal cepat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Setelah mempelajari subbab Menerapkan Soal cepat pada soal sehari-hari dalam bab Menguji membaca dan menulis bilangan (Buku 07, Bab 18), pembaca mampu menyelesaikan soal “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” hingga memperoleh tiga puluh dua ribu empat puluh empat, dengan langkah yang sesuai pokok subbab ini. Berbeda dari subbab tetangganya, subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”) menutup pembahasan lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang berakhir pada tiga puluh dua ribu empat puluh empat, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Khusus subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang kunci akhirnya tiga puluh dua ribu empat puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat penerapan Soal cepat pada soal sehari-hari</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "dua puluh tiga juta dua ratus dua belas ribu dua puluh tiga" sebagai lambang" sampai memperoleh kunci 23212023</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
-  </ul>
+  <li>Gagasan utama bab Menguji membaca dan menulis bilangan ditinjau khusus lewat menerapkan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata" sampai memperoleh kunci tiga puluh dua ribu empat puluh empat</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok menerapkan Soal cepat pada soal sehari-hari dengan pengerjaan balik sebelum dinyatakan selesai</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Tekanan subbab ini ada pada penerapan Soal cepat pada soal sehari-hari: Ilustrasinya, 745104 dibaca "tujuh ratus empat puluh lima ribu seratus empat" dengan kelompok ribu 745.</p>
+  <p>Pada bab pengujian, soal cepat, tabel, dan soal cerita bilangan besar dikerjakan dengan strategi membaca kelompok tiga angka dan memeriksa penulisan nol. Untuk subbab menerapkan Soal cepat pada soal sehari-hari, gambaran pemakaiannya ialah: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 24.207 dibaca dua puluh empat ribu dua ratus tujuh. Berbeda dari subbab tetangganya, subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”) menutup pembahasan lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang berakhir pada tiga puluh dua ribu empat puluh empat, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Khusus subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang kunci akhirnya tiga puluh dua ribu empat puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama kelompok juta berisi 23, kelompok ribu berisi 210 yang ditulis 210 agar tiga angka, kelompok satuan 023; berikutnya hasilnya 23210023; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Pada subbab menerapkan Soal cepat pada soal sehari-hari, prosedur yang dipakai ialah: pertama kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 24.207 dibaca dua puluh empat ribu dua ratus tujuh. Hasil akhir kemudian dicek kembali sebelum dinyatakan selesai. Berbeda dari subbab tetangganya, subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”) menutup pembahasan lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang berakhir pada tiga puluh dua ribu empat puluh empat, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Khusus subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang kunci akhirnya tiga puluh dua ribu empat puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh tiga juta dua ratus sepuluh ribu dua puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 210 yang ditulis 210 agar tiga angka, kelompok satuan 023; hasilnya 23210023. Latihan: tuliskan "dua puluh tiga juta dua ratus dua belas ribu dua puluh tiga" sebagai lambang. Kunci: 23212023.</p>
+  <p>Contoh: Putri di kebun sekolah menjumpai keadaan yang berkaitan dengan subbab ini: bacalah lalu tuliskan kembali bilangan 24.207 dengan kata-kata. Pengerjaan: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 24.207 dibaca dua puluh empat ribu dua ratus tujuh. Latihan: Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata. Kunci: tiga puluh dua ribu empat puluh empat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penerapan Soal cepat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Soal cepat" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas penerapan Soal cepat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Soal cepat" dibiarkan untuk subbab sesudahnya. Berbeda dari subbab tetangganya, subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”) menutup pembahasan lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang berakhir pada tiga puluh dua ribu empat puluh empat, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Khusus subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang kunci akhirnya tiga puluh dua ribu empat puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Berbeda dari subbab tetangganya, subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”) menutup pembahasan lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang berakhir pada tiga puluh dua ribu empat puluh empat, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Khusus subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang kunci akhirnya tiga puluh dua ribu empat puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
-  
-
+  <p>Jebakan utama subbab ini ialah menyalin bilangan besar tanpa memeriksa kelompok tiga angkanya. Cara yang benar diperlihatkan contoh subbab ini: Putri di kebun sekolah menjumpai keadaan yang berkaitan dengan subbab ini: bacalah lalu tuliskan kembali bilangan 24.207 dengan kata-kata — kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 24.207 dibaca dua puluh empat ribu dua ratus tujuh. Berbeda dari subbab tetangganya, subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”) menutup pembahasan lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang berakhir pada tiga puluh dua ribu empat puluh empat, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada kewajaran jawabannya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya. Penekanan lain subbab ini terletak pada penyusunan kalimat matematikanya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Khusus subbab Menerapkan Soal cepat pada soal sehari-hari (Bab 18F, bab “Menguji membaca dan menulis bilangan”), penekanannya terletak pada latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” yang kunci akhirnya tiga puluh dua ribu empat puluh empat; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada konteks soalnya lewat latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat. Dalam rangkaian bab Menguji membaca dan menulis bilangan, subbab ini menyambung “Menjelaskan strategi” dan mendahului “Memeriksa hasil pekerjaan tentang Soal cepat”, sehingga latihan “Eko di kebun sekolah menjumpai keadaan serupa: bacalah lalu tuliskan kembali bilangan 32.044 dengan kata-kata” berkunci tiga puluh dua ribu empat puluh empat menjadi penanda khasnya.</p>
   </details>
 
   <details>
@@ -3055,19 +2759,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Bekal dari subbab Memeriksa hasil pekerjaan tentang Soal cepat dalam bab Menguji membaca dan menulis bilangan ialah kemampuan menyelesaikan soal “periksa pengerjaan siswa berikut: bacalah lalu tuliskan kembali bilangan 63.054 dengan kata-kata” hingga kunci enam puluh tiga ribu lima puluh empat, dikerjakan runtut sesuai pokoknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pengertian pokok menguji membaca dan menulis bilangan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Soal cepat</li>
-    <li>Keterampilan menyelesaikan soal "tuliskan "lima puluh tiga juta tiga ratus sepuluh ribu tiga puluh tiga" sebagai lambang" sampai memperoleh kunci 53310033</li>
-    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
-  </ul>
+  <li>Bahasan bab Menguji membaca dan menulis bilangan dipersempit pada pokok memeriksa hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "periksa pengerjaan siswa berikut: bacalah lalu tuliskan kembali bilangan 63.054 dengan kata-kata" sampai memperoleh kunci enam puluh tiga ribu lima puluh empat</li>
+    <li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil pekerjaan tentang Soal cepat dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Soal cepat, pengertian pokok menguji membaca dan menulis bilangan perlu ditegaskan lebih dulu. Ucapan bilangan besar diterjemahkan kelompok demi kelompok menjadi lambang angka. Ilustrasinya, 433403 dibaca "empat ratus tiga puluh tiga ribu empat ratus tiga" dengan kelompok ribu 433.</p>
+  <p>Pada bab pengujian, soal cepat, tabel, dan soal cerita bilangan besar dikerjakan dengan strategi membaca kelompok tiga angka dan memeriksa penulisan nol. Pada subbab memeriksa hasil pekerjaan tentang Soal cepat, ilustrasinya ialah: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 55.307 dibaca lima puluh lima ribu tiga ratus tujuh; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Soal cepat dapat dibaca dari contoh: pertama kelompok juta berisi 53, kelompok ribu berisi 308 yang ditulis 308 agar tiga angka, kelompok satuan 033; berikutnya hasilnya 53308033; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan subbab memeriksa hasil pekerjaan tentang Soal cepat berjalan sebagai berikut: pertama kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 55.307 dibaca lima puluh lima ribu tiga ratus tujuh. Penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh tiga juta tiga ratus delapan ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 308 yang ditulis 308 agar tiga angka, kelompok satuan 033; hasilnya 53308033. Latihan: tuliskan "lima puluh tiga juta tiga ratus sepuluh ribu tiga puluh tiga" sebagai lambang. Kunci: 53310033.</p>
+  <p>Contoh: periksa pengerjaan siswa berikut tentang pokok subbab ini: bacalah lalu tuliskan kembali bilangan 55.307 dengan kata-kata. Pengerjaan: kelompokkan tiga angka dari kanan lalu baca tiap kelompok: 55.307 dibaca lima puluh lima ribu tiga ratus tujuh; sesudah langkah itu ditelusuri, hasil akhirnya cocok dengan kunci sehingga pengerjaan siswa dinyatakan benar. Latihan: periksa pengerjaan siswa berikut: bacalah lalu tuliskan kembali bilangan 63.054 dengan kata-kata. Kunci: enam puluh tiga ribu lima puluh empat.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bagian penutup buku ini".</p>
   <h4>Keterkaitan</h4>
