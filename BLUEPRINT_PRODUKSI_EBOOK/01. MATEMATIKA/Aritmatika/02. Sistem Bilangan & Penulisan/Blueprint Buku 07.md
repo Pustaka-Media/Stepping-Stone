@@ -10,7 +10,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui satuan sampai ribuan; Menguraikan bilangan; Peran angka nol; Menyusun bilangan dari uraian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat sampai ribuan sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Satuan sampai ribuan</h3></summary>
+  <summary><h3>A. Mengenal satuan sampai ribuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -54,7 +54,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menguraikan bilangan dapat dibaca dari contoh: pertama kelompok ribuan bernilai 269 ribu = 269000, sisanya 82 diuraikan menjadi 0 + 80 + 2; berikutnya angka 9 pada tempat ribuan bernilai 9000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 269082 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 269 ribu = 269000, sisanya 82 diuraikan menjadi 0 + 80 + 2; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 270083. Kunci: kelompok ribuannya 270 dan sisa satuannya 83. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 269082 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 269 ribu = 269000, sisanya 82 diuraikan menjadi 0 + 80 + 2; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 270083. Kunci: kelompok ribuannya 270 dan sisa satuannya 83.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menguraikan bilangan; pokok "Peran angka nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -64,7 +64,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Peran angka nol</h3></summary>
+  <summary><h3>C. Mengenal peran angka nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -81,7 +81,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk peran angka nol, langkah yang dilatih ialah: kelompok ribuan bernilai 744 ribu = 744000, sisanya 447 diuraikan menjadi 400 + 40 + 7; dilanjutkan angka 4 pada tempat ribuan bernilai 4000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 744447 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 744 ribu = 744000, sisanya 447 diuraikan menjadi 400 + 40 + 7; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 745448. Kunci: kelompok ribuannya 745 dan sisa satuannya 448. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 744447 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 744 ribu = 744000, sisanya 447 diuraikan menjadi 400 + 40 + 7; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 745448. Kunci: kelompok ribuannya 745 dan sisa satuannya 448.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada peran angka nol; pokok "Menyusun bilangan dari uraian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -108,7 +108,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menyusun bilangan dari uraian berjalan runtut: diawali kelompok ribuan bernilai 838 ribu = 838000, sisanya 988 diuraikan menjadi 900 + 80 + 8; diteruskan angka 8 pada tempat ribuan bernilai 8000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 838988 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 838 ribu = 838000, sisanya 988 diuraikan menjadi 900 + 80 + 8; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 839989. Kunci: kelompok ribuannya 839 dan sisa satuannya 989. Latihan memakai bilangan lain, antara lain 8 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: uraikan 838988 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 838 ribu = 838000, sisanya 988 diuraikan menjadi 900 + 80 + 8; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 839989. Kunci: kelompok ribuannya 839 dan sisa satuannya 989.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyusun bilangan dari uraian; pokok "Membaca bilangan ribuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -137,7 +137,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan membaca bilangan ribuan berjalan runtut: diawali pecah menjadi kelompok 224 juta, 902 ribu, dan 42 satuan; diteruskan bacanya "dua ratus dua puluh empat juta sembilan ratus dua ribu empat puluh dua"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 224902042. Pengerjaan: pecah menjadi kelompok 224 juta, 902 ribu, dan 42 satuan; bacanya "dua ratus dua puluh empat juta sembilan ratus dua ribu empat puluh dua". Latihan: bacalah 225002042. Kunci: "dua ratus dua puluh lima juta dua ribu empat puluh dua". Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah bilangan 224902042. Pengerjaan: pecah menjadi kelompok 224 juta, 902 ribu, dan 42 satuan; bacanya "dua ratus dua puluh empat juta sembilan ratus dua ribu empat puluh dua". Latihan: bacalah 225002042. Kunci: "dua ratus dua puluh lima juta dua ribu empat puluh dua".</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membaca bilangan ribuan. Materi "penerapan Satuan sampai ribuan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -147,7 +147,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Satuan sampai ribuan pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Satuan sampai ribuan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -164,7 +164,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Satuan sampai ribuan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 655 ribu = 655000, sisanya 856 diuraikan menjadi 800 + 50 + 6; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 655856 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 655 ribu = 655000, sisanya 856 diuraikan menjadi 800 + 50 + 6; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 656857. Kunci: kelompok ribuannya 656 dan sisa satuannya 857. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 655856 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 655 ribu = 655000, sisanya 856 diuraikan menjadi 800 + 50 + 6; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 656857. Kunci: kelompok ribuannya 656 dan sisa satuannya 857.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Satuan sampai ribuan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Puluh ribuan dan ratus ribuan".</p>
   <h4>Keterkaitan</h4>
@@ -200,7 +200,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan kelompok ribuan berjalan runtut: diawali kelompok ribuan bernilai 436 ribu = 436000, sisanya 564 diuraikan menjadi 500 + 60 + 4; diteruskan angka 6 pada tempat ribuan bernilai 6000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 436564 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 436 ribu = 436000, sisanya 564 diuraikan menjadi 500 + 60 + 4; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 437565. Kunci: kelompok ribuannya 437 dan sisa satuannya 565. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 436564 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 436 ribu = 436000, sisanya 564 diuraikan menjadi 500 + 60 + 4; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 437565. Kunci: kelompok ribuannya 437 dan sisa satuannya 565.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kelompok ribuan; pokok "Membaca bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -229,7 +229,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membaca bilangan, langkah yang dilatih ialah: pecah menjadi kelompok 269 juta, 502 ribu, dan 96 satuan; dilanjutkan bacanya "dua ratus enam puluh sembilan juta lima ratus dua ribu sembilan puluh enam"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 269502096. Pengerjaan: pecah menjadi kelompok 269 juta, 502 ribu, dan 96 satuan; bacanya "dua ratus enam puluh sembilan juta lima ratus dua ribu sembilan puluh enam". Latihan: bacalah 269602096. Kunci: "dua ratus enam puluh sembilan juta enam ratus dua ribu sembilan puluh enam". Angka 9 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah bilangan 269502096. Pengerjaan: pecah menjadi kelompok 269 juta, 502 ribu, dan 96 satuan; bacanya "dua ratus enam puluh sembilan juta lima ratus dua ribu sembilan puluh enam". Latihan: bacalah 269602096. Kunci: "dua ratus enam puluh sembilan juta enam ratus dua ribu sembilan puluh enam".</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membaca bilangan; kelanjutannya pada "Menulis bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -256,7 +256,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menulis bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 45, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 035; sesudah itu hasilnya 45310035; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "empat puluh lima juta tiga ratus sepuluh ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 45, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 035; hasilnya 45310035. Latihan: tuliskan "empat puluh lima juta tiga ratus dua belas ribu tiga puluh lima" sebagai lambang. Kunci: 45312035. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan "empat puluh lima juta tiga ratus sepuluh ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 45, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 035; hasilnya 45310035. Latihan: tuliskan "empat puluh lima juta tiga ratus dua belas ribu tiga puluh lima" sebagai lambang. Kunci: 45312035.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis bilangan. Materi "Nol di tengah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -266,7 +266,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Nol di tengah</h3></summary>
+  <summary><h3>D. Mengenal nol di tengah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -283,7 +283,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan nol di tengah berjalan runtut: diawali kelompok ribuan bernilai 570 ribu = 570000, sisanya 95 diuraikan menjadi 0 + 90 + 5; diteruskan angka 0 pada tempat ribuan bernilai 0; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 570095 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 570 ribu = 570000, sisanya 95 diuraikan menjadi 0 + 90 + 5; angka 0 pada tempat ribuan bernilai 0. Latihan: uraikan 571096. Kunci: kelompok ribuannya 571 dan sisa satuannya 96. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 570095 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 570 ribu = 570000, sisanya 95 diuraikan menjadi 0 + 90 + 5; angka 0 pada tempat ribuan bernilai 0. Latihan: uraikan 571096. Kunci: kelompok ribuannya 571 dan sisa satuannya 96.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nol di tengah. Materi "Membandingkan dua bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -310,13 +310,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membandingkan dua bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 816 lebih besar daripada 705, jadi 506816 lebih besar dari 506705; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 506705 dan 506816. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 816 lebih besar daripada 705, jadi 506816 lebih besar dari 506705. Latihan: bandingkan 511705 dan 506816. Kunci: 511705 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bandingkan 506705 dan 506816. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 816 lebih besar daripada 705, jadi 506816 lebih besar dari 506705. Latihan: bandingkan 511705 dan 506816. Kunci: 511705 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Jutaan dan miliaran".</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Nol di tengah" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Jutaan dan miliaran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua bilangan ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua bilangan ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
@@ -346,7 +346,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada kelompok tiga angka dapat dibaca dari contoh: pertama kelompok ribuan bernilai 359 ribu = 359000, sisanya 493 diuraikan menjadi 400 + 90 + 3; berikutnya angka 9 pada tempat ribuan bernilai 9000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 359493 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 359 ribu = 359000, sisanya 493 diuraikan menjadi 400 + 90 + 3; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 360494. Kunci: kelompok ribuannya 360 dan sisa satuannya 494. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 359493 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 359 ribu = 359000, sisanya 493 diuraikan menjadi 400 + 90 + 3; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 360494. Kunci: kelompok ribuannya 360 dan sisa satuannya 494.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kelompok tiga angka; pokok "Membaca bilangan juta" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -373,7 +373,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada membaca bilangan juta dapat dibaca dari contoh: pertama pecah menjadi kelompok 736 juta, 807 ribu, dan 63 satuan; berikutnya bacanya "tujuh ratus tiga puluh enam juta delapan ratus tujuh ribu enam puluh tiga"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 736807063. Pengerjaan: pecah menjadi kelompok 736 juta, 807 ribu, dan 63 satuan; bacanya "tujuh ratus tiga puluh enam juta delapan ratus tujuh ribu enam puluh tiga". Latihan: bacalah 736907063. Kunci: "tujuh ratus tiga puluh enam juta sembilan ratus tujuh ribu enam puluh tiga". Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bacalah bilangan 736807063. Pengerjaan: pecah menjadi kelompok 736 juta, 807 ribu, dan 63 satuan; bacanya "tujuh ratus tiga puluh enam juta delapan ratus tujuh ribu enam puluh tiga". Latihan: bacalah 736907063. Kunci: "tujuh ratus tiga puluh enam juta sembilan ratus tujuh ribu enam puluh tiga".</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membaca bilangan juta; kelanjutannya pada "Menulis bilangan miliar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -400,19 +400,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menulis bilangan miliar berjalan runtut: diawali kelompok juta berisi 35, kelompok ribu berisi 304 yang ditulis 304 agar tiga angka, kelompok satuan 035; diteruskan hasilnya 35304035; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh lima juta tiga ratus empat ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 304 yang ditulis 304 agar tiga angka, kelompok satuan 035; hasilnya 35304035. Latihan: tuliskan "tiga puluh lima juta tiga ratus enam ribu tiga puluh lima" sebagai lambang. Kunci: 35306035. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan "tiga puluh lima juta tiga ratus empat ribu tiga puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 304 yang ditulis 304 agar tiga angka, kelompok satuan 035; hasilnya 35304035. Latihan: tuliskan "tiga puluh lima juta tiga ratus enam ribu tiga puluh lima" sebagai lambang. Kunci: 35306035.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis bilangan miliar. Materi "Nol berderet" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Membaca bilangan juta" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Nol berderet". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat menulis bilangan miliar karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat menulis bilangan miliar karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Nol berderet</h3></summary>
+  <summary><h3>D. Mengenal nol berderet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -429,7 +429,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur nol berderet mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 833 ribu = 833000, sisanya 938 diuraikan menjadi 900 + 30 + 8; sesudah itu angka 3 pada tempat ribuan bernilai 3000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 833938 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 833 ribu = 833000, sisanya 938 diuraikan menjadi 900 + 30 + 8; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 834939. Kunci: kelompok ribuannya 834 dan sisa satuannya 939. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 833938 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 833 ribu = 833000, sisanya 938 diuraikan menjadi 900 + 30 + 8; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 834939. Kunci: kelompok ribuannya 834 dan sisa satuannya 939.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas nol berderet; kelanjutannya pada "Contoh jumlah penduduk" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -441,7 +441,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Contoh jumlah penduduk</h3></summary>
+  <summary><h3>E. Mengenal contoh jumlah penduduk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -458,7 +458,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur contoh jumlah penduduk mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 327 ribu = 327000, sisanya 873 diuraikan menjadi 800 + 70 + 3; sesudah itu angka 7 pada tempat ribuan bernilai 7000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 327873 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 327 ribu = 327000, sisanya 873 diuraikan menjadi 800 + 70 + 3; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 328874. Kunci: kelompok ribuannya 328 dan sisa satuannya 874. Angka 7 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 327873 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 327 ribu = 327000, sisanya 873 diuraikan menjadi 800 + 70 + 3; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 328874. Kunci: kelompok ribuannya 328 dan sisa satuannya 874.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada contoh jumlah penduduk; pokok "penerapan Kelompok tiga angka pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -468,7 +468,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Kelompok tiga angka pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Kelompok tiga angka pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -485,7 +485,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Kelompok tiga angka pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 663 ribu = 663000, sisanya 436 diuraikan menjadi 400 + 30 + 6; sesudah itu angka 3 pada tempat ribuan bernilai 3000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 663436 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 663 ribu = 663000, sisanya 436 diuraikan menjadi 400 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 664437. Kunci: kelompok ribuannya 664 dan sisa satuannya 437. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 663436 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 663 ribu = 663000, sisanya 436 diuraikan menjadi 400 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 664437. Kunci: kelompok ribuannya 664 dan sisa satuannya 437.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Kelompok tiga angka pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Kelompok tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -497,7 +497,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Kelompok tiga angka</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Kelompok tiga angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -514,7 +514,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Kelompok tiga angka berjalan runtut: diawali kelompok ribuan bernilai 646 ribu = 646000, sisanya 866 diuraikan menjadi 800 + 60 + 6; diteruskan angka 6 pada tempat ribuan bernilai 6000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 646866 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 646 ribu = 646000, sisanya 866 diuraikan menjadi 800 + 60 + 6; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 647867. Kunci: kelompok ribuannya 647 dan sisa satuannya 867. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 646866 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 646 ribu = 646000, sisanya 866 diuraikan menjadi 800 + 60 + 6; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 647867. Kunci: kelompok ribuannya 647 dan sisa satuannya 867.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Kelompok tiga angka; sambungan materinya diteruskan pada bab berikutnya, "Membaca bilangan berpanjang banyak".</p>
   <h4>Keterkaitan</h4>
@@ -548,7 +548,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memecah menjadi kelompok berjalan runtut: diawali pecah menjadi kelompok 758 juta, 807 ribu, dan 85 satuan; diteruskan bacanya "tujuh ratus lima puluh delapan juta delapan ratus tujuh ribu delapan puluh lima"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 758807085. Pengerjaan: pecah menjadi kelompok 758 juta, 807 ribu, dan 85 satuan; bacanya "tujuh ratus lima puluh delapan juta delapan ratus tujuh ribu delapan puluh lima". Latihan: bacalah 758907085. Kunci: "tujuh ratus lima puluh delapan juta sembilan ratus tujuh ribu delapan puluh lima". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah bilangan 758807085. Pengerjaan: pecah menjadi kelompok 758 juta, 807 ribu, dan 85 satuan; bacanya "tujuh ratus lima puluh delapan juta delapan ratus tujuh ribu delapan puluh lima". Latihan: bacalah 758907085. Kunci: "tujuh ratus lima puluh delapan juta sembilan ratus tujuh ribu delapan puluh lima".</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memecah menjadi kelompok; kelanjutannya pada "Kata ribu, juta, miliar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -558,7 +558,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Kata ribu, juta, miliar</h3></summary>
+  <summary><h3>B. Mengenal kata ribu, juta, miliar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -575,19 +575,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan kata ribu, juta, miliar berjalan runtut: diawali pecah menjadi kelompok 635 juta, 6 ribu, dan 43 satuan; diteruskan bacanya "enam ratus tiga puluh lima juta enam ribu empat puluh tiga"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 635006043. Pengerjaan: pecah menjadi kelompok 635 juta, 6 ribu, dan 43 satuan; bacanya "enam ratus tiga puluh lima juta enam ribu empat puluh tiga". Latihan: bacalah 635106043. Kunci: "enam ratus tiga puluh lima juta seratus enam ribu empat puluh tiga". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah bilangan 635006043. Pengerjaan: pecah menjadi kelompok 635 juta, 6 ribu, dan 43 satuan; bacanya "enam ratus tiga puluh lima juta enam ribu empat puluh tiga". Latihan: bacalah 635106043. Kunci: "enam ratus tiga puluh lima juta seratus enam ribu empat puluh tiga".</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kata ribu, juta, miliar. Materi "Latihan membaca" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Memecah menjadi kelompok" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Latihan membaca". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat kata ribu, juta, miliar karena melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat kata ribu, juta, miliar karena melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Latihan membaca</h3></summary>
+  <summary><h3>C. Mengenal latihan membaca</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -604,7 +604,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk latihan membaca, langkah yang dilatih ialah: pecah menjadi kelompok 749 juta, 107 ribu, dan 84 satuan; dilanjutkan bacanya "tujuh ratus empat puluh sembilan juta seratus tujuh ribu delapan puluh empat"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 749107084. Pengerjaan: pecah menjadi kelompok 749 juta, 107 ribu, dan 84 satuan; bacanya "tujuh ratus empat puluh sembilan juta seratus tujuh ribu delapan puluh empat". Latihan: bacalah 749207084. Kunci: "tujuh ratus empat puluh sembilan juta dua ratus tujuh ribu delapan puluh empat". Latihan memakai bilangan lain, antara lain 8 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah bilangan 749107084. Pengerjaan: pecah menjadi kelompok 749 juta, 107 ribu, dan 84 satuan; bacanya "tujuh ratus empat puluh sembilan juta seratus tujuh ribu delapan puluh empat". Latihan: bacalah 749207084. Kunci: "tujuh ratus empat puluh sembilan juta dua ratus tujuh ribu delapan puluh empat".</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya latihan membaca. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -631,7 +631,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan kesalahan lazim berjalan runtut: diawali pecah menjadi kelompok 233 juta, 802 ribu, dan 33 satuan; diteruskan bacanya "dua ratus tiga puluh tiga juta delapan ratus dua ribu tiga puluh tiga"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 233802033. Pengerjaan: pecah menjadi kelompok 233 juta, 802 ribu, dan 33 satuan; bacanya "dua ratus tiga puluh tiga juta delapan ratus dua ribu tiga puluh tiga". Latihan: bacalah 233902033. Kunci: "dua ratus tiga puluh tiga juta sembilan ratus dua ribu tiga puluh tiga". Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah bilangan 233802033. Pengerjaan: pecah menjadi kelompok 233 juta, 802 ribu, dan 33 satuan; bacanya "dua ratus tiga puluh tiga juta delapan ratus dua ribu tiga puluh tiga". Latihan: bacalah 233902033. Kunci: "dua ratus tiga puluh tiga juta sembilan ratus dua ribu tiga puluh tiga".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kesalahan lazim; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -641,7 +641,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil memecah menjadi kelompok</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -658,7 +658,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama pecah menjadi kelompok 548 juta, 205 ribu, dan 74 satuan; berikutnya bacanya "lima ratus empat puluh delapan juta dua ratus lima ribu tujuh puluh empat"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 548205074. Pengerjaan: pecah menjadi kelompok 548 juta, 205 ribu, dan 74 satuan; bacanya "lima ratus empat puluh delapan juta dua ratus lima ribu tujuh puluh empat". Latihan: bacalah 548305074. Kunci: "lima ratus empat puluh delapan juta tiga ratus lima ribu tujuh puluh empat". Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah bilangan 548205074. Pengerjaan: pecah menjadi kelompok 548 juta, 205 ribu, dan 74 satuan; bacanya "lima ratus empat puluh delapan juta dua ratus lima ribu tujuh puluh empat". Latihan: bacalah 548305074. Kunci: "lima ratus empat puluh delapan juta tiga ratus lima ribu tujuh puluh empat".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Menulis bilangan dari ucapan".</p>
   <h4>Keterkaitan</h4>
@@ -692,7 +692,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada mendengar lalu menulis dapat dibaca dari contoh: pertama kelompok juta berisi 56, kelompok ribu berisi 505 yang ditulis 505 agar tiga angka, kelompok satuan 056; berikutnya hasilnya 56505056; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh enam juta lima ratus lima ribu lima puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 56, kelompok ribu berisi 505 yang ditulis 505 agar tiga angka, kelompok satuan 056; hasilnya 56505056. Latihan: tuliskan "lima puluh enam juta lima ratus tujuh ribu lima puluh enam" sebagai lambang. Kunci: 56507056. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan "lima puluh enam juta lima ratus lima ribu lima puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 56, kelompok ribu berisi 505 yang ditulis 505 agar tiga angka, kelompok satuan 056; hasilnya 56505056. Latihan: tuliskan "lima puluh enam juta lima ratus tujuh ribu lima puluh enam" sebagai lambang. Kunci: 56507056.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mendengar lalu menulis; kelanjutannya pada "Menandai kelompok" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -719,7 +719,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menandai kelompok dapat dibaca dari contoh: pertama kelompok juta berisi 33, kelompok ribu berisi 709 yang ditulis 709 agar tiga angka, kelompok satuan 073; berikutnya hasilnya 33709073; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh tiga juta tujuh ratus sembilan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 33, kelompok ribu berisi 709 yang ditulis 709 agar tiga angka, kelompok satuan 073; hasilnya 33709073. Latihan: tuliskan "tiga puluh tiga juta tujuh ratus sebelas ribu tujuh puluh tiga" sebagai lambang. Kunci: 33711073. Angka 3 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan "tiga puluh tiga juta tujuh ratus sembilan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 33, kelompok ribu berisi 709 yang ditulis 709 agar tiga angka, kelompok satuan 073; hasilnya 33709073. Latihan: tuliskan "tiga puluh tiga juta tujuh ratus sebelas ribu tujuh puluh tiga" sebagai lambang. Kunci: 33711073.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menandai kelompok; kelanjutannya pada "Menempatkan nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -746,19 +746,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menempatkan nol berjalan runtut: diawali kelompok juta berisi 69, kelompok ribu berisi 612 yang ditulis 612 agar tiga angka, kelompok satuan 069; diteruskan hasilnya 69612069; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh sembilan juta enam ratus dua belas ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 612 yang ditulis 612 agar tiga angka, kelompok satuan 069; hasilnya 69612069. Latihan: tuliskan "enam puluh sembilan juta enam ratus empat belas ribu enam puluh sembilan" sebagai lambang. Kunci: 69614069. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan "enam puluh sembilan juta enam ratus dua belas ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 612 yang ditulis 612 agar tiga angka, kelompok satuan 069; hasilnya 69612069. Latihan: tuliskan "enam puluh sembilan juta enam ratus empat belas ribu enam puluh sembilan" sebagai lambang. Kunci: 69614069.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menempatkan nol. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menandai kelompok" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menempatkan nol ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada menempatkan nol ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Memeriksa hasil mendengar lalu menulis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -775,7 +775,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama kelompok juta berisi 35, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 065; berikutnya hasilnya 35609065; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh lima juta enam ratus sembilan ribu enam puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 065; hasilnya 35609065. Latihan: tuliskan "tiga puluh lima juta enam ratus sebelas ribu enam puluh lima" sebagai lambang. Kunci: 35611065. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan "tiga puluh lima juta enam ratus sembilan ribu enam puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 065; hasilnya 35609065. Latihan: tuliskan "tiga puluh lima juta enam ratus sebelas ribu enam puluh lima" sebagai lambang. Kunci: 35611065.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -785,7 +785,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
+  <summary><h3>E. Mengenal latihan bertingkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -802,7 +802,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan latihan bertingkat berjalan runtut: diawali kelompok juta berisi 53, kelompok ribu berisi 809 yang ditulis 809 agar tiga angka, kelompok satuan 083; diteruskan hasilnya 53809083; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh tiga juta delapan ratus sembilan ribu delapan puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 809 yang ditulis 809 agar tiga angka, kelompok satuan 083; hasilnya 53809083. Latihan: tuliskan "lima puluh tiga juta delapan ratus sebelas ribu delapan puluh tiga" sebagai lambang. Kunci: 53811083. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan "lima puluh tiga juta delapan ratus sembilan ribu delapan puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 809 yang ditulis 809 agar tiga angka, kelompok satuan 083; hasilnya 53809083. Latihan: tuliskan "lima puluh tiga juta delapan ratus sebelas ribu delapan puluh tiga" sebagai lambang. Kunci: 53811083.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya latihan bertingkat. Materi "penerapan Mendengar lalu menulis pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -812,7 +812,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Mendengar lalu menulis pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Mendengar lalu menulis pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -829,13 +829,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Mendengar lalu menulis pada soal sehari-hari berjalan runtut: diawali kelompok juta berisi 68, kelompok ribu berisi 509 yang ditulis 509 agar tiga angka, kelompok satuan 058; diteruskan hasilnya 68509058; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh delapan juta lima ratus sembilan ribu lima puluh delapan" sebagai lambang. Pengerjaan: kelompok juta berisi 68, kelompok ribu berisi 509 yang ditulis 509 agar tiga angka, kelompok satuan 058; hasilnya 68509058. Latihan: tuliskan "enam puluh delapan juta lima ratus sebelas ribu lima puluh delapan" sebagai lambang. Kunci: 68511058. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan "enam puluh delapan juta lima ratus sembilan ribu lima puluh delapan" sebagai lambang. Pengerjaan: kelompok juta berisi 68, kelompok ribu berisi 509 yang ditulis 509 agar tiga angka, kelompok satuan 058; hasilnya 68509058. Latihan: tuliskan "enam puluh delapan juta lima ratus sebelas ribu lima puluh delapan" sebagai lambang. Kunci: 68511058.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Mendengar lalu menulis pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan bilangan besar".</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Latihan bertingkat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan bilangan besar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Mendengar lalu menulis pada soal sehari-hari karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Mendengar lalu menulis pada soal sehari-hari karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
@@ -865,13 +865,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menghitung banyak angka dulu mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 613 lebih besar daripada 502, jadi 603613 lebih besar dari 603502; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 603502 dan 603613. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 613 lebih besar daripada 502, jadi 603613 lebih besar dari 603502. Latihan: bandingkan 608502 dan 603613. Kunci: 608502 lebih besar. Latihan memakai bilangan lain, antara lain 3 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bandingkan 603502 dan 603613. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 613 lebih besar daripada 502, jadi 603613 lebih besar dari 603502. Latihan: bandingkan 608502 dan 603613. Kunci: 608502 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menghitung banyak angka dulu. Materi "Membandingkan angka paling kiri" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membandingkan angka paling kiri". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menghitung banyak angka dulu adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab menghitung banyak angka dulu adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
@@ -894,13 +894,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membandingkan angka paling kiri mengikuti alur pengerjaan contohnya sendiri: mula-mula banyak angka keduanya sama, kelompok ribuan sama; sesudah itu pada kelompok satuan 117 lebih besar daripada 6, jadi 608117 lebih besar dari 608006; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 608006 dan 608117. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 117 lebih besar daripada 6, jadi 608117 lebih besar dari 608006. Latihan: bandingkan 613006 dan 608117. Kunci: 613006 lebih besar. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bandingkan 608006 dan 608117. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 117 lebih besar daripada 6, jadi 608117 lebih besar dari 608006. Latihan: bandingkan 613006 dan 608117. Kunci: 613006 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membandingkan angka paling kiri; kelanjutannya pada "Memakai tanda" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menghitung banyak angka dulu" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai tanda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan angka paling kiri karena membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat membandingkan angka paling kiri karena membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
@@ -923,13 +923,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memakai tanda, langkah yang dilatih ialah: banyak angka keduanya sama, kelompok ribuan sama; dilanjutkan pada kelompok satuan 714 lebih besar daripada 603, jadi 608714 lebih besar dari 608603; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 608603 dan 608714. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 714 lebih besar daripada 603, jadi 608714 lebih besar dari 608603. Latihan: bandingkan 613603 dan 608714. Kunci: 613603 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bandingkan 608603 dan 608714. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 714 lebih besar daripada 603, jadi 608714 lebih besar dari 608603. Latihan: bandingkan 613603 dan 608714. Kunci: 613603 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memakai tanda. Materi "Mengurutkan tiga bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Membandingkan angka paling kiri" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengurutkan tiga bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat memakai tanda ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memakai tanda ialah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
@@ -952,19 +952,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengurutkan tiga bilangan, langkah yang dilatih ialah: banyak angka keduanya sama, kelompok ribuan sama; dilanjutkan pada kelompok satuan 913 lebih besar daripada 802, jadi 703913 lebih besar dari 703802; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 703802 dan 703913. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 913 lebih besar daripada 802, jadi 703913 lebih besar dari 703802. Latihan: bandingkan 708802 dan 703913. Kunci: 708802 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bandingkan 703802 dan 703913. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 913 lebih besar daripada 802, jadi 703913 lebih besar dari 703802. Latihan: bandingkan 708802 dan 703913. Kunci: 708802 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengurutkan tiga bilangan; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Memakai tanda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab mengurutkan tiga bilangan adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab mengurutkan tiga bilangan adalah membandingkan bilangan besar dari angka satuannya, bukan dari banyak angka dan angka kirinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil menghitung banyak angka dulu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -981,7 +981,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama banyak angka keduanya sama, kelompok ribuan sama; berikutnya pada kelompok satuan 815 lebih besar daripada 704, jadi 608815 lebih besar dari 608704; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan 608704 dan 608815. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 815 lebih besar daripada 704, jadi 608815 lebih besar dari 608704. Latihan: bandingkan 613704 dan 608815. Kunci: 613704 lebih besar. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bandingkan 608704 dan 608815. Pengerjaan: banyak angka keduanya sama, kelompok ribuan sama; pada kelompok satuan 815 lebih besar daripada 704, jadi 608815 lebih besar dari 608704. Latihan: bandingkan 613704 dan 608815. Kunci: 613704 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Mengurutkan bilangan besar".</p>
   <h4>Keterkaitan</h4>
@@ -1015,7 +1015,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan urutan naik berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 45050, 50100, 51200; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 50100, 51200, 45050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 45050, 50100, 51200. Latihan: urutkan 51207, 45057 dari terbesar. Kunci: 51207, 45057. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: urutkan 50100, 51200, 45050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 45050, 50100, 51200. Latihan: urutkan 51207, 45057 dari terbesar. Kunci: 51207, 45057.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas urutan naik; kelanjutannya pada "Urutan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1042,7 +1042,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk urutan turun, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 32050, 33700, 34800; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 33700, 34800, 32050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 32050, 33700, 34800. Latihan: urutkan 34807, 32057 dari terbesar. Kunci: 34807, 32057. Angka 3 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: urutkan 33700, 34800, 32050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 32050, 33700, 34800. Latihan: urutkan 34807, 32057 dari terbesar. Kunci: 34807, 32057.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya urutan turun. Materi "Mengurutkan lima bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1069,19 +1069,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada mengurutkan lima bilangan dapat dibaca dari contoh: pertama membandingkan kelompok ribu lalu satuan memberi urutan 34050, 35400, 36500; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 35400, 36500, 34050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 34050, 35400, 36500. Latihan: urutkan 36507, 34057 dari terbesar. Kunci: 36507, 34057. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: urutkan 35400, 36500, 34050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 34050, 35400, 36500. Latihan: urutkan 36507, 34057 dari terbesar. Kunci: 36507, 34057.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengurutkan lima bilangan; pokok "Bilangan di antara" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Urutan turun" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Bilangan di antara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengurutkan lima bilangan ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengurutkan lima bilangan ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Bilangan di antara</h3></summary>
+  <summary><h3>D. Mengenal bilangan di antara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1094,21 +1094,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Dalam subbab ini pengertian tersebut difokuskan pada bilangan di antara: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar. Catatan pembeda subbab ini: 56500 lebih besar daripada 56100 karena kelompok satuannya lebih besar; gambaran itu menegaskan sisi bilangan di antara yang tidak ditekankan subbab lain.</p>
+  <p>Mengurutkan bilangan besar berarti menyusunnya dari terkecil atau terbesar dengan membandingkan kelompok tertinggi lebih dulu. Dalam subbab ini pengertian tersebut difokuskan pada bilangan di antara: Ilustrasinya, 55500 lebih besar daripada 55100 karena kelompok satuannya lebih besar. Catatan pembeda subbab ini: 56500 lebih besar daripada 56100 karena kelompok satuannya lebih besar; gambaran itu menegaskan sisi bilangan di antara yang tidak ditekankan subbab lain. Pada subbab Mengenal bilangan di antara (Bab 7D, bab “Mengurutkan bilangan besar”), pembaca diajak menelaah latihan “urutkan 48807, 47707 dari terbesar” hingga memperoleh 48807, 47707, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk bilangan di antara, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk bilangan di antara, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Pada subbab Mengenal bilangan di antara (Bab 7D, bab “Mengurutkan bilangan besar”), pembaca diajak menelaah latihan “urutkan 48807, 47707 dari terbesar” hingga memperoleh 48807, 47707, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 48050, 48800, 47700 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800. Latihan: urutkan 48807, 47707 dari terbesar. Kunci: 48807, 47707. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: urutkan 48050, 48800, 47700 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 47700, 48050, 48800. Latihan: urutkan 48807, 47707 dari terbesar. Kunci: 48807, 47707.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas bilangan di antara; kelanjutannya pada "Konteks data penduduk" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas bilangan di antara; kelanjutannya pada "Konteks data penduduk" dibiarkan untuk subbab sesudahnya. Pada subbab Mengenal bilangan di antara (Bab 7D, bab “Mengurutkan bilangan besar”), pembaca diajak menelaah latihan “urutkan 48807, 47707 dari terbesar” hingga memperoleh 48807, 47707, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Mengurutkan lima bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Konteks data penduduk". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Sesudah "Mengurutkan lima bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Konteks data penduduk". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Mengenal bilangan di antara (Bab 7D, bab “Mengurutkan bilangan besar”), pembaca diajak menelaah latihan “urutkan 48807, 47707 dari terbesar” hingga memperoleh 48807, 47707, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>E. Konteks data penduduk</h3></summary>
+  <summary><h3>E. Mengenal konteks data penduduk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1125,7 +1125,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan konteks data penduduk berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 36050, 40000, 41100; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 40000, 41100, 36050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 36050, 40000, 41100. Latihan: urutkan 41107, 36057 dari terbesar. Kunci: 41107, 36057. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: urutkan 40000, 41100, 36050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 36050, 40000, 41100. Latihan: urutkan 41107, 36057 dari terbesar. Kunci: 41107, 36057.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya konteks data penduduk. Materi "penerapan Urutan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1135,7 +1135,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Urutan naik pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Urutan naik pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1152,19 +1152,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Urutan naik pada soal sehari-hari, langkah yang dilatih ialah: membandingkan kelompok ribu lalu satuan memberi urutan 56900, 57050, 58000; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 57050, 58000, 56900 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 56900, 57050, 58000. Latihan: urutkan 58007, 56907 dari terbesar. Kunci: 58007, 56907. Latihan memakai bilangan lain, antara lain 6 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: urutkan 57050, 58000, 56900 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 56900, 57050, 58000. Latihan: urutkan 58007, 56907 dari terbesar. Kunci: 58007, 56907.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Urutan naik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Urutan naik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Konteks data penduduk", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Urutan naik". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Urutan naik pada soal sehari-hari ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Urutan naik pada soal sehari-hari ialah menempatkan bilangan berjuta-juta sesudah bilangan beribu-ribu pada urutan naik. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Urutan naik</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Urutan naik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1181,7 +1181,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Urutan naik berjalan runtut: diawali membandingkan kelompok ribu lalu satuan memberi urutan 25050, 29400, 30500; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: urutkan 29400, 30500, 25050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 25050, 29400, 30500. Latihan: urutkan 30507, 25057 dari terbesar. Kunci: 30507, 25057. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: urutkan 29400, 30500, 25050 dari terkecil. Pengerjaan: membandingkan kelompok ribu lalu satuan memberi urutan 25050, 29400, 30500. Latihan: urutkan 30507, 25057 dari terbesar. Kunci: 30507, 25057.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Urutan naik; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan ke ribuan".</p>
   <h4>Keterkaitan</h4>
@@ -1198,7 +1198,7 @@
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan pembulatan; Contoh pembulatan; Pengaruh pada jumlah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke ribuan sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Aturan pembulatan</h3></summary>
+  <summary><h3>A. Mengenal aturan pembulatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1221,13 +1221,13 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh pembulatan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh pembulatan</h3></summary>
+  <summary><h3>B. Mengenal contoh pembulatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1244,19 +1244,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur contoh pembulatan mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 295; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 65000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 65295 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 295; karena di bawah 500, ribuan dipertahankan, hasilnya 65000. Latihan: bulatkan 67895 ke ribuan terdekat. Kunci: 68000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 65295 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 295; karena di bawah 500, ribuan dipertahankan, hasilnya 65000. Latihan: bulatkan 67895 ke ribuan terdekat. Kunci: 68000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas contoh pembulatan; kelanjutannya pada "Pengaruh pada jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Aturan pembulatan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pengaruh pada jumlah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembulatan ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada contoh pembulatan ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Pengaruh pada jumlah</h3></summary>
+  <summary><h3>C. Mengenal pengaruh pada jumlah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1273,7 +1273,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pengaruh pada jumlah berjalan runtut: diawali sisa sesudah ribuan ialah 624; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 25000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 24624 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 624; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 25000. Latihan: bulatkan 27224 ke ribuan terdekat. Kunci: 27000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 24624 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 624; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 25000. Latihan: bulatkan 27224 ke ribuan terdekat. Kunci: 27000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya pengaruh pada jumlah. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1283,7 +1283,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Memeriksa hasil aturan pembulatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1300,7 +1300,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memeriksa hasil berjalan runtut: diawali sisa sesudah ribuan ialah 305; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 35000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 35305 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 305; karena di bawah 500, ribuan dipertahankan, hasilnya 35000. Latihan: bulatkan 37905 ke ribuan terdekat. Kunci: 38000. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bulatkan 35305 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 305; karena di bawah 500, ribuan dipertahankan, hasilnya 35000. Latihan: bulatkan 37905 ke ribuan terdekat. Kunci: 38000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Konteks laporan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1310,7 +1310,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Konteks laporan</h3></summary>
+  <summary><h3>E. Mengenal konteks laporan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1327,7 +1327,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan konteks laporan berjalan runtut: diawali sisa sesudah ribuan ialah 498; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 28000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 28498 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 498; karena di bawah 500, ribuan dipertahankan, hasilnya 28000. Latihan: bulatkan 31098 ke ribuan terdekat. Kunci: 31000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bulatkan 28498 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 498; karena di bawah 500, ribuan dipertahankan, hasilnya 28000. Latihan: bulatkan 31098 ke ribuan terdekat. Kunci: 31000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas konteks laporan; kelanjutannya pada "penerapan Aturan pembulatan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1337,7 +1337,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Aturan pembulatan pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Aturan pembulatan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1354,13 +1354,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Aturan pembulatan pada soal sehari-hari berjalan runtut: diawali sisa sesudah ribuan ialah 353; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 23000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 23353 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 353; karena di bawah 500, ribuan dipertahankan, hasilnya 23000. Latihan: bulatkan 25953 ke ribuan terdekat. Kunci: 26000. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bulatkan 23353 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 353; karena di bawah 500, ribuan dipertahankan, hasilnya 23000. Latihan: bulatkan 25953 ke ribuan terdekat. Kunci: 26000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Aturan pembulatan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pembulatan ke jutaan".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Konteks laporan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pembulatan ke jutaan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Aturan pembulatan pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Aturan pembulatan pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
@@ -1373,7 +1373,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui aturan pembulatan; Contoh; Pengaruh pada laporan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke jutaan sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Aturan pembulatan</h3></summary>
+  <summary><h3>A. Mengenal aturan pembulatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1396,13 +1396,13 @@
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab aturan pembulatan adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Mengenal contoh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1419,7 +1419,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan contoh berjalan runtut: diawali sisa sesudah ribuan ialah 784; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 35000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 34784 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 784; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 35000. Latihan: bulatkan 37384 ke ribuan terdekat. Kunci: 37000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 34784 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 784; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 35000. Latihan: bulatkan 37384 ke ribuan terdekat. Kunci: 37000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Pengaruh pada laporan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1429,7 +1429,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Pengaruh pada laporan</h3></summary>
+  <summary><h3>C. Mengenal pengaruh pada laporan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1446,7 +1446,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pengaruh pada laporan berjalan runtut: diawali sisa sesudah ribuan ialah 594; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 65000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 64594 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 594; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 65000. Latihan: bulatkan 67194 ke ribuan terdekat. Kunci: 67000. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bulatkan 64594 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 594; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 65000. Latihan: bulatkan 67194 ke ribuan terdekat. Kunci: 67000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pengaruh pada laporan; kelanjutannya pada "Memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1473,7 +1473,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 286; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 26000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 26286 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 286; karena di bawah 500, ribuan dipertahankan, hasilnya 26000. Latihan: bulatkan 28886 ke ribuan terdekat. Kunci: 29000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 26286 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 286; karena di bawah 500, ribuan dipertahankan, hasilnya 26000. Latihan: bulatkan 28886 ke ribuan terdekat. Kunci: 29000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa; kelanjutannya pada "Konteks statistik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1483,7 +1483,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Konteks statistik</h3></summary>
+  <summary><h3>E. Mengenal konteks statistik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1500,7 +1500,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur konteks statistik mengikuti alur pengerjaan contohnya sendiri: mula-mula sisa sesudah ribuan ialah 307; sesudah itu karena di bawah 500, ribuan dipertahankan, hasilnya 37000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 37307 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 307; karena di bawah 500, ribuan dipertahankan, hasilnya 37000. Latihan: bulatkan 39907 ke ribuan terdekat. Kunci: 40000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 37307 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 307; karena di bawah 500, ribuan dipertahankan, hasilnya 37000. Latihan: bulatkan 39907 ke ribuan terdekat. Kunci: 40000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada konteks statistik; sambungan materinya diteruskan pada bab berikutnya, "Taksiran dengan pembulatan".</p>
   <h4>Keterkaitan</h4>
@@ -1534,13 +1534,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menaksir jumlah, langkah yang dilatih ialah: sisa sesudah ribuan ialah 359; dilanjutkan karena di bawah 500, ribuan dipertahankan, hasilnya 59000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 59359 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 359; karena di bawah 500, ribuan dipertahankan, hasilnya 59000. Latihan: bulatkan 61959 ke ribuan terdekat. Kunci: 62000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 59359 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 359; karena di bawah 500, ribuan dipertahankan, hasilnya 59000. Latihan: bulatkan 61959 ke ribuan terdekat. Kunci: 62000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir jumlah; pokok "Menaksir selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menaksir selisih". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
@@ -1563,13 +1563,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menaksir selisih, langkah yang dilatih ialah: sisa sesudah ribuan ialah 916; dilanjutkan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 67000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 66916 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 916; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 67000. Latihan: bulatkan 69516 ke ribuan terdekat. Kunci: 70000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bulatkan 66916 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 916; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 67000. Latihan: bulatkan 69516 ke ribuan terdekat. Kunci: 70000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menaksir selisih; pokok "Menilai kewajaran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menaksir jumlah" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai kewajaran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir selisih ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada menaksir selisih ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
@@ -1592,7 +1592,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menilai kewajaran dapat dibaca dari contoh: pertama sisa sesudah ribuan ialah 777; berikutnya karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 68000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 67777 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 777; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 68000. Latihan: bulatkan 70377 ke ribuan terdekat. Kunci: 70000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bulatkan 67777 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 777; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 68000. Latihan: bulatkan 70377 ke ribuan terdekat. Kunci: 70000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Memilih taksiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1615,23 +1615,23 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada memilih taksiran: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Pembeda nyatanya terletak pada keadaan berikut: 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Keadaan itu dipakai untuk menunjukkan maksud memilih taksiran secara khusus.</p>
+  <p>Membulatkan berarti mengganti bilangan dengan bilangan acuan terdekat pada tempat yang dipilih. Dalam subbab ini pengertian tersebut difokuskan pada memilih taksiran: Ilustrasinya, 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Pembeda nyatanya terletak pada keadaan berikut: 29600 dibulatkan ke ribuan menjadi 30000 sebab sisanya melewati 500. Keadaan itu dipakai untuk menunjukkan maksud memilih taksiran secara khusus. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memilih taksiran, langkah yang dilatih ialah: sisa sesudah ribuan ialah 845; dilanjutkan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk memilih taksiran, langkah yang dilatih ialah: sisa sesudah ribuan ialah 845; dilanjutkan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 55845 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 845; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000. Latihan: bulatkan 58445 ke ribuan terdekat. Kunci: 58000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 55845 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 845; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 56000. Latihan: bulatkan 58445 ke ribuan terdekat. Kunci: 58000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memilih taksiran. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya memilih taksiran. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menilai kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Menilai kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Fokus subbab Memilih taksiran (Bab 10D, bab “Taksiran dengan pembulatan”) adalah menguji latihan “bulatkan 58445 ke ribuan terdekat” dengan kunci 58000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih taksiran ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada memilih taksiran ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil menaksir jumlah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1648,7 +1648,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa hasil, langkah yang dilatih ialah: sisa sesudah ribuan ialah 465; dilanjutkan karena di bawah 500, ribuan dipertahankan, hasilnya 25000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 25465 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 465; karena di bawah 500, ribuan dipertahankan, hasilnya 25000. Latihan: bulatkan 28065 ke ribuan terdekat. Kunci: 28000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bulatkan 25465 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 465; karena di bawah 500, ribuan dipertahankan, hasilnya 25000. Latihan: bulatkan 28065 ke ribuan terdekat. Kunci: 28000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Menaksir jumlah pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1658,7 +1658,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menaksir jumlah pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Menaksir jumlah pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1675,19 +1675,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Menaksir jumlah pada soal sehari-hari berjalan runtut: diawali sisa sesudah ribuan ialah 487; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 47000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 47487 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 487; karena di bawah 500, ribuan dipertahankan, hasilnya 47000. Latihan: bulatkan 50087 ke ribuan terdekat. Kunci: 50000. Angka 7 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bulatkan 47487 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 487; karena di bawah 500, ribuan dipertahankan, hasilnya 47000. Latihan: bulatkan 50087 ke ribuan terdekat. Kunci: 50000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menaksir jumlah pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menaksir jumlah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Menaksir jumlah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Menaksir jumlah pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Menaksir jumlah pada soal sehari-hari karena membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Menaksir jumlah</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Menaksir jumlah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1704,13 +1704,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Menaksir jumlah berjalan runtut: diawali sisa sesudah ribuan ialah 606; diteruskan karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 37000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 36606 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 606; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 37000. Latihan: bulatkan 39206 ke ribuan terdekat. Kunci: 39000. Angka 6 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bulatkan 36606 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 606; karena mencapai 500 atau lebih, ribuan dinaikkan, hasilnya 37000. Latihan: bulatkan 39206 ke ribuan terdekat. Kunci: 39000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah; sambungan materinya diteruskan pada bab berikutnya, "Pengenalan notasi ilmiah".</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "penerapan Menaksir jumlah pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengenalan notasi ilmiah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menaksir jumlah ialah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
@@ -1723,7 +1723,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui pangkat sepuluh; Menulis bilangan besar; Menulis bilangan kecil; Mengubah ke bentuk biasa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan notasi ilmiah sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Pangkat sepuluh</h3></summary>
+  <summary><h3>A. Mengenal pangkat sepuluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1740,7 +1740,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pangkat sepuluh mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma sampai diperoleh 3.5 yang terletak antara 1 dan 10; sesudah itu koma bergeser 6 tempat, jadi 3500000 = 3.5×10 pangkat 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 3500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 3.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 3500000 = 3.5×10 pangkat 6. Latihan: tuliskan 35000000 dalam notasi ilmiah. Kunci: 3.5×10 pangkat 7. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 3500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 3.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 3500000 = 3.5×10 pangkat 6. Latihan: tuliskan 35000000 dalam notasi ilmiah. Kunci: 3.5×10 pangkat 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya pangkat sepuluh. Materi "Menulis bilangan besar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1769,7 +1769,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menulis bilangan besar dapat dibaca dari contoh: pertama geser koma sampai diperoleh 5.7 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 5700000 = 5.7×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 5700000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.7 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5700000 = 5.7×10 pangkat 6. Latihan: tuliskan 57000000 dalam notasi ilmiah. Kunci: 5.7×10 pangkat 7. Latihan memakai bilangan lain, antara lain 7 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan 5700000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.7 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5700000 = 5.7×10 pangkat 6. Latihan: tuliskan 57000000 dalam notasi ilmiah. Kunci: 5.7×10 pangkat 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis bilangan besar; pokok "Menulis bilangan kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1792,15 +1792,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis bilangan kecil, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Ilustrasinya, 2800000 ditulis 2.8×10 pangkat 6.</p>
+  <p>Untuk memahami menulis bilangan kecil, pengertian pokok pengenalan notasi ilmiah perlu ditegaskan lebih dulu. Notasi ilmiah menulis bilangan sebagai hasil kali bilangan antara satu dan sepuluh dengan pangkat sepuluh. Ilustrasinya, 2800000 ditulis 2.8×10 pangkat 6. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis bilangan kecil mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; sesudah itu koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur menulis bilangan kecil mengikuti alur pengerjaan contohnya sendiri: mula-mula geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; sesudah itu koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 5500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6. Latihan: tuliskan 55000000 dalam notasi ilmiah. Kunci: 5.5×10 pangkat 7. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan 5500000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.5 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5500000 = 5.5×10 pangkat 6. Latihan: tuliskan 55000000 dalam notasi ilmiah. Kunci: 5.5×10 pangkat 7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis bilangan kecil; pokok "Mengubah ke bentuk biasa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada menulis bilangan kecil; pokok "Mengubah ke bentuk biasa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Menulis bilangan besar" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengubah ke bentuk biasa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Subbab ini menyambung "Menulis bilangan besar" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengubah ke bentuk biasa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Khusus subbab Menulis bilangan kecil (Bab 11C, bab “Pengenalan notasi ilmiah”), penekanannya terletak pada latihan “tuliskan 55000000 dalam notasi ilmiah” yang kunci akhirnya 5.5×10 pangkat 7; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat menulis bilangan kecil karena menulis 3.400.000 sebagai 34×10 pangkat lima, padahal faktor depannya harus di bawah sepuluh. Pada pengerjaan 5×10 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -1825,7 +1825,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada mengubah ke bentuk biasa dapat dibaca dari contoh: pertama geser koma sampai diperoleh 5.9 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 5900000 = 5.9×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 5900000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.9 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5900000 = 5.9×10 pangkat 6. Latihan: tuliskan 59000000 dalam notasi ilmiah. Kunci: 5.9×10 pangkat 7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 5900000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 5.9 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 5900000 = 5.9×10 pangkat 6. Latihan: tuliskan 59000000 dalam notasi ilmiah. Kunci: 5.9×10 pangkat 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengubah ke bentuk biasa; kelanjutannya pada "Membandingkan dua bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1854,7 +1854,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada membandingkan dua bilangan dapat dibaca dari contoh: pertama geser koma sampai diperoleh 6.3 yang terletak antara 1 dan 10; berikutnya koma bergeser 6 tempat, jadi 6300000 = 6.3×10 pangkat 6; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 6300000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 6.3 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 6300000 = 6.3×10 pangkat 6. Latihan: tuliskan 63000000 dalam notasi ilmiah. Kunci: 6.3×10 pangkat 7. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 6300000 dalam notasi ilmiah. Pengerjaan: geser koma sampai diperoleh 6.3 yang terletak antara 1 dan 10; koma bergeser 6 tempat, jadi 6300000 = 6.3×10 pangkat 6. Latihan: tuliskan 63000000 dalam notasi ilmiah. Kunci: 6.3×10 pangkat 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membandingkan dua bilangan; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada tabel dan laporan".</p>
   <h4>Keterkaitan</h4>
@@ -1890,7 +1890,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membaca tabel mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 827 juta, 208 ribu, dan 62 satuan; sesudah itu bacanya "delapan ratus dua puluh tujuh juta dua ratus delapan ribu enam puluh dua"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 827208062. Pengerjaan: pecah menjadi kelompok 827 juta, 208 ribu, dan 62 satuan; bacanya "delapan ratus dua puluh tujuh juta dua ratus delapan ribu enam puluh dua". Latihan: bacalah 827308062. Kunci: "delapan ratus dua puluh tujuh juta tiga ratus delapan ribu enam puluh dua". Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah bilangan 827208062. Pengerjaan: pecah menjadi kelompok 827 juta, 208 ribu, dan 62 satuan; bacanya "delapan ratus dua puluh tujuh juta dua ratus delapan ribu enam puluh dua". Latihan: bacalah 827308062. Kunci: "delapan ratus dua puluh tujuh juta tiga ratus delapan ribu enam puluh dua".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca tabel; pokok "Memperhatikan satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1917,7 +1917,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memperhatikan satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 348 juta, 103 ribu, dan 74 satuan; sesudah itu bacanya "tiga ratus empat puluh delapan juta seratus tiga ribu tujuh puluh empat"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 348103074. Pengerjaan: pecah menjadi kelompok 348 juta, 103 ribu, dan 74 satuan; bacanya "tiga ratus empat puluh delapan juta seratus tiga ribu tujuh puluh empat". Latihan: bacalah 348203074. Kunci: "tiga ratus empat puluh delapan juta dua ratus tiga ribu tujuh puluh empat". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah bilangan 348103074. Pengerjaan: pecah menjadi kelompok 348 juta, 103 ribu, dan 74 satuan; bacanya "tiga ratus empat puluh delapan juta seratus tiga ribu tujuh puluh empat". Latihan: bacalah 348203074. Kunci: "tiga ratus empat puluh delapan juta dua ratus tiga ribu tujuh puluh empat".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memperhatikan satuan; pokok "Angka nol pada tabel" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1927,7 +1927,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Angka nol pada tabel</h3></summary>
+  <summary><h3>C. Mengenal angka nol pada tabel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1944,7 +1944,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada angka nol pada tabel dapat dibaca dari contoh: pertama pecah menjadi kelompok 853 juta, 708 ribu, dan 35 satuan; berikutnya bacanya "delapan ratus lima puluh tiga juta tujuh ratus delapan ribu tiga puluh lima"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 853708035. Pengerjaan: pecah menjadi kelompok 853 juta, 708 ribu, dan 35 satuan; bacanya "delapan ratus lima puluh tiga juta tujuh ratus delapan ribu tiga puluh lima". Latihan: bacalah 853808035. Kunci: "delapan ratus lima puluh tiga juta delapan ratus delapan ribu tiga puluh lima". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah bilangan 853708035. Pengerjaan: pecah menjadi kelompok 853 juta, 708 ribu, dan 35 satuan; bacanya "delapan ratus lima puluh tiga juta tujuh ratus delapan ribu tiga puluh lima". Latihan: bacalah 853808035. Kunci: "delapan ratus lima puluh tiga juta delapan ratus delapan ribu tiga puluh lima".</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya angka nol pada tabel. Materi "Kesalahan membaca" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1971,7 +1971,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kesalahan membaca mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 429 juta, 804 ribu, dan 92 satuan; sesudah itu bacanya "empat ratus dua puluh sembilan juta delapan ratus empat ribu sembilan puluh dua"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 429804092. Pengerjaan: pecah menjadi kelompok 429 juta, 804 ribu, dan 92 satuan; bacanya "empat ratus dua puluh sembilan juta delapan ratus empat ribu sembilan puluh dua". Latihan: bacalah 429904092. Kunci: "empat ratus dua puluh sembilan juta sembilan ratus empat ribu sembilan puluh dua". Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah bilangan 429804092. Pengerjaan: pecah menjadi kelompok 429 juta, 804 ribu, dan 92 satuan; bacanya "empat ratus dua puluh sembilan juta delapan ratus empat ribu sembilan puluh dua". Latihan: bacalah 429904092. Kunci: "empat ratus dua puluh sembilan juta sembilan ratus empat ribu sembilan puluh dua".</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kesalahan membaca. Materi "Menulis ringkas" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1998,7 +1998,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menulis ringkas, langkah yang dilatih ialah: kelompok juta berisi 36, kelompok ribu berisi 409 yang ditulis 409 agar tiga angka, kelompok satuan 046; dilanjutkan hasilnya 36409046; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh enam juta empat ratus sembilan ribu empat puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 36, kelompok ribu berisi 409 yang ditulis 409 agar tiga angka, kelompok satuan 046; hasilnya 36409046. Latihan: tuliskan "tiga puluh enam juta empat ratus sebelas ribu empat puluh enam" sebagai lambang. Kunci: 36411046. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan "tiga puluh enam juta empat ratus sembilan ribu empat puluh enam" sebagai lambang. Pengerjaan: kelompok juta berisi 36, kelompok ribu berisi 409 yang ditulis 409 agar tiga angka, kelompok satuan 046; hasilnya 36409046. Latihan: tuliskan "tiga puluh enam juta empat ratus sebelas ribu empat puluh enam" sebagai lambang. Kunci: 36411046.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis ringkas; pokok "penerapan Membaca tabel pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2008,7 +2008,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Membaca tabel pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Membaca tabel pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2025,13 +2025,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Membaca tabel pada soal sehari-hari berjalan runtut: diawali pecah menjadi kelompok 846 juta, 508 ribu, dan 64 satuan; diteruskan bacanya "delapan ratus empat puluh enam juta lima ratus delapan ribu enam puluh empat"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 846508064. Pengerjaan: pecah menjadi kelompok 846 juta, 508 ribu, dan 64 satuan; bacanya "delapan ratus empat puluh enam juta lima ratus delapan ribu enam puluh empat". Latihan: bacalah 846608064. Kunci: "delapan ratus empat puluh enam juta enam ratus delapan ribu enam puluh empat". Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bacalah bilangan 846508064. Pengerjaan: pecah menjadi kelompok 846 juta, 508 ribu, dan 64 satuan; bacanya "delapan ratus empat puluh enam juta lima ratus delapan ribu enam puluh empat". Latihan: bacalah 846608064. Kunci: "delapan ratus empat puluh enam juta enam ratus delapan ribu enam puluh empat".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membaca tabel pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Bilangan pada dokumen resmi".</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Menulis ringkas", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan pada dokumen resmi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat penerapan Membaca tabel pada soal sehari-hari ialah melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Membaca tabel pada soal sehari-hari ialah melewatkan kelompok yang berisi nol sehingga bilangan terbaca lebih kecil. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
@@ -2044,7 +2044,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui nomor identitas; Kode pos; Nomor rekening; Membaca kelompok angka. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan pada dokumen resmi sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Nomor identitas</h3></summary>
+  <summary><h3>A. Mengenal nomor identitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2061,7 +2061,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan nomor identitas berjalan runtut: diawali pecah menjadi kelompok 228 juta, 602 ribu, dan 82 satuan; diteruskan bacanya "dua ratus dua puluh delapan juta enam ratus dua ribu delapan puluh dua"; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 228602082. Pengerjaan: pecah menjadi kelompok 228 juta, 602 ribu, dan 82 satuan; bacanya "dua ratus dua puluh delapan juta enam ratus dua ribu delapan puluh dua". Latihan: bacalah 228702082. Kunci: "dua ratus dua puluh delapan juta tujuh ratus dua ribu delapan puluh dua". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah bilangan 228602082. Pengerjaan: pecah menjadi kelompok 228 juta, 602 ribu, dan 82 satuan; bacanya "dua ratus dua puluh delapan juta enam ratus dua ribu delapan puluh dua". Latihan: bacalah 228702082. Kunci: "dua ratus dua puluh delapan juta tujuh ratus dua ribu delapan puluh dua".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada nomor identitas; pokok "Kode pos" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2071,7 +2071,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Kode pos</h3></summary>
+  <summary><h3>B. Mengenal kode pos</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2088,7 +2088,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kode pos mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 735 juta, 407 ribu, dan 53 satuan; sesudah itu bacanya "tujuh ratus tiga puluh lima juta empat ratus tujuh ribu lima puluh tiga"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 735407053. Pengerjaan: pecah menjadi kelompok 735 juta, 407 ribu, dan 53 satuan; bacanya "tujuh ratus tiga puluh lima juta empat ratus tujuh ribu lima puluh tiga". Latihan: bacalah 735507053. Kunci: "tujuh ratus tiga puluh lima juta lima ratus tujuh ribu lima puluh tiga". Latihan memakai bilangan lain, antara lain 5 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah bilangan 735407053. Pengerjaan: pecah menjadi kelompok 735 juta, 407 ribu, dan 53 satuan; bacanya "tujuh ratus tiga puluh lima juta empat ratus tujuh ribu lima puluh tiga". Latihan: bacalah 735507053. Kunci: "tujuh ratus tiga puluh lima juta lima ratus tujuh ribu lima puluh tiga".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kode pos; pokok "Nomor rekening" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2098,7 +2098,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Nomor rekening</h3></summary>
+  <summary><h3>C. Mengenal nomor rekening</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2115,7 +2115,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur nomor rekening mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah menjadi kelompok 455 juta, 504 ribu, dan 55 satuan; sesudah itu bacanya "empat ratus lima puluh lima juta lima ratus empat ribu lima puluh lima"; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 455504055. Pengerjaan: pecah menjadi kelompok 455 juta, 504 ribu, dan 55 satuan; bacanya "empat ratus lima puluh lima juta lima ratus empat ribu lima puluh lima". Latihan: bacalah 455604055. Kunci: "empat ratus lima puluh lima juta enam ratus empat ribu lima puluh lima". Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah bilangan 455504055. Pengerjaan: pecah menjadi kelompok 455 juta, 504 ribu, dan 55 satuan; bacanya "empat ratus lima puluh lima juta lima ratus empat ribu lima puluh lima". Latihan: bacalah 455604055. Kunci: "empat ratus lima puluh lima juta enam ratus empat ribu lima puluh lima".</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas nomor rekening; kelanjutannya pada "Membaca kelompok angka" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2142,7 +2142,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membaca kelompok angka, langkah yang dilatih ialah: pecah menjadi kelompok 329 juta, 703 ribu, dan 92 satuan; dilanjutkan bacanya "tiga ratus dua puluh sembilan juta tujuh ratus tiga ribu sembilan puluh dua"; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 329703092. Pengerjaan: pecah menjadi kelompok 329 juta, 703 ribu, dan 92 satuan; bacanya "tiga ratus dua puluh sembilan juta tujuh ratus tiga ribu sembilan puluh dua". Latihan: bacalah 329803092. Kunci: "tiga ratus dua puluh sembilan juta delapan ratus tiga ribu sembilan puluh dua". Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah bilangan 329703092. Pengerjaan: pecah menjadi kelompok 329 juta, 703 ribu, dan 92 satuan; bacanya "tiga ratus dua puluh sembilan juta tujuh ratus tiga ribu sembilan puluh dua". Latihan: bacalah 329803092. Kunci: "tiga ratus dua puluh sembilan juta delapan ratus tiga ribu sembilan puluh dua".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca kelompok angka; pokok "Kesalahan lazim" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2169,7 +2169,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada kesalahan lazim dapat dibaca dari contoh: pertama pecah menjadi kelompok 537 juta, 705 ribu, dan 73 satuan; berikutnya bacanya "lima ratus tiga puluh tujuh juta tujuh ratus lima ribu tujuh puluh tiga"; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah bilangan 537705073. Pengerjaan: pecah menjadi kelompok 537 juta, 705 ribu, dan 73 satuan; bacanya "lima ratus tiga puluh tujuh juta tujuh ratus lima ribu tujuh puluh tiga". Latihan: bacalah 537805073. Kunci: "lima ratus tiga puluh tujuh juta delapan ratus lima ribu tujuh puluh tiga". Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bacalah bilangan 537705073. Pengerjaan: pecah menjadi kelompok 537 juta, 705 ribu, dan 73 satuan; bacanya "lima ratus tiga puluh tujuh juta tujuh ratus lima ribu tujuh puluh tiga". Latihan: bacalah 537805073. Kunci: "lima ratus tiga puluh tujuh juta delapan ratus lima ribu tujuh puluh tiga".</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kesalahan lazim; sambungan materinya diteruskan pada bab berikutnya, "Satuan kelompok angka".</p>
   <h4>Keterkaitan</h4>
@@ -2186,7 +2186,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui ribu; Juta; Miliar dan triliun; Mengubah antar satuan kata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan kelompok angka sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Ribu</h3></summary>
+  <summary><h3>A. Mengenal ribu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2203,7 +2203,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada ribu dapat dibaca dari contoh: pertama kelompok ribuan bernilai 264 ribu = 264000, sisanya 32 diuraikan menjadi 0 + 30 + 2; berikutnya angka 4 pada tempat ribuan bernilai 4000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 264032 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 264 ribu = 264000, sisanya 32 diuraikan menjadi 0 + 30 + 2; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 265033. Kunci: kelompok ribuannya 265 dan sisa satuannya 33. Angka 3 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 264032 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 264 ribu = 264000, sisanya 32 diuraikan menjadi 0 + 30 + 2; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 265033. Kunci: kelompok ribuannya 265 dan sisa satuannya 33.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas ribu; kelanjutannya pada "Juta" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2213,7 +2213,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Juta</h3></summary>
+  <summary><h3>B. Mengenal juta</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2230,7 +2230,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur juta mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 628 ribu = 628000, sisanya 886 diuraikan menjadi 800 + 80 + 6; sesudah itu angka 8 pada tempat ribuan bernilai 8000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 628886 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 628 ribu = 628000, sisanya 886 diuraikan menjadi 800 + 80 + 6; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 629887. Kunci: kelompok ribuannya 629 dan sisa satuannya 887. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 628886 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 628 ribu = 628000, sisanya 886 diuraikan menjadi 800 + 80 + 6; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 629887. Kunci: kelompok ribuannya 629 dan sisa satuannya 887.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya juta. Materi "Miliar dan triliun" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2240,7 +2240,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Miliar dan triliun</h3></summary>
+  <summary><h3>C. Mengenal miliar dan triliun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2257,7 +2257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk miliar dan triliun, langkah yang dilatih ialah: kelompok ribuan bernilai 653 ribu = 653000, sisanya 836 diuraikan menjadi 800 + 30 + 6; dilanjutkan angka 3 pada tempat ribuan bernilai 3000; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 653836 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 653 ribu = 653000, sisanya 836 diuraikan menjadi 800 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 654837. Kunci: kelompok ribuannya 654 dan sisa satuannya 837. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 653836 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 653 ribu = 653000, sisanya 836 diuraikan menjadi 800 + 30 + 6; angka 3 pada tempat ribuan bernilai 3000. Latihan: uraikan 654837. Kunci: kelompok ribuannya 654 dan sisa satuannya 837.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas miliar dan triliun; kelanjutannya pada "Mengubah antar satuan kata" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2284,7 +2284,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan mengubah antar satuan kata berjalan runtut: diawali satu juta sama dengan seribu ribu, jadi 23 juta = 23×1000 ribu = 23000 ribu; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan 23 juta dalam satuan ribu. Pengerjaan: satu juta sama dengan seribu ribu, jadi 23 juta = 23×1000 ribu = 23000 ribu. Latihan: nyatakan 26 juta dalam ribu. Kunci: 26000 ribu. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: nyatakan 23 juta dalam satuan ribu. Pengerjaan: satu juta sama dengan seribu ribu, jadi 23 juta = 23×1000 ribu = 23000 ribu. Latihan: nyatakan 26 juta dalam ribu. Kunci: 26000 ribu.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengubah antar satuan kata; pokok "Contoh pada berita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2296,7 +2296,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Contoh pada berita</h3></summary>
+  <summary><h3>E. Mengenal contoh pada berita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2313,7 +2313,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada contoh pada berita dapat dibaca dari contoh: pertama kelompok ribuan bernilai 756 ribu = 756000, sisanya 57 diuraikan menjadi 0 + 50 + 7; berikutnya angka 6 pada tempat ribuan bernilai 6000; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 756057 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 756 ribu = 756000, sisanya 57 diuraikan menjadi 0 + 50 + 7; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 757058. Kunci: kelompok ribuannya 757 dan sisa satuannya 58. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: uraikan 756057 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 756 ribu = 756000, sisanya 57 diuraikan menjadi 0 + 50 + 7; angka 6 pada tempat ribuan bernilai 6000. Latihan: uraikan 757058. Kunci: kelompok ribuannya 757 dan sisa satuannya 58.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya contoh pada berita. Materi "penerapan Ribu pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2323,7 +2323,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Ribu pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Ribu pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2340,7 +2340,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Ribu pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 427 ribu = 427000, sisanya 164 diuraikan menjadi 100 + 60 + 4; sesudah itu angka 7 pada tempat ribuan bernilai 7000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 427164 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 427 ribu = 427000, sisanya 164 diuraikan menjadi 100 + 60 + 4; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 428165. Kunci: kelompok ribuannya 428 dan sisa satuannya 165. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 427164 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 427 ribu = 427000, sisanya 164 diuraikan menjadi 100 + 60 + 4; angka 7 pada tempat ribuan bernilai 7000. Latihan: uraikan 428165. Kunci: kelompok ribuannya 428 dan sisa satuannya 165.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Ribu pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Ribu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2352,7 +2352,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Ribu</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Ribu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2369,7 +2369,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Ribu berjalan runtut: diawali kelompok ribuan bernilai 238 ribu = 238000, sisanya 582 diuraikan menjadi 500 + 80 + 2; diteruskan angka 8 pada tempat ribuan bernilai 8000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 238582 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 238 ribu = 238000, sisanya 582 diuraikan menjadi 500 + 80 + 2; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 239583. Kunci: kelompok ribuannya 239 dan sisa satuannya 583. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: uraikan 238582 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 238 ribu = 238000, sisanya 582 diuraikan menjadi 500 + 80 + 2; angka 8 pada tempat ribuan bernilai 8000. Latihan: uraikan 239583. Kunci: kelompok ribuannya 239 dan sisa satuannya 583.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Ribu; sambungan materinya diteruskan pada bab berikutnya, "Ketelitian angka".</p>
   <h4>Keterkaitan</h4>
@@ -2386,7 +2386,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui angka penting sederhana; Membulatkan hasil; Menjumlah angka penting; Menilai kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketelitian angka sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Angka penting sederhana</h3></summary>
+  <summary><h3>A. Mengenal angka penting sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2403,7 +2403,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada angka penting sederhana dapat dibaca dari contoh: pertama bulatkan keduanya ke ribuan, 79000 + 33000 = 112000; berikutnya hasil tepatnya 112000, jadi taksiran dekat; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 78700 + 33300. Pengerjaan: bulatkan keduanya ke ribuan, 79000 + 33000 = 112000; hasil tepatnya 112000, jadi taksiran dekat. Latihan: taksirlah 79900 + 33300. Kunci: sekitar 113000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: taksirlah jumlah 78700 + 33300. Pengerjaan: bulatkan keduanya ke ribuan, 79000 + 33000 = 112000; hasil tepatnya 112000, jadi taksiran dekat. Latihan: taksirlah 79900 + 33300. Kunci: sekitar 113000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada angka penting sederhana; pokok "Membulatkan hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2430,13 +2430,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan membulatkan hasil berjalan runtut: diawali sisa sesudah ribuan ialah 366; diteruskan karena di bawah 500, ribuan dipertahankan, hasilnya 46000; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bulatkan 46366 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 366; karena di bawah 500, ribuan dipertahankan, hasilnya 46000. Latihan: bulatkan 48966 ke ribuan terdekat. Kunci: 49000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bulatkan 46366 ke ribuan terdekat. Pengerjaan: sisa sesudah ribuan ialah 366; karena di bawah 500, ribuan dipertahankan, hasilnya 46000. Latihan: bulatkan 48966 ke ribuan terdekat. Kunci: 49000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya membulatkan hasil. Materi "Menjumlah angka penting" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Angka penting sederhana" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjumlah angka penting". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membulatkan hasil adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab membulatkan hasil adalah membulatkan 4.500 ke ribuan menjadi 4.000 padahal angka ikutannya tepat lima. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
@@ -2459,7 +2459,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjumlah angka penting berjalan runtut: diawali bulatkan keduanya ke ribuan, 88000 + 55000 = 143000; diteruskan hasil tepatnya 143000, jadi taksiran dekat; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 87700 + 55300. Pengerjaan: bulatkan keduanya ke ribuan, 88000 + 55000 = 143000; hasil tepatnya 143000, jadi taksiran dekat. Latihan: taksirlah 88900 + 55300. Kunci: sekitar 144000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: taksirlah jumlah 87700 + 55300. Pengerjaan: bulatkan keduanya ke ribuan, 88000 + 55000 = 143000; hasil tepatnya 143000, jadi taksiran dekat. Latihan: taksirlah 88900 + 55300. Kunci: sekitar 144000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menjumlah angka penting. Materi "Menilai kewajaran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2488,7 +2488,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menilai kewajaran mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 849 ribu = 849000, sisanya 698 diuraikan menjadi 600 + 90 + 8; sesudah itu angka 9 pada tempat ribuan bernilai 9000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 849698 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 849 ribu = 849000, sisanya 698 diuraikan menjadi 600 + 90 + 8; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 850699. Kunci: kelompok ribuannya 850 dan sisa satuannya 699. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: uraikan 849698 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 849 ribu = 849000, sisanya 698 diuraikan menjadi 600 + 90 + 8; angka 9 pada tempat ribuan bernilai 9000. Latihan: uraikan 850699. Kunci: kelompok ribuannya 850 dan sisa satuannya 699.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menilai kewajaran. Materi "Menulis hasil akhir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2517,7 +2517,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menulis hasil akhir berjalan runtut: diawali kelompok juta berisi 24, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 064; diteruskan hasilnya 24605064; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh empat juta enam ratus lima ribu enam puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 24, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 064; hasilnya 24605064. Latihan: tuliskan "dua puluh empat juta enam ratus tujuh ribu enam puluh empat" sebagai lambang. Kunci: 24607064. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan "dua puluh empat juta enam ratus lima ribu enam puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 24, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 064; hasilnya 24605064. Latihan: tuliskan "dua puluh empat juta enam ratus tujuh ribu enam puluh empat" sebagai lambang. Kunci: 24607064.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis hasil akhir. Materi "penerapan Angka penting sederhana pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2527,7 +2527,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Angka penting sederhana pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Angka penting sederhana pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2544,7 +2544,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Angka penting sederhana pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula bulatkan keduanya ke ribuan, 118000 + 67000 = 185000; sesudah itu hasil tepatnya 185000, jadi taksiran dekat; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 117700 + 67300. Pengerjaan: bulatkan keduanya ke ribuan, 118000 + 67000 = 185000; hasil tepatnya 185000, jadi taksiran dekat. Latihan: taksirlah 118900 + 67300. Kunci: sekitar 186000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: taksirlah jumlah 117700 + 67300. Pengerjaan: bulatkan keduanya ke ribuan, 118000 + 67000 = 185000; hasil tepatnya 185000, jadi taksiran dekat. Latihan: taksirlah 118900 + 67300. Kunci: sekitar 186000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Angka penting sederhana pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim menulis bilangan besar".</p>
   <h4>Keterkaitan</h4>
@@ -2563,7 +2563,7 @@
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kurang satu nol; Kelebihan nol; Salah memecah kelompok; Salah satuan kata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim menulis bilangan besar sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Kurang satu nol</h3></summary>
+  <summary><h3>A. Mengenal kurang satu nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2580,7 +2580,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada kurang satu nol dapat dibaca dari contoh: pertama kelompok juta berisi 29, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 069; berikutnya hasilnya 29605069; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh sembilan juta enam ratus lima ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 29, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 069; hasilnya 29605069. Latihan: tuliskan "dua puluh sembilan juta enam ratus tujuh ribu enam puluh sembilan" sebagai lambang. Kunci: 29607069. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan "dua puluh sembilan juta enam ratus lima ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 29, kelompok ribu berisi 605 yang ditulis 605 agar tiga angka, kelompok satuan 069; hasilnya 29605069. Latihan: tuliskan "dua puluh sembilan juta enam ratus tujuh ribu enam puluh sembilan" sebagai lambang. Kunci: 29607069.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kurang satu nol; pokok "Kelebihan nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2590,7 +2590,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Kelebihan nol</h3></summary>
+  <summary><h3>B. Mengenal kelebihan nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2607,7 +2607,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada kelebihan nol dapat dibaca dari contoh: pertama kelompok juta berisi 23, kelompok ribu berisi 312 yang ditulis 312 agar tiga angka, kelompok satuan 033; berikutnya hasilnya 23312033; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh tiga juta tiga ratus dua belas ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 312 yang ditulis 312 agar tiga angka, kelompok satuan 033; hasilnya 23312033. Latihan: tuliskan "dua puluh tiga juta tiga ratus empat belas ribu tiga puluh tiga" sebagai lambang. Kunci: 23314033. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan "dua puluh tiga juta tiga ratus dua belas ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 312 yang ditulis 312 agar tiga angka, kelompok satuan 033; hasilnya 23312033. Latihan: tuliskan "dua puluh tiga juta tiga ratus empat belas ribu tiga puluh tiga" sebagai lambang. Kunci: 23314033.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kelebihan nol; pokok "Salah memecah kelompok" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2617,7 +2617,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Salah memecah kelompok</h3></summary>
+  <summary><h3>C. Mengenal salah memecah kelompok</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2634,7 +2634,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan salah memecah kelompok berjalan runtut: diawali kelompok juta berisi 39, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; diteruskan hasilnya 39508059; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 39, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 39508059. Latihan: tuliskan "tiga puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 39510059. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan "tiga puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 39, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 39508059. Latihan: tuliskan "tiga puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 39510059.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah memecah kelompok; pokok "Salah satuan kata" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2644,7 +2644,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Salah satuan kata</h3></summary>
+  <summary><h3>D. Mengenal salah satuan kata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2661,7 +2661,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur salah satuan kata mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 59, kelompok ribu berisi 306 yang ditulis 306 agar tiga angka, kelompok satuan 039; sesudah itu hasilnya 59306039; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh sembilan juta tiga ratus enam ribu tiga puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 59, kelompok ribu berisi 306 yang ditulis 306 agar tiga angka, kelompok satuan 039; hasilnya 59306039. Latihan: tuliskan "lima puluh sembilan juta tiga ratus delapan ribu tiga puluh sembilan" sebagai lambang. Kunci: 59308039. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan "lima puluh sembilan juta tiga ratus enam ribu tiga puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 59, kelompok ribu berisi 306 yang ditulis 306 agar tiga angka, kelompok satuan 039; hasilnya 59306039. Latihan: tuliskan "lima puluh sembilan juta tiga ratus delapan ribu tiga puluh sembilan" sebagai lambang. Kunci: 59308039.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah satuan kata; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2671,7 +2671,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Cara memeriksa</h3></summary>
+  <summary><h3>E. Mengenal cara memeriksa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2688,7 +2688,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur cara memeriksa mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 63, kelompok ribu berisi 708 yang ditulis 708 agar tiga angka, kelompok satuan 073; sesudah itu hasilnya 63708073; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh tiga juta tujuh ratus delapan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 63, kelompok ribu berisi 708 yang ditulis 708 agar tiga angka, kelompok satuan 073; hasilnya 63708073. Latihan: tuliskan "enam puluh tiga juta tujuh ratus sepuluh ribu tujuh puluh tiga" sebagai lambang. Kunci: 63710073. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan "enam puluh tiga juta tujuh ratus delapan ribu tujuh puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 63, kelompok ribu berisi 708 yang ditulis 708 agar tiga angka, kelompok satuan 073; hasilnya 63708073. Latihan: tuliskan "enam puluh tiga juta tujuh ratus sepuluh ribu tujuh puluh tiga" sebagai lambang. Kunci: 63710073.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada cara memeriksa; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita bilangan besar".</p>
   <h4>Keterkaitan</h4>
@@ -2722,7 +2722,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memilih data yang dipakai mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 565 ribu = 565000, sisanya 855 diuraikan menjadi 800 + 50 + 5; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 565855 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 565 ribu = 565000, sisanya 855 diuraikan menjadi 800 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 566856. Kunci: kelompok ribuannya 566 dan sisa satuannya 856. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: uraikan 565855 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 565 ribu = 565000, sisanya 855 diuraikan menjadi 800 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 566856. Kunci: kelompok ribuannya 566 dan sisa satuannya 856.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih data yang dipakai; pokok "Menghitung selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2749,7 +2749,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menghitung selisih mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 344 ribu = 344000, sisanya 743 diuraikan menjadi 700 + 40 + 3; sesudah itu angka 4 pada tempat ribuan bernilai 4000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 344743 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 344 ribu = 344000, sisanya 743 diuraikan menjadi 700 + 40 + 3; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 345744. Kunci: kelompok ribuannya 345 dan sisa satuannya 744. Angka 4 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 344743 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 344 ribu = 344000, sisanya 743 diuraikan menjadi 700 + 40 + 3; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 345744. Kunci: kelompok ribuannya 345 dan sisa satuannya 744.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung selisih; kelanjutannya pada "Menaksir total" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2778,7 +2778,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menaksir total, langkah yang dilatih ialah: bulatkan keduanya ke ribuan, 59000 + 34000 = 93000; dilanjutkan hasil tepatnya 93000, jadi taksiran dekat; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: taksirlah jumlah 58700 + 34300. Pengerjaan: bulatkan keduanya ke ribuan, 59000 + 34000 = 93000; hasil tepatnya 93000, jadi taksiran dekat. Latihan: taksirlah 59900 + 34300. Kunci: sekitar 94000. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: taksirlah jumlah 58700 + 34300. Pengerjaan: bulatkan keduanya ke ribuan, 59000 + 34000 = 93000; hasil tepatnya 93000, jadi taksiran dekat. Latihan: taksirlah 59900 + 34300. Kunci: sekitar 94000.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menaksir total; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2790,7 +2790,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Memeriksa hasil memilih data yang dipakai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2807,7 +2807,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 444 ribu = 444000, sisanya 644 diuraikan menjadi 600 + 40 + 4; sesudah itu angka 4 pada tempat ribuan bernilai 4000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 444644 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 444 ribu = 444000, sisanya 644 diuraikan menjadi 600 + 40 + 4; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 445645. Kunci: kelompok ribuannya 445 dan sisa satuannya 645. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: uraikan 444644 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 444 ribu = 444000, sisanya 644 diuraikan menjadi 600 + 40 + 4; angka 4 pada tempat ribuan bernilai 4000. Latihan: uraikan 445645. Kunci: kelompok ribuannya 445 dan sisa satuannya 645.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2817,7 +2817,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang memilih data yang dipakai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2834,19 +2834,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama kelompok juta berisi 35, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 055; berikutnya hasilnya 35508055; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh lima juta lima ratus delapan ribu lima puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 055; hasilnya 35508055. Latihan: tuliskan "tiga puluh lima juta lima ratus sepuluh ribu lima puluh lima" sebagai lambang. Kunci: 35510055. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan "tiga puluh lima juta lima ratus delapan ribu lima puluh lima" sebagai lambang. Pengerjaan: kelompok juta berisi 35, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 055; hasilnya 35508055. Latihan: tuliskan "tiga puluh lima juta lima ratus sepuluh ribu lima puluh lima" sebagai lambang. Kunci: 35510055.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Memilih data yang dipakai pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memilih data yang dipakai pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat menulis kesimpulan ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menulis kesimpulan ialah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Memilih data yang dipakai pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Memilih data yang dipakai pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2859,15 +2859,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Memilih data yang dipakai pada soal sehari-hari: Ilustrasinya, 357707 dibaca "tiga ratus lima puluh tujuh ribu tujuh ratus tujuh" dengan kelompok ribu 357. Satu gambaran yang hanya dibahas di sini: 366806 dibaca "tiga ratus enam puluh enam ribu delapan ratus enam" dengan kelompok ribu 366. Dari gambaran itu pembaca melihat wujud nyata penerapan Memilih data yang dipakai pada soal sehari-hari dalam bab ini.</p>
+  <p>Nilai tempat bilangan besar dikelompokkan tiga angka-tiga angka: satuan, ribuan, jutaan, lalu miliaran. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Memilih data yang dipakai pada soal sehari-hari: Ilustrasinya, 357707 dibaca "tiga ratus lima puluh tujuh ribu tujuh ratus tujuh" dengan kelompok ribu 357. Satu gambaran yang hanya dibahas di sini: 366806 dibaca "tiga ratus enam puluh enam ribu delapan ratus enam" dengan kelompok ribu 366. Dari gambaran itu pembaca melihat wujud nyata penerapan Memilih data yang dipakai pada soal sehari-hari dalam bab ini. Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penerapan Memilih data yang dipakai pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur penerapan Memilih data yang dipakai pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; sesudah itu angka 5 pada tempat ribuan bernilai 5000; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uraikan 525755 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 526756. Kunci: kelompok ribuannya 526 dan sisa satuannya 756. Angka 5 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: uraikan 525755 menurut nilai tempatnya. Pengerjaan: kelompok ribuan bernilai 525 ribu = 525000, sisanya 755 diuraikan menjadi 700 + 50 + 5; angka 5 pada tempat ribuan bernilai 5000. Latihan: uraikan 526756. Kunci: kelompok ribuannya 526 dan sisa satuannya 756.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Memilih data yang dipakai pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji membaca dan menulis bilangan".</p>
+  <p>Pembahasan berhenti pada penerapan Memilih data yang dipakai pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji membaca dan menulis bilangan". Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji membaca dan menulis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji membaca dan menulis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1. Pada subbab Menerapkan Memilih data yang dipakai pada soal sehari-hari (Bab 17F, bab “Soal cerita bilangan besar”), pembaca diajak menelaah latihan “uraikan 526756” hingga memperoleh kelompok ribuannya 526 dan sisa satuannya 756, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada penerapan Memilih data yang dipakai pada soal sehari-hari ialah membaca 4.205.000 sebagai empat juta dua ratus lima puluh ribu karena kelompok tengah dibaca tergesa. Obatnya, pengerjaan 700 + 50 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -2882,7 +2882,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui soal cepat; Membaca tabel; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji membaca dan menulis bilangan sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+  <summary><h3>A. Mengenal soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2899,7 +2899,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula kelompok juta berisi 64, kelompok ribu berisi 706 yang ditulis 706 agar tiga angka, kelompok satuan 074; sesudah itu hasilnya 64706074; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh empat juta tujuh ratus enam ribu tujuh puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 64, kelompok ribu berisi 706 yang ditulis 706 agar tiga angka, kelompok satuan 074; hasilnya 64706074. Latihan: tuliskan "enam puluh empat juta tujuh ratus delapan ribu tujuh puluh empat" sebagai lambang. Kunci: 64708074. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan "enam puluh empat juta tujuh ratus enam ribu tujuh puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 64, kelompok ribu berisi 706 yang ditulis 706 agar tiga angka, kelompok satuan 074; hasilnya 64706074. Latihan: tuliskan "enam puluh empat juta tujuh ratus delapan ribu tujuh puluh empat" sebagai lambang. Kunci: 64708074.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya soal cepat. Materi "Membaca tabel" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2926,19 +2926,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada membaca tabel dapat dibaca dari contoh: pertama kelompok juta berisi 49, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 069; berikutnya hasilnya 49609069; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "empat puluh sembilan juta enam ratus sembilan ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 49, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 069; hasilnya 49609069. Latihan: tuliskan "empat puluh sembilan juta enam ratus sebelas ribu enam puluh sembilan" sebagai lambang. Kunci: 49611069. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan "empat puluh sembilan juta enam ratus sembilan ribu enam puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 49, kelompok ribu berisi 609 yang ditulis 609 agar tiga angka, kelompok satuan 069; hasilnya 49609069. Latihan: tuliskan "empat puluh sembilan juta enam ratus sebelas ribu enam puluh sembilan" sebagai lambang. Kunci: 49611069.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca tabel; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membaca tabel adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab membaca tabel adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Soal cerita</h3></summary>
+  <summary><h3>C. Mengenal soal cerita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2955,13 +2955,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan soal cerita berjalan runtut: diawali kelompok juta berisi 69, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; diteruskan hasilnya 69508059; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "enam puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 69508059. Latihan: tuliskan "enam puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 69510059. Latihan memakai bilangan lain, antara lain 9 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan "enam puluh sembilan juta lima ratus delapan ribu lima puluh sembilan" sebagai lambang. Pengerjaan: kelompok juta berisi 69, kelompok ribu berisi 508 yang ditulis 508 agar tiga angka, kelompok satuan 059; hasilnya 69508059. Latihan: tuliskan "enam puluh sembilan juta lima ratus sepuluh ribu lima puluh sembilan" sebagai lambang. Kunci: 69510059.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Membaca tabel", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat soal cerita karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat soal cerita karena menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
@@ -2984,7 +2984,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada memeriksa jawaban dapat dibaca dari contoh: pertama kelompok juta berisi 34, kelompok ribu berisi 207 yang ditulis 207 agar tiga angka, kelompok satuan 024; berikutnya hasilnya 34207024; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "tiga puluh empat juta dua ratus tujuh ribu dua puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 34, kelompok ribu berisi 207 yang ditulis 207 agar tiga angka, kelompok satuan 024; hasilnya 34207024. Latihan: tuliskan "tiga puluh empat juta dua ratus sembilan ribu dua puluh empat" sebagai lambang. Kunci: 34209024. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan "tiga puluh empat juta dua ratus tujuh ribu dua puluh empat" sebagai lambang. Pengerjaan: kelompok juta berisi 34, kelompok ribu berisi 207 yang ditulis 207 agar tiga angka, kelompok satuan 024; hasilnya 34207024. Latihan: tuliskan "tiga puluh empat juta dua ratus sembilan ribu dua puluh empat" sebagai lambang. Kunci: 34209024.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan strategi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3011,7 +3011,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menjelaskan strategi, langkah yang dilatih ialah: kelompok juta berisi 47, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 037; dilanjutkan hasilnya 47310037; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "empat puluh tujuh juta tiga ratus sepuluh ribu tiga puluh tujuh" sebagai lambang. Pengerjaan: kelompok juta berisi 47, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 037; hasilnya 47310037. Latihan: tuliskan "empat puluh tujuh juta tiga ratus dua belas ribu tiga puluh tujuh" sebagai lambang. Kunci: 47312037. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan "empat puluh tujuh juta tiga ratus sepuluh ribu tiga puluh tujuh" sebagai lambang. Pengerjaan: kelompok juta berisi 47, kelompok ribu berisi 310 yang ditulis 310 agar tiga angka, kelompok satuan 037; hasilnya 47310037. Latihan: tuliskan "empat puluh tujuh juta tiga ratus dua belas ribu tiga puluh tujuh" sebagai lambang. Kunci: 47312037.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -3021,7 +3021,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Soal cepat pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3038,19 +3038,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada penerapan Soal cepat pada soal sehari-hari dapat dibaca dari contoh: pertama kelompok juta berisi 23, kelompok ribu berisi 210 yang ditulis 210 agar tiga angka, kelompok satuan 023; berikutnya hasilnya 23210023; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "dua puluh tiga juta dua ratus sepuluh ribu dua puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 210 yang ditulis 210 agar tiga angka, kelompok satuan 023; hasilnya 23210023. Latihan: tuliskan "dua puluh tiga juta dua ratus dua belas ribu dua puluh tiga" sebagai lambang. Kunci: 23212023. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan "dua puluh tiga juta dua ratus sepuluh ribu dua puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 23, kelompok ribu berisi 210 yang ditulis 210 agar tiga angka, kelompok satuan 023; hasilnya 23210023. Latihan: tuliskan "dua puluh tiga juta dua ratus dua belas ribu dua puluh tiga" sebagai lambang. Kunci: 23212023.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Soal cepat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Soal cepat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Soal cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah menuliskan lima juta tiga puluh sebagai 5.300 karena kelompok ribu tidak diisi nol. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3067,11 +3067,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Soal cepat dapat dibaca dari contoh: pertama kelompok juta berisi 53, kelompok ribu berisi 308 yang ditulis 308 agar tiga angka, kelompok satuan 033; berikutnya hasilnya 53308033; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan "lima puluh tiga juta tiga ratus delapan ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 308 yang ditulis 308 agar tiga angka, kelompok satuan 033; hasilnya 53308033. Latihan: tuliskan "lima puluh tiga juta tiga ratus sepuluh ribu tiga puluh tiga" sebagai lambang. Kunci: 53310033. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan "lima puluh tiga juta tiga ratus delapan ribu tiga puluh tiga" sebagai lambang. Pengerjaan: kelompok juta berisi 53, kelompok ribu berisi 308 yang ditulis 308 agar tiga angka, kelompok satuan 033; hasilnya 53308033. Latihan: tuliskan "lima puluh tiga juta tiga ratus sepuluh ribu tiga puluh tiga" sebagai lambang. Kunci: 53310033.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bagian penutup buku ini".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bagian penutup buku ini". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   
 
   </details>

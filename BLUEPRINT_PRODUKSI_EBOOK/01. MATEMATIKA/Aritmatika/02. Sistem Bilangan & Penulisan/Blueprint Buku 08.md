@@ -33,13 +33,13 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Suhu naik dan turun". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab membaca termometer adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab membaca termometer adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Suhu naik dan turun</h3></summary>
+  <summary><h3>B. Mengenal suhu naik dan turun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -56,7 +56,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk suhu naik dan turun, langkah yang dilatih ialah: perubahan = -5 − 8 = -13; dilanjutkan tanda negatif menunjukkan penurunan sebesar 13; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai berubah dari 8 menjadi -5. Pengerjaan: perubahan = -5 − 8 = -13; tanda negatif menunjukkan penurunan sebesar 13. Latihan: nilai berubah dari 8 menjadi -7. Kunci: -15. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: nilai berubah dari 8 menjadi -5. Pengerjaan: perubahan = -5 − 8 = -13; tanda negatif menunjukkan penurunan sebesar 13. Latihan: nilai berubah dari 8 menjadi -7. Kunci: -15.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya suhu naik dan turun. Materi "Selisih suhu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -66,7 +66,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Selisih suhu</h3></summary>
+  <summary><h3>C. Mengenal selisih suhu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -83,7 +83,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur selisih suhu mengikuti alur pengerjaan contohnya sendiri: mula-mula perubahan = akhir dikurangi awal = 6 − (-8) = 14, bertanda positif karena keadaan naik; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -8 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-8) = 14, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 6. Kunci: 17. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: keadaan berubah dari -8 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-8) = 14, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 6. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas selisih suhu; kelanjutannya pada "Rata-rata suhu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -93,7 +93,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Rata-rata suhu</h3></summary>
+  <summary><h3>D. Mengenal rata-rata suhu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -110,7 +110,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk rata-rata suhu, langkah yang dilatih ialah: jumlah data = 9; dilanjutkan banyak data 4, jadi rata-ratanya 9÷4 = 2.25; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -5, 6, -2, 10. Pengerjaan: jumlah data = 9; banyak data 4, jadi rata-ratanya 9÷4 = 2.25. Latihan: rata-rata data -7, 6, -2, 10. Kunci: 1.75. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung rata-rata data -5, 6, -2, 10. Pengerjaan: jumlah data = 9; banyak data 4, jadi rata-ratanya 9÷4 = 2.25. Latihan: rata-rata data -7, 6, -2, 10. Kunci: 1.75.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas rata-rata suhu; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -120,7 +120,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang membaca termometer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -137,7 +137,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -6 + 8 = 2; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -6 + 8 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +8. Kunci: 0. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Rina di warung ibu menghadapi keadaan ini: suatu keadaan bernilai -7°C, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -7 + 13 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar menulis kesimpulan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -6 + 8 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +8. Kunci: 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Membaca termometer pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -147,7 +147,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Membaca termometer pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Membaca termometer pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -164,7 +164,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Membaca termometer pada soal sehari-hari berjalan runtut: diawali nilai akhir = -4 + 12 = 8; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -4 + 12 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +12. Kunci: 6. Latihan memakai bilangan lain, antara lain 3 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Nina di warung ibu menghadapi keadaan ini: suatu keadaan bernilai -8°C, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Membaca termometer pada soal sehari-hari terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari taman dekat rumah yang melibatkan Sari: suatu keadaan bernilai -7°C, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Membaca termometer pada soal sehari-hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari pasar pagi yang melibatkan Fajar: suatu keadaan bernilai -8°C, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -8 + 14 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Membaca termometer pada soal sehari-hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari taman dekat rumah yang melibatkan Eko: suatu keadaan bernilai -10°C, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -10 + 12 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Membaca termometer pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -4 + 12 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +12. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membaca termometer pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Data suhu harian".</p>
   <h4>Keterkaitan</h4>
@@ -200,7 +200,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mencatat data, langkah yang dilatih ialah: nilai akhir = -10 + 15 = 5; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +15. Kunci: 3. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -4°C, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -4 + 10 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar mencatat data terasa dekat dengan pengalaman pembaca. Di lapangan kampung, Maya menjumpai persoalan berikut: suatu keadaan bernilai -8°C, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -8 + 15 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di kelas seusai pelajaran, Sari menjumpai persoalan berikut: suatu keadaan bernilai -8°C, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari pasar pagi yang melibatkan Dedi: suatu keadaan bernilai -7°C, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -7 + 9 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa mencatat data bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +15. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mencatat data; kelanjutannya pada "Selisih tertinggi dan terendah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -210,7 +210,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Selisih tertinggi dan terendah</h3></summary>
+  <summary><h3>B. Mengenal selisih tertinggi dan terendah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -227,7 +227,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan selisih tertinggi dan terendah berjalan runtut: diawali perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -5 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 3. Kunci: 11. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: keadaan berubah dari -5 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 3. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada selisih tertinggi dan terendah; pokok "Perubahan dari hari ke hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -237,7 +237,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Perubahan dari hari ke hari</h3></summary>
+  <summary><h3>C. Mengenal perubahan dari hari ke hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -254,7 +254,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada perubahan dari hari ke hari dapat dibaca dari contoh: pertama nilai akhir = -7 + 10 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +10. Kunci: 1. Latihan memakai bilangan lain, antara lain 6 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari warung ibu yang melibatkan Sinta: suatu keadaan bernilai -8°C, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa perubahan dari hari ke hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari dapur rumah yang melibatkan Sari: suatu keadaan bernilai -10°C, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa perubahan dari hari ke hari bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +10. Kunci: 1. Satu lagi keadaan dari warung ibu yang melibatkan Sinta: suatu keadaan bernilai -8°C, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa perubahan dari hari ke hari bekerja juga di luar soal bersimbol. Satu lagi keadaan dari dapur rumah yang melibatkan Sari: suatu keadaan bernilai -10°C, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa perubahan dari hari ke hari bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada perubahan dari hari ke hari; pokok "Membaca tabel" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -281,7 +281,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membaca tabel mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -5 + 8 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -5 + 8 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +8. Kunci: 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -5 + 8 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +8. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca tabel; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -291,7 +291,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang mencatat data</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -308,7 +308,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: nilai akhir = -6 + 11 = 5; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +11. Kunci: 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +11. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Ketinggian dan kedalaman".</p>
   <h4>Keterkaitan</h4>
@@ -327,7 +327,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui permukaan laut sebagai nol; Kedalaman di bawah laut; Selisih ketinggian; Puncak gunung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketinggian dan kedalaman sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Permukaan laut sebagai nol</h3></summary>
+  <summary><h3>A. Memahami permukaan laut sebagai nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -354,7 +354,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Kedalaman di bawah laut</h3></summary>
+  <summary><h3>B. Mengenal kedalaman di bawah laut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -371,7 +371,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan kedalaman di bawah laut berjalan runtut: diawali nilai akhir = -7 + 11 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di perpustakaan kecil, Rina menjumpai persoalan berikut: suatu keadaan bernilai -4 m, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Di perpustakaan kecil, Rina menjumpai persoalan berikut: suatu keadaan bernilai -4 m, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kedalaman di bawah laut. Materi "Selisih ketinggian" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -381,7 +381,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Selisih ketinggian</h3></summary>
+  <summary><h3>C. Mengenal selisih ketinggian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -398,7 +398,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada selisih ketinggian dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 4 − (-7) = 11, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -7 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-7) = 11, bertanda positif karena keadaan naik. Latihan: perubahan dari -10 menjadi 4. Kunci: 14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Joko di pasar pagi: keadaan berubah dari -5 m menjadi 9 m; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-5) = 14, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang selisih ketinggian tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Lala di warung ibu: keadaan berubah dari -9 m menjadi 3 m; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-9) = 12, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang selisih ketinggian tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: keadaan berubah dari -7 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-7) = 11, bertanda positif karena keadaan naik. Latihan: perubahan dari -10 menjadi 4. Kunci: 14.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada selisih ketinggian; pokok "Puncak gunung" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -408,7 +408,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Puncak gunung</h3></summary>
+  <summary><h3>D. Mengenal puncak gunung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -425,7 +425,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada puncak gunung dapat dibaca dari contoh: pertama nilai akhir = -8 + 12 = 4; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Dedi di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -10 m, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -10 + 14 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar puncak gunung terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada puncak gunung; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -437,7 +437,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang permukaan laut sebagai nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -454,7 +454,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -5 + 13 = 8; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -5 + 13 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +13. Kunci: 6. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 8, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Eko di kelas seusai pelajaran: suatu keadaan bernilai -7 m, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -7 + 15 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -5 + 13 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +13. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Permukaan laut sebagai nol pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -464,7 +464,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Permukaan laut sebagai nol pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Permukaan laut sebagai nol pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -493,7 +493,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Permukaan laut sebagai nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -510,7 +510,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol, langkah yang dilatih ialah: nilai akhir = -7 + 11 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Andi: suatu keadaan bernilai -6 m, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -6 + 13 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Andi: suatu keadaan bernilai -6 m, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -6 + 13 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Permukaan laut sebagai nol; sambungan materinya diteruskan pada bab berikutnya, "Utang dan piutang".</p>
   <h4>Keterkaitan</h4>
@@ -527,7 +527,7 @@
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo awal; Utang sebagai negatif; Pelunasan; Selisih saldo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan utang dan piutang sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Saldo awal</h3></summary>
+  <summary><h3>A. Mengenal saldo awal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -544,7 +544,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan saldo awal berjalan runtut: diawali nilai akhir = -10 + 15 = 5; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +15. Kunci: 3. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Sinta di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar saldo awal terasa dekat dengan pengalaman pembaca. Di halaman sekolah, Sari menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Sebagai variasi, bayangkan Rudi di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar saldo awal terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Dedi di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -9, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -9 + 15 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar saldo awal terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +15. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada saldo awal; pokok "Utang sebagai negatif" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -554,7 +554,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Utang sebagai negatif</h3></summary>
+  <summary><h3>B. Memahami utang sebagai negatif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -571,7 +571,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan utang sebagai negatif berjalan runtut: diawali nilai akhir = -4 + 8 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Maya di dapur rumah: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang utang sebagai negatif tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: suatu keadaan bernilai -7, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -7 + 9 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar utang sebagai negatif terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari pasar pagi yang melibatkan Tuti: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa utang sebagai negatif bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya utang sebagai negatif. Materi "Pelunasan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -581,7 +581,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Pelunasan</h3></summary>
+  <summary><h3>C. Mengenal pelunasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -598,7 +598,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada pelunasan dapat dibaca dari contoh: pertama nilai akhir = -9 + 17 = 8; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -9 + 17 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +17. Kunci: 6. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 8, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -9 + 17 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +17. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas pelunasan; kelanjutannya pada "Selisih saldo" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -608,7 +608,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Selisih saldo</h3></summary>
+  <summary><h3>D. Mengenal selisih saldo</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -625,7 +625,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan selisih saldo berjalan runtut: diawali perubahan = akhir dikurangi awal = 4 − (-3) = 7, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -3 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-3) = 7, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 4. Kunci: 10. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di kelas seusai pelajaran, Putri menjumpai persoalan berikut: keadaan berubah dari -3 menjadi 8; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 8 − (-3) = 11, bertanda positif karena keadaan naik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: keadaan berubah dari -3 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-3) = 7, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 4. Kunci: 10. Di kelas seusai pelajaran, Putri menjumpai persoalan berikut: keadaan berubah dari -3 menjadi 8; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 8 − (-3) = 11, bertanda positif karena keadaan naik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas selisih saldo; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -635,7 +635,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang saldo awal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -648,15 +648,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, perubahan dari −3 ke 3 ialah kenaikan 6. Satu gambaran yang hanya dibahas di sini: perubahan dari −5 ke 7 ialah kenaikan 12. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −9 ke 7 ialah kenaikan 16, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, perubahan dari −3 ke 3 ialah kenaikan 6. Satu gambaran yang hanya dibahas di sini: perubahan dari −5 ke 7 ialah kenaikan 12. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −9 ke 7 ialah kenaikan 16, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pada subbab Menulis kesimpulan tentang saldo awal (Bab 4E, bab “Utang dan piutang”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -6 + 12 = 6; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -6 + 12 = 6; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Pada subbab Menulis kesimpulan tentang saldo awal (Bab 4E, bab “Utang dan piutang”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +12. Kunci: 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 6, agar ketepatan langkah pembaca teruji. Di halaman sekolah, Lala menjumpai persoalan berikut: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +12. Kunci: 4. Di halaman sekolah, Lala menjumpai persoalan berikut: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Tabungan dan penarikan".</p>
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Tabungan dan penarikan". Pada subbab Menulis kesimpulan tentang saldo awal (Bab 4E, bab “Utang dan piutang”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Selisih saldo" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Tabungan dan penarikan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Bekal dari "Selisih saldo" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Tabungan dan penarikan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Pada subbab Menulis kesimpulan tentang saldo awal (Bab 4E, bab “Utang dan piutang”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
@@ -669,7 +669,7 @@
 <p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui saldo tabungan; Setoran; Penarikan; Saldo menjadi negatif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabungan dan penarikan sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Saldo tabungan</h3></summary>
+  <summary><h3>A. Mengenal saldo tabungan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -686,7 +686,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk saldo tabungan, langkah yang dilatih ialah: nilai akhir = -9 + 16 = 7; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -9 + 16 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +16. Kunci: 5. Angka 8 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Joko di lapangan kampung: suatu keadaan bernilai -6, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -6 + 10 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang saldo tabungan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -9 + 16 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +16. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya saldo tabungan. Materi "Setoran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -696,7 +696,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Setoran</h3></summary>
+  <summary><h3>B. Mengenal setoran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -725,7 +725,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Penarikan</h3></summary>
+  <summary><h3>C. Mengenal penarikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -742,7 +742,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penarikan, langkah yang dilatih ialah: nilai akhir = -8 + 10 = 2; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +10. Kunci: 0. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Dedi: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penarikan bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +10. Kunci: 0. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Dedi: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penarikan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penarikan; kelanjutannya pada "Saldo menjadi negatif" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -752,7 +752,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Saldo menjadi negatif</h3></summary>
+  <summary><h3>D. Mengenal saldo menjadi negatif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -769,7 +769,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur saldo menjadi negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 18 = 8; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +18. Pengerjaan: nilai akhir = -10 + 18 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +18. Kunci: 6. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Rudi di kelas seusai pelajaran: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang saldo menjadi negatif tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +18. Pengerjaan: nilai akhir = -10 + 18 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +18. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya saldo menjadi negatif. Materi "Memeriksa catatan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -796,7 +796,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memeriksa catatan, langkah yang dilatih ialah: nilai akhir = -10 + 13 = 3; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Lala di perpustakaan kecil: suatu keadaan bernilai -10, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -10 + 14 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa catatan tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Eko di perpustakaan kecil menghadapi keadaan ini: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa catatan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa catatan; pokok "penerapan Saldo tabungan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -806,7 +806,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Saldo tabungan pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Saldo tabungan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -842,7 +842,7 @@
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui nomor lantai; Lantai basement; Selisih dua lantai; Naik dan turun. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lantai gedung dan basement sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Nomor lantai</h3></summary>
+  <summary><h3>A. Mengenal nomor lantai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -869,7 +869,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Lantai basement</h3></summary>
+  <summary><h3>B. Mengenal lantai basement</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -886,7 +886,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk lantai basement, langkah yang dilatih ialah: nilai akhir = -8 + 13 = 5; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -8 + 13 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +13. Kunci: 3. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di taman dekat rumah, Nina menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -8 + 13 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +13. Kunci: 3. Di taman dekat rumah, Nina menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada lantai basement; pokok "Selisih dua lantai" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -896,7 +896,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Selisih dua lantai</h3></summary>
+  <summary><h3>C. Mengenal selisih dua lantai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -909,21 +909,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada selisih dua lantai: Ilustrasinya, perubahan dari −9 ke 5 ialah kenaikan 14. Satu gambaran yang hanya dibahas di sini: perubahan dari −6 ke 2 ialah kenaikan 8. Dari gambaran itu pembaca melihat wujud nyata selisih dua lantai dalam bab ini. Catatan pembeda subbab ini: perubahan dari −6 ke 6 ialah kenaikan 12; gambaran itu menegaskan sisi selisih dua lantai yang tidak ditekankan subbab lain.</p>
+  <p>Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Pada subbab ini tekanan diberikan pada selisih dua lantai: Ilustrasinya, perubahan dari −9 ke 5 ialah kenaikan 14. Satu gambaran yang hanya dibahas di sini: perubahan dari −6 ke 2 ialah kenaikan 8. Dari gambaran itu pembaca melihat wujud nyata selisih dua lantai dalam bab ini. Catatan pembeda subbab ini: perubahan dari −6 ke 6 ialah kenaikan 12; gambaran itu menegaskan sisi selisih dua lantai yang tidak ditekankan subbab lain. Pada subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”), pembaca diajak menelaah latihan “perubahan dari -11 menjadi 7” hingga memperoleh 18, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Berbeda dari subbab tetangganya, subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”) menutup pembahasan lewat latihan “perubahan dari -11 menjadi 7” yang berakhir pada 18, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada selisih dua lantai dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 7 − (-8) = 15, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada selisih dua lantai dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 7 − (-8) = 15, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Pada subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”), pembaca diajak menelaah latihan “perubahan dari -11 menjadi 7” hingga memperoleh 18, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Berbeda dari subbab tetangganya, subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”) menutup pembahasan lewat latihan “perubahan dari -11 menjadi 7” yang berakhir pada 18, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -8 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-8) = 15, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 7. Kunci: 18. Angka 8 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Sari di dapur rumah: keadaan berubah dari -6 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-6) = 12, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang selisih dua lantai tanpa bantuan lambang contoh utama. Di lapangan kampung, Bagas menjumpai persoalan berikut: keadaan berubah dari -4 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-4) = 11, bertanda positif karena keadaan naik. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: keadaan berubah dari -8 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-8) = 15, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 7. Kunci: 18.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya selisih dua lantai. Materi "Naik dan turun" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya selisih dua lantai. Materi "Naik dan turun" sengaja ditunda ke subbab berikutnya. Pada subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”), pembaca diajak menelaah latihan “perubahan dari -11 menjadi 7” hingga memperoleh 18, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Berbeda dari subbab tetangganya, subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”) menutup pembahasan lewat latihan “perubahan dari -11 menjadi 7” yang berakhir pada 18, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lantai basement" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Naik dan turun". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Subbab ini menyambung "Lantai basement" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Naik dan turun". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Pada subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”), pembaca diajak menelaah latihan “perubahan dari -11 menjadi 7” hingga memperoleh 18, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Berbeda dari subbab tetangganya, subbab Mengenal selisih dua lantai (Bab 6C, bab “Lantai gedung dan basement”) menutup pembahasan lewat latihan “perubahan dari -11 menjadi 7” yang berakhir pada 18, sehingga capaian subbab ini terukur jelas.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Naik dan turun</h3></summary>
+  <summary><h3>D. Mengenal naik dan turun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -940,7 +940,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada naik dan turun dapat dibaca dari contoh: pertama perubahan = -4 − 4 = -8; berikutnya tanda negatif menunjukkan penurunan sebesar 8; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai berubah dari 4 menjadi -4. Pengerjaan: perubahan = -4 − 4 = -8; tanda negatif menunjukkan penurunan sebesar 8. Latihan: nilai berubah dari 4 menjadi -6. Kunci: -10. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: nilai berubah dari 4 menjadi -4. Pengerjaan: perubahan = -4 − 4 = -8; tanda negatif menunjukkan penurunan sebesar 8. Latihan: nilai berubah dari 4 menjadi -6. Kunci: -10.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas naik dan turun; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -952,7 +952,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang nomor lantai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -969,7 +969,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali nilai akhir = -7 + 12 = 5; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -7 + 12 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +12. Kunci: 3. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -7 + 12 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +12. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Skor dan poin permainan".</p>
   <h4>Keterkaitan</h4>
@@ -986,7 +986,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui poin tambahan; Poin pengurangan; Total skor; Selisih skor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skor dan poin permainan sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Poin tambahan</h3></summary>
+  <summary><h3>A. Mengenal poin tambahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1003,7 +1003,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk poin tambahan, langkah yang dilatih ialah: nilai akhir = -4 + 7 = 3; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +7. Pengerjaan: nilai akhir = -4 + 7 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +7. Kunci: 1. Angka 3 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Joko menjumpai persoalan berikut: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +7. Pengerjaan: nilai akhir = -4 + 7 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +7. Kunci: 1. Di pasar pagi, Joko menjumpai persoalan berikut: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya poin tambahan. Materi "Poin pengurangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1013,7 +1013,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Poin pengurangan</h3></summary>
+  <summary><h3>B. Mengenal poin pengurangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1040,7 +1040,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Total skor</h3></summary>
+  <summary><h3>C. Mengenal total skor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1057,7 +1057,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur total skor mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -5 + 9 = 4; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +9. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +9. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas total skor; kelanjutannya pada "Selisih skor" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1067,7 +1067,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Selisih skor</h3></summary>
+  <summary><h3>D. Mengenal selisih skor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1084,7 +1084,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan selisih skor berjalan runtut: diawali perubahan = akhir dikurangi awal = 9 − (-5) = 14, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -5 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-5) = 14, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 9. Kunci: 17. Angka 5 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bagas di taman dekat rumah menghadapi keadaan ini: keadaan berubah dari -9 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-9) = 15, bertanda positif karena keadaan naik. Keadaan keseharian semacam itu sengaja dipilih agar selisih skor terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: keadaan berubah dari -5 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-5) = 14, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 9. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas selisih skor; kelanjutannya pada "Menyusun peringkat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1111,19 +1111,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menyusun peringkat mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua keadaan tercatat -10 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6. Latihan: bandingkan -12 dan -6. Kunci: -6 lebih besar. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari pasar pagi yang melibatkan Rudi: dua keadaan tercatat -10 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -10, jadi -4 lebih besar walaupun angka 10 lebih besar daripada 4. Keadaan tambahan ini memperlihatkan bahwa menyusun peringkat bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: dua keadaan tercatat -10 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6. Latihan: bandingkan -12 dan -6. Kunci: -6 lebih besar. Satu lagi keadaan dari pasar pagi yang melibatkan Rudi: dua keadaan tercatat -10 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -10, jadi -4 lebih besar walaupun angka 10 lebih besar daripada 4. Keadaan tambahan ini memperlihatkan bahwa menyusun peringkat bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menyusun peringkat; kelanjutannya pada "penerapan Poin tambahan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Selisih skor" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Poin tambahan pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menyusun peringkat adalah menyatakan −2 derajat lebih dingin daripada −9 derajat karena 2 lebih kecil. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab menyusun peringkat adalah menyatakan −2 derajat lebih dingin daripada −9 derajat karena 2 lebih kecil. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Poin tambahan pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Poin tambahan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1140,7 +1140,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Poin tambahan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -4 + 6 = 2; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +6. Kunci: 0. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +6. Kunci: 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Poin tambahan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Poin tambahan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1152,7 +1152,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Poin tambahan</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Poin tambahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1169,7 +1169,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pemeriksaan hasil pekerjaan tentang Poin tambahan, langkah yang dilatih ialah: nilai akhir = -5 + 9 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +9. Kunci: 2. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +9. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Poin tambahan; sambungan materinya diteruskan pada bab berikutnya, "Kedalaman menyelam".</p>
   <h4>Keterkaitan</h4>
@@ -1186,7 +1186,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kedalaman penyelam; Naik ke permukaan; Selisih kedalaman; Batas aman. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kedalaman menyelam sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Kedalaman penyelam</h3></summary>
+  <summary><h3>A. Mengenal kedalaman penyelam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1203,7 +1203,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kedalaman penyelam mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -7 + 11 = 4; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Maya di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -8 m, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar kedalaman penyelam terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Sari di lapangan kampung menghadapi keadaan ini: suatu keadaan bernilai -10 m, lalu berubah sebesar +18. Pengerjaan: nilai akhir = -10 + 18 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar kedalaman penyelam terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kedalaman penyelam; kelanjutannya pada "Naik ke permukaan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1213,7 +1213,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Naik ke permukaan</h3></summary>
+  <summary><h3>B. Mengenal naik ke permukaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1230,7 +1230,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan naik ke permukaan berjalan runtut: diawali kenaikan = 5 − (-4) = 9; diteruskan hasilnya positif menunjukkan kenaikan sebesar 9; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai berubah dari -4 menjadi 5. Pengerjaan: kenaikan = 5 − (-4) = 9; hasilnya positif menunjukkan kenaikan sebesar 9. Latihan: nilai berubah dari -4 menjadi 9. Kunci: naik 13. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: nilai berubah dari -4 menjadi 5. Pengerjaan: kenaikan = 5 − (-4) = 9; hasilnya positif menunjukkan kenaikan sebesar 9. Latihan: nilai berubah dari -4 menjadi 9. Kunci: naik 13.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas naik ke permukaan; kelanjutannya pada "Selisih kedalaman" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1240,7 +1240,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Selisih kedalaman</h3></summary>
+  <summary><h3>C. Mengenal selisih kedalaman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1257,7 +1257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur selisih kedalaman mengikuti alur pengerjaan contohnya sendiri: mula-mula perubahan = akhir dikurangi awal = 4 − (-5) = 9, bertanda positif karena keadaan naik; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -5 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-5) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 4. Kunci: 12. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: keadaan berubah dari -5 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-5) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 4. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada selisih kedalaman; pokok "Batas aman" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1267,7 +1267,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Batas aman</h3></summary>
+  <summary><h3>D. Mengenal batas aman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1284,7 +1284,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk batas aman, langkah yang dilatih ialah: nilai akhir = -8 + 12 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Andi di lapangan kampung menghadapi keadaan ini: suatu keadaan bernilai -8 m, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar batas aman terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada batas aman; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1294,7 +1294,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang kedalaman penyelam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1307,21 +1307,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, perubahan dari −6 ke 2 ialah kenaikan 8. Catatan pembeda subbab ini: perubahan dari −8 m ke 8 m ialah kenaikan 16; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, perubahan dari −6 ke 2 ialah kenaikan 8. Catatan pembeda subbab ini: perubahan dari −8 m ke 8 m ialah kenaikan 16; gambaran itu menegaskan sisi menulis kesimpulan yang tidak ditekankan subbab lain. Khusus subbab Menulis kesimpulan tentang kedalaman penyelam (Bab 8E, bab “Kedalaman menyelam”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +8” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -4 + 8 = 4; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama nilai akhir = -4 + 8 = 4; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Khusus subbab Menulis kesimpulan tentang kedalaman penyelam (Bab 8E, bab “Kedalaman menyelam”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +8” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Andi di dapur rumah: suatu keadaan bernilai -6 m, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -6 + 10 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Kedalaman penyelam pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Kedalaman penyelam pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Menulis kesimpulan tentang kedalaman penyelam (Bab 8E, bab “Kedalaman menyelam”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +8” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Batas aman" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Kedalaman penyelam pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Bekal dari "Batas aman" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Kedalaman penyelam pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Khusus subbab Menulis kesimpulan tentang kedalaman penyelam (Bab 8E, bab “Kedalaman menyelam”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +8” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Kedalaman penyelam pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Kedalaman penyelam pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1338,7 +1338,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada penerapan Kedalaman penyelam pada soal sehari-hari dapat dibaca dari contoh: pertama nilai akhir = -4 + 9 = 5; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +9. Kunci: 3. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Putri di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -6 m, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -6 + 10 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Kedalaman penyelam pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +9. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Kedalaman penyelam pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Grafik naik dan turun".</p>
   <h4>Keterkaitan</h4>
@@ -1374,7 +1374,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membaca grafik, langkah yang dilatih ialah: perubahan = -3 − 3 = -6; dilanjutkan tanda negatif menunjukkan penurunan sebesar 6; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai berubah dari 3 menjadi -3. Pengerjaan: perubahan = -3 − 3 = -6; tanda negatif menunjukkan penurunan sebesar 6. Latihan: nilai berubah dari 3 menjadi -5. Kunci: -8. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: nilai berubah dari 3 menjadi -3. Pengerjaan: perubahan = -3 − 3 = -6; tanda negatif menunjukkan penurunan sebesar 6. Latihan: nilai berubah dari 3 menjadi -5. Kunci: -8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca grafik; pokok "Menandai nilai negatif" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1401,7 +1401,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menandai nilai negatif berjalan runtut: diawali perubahan = -9 − 3 = -12; diteruskan tanda negatif menunjukkan penurunan sebesar 12; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai berubah dari 3 menjadi -9. Pengerjaan: perubahan = -9 − 3 = -12; tanda negatif menunjukkan penurunan sebesar 12. Latihan: nilai berubah dari 3 menjadi -11. Kunci: -14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: nilai berubah dari 3 menjadi -9. Pengerjaan: perubahan = -9 − 3 = -12; tanda negatif menunjukkan penurunan sebesar 12. Latihan: nilai berubah dari 3 menjadi -11. Kunci: -14.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menandai nilai negatif; kelanjutannya pada "Selisih pada grafik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1411,7 +1411,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Selisih pada grafik</h3></summary>
+  <summary><h3>C. Mengenal selisih pada grafik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1428,7 +1428,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan selisih pada grafik berjalan runtut: diawali perubahan = akhir dikurangi awal = 9 − (-6) = 15, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -6 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-6) = 15, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 9. Kunci: 18. Angka 6 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Tuti: keadaan berubah dari -8 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-8) = 11, bertanda positif karena keadaan naik. Keadaan tambahan ini memperlihatkan bahwa selisih pada grafik bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: keadaan berubah dari -6 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-6) = 15, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 9. Kunci: 18. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Tuti: keadaan berubah dari -8 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-8) = 11, bertanda positif karena keadaan naik. Keadaan tambahan ini memperlihatkan bahwa selisih pada grafik bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas selisih pada grafik; kelanjutannya pada "Menafsirkan arah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1455,7 +1455,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menafsirkan arah, langkah yang dilatih ialah: perubahan = -8 − 4 = -12; dilanjutkan tanda negatif menunjukkan penurunan sebesar 12; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai berubah dari 4 menjadi -8. Pengerjaan: perubahan = -8 − 4 = -12; tanda negatif menunjukkan penurunan sebesar 12. Latihan: nilai berubah dari 4 menjadi -10. Kunci: -14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: nilai berubah dari 4 menjadi -8. Pengerjaan: perubahan = -8 − 4 = -12; tanda negatif menunjukkan penurunan sebesar 12. Latihan: nilai berubah dari 4 menjadi -10. Kunci: -14.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menafsirkan arah; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1465,7 +1465,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang membaca grafik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1482,7 +1482,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: perubahan = -5 − 5 = -10; dilanjutkan tanda negatif menunjukkan penurunan sebesar 10; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai berubah dari 5 menjadi -5. Pengerjaan: perubahan = -5 − 5 = -10; tanda negatif menunjukkan penurunan sebesar 10. Latihan: nilai berubah dari 5 menjadi -7. Kunci: -12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: nilai berubah dari 5 menjadi -5. Pengerjaan: perubahan = -5 − 5 = -10; tanda negatif menunjukkan penurunan sebesar 10. Latihan: nilai berubah dari 5 menjadi -7. Kunci: -12.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Perubahan dan selisih".</p>
   <h4>Keterkaitan</h4>
@@ -1499,7 +1499,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui perubahan naik; Perubahan turun; Selisih sebagai jarak; Tanda pada perubahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perubahan dan selisih sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Perubahan naik</h3></summary>
+  <summary><h3>A. Mengenal perubahan naik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1516,19 +1516,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada perubahan naik dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 4 − (-8) = 12, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -8 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-8) = 12, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 4. Kunci: 15. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: keadaan berubah dari -8 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-8) = 12, bertanda positif karena keadaan naik. Latihan: perubahan dari -11 menjadi 4. Kunci: 15.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas perubahan naik; kelanjutannya pada "Perubahan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Perubahan turun". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab perubahan naik adalah menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab perubahan naik adalah menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Perubahan turun</h3></summary>
+  <summary><h3>B. Mengenal perubahan turun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1545,7 +1545,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada perubahan turun dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 3 − (-6) = 9, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -6 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-6) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 3. Kunci: 12. Angka 6 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bagas di kelas seusai pelajaran menghadapi keadaan ini: keadaan berubah dari -3 menjadi 8; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 8 − (-3) = 11, bertanda positif karena keadaan naik. Keadaan keseharian semacam itu sengaja dipilih agar perubahan turun terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: keadaan berubah dari -6 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-6) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 3. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya perubahan turun. Materi "Selisih sebagai jarak" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1555,7 +1555,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Selisih sebagai jarak</h3></summary>
+  <summary><h3>C. Memahami selisih sebagai jarak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1572,7 +1572,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan selisih sebagai jarak berjalan runtut: diawali perubahan = akhir dikurangi awal = 5 − (-3) = 8, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -3 menjadi 5; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 5 − (-3) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 5. Kunci: 11. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Eko di dapur rumah menghadapi keadaan ini: keadaan berubah dari -3 menjadi 9; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 9 − (-3) = 12, bertanda positif karena keadaan naik. Keadaan keseharian semacam itu sengaja dipilih agar selisih sebagai jarak terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: keadaan berubah dari -3 menjadi 5; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 5 − (-3) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 5. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas selisih sebagai jarak; kelanjutannya pada "Tanda pada perubahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1582,7 +1582,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Tanda pada perubahan</h3></summary>
+  <summary><h3>D. Mengenal tanda pada perubahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1599,7 +1599,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada tanda pada perubahan dapat dibaca dari contoh: pertama perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -5 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 3. Kunci: 11. Angka 5 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Fajar di taman dekat rumah: keadaan berubah dari -6 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-6) = 10, bertanda positif karena keadaan naik. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang tanda pada perubahan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: keadaan berubah dari -5 menjadi 3; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 3 − (-5) = 8, bertanda positif karena keadaan naik. Latihan: perubahan dari -8 menjadi 3. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas tanda pada perubahan; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1609,7 +1609,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang perubahan naik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1626,7 +1626,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali perubahan = akhir dikurangi awal = 6 − (-3) = 9, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -3 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-3) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 6. Kunci: 12. Angka 3 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: keadaan berubah dari -3 menjadi 6; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 6 − (-3) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -6 menjadi 6. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis kesimpulan. Materi "penerapan Perubahan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1636,7 +1636,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Perubahan naik pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Perubahan naik pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1653,19 +1653,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Perubahan naik pada soal sehari-hari berjalan runtut: diawali perubahan = akhir dikurangi awal = 5 − (-4) = 9, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -4 menjadi 5; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 5 − (-4) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -7 menjadi 5. Kunci: 12. Angka 4 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: keadaan berubah dari -4 menjadi 5; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 5 − (-4) = 9, bertanda positif karena keadaan naik. Latihan: perubahan dari -7 menjadi 5. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Perubahan naik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Perubahan naik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Perubahan naik". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Perubahan naik pada soal sehari-hari karena menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Perubahan naik pada soal sehari-hari karena menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Perubahan naik</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Perubahan naik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1682,7 +1682,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Perubahan naik berjalan runtut: diawali perubahan = akhir dikurangi awal = 4 − (-9) = 13, bertanda positif karena keadaan naik; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -9 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-9) = 13, bertanda positif karena keadaan naik. Latihan: perubahan dari -12 menjadi 4. Kunci: 16. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: keadaan berubah dari -9 menjadi 4; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 4 − (-9) = 13, bertanda positif karena keadaan naik. Latihan: perubahan dari -12 menjadi 4. Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Perubahan naik; sambungan materinya diteruskan pada bab berikutnya, "Operasi pada konteks negatif".</p>
   <h4>Keterkaitan</h4>
@@ -1716,7 +1716,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menambah nilai negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula kedua tanda berbeda, cari selisih nilai mutlaknya 8 − 7 = 1; sesudah itu tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -1; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung -8 + 7. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 8 − 7 = 1; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -1. Latihan: hitung -11 + 7. Kunci: -4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung -8 + 7. Pengerjaan: kedua tanda berbeda, cari selisih nilai mutlaknya 8 − 7 = 1; tanda hasil mengikuti bilangan yang nilai mutlaknya lebih besar, sehingga hasilnya -1. Latihan: hitung -11 + 7. Kunci: -4.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menambah nilai negatif. Materi "Mengurangi nilai negatif" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1743,7 +1743,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengurangi nilai negatif, langkah yang dilatih ialah: mengurangi -6 diganti menambah lawannya, menjadi 9 + 6 = 15; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung 9 − (-6). Pengerjaan: mengurangi -6 diganti menambah lawannya, menjadi 9 + 6 = 15. Latihan: hitung 11 − (-6). Kunci: 17. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung 9 − (-6). Pengerjaan: mengurangi -6 diganti menambah lawannya, menjadi 9 + 6 = 15. Latihan: hitung 11 − (-6). Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada mengurangi nilai negatif; pokok "Mengalikan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1772,7 +1772,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan mengalikan berjalan runtut: diawali tanda kedua faktor pada -3×5 berbeda, hasilnya negatif: −15; diteruskan tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 15; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung -3×5 dan (−3)×(−5). Pengerjaan: tanda kedua faktor pada -3×5 berbeda, hasilnya negatif: −15; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 15. Latihan: hitung (−4)×5. Kunci: −20. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung -3×5 dan (−3)×(−5). Pengerjaan: tanda kedua faktor pada -3×5 berbeda, hasilnya negatif: −15; tanda pada perkalian kedua sama-sama negatif, hasilnya positif: 15. Latihan: hitung (−4)×5. Kunci: −20.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengalikan. Materi "Membagi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1801,7 +1801,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada membagi dapat dibaca dari contoh: pertama 20÷5 = 4; berikutnya karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung −20÷5 dan 20÷(−5). Pengerjaan: 20÷5 = 4; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4. Latihan: hitung −25÷5. Kunci: −5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung −20÷5 dan 20÷(−5). Pengerjaan: 20÷5 = 4; karena tanda kedua bilangan berbeda pada kedua soal, hasil baginya bertanda negatif: −4. Latihan: hitung −25÷5. Kunci: −5.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membagi; kelanjutannya pada "Memilih operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1830,7 +1830,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memilih operasi berjalan runtut: diawali nilai akhir = -9 + 11 = 2; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -9 + 11 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +11. Kunci: 0. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -9 + 11 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +11. Kunci: 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memilih operasi; sambungan materinya diteruskan pada bab berikutnya, "Rata-rata dengan nilai negatif".</p>
   <h4>Keterkaitan</h4>
@@ -1866,7 +1866,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menjumlah data berjalan runtut: diawali jumlah data = 0; diteruskan banyak data 4, jadi rata-ratanya 0÷4 = 0; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -6, 4, -3, 5. Pengerjaan: jumlah data = 0; banyak data 4, jadi rata-ratanya 0÷4 = 0. Latihan: rata-rata data -8, 4, -3, 5. Kunci: -0.5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung rata-rata data -6, 4, -3, 5. Pengerjaan: jumlah data = 0; banyak data 4, jadi rata-ratanya 0÷4 = 0. Latihan: rata-rata data -8, 4, -3, 5. Kunci: -0.5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menjumlah data; pokok "Banyak data" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1878,7 +1878,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Banyak data</h3></summary>
+  <summary><h3>B. Mengenal banyak data</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1895,7 +1895,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan banyak data berjalan runtut: diawali jumlah data = 11; diteruskan banyak data 4, jadi rata-ratanya 11÷4 = 2.75; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -4, 7, -4, 12. Pengerjaan: jumlah data = 11; banyak data 4, jadi rata-ratanya 11÷4 = 2.75. Latihan: rata-rata data -6, 7, -4, 12. Kunci: 2.25. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung rata-rata data -4, 7, -4, 12. Pengerjaan: jumlah data = 11; banyak data 4, jadi rata-ratanya 11÷4 = 2.75. Latihan: rata-rata data -6, 7, -4, 12. Kunci: 2.25.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada banyak data; pokok "Menghitung rata-rata" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1922,7 +1922,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menghitung rata-rata, langkah yang dilatih ialah: jumlah data = 5; dilanjutkan banyak data 4, jadi rata-ratanya 5÷4 = 1.25; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -9, 5, -3, 12. Pengerjaan: jumlah data = 5; banyak data 4, jadi rata-ratanya 5÷4 = 1.25. Latihan: rata-rata data -11, 5, -3, 12. Kunci: 0.75. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung rata-rata data -9, 5, -3, 12. Pengerjaan: jumlah data = 5; banyak data 4, jadi rata-ratanya 5÷4 = 1.25. Latihan: rata-rata data -11, 5, -3, 12. Kunci: 0.75.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung rata-rata; kelanjutannya pada "Tanda hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1934,7 +1934,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Tanda hasil</h3></summary>
+  <summary><h3>D. Mengenal tanda hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1951,7 +1951,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada tanda hasil dapat dibaca dari contoh: pertama jumlah data = 7; berikutnya banyak data 4, jadi rata-ratanya 7÷4 = 1.75; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -4, 5, -4, 10. Pengerjaan: jumlah data = 7; banyak data 4, jadi rata-ratanya 7÷4 = 1.75. Latihan: rata-rata data -6, 5, -4, 10. Kunci: 1.25. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: hitung rata-rata data -4, 5, -4, 10. Pengerjaan: jumlah data = 7; banyak data 4, jadi rata-ratanya 7÷4 = 1.75. Latihan: rata-rata data -6, 5, -4, 10. Kunci: 1.25.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya tanda hasil. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1963,7 +1963,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil menjumlah data</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1980,7 +1980,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula jumlah data = 2; sesudah itu banyak data 4, jadi rata-ratanya 2÷4 = 0.5; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -4, 2, -2, 6. Pengerjaan: jumlah data = 2; banyak data 4, jadi rata-ratanya 2÷4 = 0.5. Latihan: rata-rata data -6, 2, -2, 6. Kunci: 0. Angka 4 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: hitung rata-rata data -4, 2, -2, 6. Pengerjaan: jumlah data = 2; banyak data 4, jadi rata-ratanya 2÷4 = 0.5. Latihan: rata-rata data -6, 2, -2, 6. Kunci: 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "penerapan Menjumlah data pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1990,7 +1990,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menjumlah data pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Menjumlah data pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2007,7 +2007,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Menjumlah data pada soal sehari-hari berjalan runtut: diawali jumlah data = -1; diteruskan banyak data 4, jadi rata-ratanya -1÷4 = -0.25; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -9, 6, -6, 8. Pengerjaan: jumlah data = -1; banyak data 4, jadi rata-ratanya -1÷4 = -0.25. Latihan: rata-rata data -11, 6, -6, 8. Kunci: -0.75. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: hitung rata-rata data -9, 6, -6, 8. Pengerjaan: jumlah data = -1; banyak data 4, jadi rata-ratanya -1÷4 = -0.25. Latihan: rata-rata data -11, 6, -6, 8. Kunci: -0.75.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menjumlah data pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan dua situasi".</p>
   <h4>Keterkaitan</h4>
@@ -2026,7 +2026,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lebih dingin; Lebih dalam; Lebih berutang; Memeriksa dengan garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua situasi sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Lebih dingin</h3></summary>
+  <summary><h3>A. Mengenal lebih dingin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2043,19 +2043,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk lebih dingin, langkah yang dilatih ialah: pada garis bilangan -6 lebih ke kanan daripada -12, jadi -6 lebih besar walaupun angka 12 lebih besar daripada 6; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua keadaan tercatat -12 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -12, jadi -6 lebih besar walaupun angka 12 lebih besar daripada 6. Latihan: bandingkan -14 dan -6. Kunci: -6 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: dua keadaan tercatat -12 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -12, jadi -6 lebih besar walaupun angka 12 lebih besar daripada 6. Latihan: bandingkan -14 dan -6. Kunci: -6 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lebih dingin; kelanjutannya pada "Lebih dalam" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Lebih dalam". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lebih dingin ialah menyatakan −2 derajat lebih dingin daripada −9 derajat karena 2 lebih kecil. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada lebih dingin ialah menyatakan −2 derajat lebih dingin daripada −9 derajat karena 2 lebih kecil. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Lebih dalam</h3></summary>
+  <summary><h3>B. Mengenal lebih dalam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2068,21 +2068,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan keadaan bertanda berarti memutuskan mana yang lebih besar pada garis bilangan, bukan dari besar angkanya semata. Pada subbab ini tekanan diberikan pada lebih dalam: Ilustrasinya, −8 lebih kecil daripada −3 sebab letaknya lebih ke kiri. Pembeda nyatanya terletak pada keadaan berikut: −10 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Keadaan itu dipakai untuk menunjukkan maksud lebih dalam secara khusus.</p>
+  <p>Membandingkan keadaan bertanda berarti memutuskan mana yang lebih besar pada garis bilangan, bukan dari besar angkanya semata. Pada subbab ini tekanan diberikan pada lebih dalam: Ilustrasinya, −8 lebih kecil daripada −3 sebab letaknya lebih ke kiri. Pembeda nyatanya terletak pada keadaan berikut: −10 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Keadaan itu dipakai untuk menunjukkan maksud lebih dalam secara khusus. Pada subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”), pembaca diajak menelaah latihan “bandingkan -12 dan -6” hingga memperoleh -6 lebih besar, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”) adalah menguji latihan “bandingkan -12 dan -6” dengan kunci -6 lebih besar; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur lebih dalam mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur lebih dalam mengikuti alur pengerjaan contohnya sendiri: mula-mula pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”), pembaca diajak menelaah latihan “bandingkan -12 dan -6” hingga memperoleh -6 lebih besar, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”) adalah menguji latihan “bandingkan -12 dan -6” dengan kunci -6 lebih besar; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua keadaan tercatat -10 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6. Latihan: bandingkan -12 dan -6. Kunci: -6 lebih besar. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Andi di halaman sekolah: dua keadaan tercatat -12 dan -2; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -2 lebih ke kanan daripada -12, jadi -2 lebih besar walaupun angka 12 lebih besar daripada 2. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang lebih dalam tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: dua keadaan tercatat -10 dan -6; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -6 lebih ke kanan daripada -10, jadi -6 lebih besar walaupun angka 10 lebih besar daripada 6. Latihan: bandingkan -12 dan -6. Kunci: -6 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada lebih dalam; pokok "Lebih berutang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada lebih dalam; pokok "Lebih berutang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Pada subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”), pembaca diajak menelaah latihan “bandingkan -12 dan -6” hingga memperoleh -6 lebih besar, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”) adalah menguji latihan “bandingkan -12 dan -6” dengan kunci -6 lebih besar; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Lebih dingin" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Lebih berutang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Bekal dari "Lebih dingin" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Lebih berutang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Pada subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”), pembaca diajak menelaah latihan “bandingkan -12 dan -6” hingga memperoleh -6 lebih besar, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenal lebih dalam (Bab 13B, bab “Membandingkan dua situasi”) adalah menguji latihan “bandingkan -12 dan -6” dengan kunci -6 lebih besar; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Lebih berutang</h3></summary>
+  <summary><h3>C. Mengenal lebih berutang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2099,7 +2099,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk lebih berutang, langkah yang dilatih ialah: pada garis bilangan -2 lebih ke kanan daripada -10, jadi -2 lebih besar walaupun angka 10 lebih besar daripada 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua keadaan tercatat -10 dan -2; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -2 lebih ke kanan daripada -10, jadi -2 lebih besar walaupun angka 10 lebih besar daripada 2. Latihan: bandingkan -12 dan -2. Kunci: -2 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: dua keadaan tercatat -10 dan -2; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -2 lebih ke kanan daripada -10, jadi -2 lebih besar walaupun angka 10 lebih besar daripada 2. Latihan: bandingkan -12 dan -2. Kunci: -2 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya lebih berutang. Materi "Memeriksa dengan garis bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2126,7 +2126,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada memeriksa dengan garis bilangan dapat dibaca dari contoh: pertama pada garis bilangan -4 lebih ke kanan daripada -12, jadi -4 lebih besar walaupun angka 12 lebih besar daripada 4; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua keadaan tercatat -12 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -12, jadi -4 lebih besar walaupun angka 12 lebih besar daripada 4. Latihan: bandingkan -14 dan -4. Kunci: -4 lebih besar. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Nina di pasar pagi: dua keadaan tercatat -11 dan -2; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -2 lebih ke kanan daripada -11, jadi -2 lebih besar walaupun angka 11 lebih besar daripada 2. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa dengan garis bilangan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: dua keadaan tercatat -12 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -12, jadi -4 lebih besar walaupun angka 12 lebih besar daripada 4. Latihan: bandingkan -14 dan -4. Kunci: -4 lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa dengan garis bilangan; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2136,7 +2136,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang lebih dingin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2149,15 +2149,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membandingkan keadaan bertanda berarti memutuskan mana yang lebih besar pada garis bilangan, bukan dari besar angkanya semata. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, −6 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Satu gambaran yang hanya dibahas di sini: −6 lebih kecil daripada −5 sebab letaknya lebih ke kiri. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini.</p>
+  <p>Membandingkan keadaan bertanda berarti memutuskan mana yang lebih besar pada garis bilangan, bukan dari besar angkanya semata. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, −6 lebih kecil daripada −6 sebab letaknya lebih ke kiri. Satu gambaran yang hanya dibahas di sini: −6 lebih kecil daripada −5 sebab letaknya lebih ke kiri. Dari gambaran itu pembaca melihat wujud nyata menulis kesimpulan dalam bab ini. Khusus subbab Menulis kesimpulan tentang lebih dingin (Bab 13E, bab “Membandingkan dua situasi”), penekanannya terletak pada latihan “bandingkan -9 dan -4” yang kunci akhirnya -4 lebih besar; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama pada garis bilangan -4 lebih ke kanan daripada -7, jadi -4 lebih besar walaupun angka 7 lebih besar daripada 4; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada menulis kesimpulan dapat dibaca dari contoh: pertama pada garis bilangan -4 lebih ke kanan daripada -7, jadi -4 lebih besar walaupun angka 7 lebih besar daripada 4; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Khusus subbab Menulis kesimpulan tentang lebih dingin (Bab 13E, bab “Membandingkan dua situasi”), penekanannya terletak pada latihan “bandingkan -9 dan -4” yang kunci akhirnya -4 lebih besar; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua keadaan tercatat -7 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -7, jadi -4 lebih besar walaupun angka 7 lebih besar daripada 4. Latihan: bandingkan -9 dan -4. Kunci: -4 lebih besar. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji. Di pasar pagi, Joko menjumpai persoalan berikut: dua keadaan tercatat -8 dan -5; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -5 lebih ke kanan daripada -8, jadi -5 lebih besar walaupun angka 8 lebih besar daripada 5. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: dua keadaan tercatat -7 dan -4; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -4 lebih ke kanan daripada -7, jadi -4 lebih besar walaupun angka 7 lebih besar daripada 4. Latihan: bandingkan -9 dan -4. Kunci: -4 lebih besar. Di pasar pagi, Joko menjumpai persoalan berikut: dua keadaan tercatat -8 dan -5; mana yang lebih besar nilainya? Pengerjaan: pada garis bilangan -5 lebih ke kanan daripada -8, jadi -5 lebih besar walaupun angka 8 lebih besar daripada 5. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Membaca berita berangka negatif".</p>
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Membaca berita berangka negatif". Khusus subbab Menulis kesimpulan tentang lebih dingin (Bab 13E, bab “Membandingkan dua situasi”), penekanannya terletak pada latihan “bandingkan -9 dan -4” yang kunci akhirnya -4 lebih besar; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memeriksa dengan garis bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca berita berangka negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan garis bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca berita berangka negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Khusus subbab Menulis kesimpulan tentang lebih dingin (Bab 13E, bab “Membandingkan dua situasi”), penekanannya terletak pada latihan “bandingkan -9 dan -4” yang kunci akhirnya -4 lebih besar; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   
 
   </details>
@@ -2170,7 +2170,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui istilah yang dipakai; Angka dan satuannya; Menafsirkan arti; Memeriksa kewajaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca berita berangka negatif sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Istilah yang dipakai</h3></summary>
+  <summary><h3>A. Mengenal istilah yang dipakai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2187,7 +2187,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk istilah yang dipakai, langkah yang dilatih ialah: nilai akhir = -8 + 16 = 8; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -8 + 16 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +16. Kunci: 6. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Nina di pasar pagi menghadapi keadaan ini: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar istilah yang dipakai terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -8 + 16 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +16. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas istilah yang dipakai; kelanjutannya pada "Angka dan satuannya" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2199,7 +2199,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Angka dan satuannya</h3></summary>
+  <summary><h3>B. Mengenal angka dan satuannya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2216,7 +2216,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur angka dan satuannya mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 16 = 6; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -10 + 16 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +16. Kunci: 4. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bima di warung ibu menghadapi keadaan ini: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar angka dan satuannya terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Maya di halaman sekolah: suatu keadaan bernilai -8, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -8 + 15 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang angka dan satuannya tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +16. Pengerjaan: nilai akhir = -10 + 16 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +16. Kunci: 4. Sebagai variasi, bayangkan Bima di warung ibu menghadapi keadaan ini: suatu keadaan bernilai -5, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -5 + 9 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar angka dan satuannya terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada angka dan satuannya; pokok "Menafsirkan arti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2245,7 +2245,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menafsirkan arti, langkah yang dilatih ialah: nilai akhir = -5 + 12 = 7; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -5 + 12 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +12. Kunci: 5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: suatu keadaan bernilai -5, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -5 + 12 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -7 berubah sebesar +12. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menafsirkan arti; kelanjutannya pada "Memeriksa kewajaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2268,15 +2268,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa kewajaran: Ilustrasinya, perubahan dari −3 ke 2 ialah kenaikan 5. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 8 ialah kenaikan 11. Keadaan itu dipakai untuk menunjukkan maksud memeriksa kewajaran secara khusus.</p>
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa kewajaran: Ilustrasinya, perubahan dari −3 ke 2 ialah kenaikan 5. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 8 ialah kenaikan 11. Keadaan itu dipakai untuk menunjukkan maksud memeriksa kewajaran secara khusus. Fokus subbab Memeriksa kewajaran (Bab 14D, bab “Membaca berita berangka negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +12” dengan kunci 2; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa kewajaran berjalan runtut: diawali nilai akhir = -8 + 12 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan memeriksa kewajaran berjalan runtut: diawali nilai akhir = -8 + 12 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final. Fokus subbab Memeriksa kewajaran (Bab 14D, bab “Membaca berita berangka negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +12” dengan kunci 2; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Rudi di halaman sekolah: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memeriksa kewajaran tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas memeriksa kewajaran; kelanjutannya pada "Menulis ringkasan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas memeriksa kewajaran; kelanjutannya pada "Menulis ringkasan" dibiarkan untuk subbab sesudahnya. Fokus subbab Memeriksa kewajaran (Bab 14D, bab “Membaca berita berangka negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +12” dengan kunci 2; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Menafsirkan arti" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis ringkasan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Bekal dari "Menafsirkan arti" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis ringkasan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Fokus subbab Memeriksa kewajaran (Bab 14D, bab “Membaca berita berangka negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +12” dengan kunci 2; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa kewajaran ialah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Karena itu hasil pengerjaan 8 + 12 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -2297,15 +2297,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis ringkasan: Ilustrasinya, perubahan dari −5 ke 3 ialah kenaikan 8. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −3 ke 4 ialah kenaikan 7; keadaan tersebut menjadi ciri menulis ringkasan pada bab ini.</p>
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menulis ringkasan: Ilustrasinya, perubahan dari −5 ke 3 ialah kenaikan 8. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu perubahan dari −3 ke 4 ialah kenaikan 7; keadaan tersebut menjadi ciri menulis ringkasan pada bab ini. Pada subbab Menulis ringkasan (Bab 14E, bab “Membaca berita berangka negatif”), pembaca diajak menelaah latihan “keadaan -12 berubah sebesar +17” hingga memperoleh 5, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis ringkasan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 17 = 7; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur menulis ringkasan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 17 = 7; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Menulis ringkasan (Bab 14E, bab “Membaca berita berangka negatif”), pembaca diajak menelaah latihan “keadaan -12 berubah sebesar +17” hingga memperoleh 5, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -10 + 17 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +17. Kunci: 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: suatu keadaan bernilai -7, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -7 + 15 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar menulis ringkasan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -10 + 17 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +17. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas menulis ringkasan; kelanjutannya pada "penerapan Istilah yang dipakai pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas menulis ringkasan; kelanjutannya pada "penerapan Istilah yang dipakai pada soal sehari-hari" dibiarkan untuk subbab sesudahnya. Pada subbab Menulis ringkasan (Bab 14E, bab “Membaca berita berangka negatif”), pembaca diajak menelaah latihan “keadaan -12 berubah sebesar +17” hingga memperoleh 5, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Memeriksa kewajaran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Istilah yang dipakai pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Sesudah "Memeriksa kewajaran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Istilah yang dipakai pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Pada subbab Menulis ringkasan (Bab 14E, bab “Membaca berita berangka negatif”), pembaca diajak menelaah latihan “keadaan -12 berubah sebesar +17” hingga memperoleh 5, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab menulis ringkasan adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 10 + 17 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2313,7 +2313,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Istilah yang dipakai pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Istilah yang dipakai pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2330,7 +2330,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada penerapan Istilah yang dipakai pada soal sehari-hari dapat dibaca dari contoh: pertama nilai akhir = -10 + 13 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Sari menjumpai persoalan berikut: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1. Di warung ibu, Sari menjumpai persoalan berikut: suatu keadaan bernilai -4, lalu berubah sebesar +6. Pengerjaan: nilai akhir = -4 + 6 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Istilah yang dipakai pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Istilah yang dipakai" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2342,7 +2342,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Istilah yang dipakai</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Istilah yang dipakai</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2359,7 +2359,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pemeriksaan hasil pekerjaan tentang Istilah yang dipakai mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -6 + 13 = 7; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -6 + 13 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +13. Kunci: 5. Angka 5 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Lala menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -6 + 13 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +13. Kunci: 5. Di pasar pagi, Lala menjumpai persoalan berikut: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Istilah yang dipakai; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim bilangan negatif".</p>
   <h4>Keterkaitan</h4>
@@ -2376,7 +2376,7 @@
 <p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui salah menulis tanda; Salah mengurutkan; Salah menghitung selisih; Salah satuan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bilangan negatif sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Salah menulis tanda</h3></summary>
+  <summary><h3>A. Mengenal salah menulis tanda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2393,7 +2393,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur salah menulis tanda mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -4 + 12 = 8; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -4 + 12 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +12. Kunci: 6. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Bagas di perpustakaan kecil menghadapi keadaan ini: suatu keadaan bernilai -9, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -9 + 11 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar salah menulis tanda terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Sinta di kelas seusai pelajaran menghadapi keadaan ini: suatu keadaan bernilai -4, lalu berubah sebesar +7. Pengerjaan: nilai akhir = -4 + 7 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar salah menulis tanda terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -4 + 12 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +12. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah menulis tanda; kelanjutannya pada "Salah mengurutkan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2403,7 +2403,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Salah mengurutkan</h3></summary>
+  <summary><h3>B. Mengenal salah mengurutkan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2420,7 +2420,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan salah mengurutkan berjalan runtut: diawali nilai akhir = -4 + 9 = 5; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +9. Kunci: 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -4 + 9 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +9. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah mengurutkan; pokok "Salah menghitung selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2432,7 +2432,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Salah menghitung selisih</h3></summary>
+  <summary><h3>C. Mengenal salah menghitung selisih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2449,19 +2449,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk salah menghitung selisih, langkah yang dilatih ialah: perubahan = akhir dikurangi awal = 7 − (-6) = 13, bertanda positif karena keadaan naik; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: keadaan berubah dari -6 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-6) = 13, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 7. Kunci: 16. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: keadaan berubah dari -6 menjadi 7; tentukan selisih perubahannya. Pengerjaan: perubahan = akhir dikurangi awal = 7 − (-6) = 13, bertanda positif karena keadaan naik. Latihan: perubahan dari -9 menjadi 7. Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah menghitung selisih; pokok "Salah satuan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Salah mengurutkan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Salah satuan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab salah menghitung selisih adalah menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab salah menghitung selisih adalah menghitung selisih dengan selalu mengurangkan bilangan kecil dari bilangan besar tanpa arah perubahan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Salah satuan</h3></summary>
+  <summary><h3>D. Mengenal salah satuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2478,7 +2478,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur salah satuan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -9 + 12 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +12. Kunci: 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -9 + 12 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +12. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas salah satuan; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2488,7 +2488,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Cara memeriksa</h3></summary>
+  <summary><h3>E. Mengenal cara memeriksa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2505,7 +2505,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan cara memeriksa berjalan runtut: diawali nilai akhir = -9 + 13 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +13. Kunci: 2. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +13. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "penerapan Salah menulis tanda pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2515,7 +2515,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Salah menulis tanda pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Salah menulis tanda pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2532,7 +2532,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Salah menulis tanda pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -9 + 17 = 8; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -9 + 17 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +17. Kunci: 6. Angka 8 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -9 + 17 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +17. Kunci: 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Salah menulis tanda pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita bilangan negatif".</p>
   <h4>Keterkaitan</h4>
@@ -2568,7 +2568,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memilih operasi mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -10 + 13 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Rudi di lapangan kampung: suatu keadaan bernilai -8, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -8 + 10 = 2; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memilih operasi tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Maya di halaman sekolah menghadapi keadaan ini: suatu keadaan bernilai -10, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -10 + 15 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar memilih operasi terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -10, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -10 + 13 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -12 berubah sebesar +13. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memilih operasi; kelanjutannya pada "Menulis kalimat matematika" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2593,15 +2593,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis kalimat matematika, pengertian pokok soal cerita bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −8 ke 6 ialah kenaikan 14.</p>
+  <p>Untuk memahami menulis kalimat matematika, pengertian pokok soal cerita bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −8 ke 6 ialah kenaikan 14. Pada subbab Menulis kalimat matematika (Bab 16B, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kalimat matematika, langkah yang dilatih ialah: nilai akhir = -6 + 12 = 6; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk menulis kalimat matematika, langkah yang dilatih ialah: nilai akhir = -6 + 12 = 6; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Pada subbab Menulis kalimat matematika (Bab 16B, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +12. Kunci: 4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -6 + 12 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +12. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kalimat matematika; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada menulis kalimat matematika; pokok "Menyusun langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Pada subbab Menulis kalimat matematika (Bab 16B, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Memilih operasi" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menyusun langkah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Subbab ini menyambung "Memilih operasi" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menyusun langkah". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Pada subbab Menulis kalimat matematika (Bab 16B, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -8 berubah sebesar +12” hingga memperoleh 4, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
@@ -2653,7 +2653,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memeriksa kewajaran berjalan runtut: diawali nilai akhir = -4 + 8 = 4; diteruskan tanda positif artinya keadaan berakhir di atas titik nol; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2. Angka 3 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Joko: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa memeriksa kewajaran bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +8. Kunci: 2. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Joko: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa memeriksa kewajaran bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa kewajaran; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2663,7 +2663,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang memilih operasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2676,15 +2676,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, perubahan dari −6 ke 6 ialah kenaikan 12. Sisi khas menulis kesimpulan tampak ketika perubahan dari −4 ke 7 ialah kenaikan 11. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Tekanan subbab ini ada pada menulis kesimpulan: Ilustrasinya, perubahan dari −6 ke 6 ialah kenaikan 12. Sisi khas menulis kesimpulan tampak ketika perubahan dari −4 ke 7 ialah kenaikan 11. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pada subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -10 berubah sebesar +11” hingga memperoleh 1, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +11” dengan kunci 1; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -8 + 11 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -8 + 11 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -10 berubah sebesar +11” hingga memperoleh 1, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +11” dengan kunci 1; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +11. Kunci: 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Sinta di kelas seusai pelajaran: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menulis kesimpulan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +11. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Menyusun tabel data negatif".</p>
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Menyusun tabel data negatif". Pada subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -10 berubah sebesar +11” hingga memperoleh 1, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +11” dengan kunci 1; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Memeriksa kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun tabel data negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Bekal dari "Memeriksa kewajaran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun tabel data negatif". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Pada subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”), pembaca diajak menelaah latihan “keadaan -10 berubah sebesar +11” hingga memperoleh 1, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Menulis kesimpulan tentang memilih operasi (Bab 16E, bab “Soal cerita bilangan negatif”) adalah menguji latihan “keadaan -10 berubah sebesar +11” dengan kunci 1; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   
 
   </details>
@@ -2710,15 +2710,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menentukan kolom: Ilustrasinya, perubahan dari −5 ke 2 ialah kenaikan 7. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −6 ke 3 ialah kenaikan 9. Keadaan itu dipakai untuk menunjukkan maksud menentukan kolom secara khusus.</p>
+  <p>Tanda bilangan pada keadaan nyata menunjukkan kedudukan terhadap titik acuan nol. Pada subbab ini tekanan diberikan pada menentukan kolom: Ilustrasinya, perubahan dari −5 ke 2 ialah kenaikan 7. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −6 ke 3 ialah kenaikan 9. Keadaan itu dipakai untuk menunjukkan maksud menentukan kolom secara khusus. Khusus subbab Menentukan kolom (Bab 17A, bab “Menyusun tabel data negatif”), penekanannya terletak pada latihan “keadaan -11 berubah sebesar +13” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menentukan kolom, langkah yang dilatih ialah: nilai akhir = -9 + 13 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk menentukan kolom, langkah yang dilatih ialah: nilai akhir = -9 + 13 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Khusus subbab Menentukan kolom (Bab 17A, bab “Menyusun tabel data negatif”), penekanannya terletak pada latihan “keadaan -11 berubah sebesar +13” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +13. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Fajar di perpustakaan kecil menghadapi keadaan ini: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar menentukan kolom terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -9, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -9 + 13 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -11 berubah sebesar +13. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya menentukan kolom. Materi "Menulis tanda negatif" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya menentukan kolom. Materi "Menulis tanda negatif" sengaja ditunda ke subbab berikutnya. Khusus subbab Menentukan kolom (Bab 17A, bab “Menyusun tabel data negatif”), penekanannya terletak pada latihan “keadaan -11 berubah sebesar +13” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis tanda negatif". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis tanda negatif". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Khusus subbab Menentukan kolom (Bab 17A, bab “Menyusun tabel data negatif”), penekanannya terletak pada latihan “keadaan -11 berubah sebesar +13” yang kunci akhirnya 2; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab menentukan kolom adalah membuang tanda negatif saat menyalin data suhu atau saldo ke dalam kalimat matematika. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9 + 13 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -2743,7 +2743,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menulis tanda negatif mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -8 + 11 = 3; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +11. Kunci: 1. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -8 + 11 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +11. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya menulis tanda negatif. Materi "Menghitung rata-rata" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2772,7 +2772,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menghitung rata-rata dapat dibaca dari contoh: pertama jumlah data = 7; berikutnya banyak data 4, jadi rata-ratanya 7÷4 = 1.75; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung rata-rata data -3, 8, -6, 8. Pengerjaan: jumlah data = 7; banyak data 4, jadi rata-ratanya 7÷4 = 1.75. Latihan: rata-rata data -5, 8, -6, 8. Kunci: 1.25. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: hitung rata-rata data -3, 8, -6, 8. Pengerjaan: jumlah data = 7; banyak data 4, jadi rata-ratanya 7÷4 = 1.75. Latihan: rata-rata data -5, 8, -6, 8. Kunci: 1.25.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menghitung rata-rata; kelanjutannya pada "Menyajikan tabel" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2801,7 +2801,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada menyajikan tabel dapat dibaca dari contoh: pertama nilai akhir = -7 + 10 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +10. Kunci: 1. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -7 + 10 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +10. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menyajikan tabel; pokok "Memeriksa konsistensi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2830,7 +2830,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa konsistensi mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -4 + 11 = 7; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -4 + 11 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +11. Kunci: 5. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -4 + 11 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +11. Kunci: 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa konsistensi; pokok "penerapan Menentukan kolom pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2840,7 +2840,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menentukan kolom pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Menentukan kolom pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2857,7 +2857,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Menentukan kolom pada soal sehari-hari, langkah yang dilatih ialah: nilai akhir = -8 + 12 = 4; dilanjutkan tanda positif artinya keadaan berakhir di atas titik nol; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari pasar pagi yang melibatkan Sinta: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Menentukan kolom pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +12. Pengerjaan: nilai akhir = -8 + 12 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +12. Kunci: 2. Satu lagi keadaan dari pasar pagi yang melibatkan Sinta: suatu keadaan bernilai -4, lalu berubah sebesar +8. Pengerjaan: nilai akhir = -4 + 8 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa penerapan Menentukan kolom pada soal sehari-hari bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menentukan kolom pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji bilangan negatif".</p>
   <h4>Keterkaitan</h4>
@@ -2876,7 +2876,7 @@
 <p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Negatif dalam Kehidupan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui soal cepat; Soal konteks; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji bilangan negatif sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+  <summary><h3>A. Mengenal soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2893,7 +2893,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada soal cepat dapat dibaca dari contoh: pertama nilai akhir = -6 + 9 = 3; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +9. Kunci: 1. Latihan memakai bilangan lain, antara lain 5 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +9. Pengerjaan: nilai akhir = -6 + 9 = 3; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +9. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal cepat; pokok "Soal konteks" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2903,7 +2903,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Soal konteks</h3></summary>
+  <summary><h3>B. Mengenal soal konteks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2916,21 +2916,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami soal konteks, pengertian pokok menguji bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −3 ke 7 ialah kenaikan 10. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −4 ke 6 ialah kenaikan 10, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 3 ialah kenaikan 6. Keadaan itu dipakai untuk menunjukkan maksud soal konteks secara khusus.</p>
+  <p>Untuk memahami soal konteks, pengertian pokok menguji bilangan negatif perlu ditegaskan lebih dulu. Keadaan nyata seperti suhu, saldo, dan kedalaman diterjemahkan ke bilangan bertanda sebelum dioperasikan. Ilustrasinya, perubahan dari −3 ke 7 ialah kenaikan 10. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: perubahan dari −4 ke 6 ialah kenaikan 10, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: perubahan dari −3 ke 3 ialah kenaikan 6. Keadaan itu dipakai untuk menunjukkan maksud soal konteks secara khusus. Khusus subbab Mengenal soal konteks (Bab 18B, bab “Menguji bilangan negatif”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +10” yang kunci akhirnya 4; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal konteks dapat dibaca dari contoh: pertama nilai akhir = -4 + 10 = 6; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada soal konteks dapat dibaca dari contoh: pertama nilai akhir = -4 + 10 = 6; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Khusus subbab Mengenal soal konteks (Bab 18B, bab “Menguji bilangan negatif”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +10” yang kunci akhirnya 4; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -4 + 10 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +10. Kunci: 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Sinta di dapur rumah: suatu keadaan bernilai -8, lalu berubah sebesar +15. Pengerjaan: nilai akhir = -8 + 15 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang soal konteks tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Maya di halaman sekolah menghadapi keadaan ini: suatu keadaan bernilai -10, lalu berubah sebesar +17. Pengerjaan: nilai akhir = -10 + 17 = 7; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan keseharian semacam itu sengaja dipilih agar soal konteks terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: suatu keadaan bernilai -4, lalu berubah sebesar +10. Pengerjaan: nilai akhir = -4 + 10 = 6; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -6 berubah sebesar +10. Kunci: 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada soal konteks; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada soal konteks; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Mengenal soal konteks (Bab 18B, bab “Menguji bilangan negatif”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +10” yang kunci akhirnya 4; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5. Khusus subbab Mengenal soal konteks (Bab 18B, bab “Menguji bilangan negatif”), penekanannya terletak pada latihan “keadaan -6 berubah sebesar +10” yang kunci akhirnya 4; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Soal cerita</h3></summary>
+  <summary><h3>C. Mengenal soal cerita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2947,7 +2947,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada soal cerita dapat dibaca dari contoh: pertama nilai akhir = -8 + 13 = 5; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -8 + 13 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +13. Kunci: 3. Angka 7 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: suatu keadaan bernilai -8, lalu berubah sebesar +13. Pengerjaan: nilai akhir = -8 + 13 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -10 berubah sebesar +13. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada soal cerita; pokok "Memeriksa jawaban" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2974,7 +2974,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada memeriksa jawaban dapat dibaca dari contoh: pertama nilai akhir = -7 + 11 = 4; berikutnya tanda positif artinya keadaan berakhir di atas titik nol; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: suatu keadaan bernilai -7, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -7 + 11 = 4; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -9 berubah sebesar +11. Kunci: 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -3011,7 +3011,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Soal cepat pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3040,7 +3040,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3057,11 +3057,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pemeriksaan hasil pekerjaan tentang Soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai akhir = -6 + 11 = 5; sesudah itu tanda positif artinya keadaan berakhir di atas titik nol; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +11. Kunci: 3. Latihan memakai bilangan lain, antara lain 5 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Bima: suatu keadaan bernilai -6, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -6 + 14 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Soal cepat bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: suatu keadaan bernilai -6, lalu berubah sebesar +11. Pengerjaan: nilai akhir = -6 + 11 = 5; tanda positif artinya keadaan berakhir di atas titik nol. Latihan: keadaan -8 berubah sebesar +11. Kunci: 3. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Bima: suatu keadaan bernilai -6, lalu berubah sebesar +14. Pengerjaan: nilai akhir = -6 + 14 = 8; tanda positif artinya keadaan berakhir di atas titik nol. Keadaan tambahan ini memperlihatkan bahwa pemeriksaan hasil pekerjaan tentang Soal cepat bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bagian penutup buku ini".</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "penerapan Soal cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
+  <p>Sesudah "penerapan Soal cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bagian penutup buku ini". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §3.1–3.5.</p>
   
 
   </details>

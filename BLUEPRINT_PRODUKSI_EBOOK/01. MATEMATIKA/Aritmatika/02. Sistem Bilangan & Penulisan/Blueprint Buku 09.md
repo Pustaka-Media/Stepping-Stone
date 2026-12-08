@@ -10,7 +10,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kebutuhan yang berbeda; Alat tulis yang tersedia; Kesepakatan masyarakat; Contoh beberapa sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengapa sistem penulisan beragam sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Kebutuhan yang berbeda</h3></summary>
+  <summary><h3>A. Mengenal kebutuhan yang berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -33,13 +33,13 @@
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Alat tulis yang tersedia". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat kebutuhan yang berbeda karena mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat kebutuhan yang berbeda karena mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Alat tulis yang tersedia</h3></summary>
+  <summary><h3>B. Mengenal alat tulis yang tersedia</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -66,7 +66,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Kesepakatan masyarakat</h3></summary>
+  <summary><h3>C. Mengenal kesepakatan masyarakat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -93,7 +93,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Contoh beberapa sistem</h3></summary>
+  <summary><h3>D. Mengenal contoh beberapa sistem</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -116,7 +116,7 @@
   <h4>Keterkaitan</h4>
   <p>Sesudah "Kesepakatan masyarakat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membandingkan kegunaan". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh beberapa sistem ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada contoh beberapa sistem ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
@@ -145,13 +145,13 @@
   <h4>Keterkaitan</h4>
   <p>Sesudah "Contoh beberapa sistem", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Kebutuhan yang berbeda pada soal sehari-hari". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat membandingkan kegunaan karena mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat membandingkan kegunaan karena mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>F. penerapan Kebutuhan yang berbeda pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Kebutuhan yang berbeda pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -168,13 +168,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada penerapan Kebutuhan yang berbeda pada soal sehari-hari dapat dibaca dari contoh: pertama desimal menulisnya 21 memakai nilai tempat basis sepuluh; berikutnya Romawi menulisnya XXI dengan menjumlahkan lambang; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 21 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 21 memakai nilai tempat basis sepuluh; Romawi menulisnya XXI dengan menjumlahkan lambang; biner menulisnya 10101 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 27 dalam angka Romawi dan biner. Kunci: XXVII dan 11011. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji. Di pasar pagi, Joko menjumpai persoalan berikut: nyatakan bilangan 30 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 30 memakai nilai tempat basis sepuluh; Romawi menulisnya XXX dengan menjumlahkan lambang; biner menulisnya 11110 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di kelas seusai pelajaran, Joko menjumpai persoalan berikut: nyatakan bilangan 25 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 25 memakai nilai tempat basis sepuluh; Romawi menulisnya XXV dengan menjumlahkan lambang; biner menulisnya 11001 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: nyatakan bilangan 21 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 21 memakai nilai tempat basis sepuluh; Romawi menulisnya XXI dengan menjumlahkan lambang; biner menulisnya 10101 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 27 dalam angka Romawi dan biner. Kunci: XXVII dan 11011. Di pasar pagi, Joko menjumpai persoalan berikut: nyatakan bilangan 30 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 30 memakai nilai tempat basis sepuluh; Romawi menulisnya XXX dengan menjumlahkan lambang; biner menulisnya 11110 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di kelas seusai pelajaran, Joko menjumpai persoalan berikut: nyatakan bilangan 25 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 25 memakai nilai tempat basis sepuluh; Romawi menulisnya XXV dengan menjumlahkan lambang; biner menulisnya 11001 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Kebutuhan yang berbeda pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Angka Romawi dasar".</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Membandingkan kegunaan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Angka Romawi dasar". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat penerapan Kebutuhan yang berbeda pada soal sehari-hari karena mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Kebutuhan yang berbeda pada soal sehari-hari karena mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
@@ -187,7 +187,7 @@
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lambang I V X L C D M; Nilai tiap lambang; Aturan menulis berurutan; Contoh bilangan kecil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan angka Romawi dasar sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Lambang I V X L C D M</h3></summary>
+  <summary><h3>A. Mengenal lambang I V X L C D M</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -204,7 +204,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan lambang I V X L C D M berjalan runtut: diawali pecah 44 menjadi 40 + 4; diteruskan 40 ditulis XL dan 4 ditulis IV; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Latihan: tuliskan 55 dalam angka Romawi. Kunci: LV. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Latihan: tuliskan 55 dalam angka Romawi. Kunci: LV.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lambang I V X L C D M; kelanjutannya pada "Nilai tiap lambang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -214,7 +214,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Nilai tiap lambang</h3></summary>
+  <summary><h3>B. Mengenal nilai tiap lambang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -227,21 +227,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami nilai tiap lambang, pengertian pokok angka Romawi dasar perlu ditegaskan lebih dulu. Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Ilustrasinya, 58 ditulis LVIII dalam angka Romawi. Sisi khas nilai tiap lambang tampak ketika 59 ditulis LIX dalam angka Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Untuk memahami nilai tiap lambang, pengertian pokok angka Romawi dasar perlu ditegaskan lebih dulu. Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Ilustrasinya, 58 ditulis LVIII dalam angka Romawi. Sisi khas nilai tiap lambang tampak ketika 59 ditulis LIX dalam angka Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Berbeda dari subbab tetangganya, subbab Mengenal nilai tiap lambang (Bab 2B, bab “Angka Romawi dasar”) menutup pembahasan lewat latihan “tuliskan 90 dalam angka Romawi” yang berakhir pada XC, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur nilai tiap lambang mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 84 menjadi 80 + 4; sesudah itu 80 ditulis LXXX dan 4 ditulis IV; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur nilai tiap lambang mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 84 menjadi 80 + 4; sesudah itu 80 ditulis LXXX dan 4 ditulis IV; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Berbeda dari subbab tetangganya, subbab Mengenal nilai tiap lambang (Bab 2B, bab “Angka Romawi dasar”) menutup pembahasan lewat latihan “tuliskan 90 dalam angka Romawi” yang berakhir pada XC, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 90 dalam angka Romawi. Kunci: XC. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 90 dalam angka Romawi. Kunci: XC.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas nilai tiap lambang; kelanjutannya pada "Aturan menulis berurutan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas nilai tiap lambang; kelanjutannya pada "Aturan menulis berurutan" dibiarkan untuk subbab sesudahnya. Berbeda dari subbab tetangganya, subbab Mengenal nilai tiap lambang (Bab 2B, bab “Angka Romawi dasar”) menutup pembahasan lewat latihan “tuliskan 90 dalam angka Romawi” yang berakhir pada XC, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Lambang I V X L C D M" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Aturan menulis berurutan". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "Lambang I V X L C D M" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Aturan menulis berurutan". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Berbeda dari subbab tetangganya, subbab Mengenal nilai tiap lambang (Bab 2B, bab “Angka Romawi dasar”) menutup pembahasan lewat latihan “tuliskan 90 dalam angka Romawi” yang berakhir pada XC, sehingga capaian subbab ini terukur jelas.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Aturan menulis berurutan</h3></summary>
+  <summary><h3>C. Mengenal aturan menulis berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -258,7 +258,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan aturan menulis berurutan berjalan runtut: diawali pecah 69 menjadi 60 + 9; diteruskan 60 ditulis LX dan 9 ditulis IX; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Latihan: tuliskan 80 dalam angka Romawi. Kunci: LXXX. Latihan memakai bilangan lain, antara lain 6 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Lala: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Keadaan tambahan ini memperlihatkan bahwa aturan menulis berurutan bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Bima di pasar pagi: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang aturan menulis berurutan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Latihan: tuliskan 80 dalam angka Romawi. Kunci: LXXX. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Lala: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Keadaan tambahan ini memperlihatkan bahwa aturan menulis berurutan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada aturan menulis berurutan; pokok "Contoh bilangan kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -268,7 +268,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Contoh bilangan kecil</h3></summary>
+  <summary><h3>D. Mengenal contoh bilangan kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -285,7 +285,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan contoh bilangan kecil berjalan runtut: diawali pecah 96 menjadi 90 + 6; diteruskan 90 ditulis XC dan 6 ditulis VI; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 101 dalam angka Romawi. Kunci: CI. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 101 dalam angka Romawi. Kunci: CI.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya contoh bilangan kecil. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -295,7 +295,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil lambang I V X L C D M</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -312,7 +312,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama pecah 96 menjadi 90 + 6; berikutnya 90 ditulis XC dan 6 ditulis VI; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 107 dalam angka Romawi. Kunci: CVII. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 107 dalam angka Romawi. Kunci: CVII.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Aturan pengurangan Romawi".</p>
   <h4>Keterkaitan</h4>
@@ -329,7 +329,7 @@
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui IV dan IX; XL dan XC; Batas pengurangan; Contoh bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan pengurangan Romawi sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. IV dan IX</h3></summary>
+  <summary><h3>A. Mengenal iV dan IX</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -346,7 +346,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada iV dan IX dapat dibaca dari contoh: pertama pecah 27 menjadi 20 + 7; berikutnya 20 ditulis XX dan 7 ditulis VII; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 33 dalam angka Romawi. Kunci: XXXIII. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 33 dalam angka Romawi. Kunci: XXXIII.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas iV dan IX; kelanjutannya pada "XL dan XC" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -358,7 +358,7 @@
   </details>
 
   <details>
-  <summary><h3>B. XL dan XC</h3></summary>
+  <summary><h3>B. Mengenal xL dan XC</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -371,21 +371,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Dalam subbab ini pengertian tersebut difokuskan pada xL dan XC: Ilustrasinya, 58 ditulis LVIII dalam angka Romawi. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 32 ditulis XXXII dalam angka Romawi, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: 28 ditulis XXVIII dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud xL dan XC secara khusus.</p>
+  <p>Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Dalam subbab ini pengertian tersebut difokuskan pada xL dan XC: Ilustrasinya, 58 ditulis LVIII dalam angka Romawi. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 32 ditulis XXXII dalam angka Romawi, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: 28 ditulis XXVIII dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud xL dan XC secara khusus. Berbeda dari subbab tetangganya, subbab Mengenal xL dan XC (Bab 3B, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 80 dalam angka Romawi” yang berakhir pada LXXX, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada xL dan XC dapat dibaca dari contoh: pertama pecah 69 menjadi 60 + 9; berikutnya 60 ditulis LX dan 9 ditulis IX; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada xL dan XC dapat dibaca dari contoh: pertama pecah 69 menjadi 60 + 9; berikutnya 60 ditulis LX dan 9 ditulis IX; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Berbeda dari subbab tetangganya, subbab Mengenal xL dan XC (Bab 3B, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 80 dalam angka Romawi” yang berakhir pada LXXX, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Latihan: tuliskan 80 dalam angka Romawi. Kunci: LXXX. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Andi di warung ibu menghadapi keadaan ini: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Keadaan keseharian semacam itu sengaja dipilih agar xL dan XC terasa dekat dengan pengalaman pembaca. Di taman dekat rumah, Sinta menjumpai persoalan berikut: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Latihan: tuliskan 80 dalam angka Romawi. Kunci: LXXX.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas xL dan XC; kelanjutannya pada "Batas pengurangan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas xL dan XC; kelanjutannya pada "Batas pengurangan" dibiarkan untuk subbab sesudahnya. Berbeda dari subbab tetangganya, subbab Mengenal xL dan XC (Bab 3B, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 80 dalam angka Romawi” yang berakhir pada LXXX, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "IV dan IX" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Batas pengurangan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "IV dan IX" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Batas pengurangan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Berbeda dari subbab tetangganya, subbab Mengenal xL dan XC (Bab 3B, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 80 dalam angka Romawi” yang berakhir pada LXXX, sehingga capaian subbab ini terukur jelas.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Batas pengurangan</h3></summary>
+  <summary><h3>C. Mengenal batas pengurangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -402,7 +402,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur batas pengurangan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 96 menjadi 90 + 6; sesudah itu 90 ditulis XC dan 6 ditulis VI; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 107 dalam angka Romawi. Kunci: CVII. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 8, agar ketepatan langkah pembaca teruji. Di warung ibu, Lala menjumpai persoalan berikut: tuliskan 58 dalam angka Romawi. Pengerjaan: pecah 58 menjadi 50 + 8; 50 ditulis L dan 8 ditulis VIII; lambang digabung berurutan dari yang terbesar menjadi LVIII. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Sinta di taman dekat rumah: tuliskan 39 dalam angka Romawi. Pengerjaan: pecah 39 menjadi 30 + 9; 30 ditulis XXX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi XXXIX. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang batas pengurangan tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 107 dalam angka Romawi. Kunci: CVII. Di warung ibu, Lala menjumpai persoalan berikut: tuliskan 58 dalam angka Romawi. Pengerjaan: pecah 58 menjadi 50 + 8; 50 ditulis L dan 8 ditulis VIII; lambang digabung berurutan dari yang terbesar menjadi LVIII. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada batas pengurangan; pokok "Contoh bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -412,7 +412,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Contoh bilangan</h3></summary>
+  <summary><h3>D. Mengenal contoh bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -425,21 +425,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami contoh bilangan, pengertian pokok aturan pengurangan Romawi perlu ditegaskan lebih dulu. Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Ilustrasinya, 46 ditulis XLVI dalam angka Romawi. Catatan pembeda subbab ini: 38 ditulis XXXVIII dalam angka Romawi; gambaran itu menegaskan sisi contoh bilangan yang tidak ditekankan subbab lain.</p>
+  <p>Untuk memahami contoh bilangan, pengertian pokok aturan pengurangan Romawi perlu ditegaskan lebih dulu. Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Ilustrasinya, 46 ditulis XLVI dalam angka Romawi. Catatan pembeda subbab ini: 38 ditulis XXXVIII dalam angka Romawi; gambaran itu menegaskan sisi contoh bilangan yang tidak ditekankan subbab lain. Berbeda dari subbab tetangganya, subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 96 dalam angka Romawi” yang berakhir pada XCVI, sehingga capaian subbab ini terukur jelas. Pada subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”), pembaca diajak menelaah latihan “tuliskan 96 dalam angka Romawi” hingga memperoleh XCVI, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur contoh bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 84 menjadi 80 + 4; sesudah itu 80 ditulis LXXX dan 4 ditulis IV; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur contoh bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 84 menjadi 80 + 4; sesudah itu 80 ditulis LXXX dan 4 ditulis IV; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Berbeda dari subbab tetangganya, subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 96 dalam angka Romawi” yang berakhir pada XCVI, sehingga capaian subbab ini terukur jelas. Pada subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”), pembaca diajak menelaah latihan “tuliskan 96 dalam angka Romawi” hingga memperoleh XCVI, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 96 dalam angka Romawi. Kunci: XCVI. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 5, agar ketepatan langkah pembaca teruji. Di lapangan kampung, Lala menjumpai persoalan berikut: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 96 dalam angka Romawi. Kunci: XCVI. Di lapangan kampung, Lala menjumpai persoalan berikut: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya contoh bilangan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya contoh bilangan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya. Berbeda dari subbab tetangganya, subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 96 dalam angka Romawi” yang berakhir pada XCVI, sehingga capaian subbab ini terukur jelas. Pada subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”), pembaca diajak menelaah latihan “tuliskan 96 dalam angka Romawi” hingga memperoleh XCVI, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Batas pengurangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "Batas pengurangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Berbeda dari subbab tetangganya, subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”) menutup pembahasan lewat latihan “tuliskan 96 dalam angka Romawi” yang berakhir pada XCVI, sehingga capaian subbab ini terukur jelas. Pada subbab Mengenal contoh bilangan (Bab 3D, bab “Aturan pengurangan Romawi”), pembaca diajak menelaah latihan “tuliskan 96 dalam angka Romawi” hingga memperoleh XCVI, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil iV dan IX</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -452,15 +452,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 33 ditulis XXXIII dalam angka Romawi. Pembeda nyatanya terletak pada keadaan berikut: 81 ditulis LXXXI dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus.</p>
+  <p>Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 33 ditulis XXXIII dalam angka Romawi. Pembeda nyatanya terletak pada keadaan berikut: 81 ditulis LXXXI dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud memeriksa hasil secara khusus. Fokus subbab Memeriksa hasil iV dan IX (Bab 3E, bab “Aturan pengurangan Romawi”) adalah menguji latihan “tuliskan 101 dalam angka Romawi” dengan kunci CI; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama pecah 96 menjadi 90 + 6; berikutnya 90 ditulis XC dan 6 ditulis VI; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada memeriksa hasil dapat dibaca dari contoh: pertama pecah 96 menjadi 90 + 6; berikutnya 90 ditulis XC dan 6 ditulis VI; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Fokus subbab Memeriksa hasil iV dan IX (Bab 3E, bab “Aturan pengurangan Romawi”) adalah menguji latihan “tuliskan 101 dalam angka Romawi” dengan kunci CI; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 101 dalam angka Romawi. Kunci: CI. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 101 dalam angka Romawi. Kunci: CI.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan IV dan IX pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan IV dan IX pada soal sehari-hari" sengaja ditunda ke subbab berikutnya. Fokus subbab Memeriksa hasil iV dan IX (Bab 3E, bab “Aturan pengurangan Romawi”) adalah menguji latihan “tuliskan 101 dalam angka Romawi” dengan kunci CI; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Contoh bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan IV dan IX pada soal sehari-hari". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Subbab ini menyambung "Contoh bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan IV dan IX pada soal sehari-hari". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Fokus subbab Memeriksa hasil iV dan IX (Bab 3E, bab “Aturan pengurangan Romawi”) adalah menguji latihan “tuliskan 101 dalam angka Romawi” dengan kunci CI; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah menulis 4 sebagai IIII dalam notasi standar, padahal bentuk yang dianjurkan adalah IV. Obatnya, pengerjaan 90 + 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -468,7 +468,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan IV dan IX pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan IV dan IX pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -485,7 +485,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan IV dan IX pada soal sehari-hari berjalan runtut: diawali pecah 84 menjadi 80 + 4; diteruskan 80 ditulis LXXX dan 4 ditulis IV; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 89 dalam angka Romawi. Kunci: LXXXIX. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Dedi di dapur rumah menghadapi keadaan ini: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Keadaan keseharian semacam itu sengaja dipilih agar penerapan IV dan IX pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 89 dalam angka Romawi. Kunci: LXXXIX.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan IV dan IX pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang IV dan IX" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -497,7 +497,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang IV dan IX</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang IV dan IX</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -514,7 +514,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan pemeriksaan hasil pekerjaan tentang IV dan IX berjalan runtut: diawali pecah 14 menjadi 10 + 4; diteruskan 10 ditulis X dan 4 ditulis IV; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 26 dalam angka Romawi. Kunci: XXVI. Angka 5 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 26 dalam angka Romawi. Kunci: XXVI.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang IV dan IX; sambungan materinya diteruskan pada bab berikutnya, "Menulis bilangan dengan Romawi".</p>
   <h4>Keterkaitan</h4>
@@ -531,7 +531,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui bilangan 1 sampai 20; Puluhan; Ratusan dan ribuan; Batas yang dianjurkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis bilangan dengan Romawi sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Bilangan 1 sampai 20</h3></summary>
+  <summary><h3>A. Mengenal bilangan 1 sampai 20</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -548,7 +548,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan bilangan 1 sampai 20 berjalan runtut: diawali pecah 96 menjadi 90 + 6; diteruskan 90 ditulis XC dan 6 ditulis VI; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 102 dalam angka Romawi. Kunci: CII. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 102 dalam angka Romawi. Kunci: CII.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya bilangan 1 sampai 20. Materi "Puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -560,7 +560,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Puluhan</h3></summary>
+  <summary><h3>B. Mengenal puluhan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -577,7 +577,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan puluhan berjalan runtut: diawali pecah 27 menjadi 20 + 7; diteruskan 20 ditulis XX dan 7 ditulis VII; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 39 dalam angka Romawi. Kunci: XXXIX. Angka 7 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Sebagai variasi, bayangkan Tuti di halaman sekolah menghadapi keadaan ini: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Keadaan keseharian semacam itu sengaja dipilih agar puluhan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 39 dalam angka Romawi. Kunci: XXXIX.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas puluhan; kelanjutannya pada "Ratusan dan ribuan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -587,7 +587,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Ratusan dan ribuan</h3></summary>
+  <summary><h3>C. Mengenal ratusan dan ribuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -604,7 +604,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk ratusan dan ribuan, langkah yang dilatih ialah: pecah 84 menjadi 80 + 4; dilanjutkan 80 ditulis LXXX dan 4 ditulis IV; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 95 dalam angka Romawi. Kunci: XCV. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Andi di kelas seusai pelajaran menghadapi keadaan ini: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Keadaan keseharian semacam itu sengaja dipilih agar ratusan dan ribuan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 95 dalam angka Romawi. Kunci: XCV.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada ratusan dan ribuan; pokok "Batas yang dianjurkan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -614,7 +614,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Batas yang dianjurkan</h3></summary>
+  <summary><h3>D. Mengenal batas yang dianjurkan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -631,7 +631,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk batas yang dianjurkan, langkah yang dilatih ialah: pecah 44 menjadi 40 + 4; dilanjutkan 40 ditulis XL dan 4 ditulis IV; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Latihan: tuliskan 49 dalam angka Romawi. Kunci: XLIX. Angka 9 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Latihan: tuliskan 49 dalam angka Romawi. Kunci: XLIX.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas batas yang dianjurkan; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -641,7 +641,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil bilangan 1 sampai 20</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -654,15 +654,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami memeriksa hasil, pengertian pokok menulis bilangan dengan Romawi perlu ditegaskan lebih dulu. Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Ilustrasinya, 21 ditulis XXI dalam angka Romawi. Catatan pembeda subbab ini: 66 ditulis LXVI dalam angka Romawi; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain.</p>
+  <p>Untuk memahami memeriksa hasil, pengertian pokok menulis bilangan dengan Romawi perlu ditegaskan lebih dulu. Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Ilustrasinya, 21 ditulis XXI dalam angka Romawi. Catatan pembeda subbab ini: 66 ditulis LXVI dalam angka Romawi; gambaran itu menegaskan sisi memeriksa hasil yang tidak ditekankan subbab lain. Pada subbab Memeriksa hasil bilangan 1 sampai 20 (Bab 4E, bab “Menulis bilangan dengan Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali pecah 84 menjadi 80 + 4; diteruskan 80 ditulis LXXX dan 4 ditulis IV; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali pecah 84 menjadi 80 + 4; diteruskan 80 ditulis LXXX dan 4 ditulis IV; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final. Pada subbab Memeriksa hasil bilangan 1 sampai 20 (Bab 4E, bab “Menulis bilangan dengan Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 89 dalam angka Romawi. Kunci: LXXXIX. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 8, agar ketepatan langkah pembaca teruji. Di lapangan kampung, Eko menjumpai persoalan berikut: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 89 dalam angka Romawi. Kunci: LXXXIX. Di lapangan kampung, Eko menjumpai persoalan berikut: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Membaca angka Romawi".</p>
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Membaca angka Romawi". Pada subbab Memeriksa hasil bilangan 1 sampai 20 (Bab 4E, bab “Menulis bilangan dengan Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Batas yang dianjurkan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca angka Romawi". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Sesudah "Batas yang dianjurkan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca angka Romawi". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Pada subbab Memeriksa hasil bilangan 1 sampai 20 (Bab 4E, bab “Menulis bilangan dengan Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Kesalahan umum</h4>
   <p>Satu jebakan yang perlu diwaspadai saat memeriksa hasil ialah menulis 4 sebagai IIII dalam notasi standar, padahal bentuk yang dianjurkan adalah IV. Karena itu hasil pengerjaan 80 + 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
@@ -690,15 +690,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Tekanan subbab ini ada pada membaca dari kiri: Ilustrasinya, 37 ditulis XXXVII dalam angka Romawi. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 62 ditulis LXII dalam angka Romawi, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 50 ditulis L dalam angka Romawi, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Tekanan subbab ini ada pada membaca dari kiri: Ilustrasinya, 37 ditulis XXXVII dalam angka Romawi. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 62 ditulis LXII dalam angka Romawi, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 50 ditulis L dalam angka Romawi, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Khusus subbab Membaca dari kiri (Bab 5A, bab “Membaca angka Romawi”), penekanannya terletak pada latihan “tuliskan 101 dalam angka Romawi” yang kunci akhirnya CI; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur membaca dari kiri mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 96 menjadi 90 + 6; sesudah itu 90 ditulis XC dan 6 ditulis VI; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur membaca dari kiri mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 96 menjadi 90 + 6; sesudah itu 90 ditulis XC dan 6 ditulis VI; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Khusus subbab Membaca dari kiri (Bab 5A, bab “Membaca angka Romawi”), penekanannya terletak pada latihan “tuliskan 101 dalam angka Romawi” yang kunci akhirnya CI; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 101 dalam angka Romawi. Kunci: CI. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari halaman sekolah yang melibatkan Andi: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Keadaan tambahan ini memperlihatkan bahwa membaca dari kiri bekerja juga di luar soal bersimbol. Satu lagi keadaan dari halaman sekolah yang melibatkan Eko: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Keadaan tambahan ini memperlihatkan bahwa membaca dari kiri bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 101 dalam angka Romawi. Kunci: CI. Satu lagi keadaan dari halaman sekolah yang melibatkan Andi: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Keadaan tambahan ini memperlihatkan bahwa membaca dari kiri bekerja juga di luar soal bersimbol. Satu lagi keadaan dari halaman sekolah yang melibatkan Eko: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Keadaan tambahan ini memperlihatkan bahwa membaca dari kiri bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada membaca dari kiri; pokok "Mengenali pengurangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada membaca dari kiri; pokok "Mengenali pengurangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Membaca dari kiri (Bab 5A, bab “Membaca angka Romawi”), penekanannya terletak pada latihan “tuliskan 101 dalam angka Romawi” yang kunci akhirnya CI; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Mengenali pengurangan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Mengenali pengurangan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Khusus subbab Membaca dari kiri (Bab 5A, bab “Membaca angka Romawi”), penekanannya terletak pada latihan “tuliskan 101 dalam angka Romawi” yang kunci akhirnya CI; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Kesalahan umum</h4>
   <p>Pembaca kerap tergelincir saat membaca dari kiri karena menulis 4 sebagai IIII dalam notasi standar, padahal bentuk yang dianjurkan adalah IV. Pada pengerjaan 90 + 6 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
@@ -719,21 +719,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Dalam subbab ini pengertian tersebut difokuskan pada mengenali pengurangan: Ilustrasinya, 61 ditulis LXI dalam angka Romawi. Pembeda nyatanya terletak pada keadaan berikut: 73 ditulis LXXIII dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud mengenali pengurangan secara khusus.</p>
+  <p>Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Dalam subbab ini pengertian tersebut difokuskan pada mengenali pengurangan: Ilustrasinya, 61 ditulis LXI dalam angka Romawi. Pembeda nyatanya terletak pada keadaan berikut: 73 ditulis LXXIII dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud mengenali pengurangan secara khusus. Pada subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”) adalah menguji latihan “tuliskan 89 dalam angka Romawi” dengan kunci LXXXIX; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur mengenali pengurangan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 84 menjadi 80 + 4; sesudah itu 80 ditulis LXXX dan 4 ditulis IV; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur mengenali pengurangan mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 84 menjadi 80 + 4; sesudah itu 80 ditulis LXXX dan 4 ditulis IV; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”) adalah menguji latihan “tuliskan 89 dalam angka Romawi” dengan kunci LXXXIX; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 89 dalam angka Romawi. Kunci: LXXXIX. Latihan memakai bilangan lain, antara lain 9 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari lapangan kampung yang melibatkan Nina: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Keadaan tambahan ini memperlihatkan bahwa mengenali pengurangan bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 89 dalam angka Romawi. Kunci: LXXXIX. Satu lagi keadaan dari lapangan kampung yang melibatkan Nina: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Keadaan tambahan ini memperlihatkan bahwa mengenali pengurangan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada mengenali pengurangan; pokok "Angka pada jam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada mengenali pengurangan; pokok "Angka pada jam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Pada subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”) adalah menguji latihan “tuliskan 89 dalam angka Romawi” dengan kunci LXXXIX; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Membaca dari kiri" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Angka pada jam". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "Membaca dari kiri" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Angka pada jam". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Pada subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 89 dalam angka Romawi” hingga memperoleh LXXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Fokus subbab Mengenali pengurangan (Bab 5B, bab “Membaca angka Romawi”) adalah menguji latihan “tuliskan 89 dalam angka Romawi” dengan kunci LXXXIX; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Angka pada jam</h3></summary>
+  <summary><h3>C. Mengenal angka pada jam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -746,15 +746,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Dalam subbab ini pengertian tersebut difokuskan pada angka pada jam: Ilustrasinya, 30 ditulis XXX dalam angka Romawi. Pembeda nyatanya terletak pada keadaan berikut: 55 ditulis LV dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud angka pada jam secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 72 ditulis LXXII dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud angka pada jam secara khusus.</p>
+  <p>Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Dalam subbab ini pengertian tersebut difokuskan pada angka pada jam: Ilustrasinya, 30 ditulis XXX dalam angka Romawi. Pembeda nyatanya terletak pada keadaan berikut: 55 ditulis LV dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud angka pada jam secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 72 ditulis LXXII dalam angka Romawi. Keadaan itu dipakai untuk menunjukkan maksud angka pada jam secara khusus. Pada subbab Mengenal angka pada jam (Bab 5C, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 39 dalam angka Romawi” hingga memperoleh XXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk angka pada jam, langkah yang dilatih ialah: pecah 27 menjadi 20 + 7; dilanjutkan 20 ditulis XX dan 7 ditulis VII; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk angka pada jam, langkah yang dilatih ialah: pecah 27 menjadi 20 + 7; dilanjutkan 20 ditulis XX dan 7 ditulis VII; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Pada subbab Mengenal angka pada jam (Bab 5C, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 39 dalam angka Romawi” hingga memperoleh XXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 39 dalam angka Romawi. Kunci: XXXIX. Angka 6 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di lapangan kampung, Dedi menjumpai persoalan berikut: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 39 dalam angka Romawi. Kunci: XXXIX. Di lapangan kampung, Dedi menjumpai persoalan berikut: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wilayah subbab ini hanya angka pada jam. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya.</p>
+  <p>Wilayah subbab ini hanya angka pada jam. Materi "Kesalahan lazim" sengaja ditunda ke subbab berikutnya. Pada subbab Mengenal angka pada jam (Bab 5C, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 39 dalam angka Romawi” hingga memperoleh XXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Mengenali pengurangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Subbab ini menyambung "Mengenali pengurangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Kesalahan lazim". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Pada subbab Mengenal angka pada jam (Bab 5C, bab “Membaca angka Romawi”), pembaca diajak menelaah latihan “tuliskan 39 dalam angka Romawi” hingga memperoleh XXXIX, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
@@ -777,7 +777,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kesalahan lazim, langkah yang dilatih ialah: pecah 69 menjadi 60 + 9; dilanjutkan 60 ditulis LX dan 9 ditulis IX; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Latihan: tuliskan 80 dalam angka Romawi. Kunci: LXXX. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 69 dalam angka Romawi. Pengerjaan: pecah 69 menjadi 60 + 9; 60 ditulis LX dan 9 ditulis IX; lambang digabung berurutan dari yang terbesar menjadi LXIX. Latihan: tuliskan 80 dalam angka Romawi. Kunci: LXXX.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kesalahan lazim; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -787,7 +787,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil membaca dari kiri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -804,7 +804,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula pecah 14 menjadi 10 + 4; sesudah itu 10 ditulis X dan 4 ditulis IV; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 19 dalam angka Romawi. Kunci: XIX. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 19 dalam angka Romawi. Kunci: XIX.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; pokok "penerapan Membaca dari kiri pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -814,7 +814,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Membaca dari kiri pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Membaca dari kiri pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -831,7 +831,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Membaca dari kiri pada soal sehari-hari berjalan runtut: diawali pecah 27 menjadi 20 + 7; diteruskan 20 ditulis XX dan 7 ditulis VII; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 33 dalam angka Romawi. Kunci: XXXIII. Angka 4 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 27 dalam angka Romawi. Pengerjaan: pecah 27 menjadi 20 + 7; 20 ditulis XX dan 7 ditulis VII; lambang digabung berurutan dari yang terbesar menjadi XXVII. Latihan: tuliskan 33 dalam angka Romawi. Kunci: XXXIII.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Membaca dari kiri pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kelemahan angka Romawi".</p>
   <h4>Keterkaitan</h4>
@@ -850,7 +850,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui tidak ada lambang nol; Bukan sistem posisional; Sulit untuk berhitung; Contoh penjumlahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelemahan angka Romawi sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Tidak ada lambang nol</h3></summary>
+  <summary><h3>A. Mengenal tidak ada lambang nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -867,7 +867,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk tidak ada lambang nol, langkah yang dilatih ialah: pecah 96 menjadi 90 + 6; dilanjutkan 90 ditulis XC dan 6 ditulis VI; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 108 dalam angka Romawi. Kunci: CVIII. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 96 dalam angka Romawi. Pengerjaan: pecah 96 menjadi 90 + 6; 90 ditulis XC dan 6 ditulis VI; lambang digabung berurutan dari yang terbesar menjadi XCVI. Latihan: tuliskan 108 dalam angka Romawi. Kunci: CVIII.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada tidak ada lambang nol; pokok "Bukan sistem posisional" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -879,7 +879,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Bukan sistem posisional</h3></summary>
+  <summary><h3>B. Mengenal bukan sistem posisional</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -896,7 +896,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan bukan sistem posisional berjalan runtut: diawali pecah 84 menjadi 80 + 4; diteruskan 80 ditulis LXXX dan 4 ditulis IV; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 96 dalam angka Romawi. Kunci: XCVI. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari dapur rumah yang melibatkan Fajar: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Keadaan tambahan ini memperlihatkan bahwa bukan sistem posisional bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: tuliskan 84 dalam angka Romawi. Pengerjaan: pecah 84 menjadi 80 + 4; 80 ditulis LXXX dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi LXXXIV. Latihan: tuliskan 96 dalam angka Romawi. Kunci: XCVI. Satu lagi keadaan dari dapur rumah yang melibatkan Fajar: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Keadaan tambahan ini memperlihatkan bahwa bukan sistem posisional bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya bukan sistem posisional. Materi "Sulit untuk berhitung" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -908,7 +908,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Sulit untuk berhitung</h3></summary>
+  <summary><h3>C. Mengenal sulit untuk berhitung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -921,15 +921,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami sulit untuk berhitung, pengertian pokok kelemahan angka Romawi perlu ditegaskan lebih dulu. Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Ilustrasinya, 24 ditulis XXIV dalam angka Romawi.</p>
+  <p>Untuk memahami sulit untuk berhitung, pengertian pokok kelemahan angka Romawi perlu ditegaskan lebih dulu. Angka Romawi memakai lambang I, V, X, L, C, D, dan M dengan aturan tambah dan kurang berdasarkan urutannya. Ilustrasinya, 24 ditulis XXIV dalam angka Romawi. Pada subbab Mengenal sulit untuk berhitung (Bab 6C, bab “Kelemahan angka Romawi”), pembaca diajak menelaah latihan “tuliskan 25 dalam angka Romawi” hingga memperoleh XXV, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada sulit untuk berhitung dapat dibaca dari contoh: pertama pecah 14 menjadi 10 + 4; berikutnya 10 ditulis X dan 4 ditulis IV; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada sulit untuk berhitung dapat dibaca dari contoh: pertama pecah 14 menjadi 10 + 4; berikutnya 10 ditulis X dan 4 ditulis IV; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Pada subbab Mengenal sulit untuk berhitung (Bab 6C, bab “Kelemahan angka Romawi”), pembaca diajak menelaah latihan “tuliskan 25 dalam angka Romawi” hingga memperoleh XXV, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 25 dalam angka Romawi. Kunci: XXV. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 25 dalam angka Romawi. Kunci: XXV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada sulit untuk berhitung; pokok "Contoh penjumlahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada sulit untuk berhitung; pokok "Contoh penjumlahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Pada subbab Mengenal sulit untuk berhitung (Bab 6C, bab “Kelemahan angka Romawi”), pembaca diajak menelaah latihan “tuliskan 25 dalam angka Romawi” hingga memperoleh XXV, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Bukan sistem posisional", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh penjumlahan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Sesudah "Bukan sistem posisional", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh penjumlahan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Pada subbab Mengenal sulit untuk berhitung (Bab 6C, bab “Kelemahan angka Romawi”), pembaca diajak menelaah latihan “tuliskan 25 dalam angka Romawi” hingga memperoleh XXV, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Kesalahan umum</h4>
   <p>Kekeliruan yang paling sering muncul pada sulit untuk berhitung ialah menulis 4 sebagai IIII dalam notasi standar, padahal bentuk yang dianjurkan adalah IV. Obatnya, pengerjaan 10 + 4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
@@ -937,7 +937,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Contoh penjumlahan</h3></summary>
+  <summary><h3>D. Mengenal contoh penjumlahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -954,7 +954,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk contoh penjumlahan, langkah yang dilatih ialah: pecah 14 menjadi 10 + 4; dilanjutkan 10 ditulis X dan 4 ditulis IV; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 26 dalam angka Romawi. Kunci: XXVI. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 14 dalam angka Romawi. Pengerjaan: pecah 14 menjadi 10 + 4; 10 ditulis X dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XIV. Latihan: tuliskan 26 dalam angka Romawi. Kunci: XXVI.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada contoh penjumlahan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -966,7 +966,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang tidak ada lambang nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -979,15 +979,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami menulis kesimpulan, pengertian pokok kelemahan angka Romawi perlu ditegaskan lebih dulu. Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Ilustrasinya, 46 ditulis XLVI dalam angka Romawi.</p>
+  <p>Untuk memahami menulis kesimpulan, pengertian pokok kelemahan angka Romawi perlu ditegaskan lebih dulu. Lambang Romawi yang lebih kecil di kiri lambang besar berarti pengurangan, di kanan berarti penambahan. Ilustrasinya, 46 ditulis XLVI dalam angka Romawi. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang tidak ada lambang nol (Bab 6E, bab “Kelemahan angka Romawi”) menutup pembahasan lewat latihan “tuliskan 56 dalam angka Romawi” yang berakhir pada LVI, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: pecah 44 menjadi 40 + 4; dilanjutkan 40 ditulis XL dan 4 ditulis IV; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: pecah 44 menjadi 40 + 4; dilanjutkan 40 ditulis XL dan 4 ditulis IV; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang tidak ada lambang nol (Bab 6E, bab “Kelemahan angka Romawi”) menutup pembahasan lewat latihan “tuliskan 56 dalam angka Romawi” yang berakhir pada LVI, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Latihan: tuliskan 56 dalam angka Romawi. Kunci: LVI. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan 44 dalam angka Romawi. Pengerjaan: pecah 44 menjadi 40 + 4; 40 ditulis XL dan 4 ditulis IV; lambang digabung berurutan dari yang terbesar menjadi XLIV. Latihan: tuliskan 56 dalam angka Romawi. Kunci: LVI.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Angka Babilonia".</p>
+  <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Angka Babilonia". Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang tidak ada lambang nol (Bab 6E, bab “Kelemahan angka Romawi”) menutup pembahasan lewat latihan “tuliskan 56 dalam angka Romawi” yang berakhir pada LVI, sehingga capaian subbab ini terukur jelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Contoh penjumlahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Angka Babilonia". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Sesudah "Contoh penjumlahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Angka Babilonia". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Berbeda dari subbab tetangganya, subbab Menulis kesimpulan tentang tidak ada lambang nol (Bab 6E, bab “Kelemahan angka Romawi”) menutup pembahasan lewat latihan “tuliskan 56 dalam angka Romawi” yang berakhir pada LVI, sehingga capaian subbab ini terukur jelas.</p>
   
 
   </details>
@@ -1000,7 +1000,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui basis enam puluh; Lambang baji; Nilai tempat; Membaca bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan angka Babilonia sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Basis enam puluh</h3></summary>
+  <summary><h3>A. Mengenal basis enam puluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1017,7 +1017,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada basis enam puluh dapat dibaca dari contoh: pertama basis enam puluh berarti tiap 60 menit menjadi 1 jam; berikutnya 164 = 2×60 + 44, jadi 164 menit = 2 jam 44 menit; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 164 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 164 = 2×60 + 44, jadi 164 menit = 2 jam 44 menit. Latihan: ubah 239 menit menjadi jam dan menit. Kunci: 3 jam 59 menit. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: ubah 164 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 164 = 2×60 + 44, jadi 164 menit = 2 jam 44 menit. Latihan: ubah 239 menit menjadi jam dan menit. Kunci: 3 jam 59 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya basis enam puluh. Materi "Lambang baji" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1029,7 +1029,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Lambang baji</h3></summary>
+  <summary><h3>B. Mengenal lambang baji</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1046,7 +1046,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk lambang baji, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 406 = 6×60 + 46, jadi 406 menit = 6 jam 46 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 406 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 406 = 6×60 + 46, jadi 406 menit = 6 jam 46 menit. Latihan: ubah 481 menit menjadi jam dan menit. Kunci: 8 jam 1 menit. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: ubah 406 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 406 = 6×60 + 46, jadi 406 menit = 6 jam 46 menit. Latihan: ubah 481 menit menjadi jam dan menit. Kunci: 8 jam 1 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada lambang baji; pokok "Nilai tempat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1056,7 +1056,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Nilai tempat</h3></summary>
+  <summary><h3>C. Mengenal nilai tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1069,15 +1069,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami nilai tempat, pengertian pokok angka Babilonia perlu ditegaskan lebih dulu. Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Ilustrasinya, 135 menit sama dengan 2 jam 15 menit. Catatan pembeda subbab ini: 315 menit sama dengan 5 jam 15 menit; gambaran itu menegaskan sisi nilai tempat yang tidak ditekankan subbab lain.</p>
+  <p>Untuk memahami nilai tempat, pengertian pokok angka Babilonia perlu ditegaskan lebih dulu. Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Ilustrasinya, 135 menit sama dengan 2 jam 15 menit. Catatan pembeda subbab ini: 315 menit sama dengan 5 jam 15 menit; gambaran itu menegaskan sisi nilai tempat yang tidak ditekankan subbab lain. Khusus subbab Mengenal nilai tempat (Bab 7C, bab “Angka Babilonia”), penekanannya terletak pada latihan “ubah 528 menit menjadi jam dan menit” yang kunci akhirnya 8 jam 48 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk nilai tempat, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 453 = 6×60 + 93, jadi 453 menit = 6 jam 93 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk nilai tempat, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 453 = 6×60 + 93, jadi 453 menit = 7 jam 33 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Khusus subbab Mengenal nilai tempat (Bab 7C, bab “Angka Babilonia”), penekanannya terletak pada latihan “ubah 528 menit menjadi jam dan menit” yang kunci akhirnya 8 jam 48 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 453 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 453 = 6×60 + 93, jadi 453 menit = 6 jam 93 menit. Latihan: ubah 528 menit menjadi jam dan menit. Kunci: 8 jam 48 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Lala di kelas seusai pelajaran menghadapi keadaan ini: ubah 192 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 192 = 2×60 + 72, jadi 192 menit = 2 jam 72 menit. Keadaan keseharian semacam itu sengaja dipilih agar nilai tempat terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: ubah 453 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 453 = 6×60 + 93, jadi 453 menit = 7 jam 33 menit. Latihan: ubah 528 menit menjadi jam dan menit. Kunci: 8 jam 48 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada nilai tempat; pokok "Membaca bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada nilai tempat; pokok "Membaca bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Khusus subbab Mengenal nilai tempat (Bab 7C, bab “Angka Babilonia”), penekanannya terletak pada latihan “ubah 528 menit menjadi jam dan menit” yang kunci akhirnya 8 jam 48 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Lambang baji" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca bilangan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Subbab ini menyambung "Lambang baji" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca bilangan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Khusus subbab Mengenal nilai tempat (Bab 7C, bab “Angka Babilonia”), penekanannya terletak pada latihan “ubah 528 menit menjadi jam dan menit” yang kunci akhirnya 8 jam 48 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   
 
   </details>
@@ -1098,9 +1098,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Pada subbab ini tekanan diberikan pada membaca bilangan: Ilustrasinya, 135 menit sama dengan 2 jam 15 menit. Sisi khas membaca bilangan tampak ketika 315 menit sama dengan 5 jam 15 menit. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada membaca bilangan dapat dibaca dari contoh: pertama basis enam puluh berarti tiap 60 menit menjadi 1 jam; berikutnya 195 = 2×60 + 75, jadi 195 menit = 2 jam 75 menit; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada membaca bilangan dapat dibaca dari contoh: pertama basis enam puluh berarti tiap 60 menit menjadi 1 jam; berikutnya 195 = 2×60 + 75, jadi 195 menit = 3 jam 15 menit; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 195 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 195 = 2×60 + 75, jadi 195 menit = 2 jam 75 menit. Latihan: ubah 270 menit menjadi jam dan menit. Kunci: 4 jam 30 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari warung ibu yang melibatkan Sinta: ubah 428 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 428 = 6×60 + 68, jadi 428 menit = 6 jam 68 menit. Keadaan tambahan ini memperlihatkan bahwa membaca bilangan bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: ubah 195 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 195 = 2×60 + 75, jadi 195 menit = 3 jam 15 menit. Latihan: ubah 270 menit menjadi jam dan menit. Kunci: 4 jam 30 menit. Satu lagi keadaan dari warung ibu yang melibatkan Sinta: ubah 428 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 428 = 6×60 + 68, jadi 428 menit = 7 jam 8 menit. Keadaan tambahan ini memperlihatkan bahwa membaca bilangan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca bilangan; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1110,7 +1110,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil basis enam puluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1125,9 +1125,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa hasil: Ilustrasinya, 375 menit sama dengan 6 jam 15 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali basis enam puluh berarti tiap 60 menit menjadi 1 jam; diteruskan 277 = 3×60 + 97, jadi 277 menit = 3 jam 97 menit; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan memeriksa hasil berjalan runtut: diawali basis enam puluh berarti tiap 60 menit menjadi 1 jam; diteruskan 277 = 3×60 + 97, jadi 277 menit = 4 jam 37 menit; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 277 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 277 = 3×60 + 97, jadi 277 menit = 3 jam 97 menit. Latihan: ubah 352 menit menjadi jam dan menit. Kunci: 5 jam 52 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 7, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: ubah 277 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 277 = 3×60 + 97, jadi 277 menit = 4 jam 37 menit. Latihan: ubah 352 menit menjadi jam dan menit. Kunci: 5 jam 52 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Basis enam puluh pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1137,7 +1137,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Basis enam puluh pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Basis enam puluh pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1154,7 +1154,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk penerapan Basis enam puluh pada soal sehari-hari, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 222 = 3×60 + 42, jadi 222 menit = 3 jam 42 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 222 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 222 = 3×60 + 42, jadi 222 menit = 3 jam 42 menit. Latihan: ubah 297 menit menjadi jam dan menit. Kunci: 4 jam 57 menit. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: ubah 222 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 222 = 3×60 + 42, jadi 222 menit = 3 jam 42 menit. Latihan: ubah 297 menit menjadi jam dan menit. Kunci: 4 jam 57 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Basis enam puluh pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Basis enam puluh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1166,7 +1166,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Basis enam puluh</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Basis enam puluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1181,9 +1181,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Basis enam puluh: Ilustrasinya, 195 menit sama dengan 3 jam 15 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Basis enam puluh berjalan runtut: diawali basis enam puluh berarti tiap 60 menit menjadi 1 jam; diteruskan 445 = 6×60 + 85, jadi 445 menit = 6 jam 85 menit; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Basis enam puluh berjalan runtut: diawali basis enam puluh berarti tiap 60 menit menjadi 1 jam; diteruskan 445 = 6×60 + 85, jadi 445 menit = 7 jam 25 menit; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 445 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 445 = 6×60 + 85, jadi 445 menit = 6 jam 85 menit. Latihan: ubah 520 menit menjadi jam dan menit. Kunci: 8 jam 40 menit. Latihan memakai bilangan lain, antara lain 8 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: ubah 445 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 445 = 6×60 + 85, jadi 445 menit = 7 jam 25 menit. Latihan: ubah 520 menit menjadi jam dan menit. Kunci: 8 jam 40 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Basis enam puluh; sambungan materinya diteruskan pada bab berikutnya, "Basis enam puluh hari ini".</p>
   <h4>Keterkaitan</h4>
@@ -1215,9 +1215,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sistem Babilonia memakai basis enam puluh; warisannya hidup pada pembagian menit, detik, dan derajat. Tekanan subbab ini ada pada menit dan detik: Ilustrasinya, 135 menit sama dengan 2 jam 15 menit. Sisi khas menit dan detik tampak ketika 315 menit sama dengan 5 jam 15 menit. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menit dan detik, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 273 = 3×60 + 93, jadi 273 menit = 3 jam 93 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk menit dan detik, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 273 = 3×60 + 93, jadi 273 menit = 4 jam 33 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 273 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 273 = 3×60 + 93, jadi 273 menit = 3 jam 93 menit. Latihan: ubah 348 menit menjadi jam dan menit. Kunci: 5 jam 48 menit. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari dapur rumah yang melibatkan Eko: ubah 447 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 447 = 6×60 + 87, jadi 447 menit = 6 jam 87 menit. Keadaan tambahan ini memperlihatkan bahwa menit dan detik bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: ubah 273 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 273 = 3×60 + 93, jadi 273 menit = 4 jam 33 menit. Latihan: ubah 348 menit menjadi jam dan menit. Kunci: 5 jam 48 menit. Satu lagi keadaan dari dapur rumah yang melibatkan Eko: ubah 447 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 447 = 6×60 + 87, jadi 447 menit = 7 jam 27 menit. Keadaan tambahan ini memperlihatkan bahwa menit dan detik bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menit dan detik; kelanjutannya pada "Derajat sudut" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1229,7 +1229,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Derajat sudut</h3></summary>
+  <summary><h3>B. Mengenal derajat sudut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1244,9 +1244,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Tekanan subbab ini ada pada derajat sudut: Ilustrasinya, 195 menit sama dengan 3 jam 15 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada derajat sudut dapat dibaca dari contoh: pertama basis enam puluh berarti tiap 60 menit menjadi 1 jam; berikutnya 325 = 4×60 + 85, jadi 325 menit = 4 jam 85 menit; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada derajat sudut dapat dibaca dari contoh: pertama basis enam puluh berarti tiap 60 menit menjadi 1 jam; berikutnya 325 = 4×60 + 85, jadi 325 menit = 5 jam 25 menit; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 325 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 325 = 4×60 + 85, jadi 325 menit = 4 jam 85 menit. Latihan: ubah 400 menit menjadi jam dan menit. Kunci: 6 jam 40 menit. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: ubah 325 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 325 = 4×60 + 85, jadi 325 menit = 5 jam 25 menit. Latihan: ubah 400 menit menjadi jam dan menit. Kunci: 6 jam 40 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada derajat sudut; pokok "Mengubah ke desimal" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1271,9 +1271,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Dalam subbab ini pengertian tersebut difokuskan pada mengubah ke desimal: Ilustrasinya, 255 menit sama dengan 4 jam 15 menit. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 135 menit sama dengan 2 jam 15 menit; keadaan tersebut menjadi ciri mengubah ke desimal pada bab ini. Catatan pembeda subbab ini: 135 menit sama dengan 2 jam 15 menit; gambaran itu menegaskan sisi mengubah ke desimal yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 135 menit sama dengan 2 jam 15 menit. Keadaan itu dipakai untuk menunjukkan maksud mengubah ke desimal secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengubah ke desimal, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 386 = 5×60 + 86, jadi 386 menit = 5 jam 86 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk mengubah ke desimal, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 386 = 5×60 + 86, jadi 386 menit = 6 jam 26 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 386 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 386 = 5×60 + 86, jadi 386 menit = 5 jam 86 menit. Latihan: ubah 461 menit menjadi jam dan menit. Kunci: 7 jam 41 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Joko: ubah 442 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 442 = 6×60 + 82, jadi 442 menit = 6 jam 82 menit. Keadaan tambahan ini memperlihatkan bahwa mengubah ke desimal bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Sari di kelas seusai pelajaran menghadapi keadaan ini: ubah 155 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 155 = 2×60 + 35, jadi 155 menit = 2 jam 35 menit. Keadaan keseharian semacam itu sengaja dipilih agar mengubah ke desimal terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: ubah 386 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 386 = 5×60 + 86, jadi 386 menit = 6 jam 26 menit. Latihan: ubah 461 menit menjadi jam dan menit. Kunci: 7 jam 41 menit. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Joko: ubah 442 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 442 = 6×60 + 82, jadi 442 menit = 7 jam 22 menit. Keadaan tambahan ini memperlihatkan bahwa mengubah ke desimal bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas mengubah ke desimal; kelanjutannya pada "Contoh perhitungan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1285,7 +1285,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Contoh perhitungan</h3></summary>
+  <summary><h3>D. Mengenal contoh perhitungan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1298,15 +1298,15 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Tekanan subbab ini ada pada contoh perhitungan: Ilustrasinya, 315 menit sama dengan 5 jam 15 menit. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 135 menit sama dengan 2 jam 15 menit; keadaan tersebut menjadi ciri contoh perhitungan pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 135 menit sama dengan 2 jam 15 menit, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas contoh perhitungan tampak ketika 315 menit sama dengan 5 jam 15 menit. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Tekanan subbab ini ada pada contoh perhitungan: Ilustrasinya, 315 menit sama dengan 5 jam 15 menit. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 135 menit sama dengan 2 jam 15 menit; keadaan tersebut menjadi ciri contoh perhitungan pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 135 menit sama dengan 2 jam 15 menit, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas contoh perhitungan tampak ketika 315 menit sama dengan 5 jam 15 menit. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Khusus subbab Mengenal contoh perhitungan (Bab 8D, bab “Basis enam puluh hari ini”), penekanannya terletak pada latihan “ubah 479 menit menjadi jam dan menit” yang kunci akhirnya 7 jam 59 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk contoh perhitungan, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 404 = 6×60 + 44, jadi 404 menit = 6 jam 44 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk contoh perhitungan, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 404 = 6×60 + 44, jadi 404 menit = 6 jam 44 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Khusus subbab Mengenal contoh perhitungan (Bab 8D, bab “Basis enam puluh hari ini”), penekanannya terletak pada latihan “ubah 479 menit menjadi jam dan menit” yang kunci akhirnya 7 jam 59 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 404 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 404 = 6×60 + 44, jadi 404 menit = 6 jam 44 menit. Latihan: ubah 479 menit menjadi jam dan menit. Kunci: 7 jam 59 menit. Latihan memakai bilangan lain, antara lain 4 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Joko di pasar pagi menghadapi keadaan ini: ubah 265 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 265 = 3×60 + 85, jadi 265 menit = 3 jam 85 menit. Keadaan keseharian semacam itu sengaja dipilih agar contoh perhitungan terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Eko di warung ibu menghadapi keadaan ini: ubah 308 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 308 = 4×60 + 68, jadi 308 menit = 4 jam 68 menit. Keadaan keseharian semacam itu sengaja dipilih agar contoh perhitungan terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: ubah 404 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 404 = 6×60 + 44, jadi 404 menit = 6 jam 44 menit. Latihan: ubah 479 menit menjadi jam dan menit. Kunci: 7 jam 59 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas contoh perhitungan; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas contoh perhitungan; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya. Khusus subbab Mengenal contoh perhitungan (Bab 8D, bab “Basis enam puluh hari ini”), penekanannya terletak pada latihan “ubah 479 menit menjadi jam dan menit” yang kunci akhirnya 7 jam 59 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Mengubah ke desimal" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "Mengubah ke desimal" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Khusus subbab Mengenal contoh perhitungan (Bab 8D, bab “Basis enam puluh hari ini”), penekanannya terletak pada latihan “ubah 479 menit menjadi jam dan menit” yang kunci akhirnya 7 jam 59 menit; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Kesalahan umum</h4>
   <p>Kesalahan khas subbab contoh perhitungan adalah mengubah 90 menit menjadi 1 jam 90 menit tanpa memindahkan enam puluh menit ke jam. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6×60 dan memeriksa kewajaran hasil akhirnya.</p>
   
@@ -1314,7 +1314,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang menit dan detik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1329,9 +1329,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sistem Babilonia memakai basis enam puluh; warisannya hidup pada pembagian menit, detik, dan derajat. Pada subbab ini tekanan diberikan pada menulis kesimpulan: Ilustrasinya, 135 menit sama dengan 2 jam 15 menit. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 195 menit sama dengan 3 jam 15 menit; keadaan tersebut menjadi ciri menulis kesimpulan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 202 = 2×60 + 82, jadi 202 menit = 2 jam 82 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk menulis kesimpulan, langkah yang dilatih ialah: basis enam puluh berarti tiap 60 menit menjadi 1 jam; dilanjutkan 202 = 2×60 + 82, jadi 202 menit = 3 jam 22 menit; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 202 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 202 = 2×60 + 82, jadi 202 menit = 2 jam 82 menit. Latihan: ubah 277 menit menjadi jam dan menit. Kunci: 4 jam 37 menit. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: ubah 202 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 202 = 2×60 + 82, jadi 202 menit = 3 jam 22 menit. Latihan: ubah 277 menit menjadi jam dan menit. Kunci: 4 jam 37 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menulis kesimpulan; kelanjutannya pada "penerapan Menit dan detik pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1341,7 +1341,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Menit dan detik pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Menit dan detik pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1356,9 +1356,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk memahami penerapan Menit dan detik pada soal sehari-hari, pengertian pokok basis enam puluh hari ini perlu ditegaskan lebih dulu. Satu jam berisi enam puluh menit dan satu menit enam puluh detik, peninggalan basis enam puluh. Ilustrasinya, 375 menit sama dengan 6 jam 15 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada penerapan Menit dan detik pada soal sehari-hari dapat dibaca dari contoh: pertama basis enam puluh berarti tiap 60 menit menjadi 1 jam; berikutnya 274 = 3×60 + 94, jadi 274 menit = 3 jam 94 menit; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada penerapan Menit dan detik pada soal sehari-hari dapat dibaca dari contoh: pertama basis enam puluh berarti tiap 60 menit menjadi 1 jam; berikutnya 274 = 3×60 + 94, jadi 274 menit = 4 jam 34 menit; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 274 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 274 = 3×60 + 94, jadi 274 menit = 3 jam 94 menit. Latihan: ubah 349 menit menjadi jam dan menit. Kunci: 5 jam 49 menit. Angka 9 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: ubah 274 menit menjadi jam dan menit. Pengerjaan: basis enam puluh berarti tiap 60 menit menjadi 1 jam; 274 = 3×60 + 94, jadi 274 menit = 4 jam 34 menit. Latihan: ubah 349 menit menjadi jam dan menit. Kunci: 5 jam 49 menit.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Menit dan detik pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Angka Maya".</p>
   <h4>Keterkaitan</h4>
@@ -1377,7 +1377,7 @@
 <p><strong>Catatan:</strong> Bab ini berada dalam buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui basis dua puluh; Titik dan garis; Nilai tempat; Membaca bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan angka Maya sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Basis dua puluh</h3></summary>
+  <summary><h3>A. Mengenal basis dua puluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1394,7 +1394,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur basis dua puluh mengikuti alur pengerjaan contohnya sendiri: mula-mula 126 = 6 kelompok dua puluh ditambah 6; sesudah itu tingkat bawah berisi 6 (ditulis dengan 1 garis dan 1 titik), tingkat atas berisi 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 126 dengan cara Maya basis dua puluh. Pengerjaan: 126 = 6 kelompok dua puluh ditambah 6; tingkat bawah berisi 6 (ditulis dengan 1 garis dan 1 titik), tingkat atas berisi 6. Latihan: tuliskan 147. Kunci: 7 kelompok dua puluh dan sisa 7 di tingkat bawah. Latihan memakai bilangan lain, antara lain 6 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan 126 dengan cara Maya basis dua puluh. Pengerjaan: 126 = 6 kelompok dua puluh ditambah 6; tingkat bawah berisi 6 (ditulis dengan 1 garis dan 1 titik), tingkat atas berisi 6. Latihan: tuliskan 147. Kunci: 7 kelompok dua puluh dan sisa 7 di tingkat bawah.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya basis dua puluh. Materi "Titik dan garis" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1404,7 +1404,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Titik dan garis</h3></summary>
+  <summary><h3>B. Mengenal titik dan garis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1421,7 +1421,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk titik dan garis, langkah yang dilatih ialah: 47 = 2 kelompok dua puluh ditambah 7; dilanjutkan tingkat bawah berisi 7 (ditulis dengan 1 garis dan 2 titik), tingkat atas berisi 2; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 47 dengan cara Maya basis dua puluh. Pengerjaan: 47 = 2 kelompok dua puluh ditambah 7; tingkat bawah berisi 7 (ditulis dengan 1 garis dan 2 titik), tingkat atas berisi 2. Latihan: tuliskan 68. Kunci: 3 kelompok dua puluh dan sisa 8 di tingkat bawah. Angka 7 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 47 dengan cara Maya basis dua puluh. Pengerjaan: 47 = 2 kelompok dua puluh ditambah 7; tingkat bawah berisi 7 (ditulis dengan 1 garis dan 2 titik), tingkat atas berisi 2. Latihan: tuliskan 68. Kunci: 3 kelompok dua puluh dan sisa 8 di tingkat bawah.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya titik dan garis. Materi "Nilai tempat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1431,7 +1431,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Nilai tempat</h3></summary>
+  <summary><h3>C. Mengenal nilai tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1448,7 +1448,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan nilai tempat berjalan runtut: diawali 45 = 2 kelompok dua puluh ditambah 5; diteruskan tingkat bawah berisi 5 (ditulis dengan 1 garis dan 0 titik), tingkat atas berisi 2; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 45 dengan cara Maya basis dua puluh. Pengerjaan: 45 = 2 kelompok dua puluh ditambah 5; tingkat bawah berisi 5 (ditulis dengan 1 garis dan 0 titik), tingkat atas berisi 2. Latihan: tuliskan 66. Kunci: 3 kelompok dua puluh dan sisa 6 di tingkat bawah. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: tuliskan 45 dengan cara Maya basis dua puluh. Pengerjaan: 45 = 2 kelompok dua puluh ditambah 5; tingkat bawah berisi 5 (ditulis dengan 1 garis dan 0 titik), tingkat atas berisi 2. Latihan: tuliskan 66. Kunci: 3 kelompok dua puluh dan sisa 6 di tingkat bawah.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas nilai tempat; kelanjutannya pada "Membaca bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1475,7 +1475,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur membaca bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula 123 = 6 kelompok dua puluh ditambah 3; sesudah itu tingkat bawah berisi 3 (ditulis dengan 0 garis dan 3 titik), tingkat atas berisi 6; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 123 dengan cara Maya basis dua puluh. Pengerjaan: 123 = 6 kelompok dua puluh ditambah 3; tingkat bawah berisi 3 (ditulis dengan 0 garis dan 3 titik), tingkat atas berisi 6. Latihan: tuliskan 144. Kunci: 7 kelompok dua puluh dan sisa 4 di tingkat bawah. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan 123 dengan cara Maya basis dua puluh. Pengerjaan: 123 = 6 kelompok dua puluh ditambah 3; tingkat bawah berisi 3 (ditulis dengan 0 garis dan 3 titik), tingkat atas berisi 6. Latihan: tuliskan 144. Kunci: 7 kelompok dua puluh dan sisa 4 di tingkat bawah.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada membaca bilangan; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1485,7 +1485,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil basis dua puluh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1502,7 +1502,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan memeriksa hasil berjalan runtut: diawali 83 = 4 kelompok dua puluh ditambah 3; diteruskan tingkat bawah berisi 3 (ditulis dengan 0 garis dan 3 titik), tingkat atas berisi 4; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 83 dengan cara Maya basis dua puluh. Pengerjaan: 83 = 4 kelompok dua puluh ditambah 3; tingkat bawah berisi 3 (ditulis dengan 0 garis dan 3 titik), tingkat atas berisi 4. Latihan: tuliskan 104. Kunci: 5 kelompok dua puluh dan sisa 4 di tingkat bawah. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 83 dengan cara Maya basis dua puluh. Pengerjaan: 83 = 4 kelompok dua puluh ditambah 3; tingkat bawah berisi 3 (ditulis dengan 0 garis dan 3 titik), tingkat atas berisi 4. Latihan: tuliskan 104. Kunci: 5 kelompok dua puluh dan sisa 4 di tingkat bawah.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Angka Mesir dan Yunani".</p>
   <h4>Keterkaitan</h4>
@@ -1519,7 +1519,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lambang gambar; Nilai lambang; Penjumlahan berulang; Kelemahan sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan angka Mesir dan Yunani sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Lambang gambar</h3></summary>
+  <summary><h3>A. Mengenal lambang gambar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1536,7 +1536,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur lambang gambar mengikuti alur pengerjaan contohnya sendiri: mula-mula dibutuhkan 6 lambang ratusan, 4 lambang puluhan, dan 5 lambang satuan; sesudah itu nilai bilangan adalah jumlah seluruh lambang, 600 + 40 + 5 = 645, tanpa bergantung pada urutan letaknya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 645 dengan lambang Mesir. Pengerjaan: dibutuhkan 6 lambang ratusan, 4 lambang puluhan, dan 5 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 600 + 40 + 5 = 645, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 6 lambang ratusan, 5 puluhan, dan 5 satuan? Kunci: 655. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Sari di pasar pagi: tuliskan 749 dengan lambang Mesir. Pengerjaan: dibutuhkan 7 lambang ratusan, 4 lambang puluhan, dan 9 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 700 + 40 + 9 = 749, tanpa bergantung pada urutan letaknya. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang lambang gambar tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: tuliskan 645 dengan lambang Mesir. Pengerjaan: dibutuhkan 6 lambang ratusan, 4 lambang puluhan, dan 5 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 600 + 40 + 5 = 645, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 6 lambang ratusan, 5 puluhan, dan 5 satuan? Kunci: 655.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada lambang gambar; pokok "Nilai lambang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1546,7 +1546,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Nilai lambang</h3></summary>
+  <summary><h3>B. Mengenal nilai lambang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1563,7 +1563,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan nilai lambang berjalan runtut: diawali dibutuhkan 5 lambang ratusan, 6 lambang puluhan, dan 4 lambang satuan; diteruskan nilai bilangan adalah jumlah seluruh lambang, 500 + 60 + 4 = 564, tanpa bergantung pada urutan letaknya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 564 dengan lambang Mesir. Pengerjaan: dibutuhkan 5 lambang ratusan, 6 lambang puluhan, dan 4 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 500 + 60 + 4 = 564, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 5 lambang ratusan, 7 puluhan, dan 4 satuan? Kunci: 574. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: tuliskan 564 dengan lambang Mesir. Pengerjaan: dibutuhkan 5 lambang ratusan, 6 lambang puluhan, dan 4 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 500 + 60 + 4 = 564, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 5 lambang ratusan, 7 puluhan, dan 4 satuan? Kunci: 574.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya nilai lambang. Materi "Penjumlahan berulang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1573,7 +1573,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Penjumlahan berulang</h3></summary>
+  <summary><h3>C. Mengenal penjumlahan berulang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1586,21 +1586,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bangsa Mesir menulis bilangan dengan mengulang lambang pangkat sepuluh sebanyak yang dibutuhkan. Tekanan subbab ini ada pada penjumlahan berulang: Ilustrasinya, 533 memakai 5 lambang ratusan, 3 puluhan, dan 3 satuan. Catatan pembeda subbab ini: 429 memakai 4 lambang ratusan, 2 puluhan, dan 9 satuan; gambaran itu menegaskan sisi penjumlahan berulang yang tidak ditekankan subbab lain.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Bangsa Mesir menulis bilangan dengan mengulang lambang pangkat sepuluh sebanyak yang dibutuhkan. Tekanan subbab ini ada pada penjumlahan berulang: Ilustrasinya, 533 memakai 5 lambang ratusan, 3 puluhan, dan 3 satuan. Catatan pembeda subbab ini: 429 memakai 4 lambang ratusan, 2 puluhan, dan 9 satuan; gambaran itu menegaskan sisi penjumlahan berulang yang tidak ditekankan subbab lain. Pada subbab Mengenal penjumlahan berulang (Bab 10C, bab “Angka Mesir dan Yunani”), pembaca diajak menelaah latihan “bilangan berapa yang ditulis dengan 7 lambang ratusan, 6 puluhan, dan 5 satuan?” hingga memperoleh 765, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur penjumlahan berulang mengikuti alur pengerjaan contohnya sendiri: mula-mula dibutuhkan 7 lambang ratusan, 5 lambang puluhan, dan 5 lambang satuan; sesudah itu nilai bilangan adalah jumlah seluruh lambang, 700 + 50 + 5 = 755, tanpa bergantung pada urutan letaknya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur penjumlahan berulang mengikuti alur pengerjaan contohnya sendiri: mula-mula dibutuhkan 7 lambang ratusan, 5 lambang puluhan, dan 5 lambang satuan; sesudah itu nilai bilangan adalah jumlah seluruh lambang, 700 + 50 + 5 = 755, tanpa bergantung pada urutan letaknya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Pada subbab Mengenal penjumlahan berulang (Bab 10C, bab “Angka Mesir dan Yunani”), pembaca diajak menelaah latihan “bilangan berapa yang ditulis dengan 7 lambang ratusan, 6 puluhan, dan 5 satuan?” hingga memperoleh 765, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 755 dengan lambang Mesir. Pengerjaan: dibutuhkan 7 lambang ratusan, 5 lambang puluhan, dan 5 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 700 + 50 + 5 = 755, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 7 lambang ratusan, 6 puluhan, dan 5 satuan? Kunci: 765. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Sari di kelas seusai pelajaran menghadapi keadaan ini: tuliskan 767 dengan lambang Mesir. Pengerjaan: dibutuhkan 7 lambang ratusan, 6 lambang puluhan, dan 7 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 700 + 60 + 7 = 767, tanpa bergantung pada urutan letaknya. Keadaan keseharian semacam itu sengaja dipilih agar penjumlahan berulang terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: tuliskan 755 dengan lambang Mesir. Pengerjaan: dibutuhkan 7 lambang ratusan, 5 lambang puluhan, dan 5 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 700 + 50 + 5 = 755, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 7 lambang ratusan, 6 puluhan, dan 5 satuan? Kunci: 765.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas penjumlahan berulang; kelanjutannya pada "Kelemahan sistem" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas penjumlahan berulang; kelanjutannya pada "Kelemahan sistem" dibiarkan untuk subbab sesudahnya. Pada subbab Mengenal penjumlahan berulang (Bab 10C, bab “Angka Mesir dan Yunani”), pembaca diajak menelaah latihan “bilangan berapa yang ditulis dengan 7 lambang ratusan, 6 puluhan, dan 5 satuan?” hingga memperoleh 765, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Nilai lambang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Kelemahan sistem". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Sesudah "Nilai lambang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Kelemahan sistem". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Pada subbab Mengenal penjumlahan berulang (Bab 10C, bab “Angka Mesir dan Yunani”), pembaca diajak menelaah latihan “bilangan berapa yang ditulis dengan 7 lambang ratusan, 6 puluhan, dan 5 satuan?” hingga memperoleh 765, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Kelemahan sistem</h3></summary>
+  <summary><h3>D. Mengenal kelemahan sistem</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1617,7 +1617,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kelemahan sistem mengikuti alur pengerjaan contohnya sendiri: mula-mula dibutuhkan 3 lambang ratusan, 6 lambang puluhan, dan 6 lambang satuan; sesudah itu nilai bilangan adalah jumlah seluruh lambang, 300 + 60 + 6 = 366, tanpa bergantung pada urutan letaknya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 366 dengan lambang Mesir. Pengerjaan: dibutuhkan 3 lambang ratusan, 6 lambang puluhan, dan 6 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 300 + 60 + 6 = 366, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 3 lambang ratusan, 7 puluhan, dan 6 satuan? Kunci: 376. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan 366 dengan lambang Mesir. Pengerjaan: dibutuhkan 3 lambang ratusan, 6 lambang puluhan, dan 6 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 300 + 60 + 6 = 366, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 3 lambang ratusan, 7 puluhan, dan 6 satuan? Kunci: 376.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya kelemahan sistem. Materi "Membandingkan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1646,7 +1646,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan membandingkan berjalan runtut: diawali dibutuhkan 2 lambang ratusan, 4 lambang puluhan, dan 5 lambang satuan; diteruskan nilai bilangan adalah jumlah seluruh lambang, 200 + 40 + 5 = 245, tanpa bergantung pada urutan letaknya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 245 dengan lambang Mesir. Pengerjaan: dibutuhkan 2 lambang ratusan, 4 lambang puluhan, dan 5 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 200 + 40 + 5 = 245, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 2 lambang ratusan, 5 puluhan, dan 5 satuan? Kunci: 255. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 2, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: tuliskan 245 dengan lambang Mesir. Pengerjaan: dibutuhkan 2 lambang ratusan, 4 lambang puluhan, dan 5 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 200 + 40 + 5 = 245, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 2 lambang ratusan, 5 puluhan, dan 5 satuan? Kunci: 255.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas membandingkan; kelanjutannya pada "penerapan Lambang gambar pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1658,7 +1658,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Lambang gambar pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Lambang gambar pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1675,7 +1675,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur penerapan Lambang gambar pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula dibutuhkan 3 lambang ratusan, 6 lambang puluhan, dan 7 lambang satuan; sesudah itu nilai bilangan adalah jumlah seluruh lambang, 300 + 60 + 7 = 367, tanpa bergantung pada urutan letaknya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 367 dengan lambang Mesir. Pengerjaan: dibutuhkan 3 lambang ratusan, 6 lambang puluhan, dan 7 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 300 + 60 + 7 = 367, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 3 lambang ratusan, 7 puluhan, dan 7 satuan? Kunci: 377. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan 367 dengan lambang Mesir. Pengerjaan: dibutuhkan 3 lambang ratusan, 6 lambang puluhan, dan 7 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 300 + 60 + 7 = 367, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 3 lambang ratusan, 7 puluhan, dan 7 satuan? Kunci: 377.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya penerapan Lambang gambar pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Lambang gambar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1687,7 +1687,7 @@
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Lambang gambar</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Lambang gambar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1704,7 +1704,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pemeriksaan hasil pekerjaan tentang Lambang gambar, langkah yang dilatih ialah: dibutuhkan 3 lambang ratusan, 5 lambang puluhan, dan 7 lambang satuan; dilanjutkan nilai bilangan adalah jumlah seluruh lambang, 300 + 50 + 7 = 357, tanpa bergantung pada urutan letaknya; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tuliskan 357 dengan lambang Mesir. Pengerjaan: dibutuhkan 3 lambang ratusan, 5 lambang puluhan, dan 7 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 300 + 50 + 7 = 357, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 3 lambang ratusan, 6 puluhan, dan 7 satuan? Kunci: 367. Latihan memakai bilangan lain, antara lain 7 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: tuliskan 357 dengan lambang Mesir. Pengerjaan: dibutuhkan 3 lambang ratusan, 5 lambang puluhan, dan 7 lambang satuan; nilai bilangan adalah jumlah seluruh lambang, 300 + 50 + 7 = 357, tanpa bergantung pada urutan letaknya. Latihan: bilangan berapa yang ditulis dengan 3 lambang ratusan, 6 puluhan, dan 7 satuan? Kunci: 367.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Lambang gambar; sambungan materinya diteruskan pada bab berikutnya, "Sistem basis dua".</p>
   <h4>Keterkaitan</h4>
@@ -1721,7 +1721,7 @@
 <p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui lambang 0 dan 1; Mengubah desimal ke biner; Mengubah biner ke desimal; Contoh bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sistem basis dua sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Lambang 0 dan 1</h3></summary>
+  <summary><h3>A. Mengenal lambang 0 dan 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1738,7 +1738,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada lambang 0 dan 1 dapat dibaca dari contoh: pertama 35 = 32 + 0 + 2 + 1 menurut pangkat dua, sehingga lambangnya 100011; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 35 ke biner. Pengerjaan: 35 = 32 + 0 + 2 + 1 menurut pangkat dua, sehingga lambangnya 100011. Latihan: ubah 38 ke biner. Kunci: 100110. Angka 3 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: ubah 35 ke biner. Pengerjaan: 35 = 32 + 0 + 2 + 1 menurut pangkat dua, sehingga lambangnya 100011. Latihan: ubah 38 ke biner. Kunci: 100110.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas lambang 0 dan 1; kelanjutannya pada "Mengubah desimal ke biner" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1767,7 +1767,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengubah desimal ke biner, langkah yang dilatih ialah: 43 = 40 + 0 + 2 + 1 menurut pangkat dua, sehingga lambangnya 101011; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 43 ke biner. Pengerjaan: 43 = 40 + 0 + 2 + 1 menurut pangkat dua, sehingga lambangnya 101011. Latihan: ubah 46 ke biner. Kunci: 101110. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: ubah 43 ke biner. Pengerjaan: 43 = 40 + 0 + 2 + 1 menurut pangkat dua, sehingga lambangnya 101011. Latihan: ubah 46 ke biner. Kunci: 101110.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengubah desimal ke biner. Materi "Mengubah biner ke desimal" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1796,7 +1796,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengubah biner ke desimal, langkah yang dilatih ialah: 25 = 24 + 0 + 0 + 1 menurut pangkat dua, sehingga lambangnya 11001; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 25 ke biner. Pengerjaan: 25 = 24 + 0 + 0 + 1 menurut pangkat dua, sehingga lambangnya 11001. Latihan: ubah 28 ke biner. Kunci: 11100. Angka 9 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: ubah 25 ke biner. Pengerjaan: 25 = 24 + 0 + 0 + 1 menurut pangkat dua, sehingga lambangnya 11001. Latihan: ubah 28 ke biner. Kunci: 11100.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengubah biner ke desimal. Materi "Contoh bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1808,7 +1808,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Contoh bilangan</h3></summary>
+  <summary><h3>D. Mengenal contoh bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1825,7 +1825,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada contoh bilangan dapat dibaca dari contoh: pertama 48 = 48 + 0 + 0 + 0 menurut pangkat dua, sehingga lambangnya 110000; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 48 ke biner. Pengerjaan: 48 = 48 + 0 + 0 + 0 menurut pangkat dua, sehingga lambangnya 110000. Latihan: ubah 51 ke biner. Kunci: 110011. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: ubah 48 ke biner. Pengerjaan: 48 = 48 + 0 + 0 + 0 menurut pangkat dua, sehingga lambangnya 110000. Latihan: ubah 51 ke biner. Kunci: 110011.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya contoh bilangan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1837,7 +1837,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil lambang 0 dan 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1854,7 +1854,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 53 = 48 + 4 + 0 + 1 menurut pangkat dua, sehingga lambangnya 110101; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 53 ke biner. Pengerjaan: 53 = 48 + 4 + 0 + 1 menurut pangkat dua, sehingga lambangnya 110101. Latihan: ubah 56 ke biner. Kunci: 111000. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: ubah 53 ke biner. Pengerjaan: 53 = 48 + 4 + 0 + 1 menurut pangkat dua, sehingga lambangnya 110101. Latihan: ubah 56 ke biner. Kunci: 111000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Basis delapan dan enam belas".</p>
   <h4>Keterkaitan</h4>
@@ -1888,7 +1888,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk mengubah ke desimal, langkah yang dilatih ialah: 183 = 11×16 + 7, lambang untuk 11 dan 7 pada heksadesimal menghasilkan B7; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 183 ke basis enam belas. Pengerjaan: 183 = 11×16 + 7, lambang untuk 11 dan 7 pada heksadesimal menghasilkan B7. Latihan: ubah 200 ke basis enam belas. Kunci: C8. Angka 7 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: ubah 183 ke basis enam belas. Pengerjaan: 183 = 11×16 + 7, lambang untuk 11 dan 7 pada heksadesimal menghasilkan B7. Latihan: ubah 200 ke basis enam belas. Kunci: C8.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya mengubah ke desimal. Materi "Contoh bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1900,7 +1900,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Contoh bilangan</h3></summary>
+  <summary><h3>B. Mengenal contoh bilangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1917,7 +1917,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk contoh bilangan, langkah yang dilatih ialah: 136 = 8×16 + 8, lambang untuk 8 dan 8 pada heksadesimal menghasilkan 88; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 136 ke basis enam belas. Pengerjaan: 136 = 8×16 + 8, lambang untuk 8 dan 8 pada heksadesimal menghasilkan 88. Latihan: ubah 153 ke basis enam belas. Kunci: 99. Latihan memakai bilangan lain, antara lain 8 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: ubah 136 ke basis enam belas. Pengerjaan: 136 = 8×16 + 8, lambang untuk 8 dan 8 pada heksadesimal menghasilkan 88. Latihan: ubah 153 ke basis enam belas. Kunci: 99.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya contoh bilangan. Materi "Kegunaan pada komputer" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1929,7 +1929,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Kegunaan pada komputer</h3></summary>
+  <summary><h3>C. Mengenal kegunaan pada komputer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1946,7 +1946,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kegunaan pada komputer, langkah yang dilatih ialah: 165 = 10×16 + 5, lambang untuk 10 dan 5 pada heksadesimal menghasilkan A5; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 165 ke basis enam belas. Pengerjaan: 165 = 10×16 + 5, lambang untuk 10 dan 5 pada heksadesimal menghasilkan A5. Latihan: ubah 182 ke basis enam belas. Kunci: B6. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: ubah 165 ke basis enam belas. Pengerjaan: 165 = 10×16 + 5, lambang untuk 10 dan 5 pada heksadesimal menghasilkan A5. Latihan: ubah 182 ke basis enam belas. Kunci: B6.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kegunaan pada komputer; kelanjutannya pada "Memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1956,7 +1956,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Memeriksa hasil mengubah ke desimal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -1973,7 +1973,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 70 = 4×16 + 6, lambang untuk 4 dan 6 pada heksadesimal menghasilkan 46; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 70 ke basis enam belas. Pengerjaan: 70 = 4×16 + 6, lambang untuk 4 dan 6 pada heksadesimal menghasilkan 46. Latihan: ubah 87 ke basis enam belas. Kunci: 57. Latihan memakai bilangan lain, antara lain 6 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: ubah 70 ke basis enam belas. Pengerjaan: 70 = 4×16 + 6, lambang untuk 4 dan 6 pada heksadesimal menghasilkan 46. Latihan: ubah 87 ke basis enam belas. Kunci: 57.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -1983,7 +1983,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang mengubah ke desimal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2000,7 +2000,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur menulis kesimpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula 117 = 7×16 + 5, lambang untuk 7 dan 5 pada heksadesimal menghasilkan 75; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 117 ke basis enam belas. Pengerjaan: 117 = 7×16 + 5, lambang untuk 7 dan 5 pada heksadesimal menghasilkan 75. Latihan: ubah 134 ke basis enam belas. Kunci: 86. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: ubah 117 ke basis enam belas. Pengerjaan: 117 = 7×16 + 5, lambang untuk 7 dan 5 pada heksadesimal menghasilkan 75. Latihan: ubah 134 ke basis enam belas. Kunci: 86.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Mengubah ke desimal pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2010,7 +2010,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Mengubah ke desimal pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Mengubah ke desimal pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2027,7 +2027,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada penerapan Mengubah ke desimal pada soal sehari-hari dapat dibaca dari contoh: pertama 148 = 9×16 + 4, lambang untuk 9 dan 4 pada heksadesimal menghasilkan 94; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah 148 ke basis enam belas. Pengerjaan: 148 = 9×16 + 4, lambang untuk 9 dan 4 pada heksadesimal menghasilkan 94. Latihan: ubah 165 ke basis enam belas. Kunci: A5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 7 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: ubah 148 ke basis enam belas. Pengerjaan: 148 = 9×16 + 4, lambang untuk 9 dan 4 pada heksadesimal menghasilkan 94. Latihan: ubah 165 ke basis enam belas. Kunci: A5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penerapan Mengubah ke desimal pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Mengapa basis sepuluh dipakai".</p>
   <h4>Keterkaitan</h4>
@@ -2046,7 +2046,7 @@
 <p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui sepuluh jari; Kesepakatan sejarah; Kemudahan menghitung; Contoh penerapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengapa basis sepuluh dipakai sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Sepuluh jari</h3></summary>
+  <summary><h3>A. Mengenal sepuluh jari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2063,19 +2063,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk sepuluh jari, langkah yang dilatih ialah: nilai tempatnya pangkat tiga; dilanjutkan lambang itu bernilai 34 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1021 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 34 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 37 ke basis tiga. Kunci: 1101. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah lambang 1021 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 34 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 37 ke basis tiga. Kunci: 1101.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya sepuluh jari. Materi "Kesepakatan sejarah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Kesepakatan sejarah". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap tergelincir saat sepuluh jari karena membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  <p>Pembaca kerap tergelincir saat sepuluh jari karena membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Kesepakatan sejarah</h3></summary>
+  <summary><h3>B. Mengenal kesepakatan sejarah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2088,21 +2088,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Angka nol memungkinkan tempat kosong tetap tercatat pada sistem posisional. Dalam subbab ini pengertian tersebut difokuskan pada kesepakatan sejarah: Ilustrasinya, lambang 2012 basis tiga bernilai 59 desimal. Sisi khas kesepakatan sejarah tampak ketika lambang 1220 basis tiga bernilai 51 desimal. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Angka nol memungkinkan tempat kosong tetap tercatat pada sistem posisional. Dalam subbab ini pengertian tersebut difokuskan pada kesepakatan sejarah: Ilustrasinya, lambang 2012 basis tiga bernilai 59 desimal. Sisi khas kesepakatan sejarah tampak ketika lambang 1220 basis tiga bernilai 51 desimal. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pada subbab Mengenal kesepakatan sejarah (Bab 13B, bab “Mengapa basis sepuluh dipakai”), pembaca diajak menelaah latihan “ubah 36 ke basis tiga” hingga memperoleh 1100, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kesepakatan sejarah, langkah yang dilatih ialah: nilai tempatnya pangkat tiga; dilanjutkan lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk kesepakatan sejarah, langkah yang dilatih ialah: nilai tempatnya pangkat tiga; dilanjutkan lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Pada subbab Mengenal kesepakatan sejarah (Bab 13B, bab “Mengapa basis sepuluh dipakai”), pembaca diajak menelaah latihan “ubah 36 ke basis tiga” hingga memperoleh 1100, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1020 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 36 ke basis tiga. Kunci: 1100. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bacalah lambang 1020 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 36 ke basis tiga. Kunci: 1100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas kesepakatan sejarah; kelanjutannya pada "Kemudahan menghitung" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas kesepakatan sejarah; kelanjutannya pada "Kemudahan menghitung" dibiarkan untuk subbab sesudahnya. Pada subbab Mengenal kesepakatan sejarah (Bab 13B, bab “Mengapa basis sepuluh dipakai”), pembaca diajak menelaah latihan “ubah 36 ke basis tiga” hingga memperoleh 1100, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Sepuluh jari" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Kemudahan menghitung". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "Sepuluh jari" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Kemudahan menghitung". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Pada subbab Mengenal kesepakatan sejarah (Bab 13B, bab “Mengapa basis sepuluh dipakai”), pembaca diajak menelaah latihan “ubah 36 ke basis tiga” hingga memperoleh 1100, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Kemudahan menghitung</h3></summary>
+  <summary><h3>C. Mengenal kemudahan menghitung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2119,19 +2119,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kemudahan menghitung mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai tempatnya pangkat tiga; sesudah itu lambang itu bernilai 49 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1211 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 49 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 52 ke basis tiga. Kunci: 1221. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah lambang 1211 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 49 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 52 ke basis tiga. Kunci: 1221.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada kemudahan menghitung; pokok "Contoh penerapan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Kesepakatan sejarah" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh penerapan". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab kemudahan menghitung adalah membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab kemudahan menghitung adalah membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Contoh penerapan</h3></summary>
+  <summary><h3>D. Mengenal contoh penerapan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2148,19 +2148,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan contoh penerapan berjalan runtut: diawali nilai tempatnya pangkat tiga; diteruskan lambang itu bernilai 51 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1220 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 51 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 54 ke basis tiga. Kunci: 2000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 8 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: bacalah lambang 1220 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 51 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 54 ke basis tiga. Kunci: 2000.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada contoh penerapan; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Kemudahan menghitung", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis kesimpulan". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat contoh penerapan ialah membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat contoh penerapan ialah membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang sepuluh jari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2177,7 +2177,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali nilai tempatnya pangkat tiga; diteruskan lambang itu bernilai 23 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 212 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 23 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 26 ke basis tiga. Kunci: 222. Angka 5 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah lambang 212 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 23 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 26 ke basis tiga. Kunci: 222.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis kesimpulan; sambungan materinya diteruskan pada bab berikutnya, "Nilai tempat posisional".</p>
   <h4>Keterkaitan</h4>
@@ -2194,7 +2194,7 @@
 <p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui arti posisi angka; Peran basis; Peran angka nol; Contoh pada basis berbeda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat posisional sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Arti posisi angka</h3></summary>
+  <summary><h3>A. Mengenal arti posisi angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2211,7 +2211,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan arti posisi angka berjalan runtut: diawali nilai tempatnya pangkat tiga; diteruskan lambang itu bernilai 25 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 221 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 25 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 28 ke basis tiga. Kunci: 1001. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di taman dekat rumah, Sinta menjumpai persoalan berikut: bacalah lambang 2100 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 63 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: bacalah lambang 221 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 25 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 28 ke basis tiga. Kunci: 1001. Di taman dekat rumah, Sinta menjumpai persoalan berikut: bacalah lambang 2100 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 63 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas arti posisi angka; kelanjutannya pada "Peran basis" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2221,7 +2221,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Peran basis</h3></summary>
+  <summary><h3>B. Mengenal peran basis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2238,7 +2238,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada peran basis dapat dibaca dari contoh: pertama nilai tempatnya pangkat tiga; berikutnya lambang itu bernilai 60 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 2020 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 60 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 63 ke basis tiga. Kunci: 2100. Angka 6 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah lambang 2020 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 60 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 63 ke basis tiga. Kunci: 2100.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya peran basis. Materi "Peran angka nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2248,7 +2248,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Peran angka nol</h3></summary>
+  <summary><h3>C. Mengenal peran angka nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2265,7 +2265,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur peran angka nol mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai tempatnya pangkat tiga; sesudah itu lambang itu bernilai 59 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 2012 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 59 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 62 ke basis tiga. Kunci: 2022. Latihan memakai bilangan lain, antara lain 5 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
+  <p>Contoh: bacalah lambang 2012 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 59 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 62 ke basis tiga. Kunci: 2022.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas peran angka nol; kelanjutannya pada "Contoh pada basis berbeda" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2275,7 +2275,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Contoh pada basis berbeda</h3></summary>
+  <summary><h3>D. Mengenal contoh pada basis berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2288,21 +2288,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Angka nol memungkinkan tempat kosong tetap tercatat pada sistem posisional. Dalam subbab ini pengertian tersebut difokuskan pada contoh pada basis berbeda: Ilustrasinya, lambang 1021 basis tiga bernilai 34 desimal.</p>
+  <p>Angka nol memungkinkan tempat kosong tetap tercatat pada sistem posisional. Dalam subbab ini pengertian tersebut difokuskan pada contoh pada basis berbeda: Ilustrasinya, lambang 1021 basis tiga bernilai 34 desimal. Fokus subbab Mengenal contoh pada basis berbeda (Bab 14D, bab “Nilai tempat posisional”) adalah menguji latihan “ubah 51 ke basis tiga” dengan kunci 1220; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada contoh pada basis berbeda dapat dibaca dari contoh: pertama nilai tempatnya pangkat tiga; berikutnya lambang itu bernilai 48 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada contoh pada basis berbeda dapat dibaca dari contoh: pertama nilai tempatnya pangkat tiga; berikutnya lambang itu bernilai 48 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Fokus subbab Mengenal contoh pada basis berbeda (Bab 14D, bab “Nilai tempat posisional”) adalah menguji latihan “ubah 51 ke basis tiga” dengan kunci 1220; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1210 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 48 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 51 ke basis tiga. Kunci: 1220. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: bacalah lambang 1210 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 48 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 51 ke basis tiga. Kunci: 1220.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada contoh pada basis berbeda; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+  <p>Pembahasan berhenti pada contoh pada basis berbeda; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini. Fokus subbab Mengenal contoh pada basis berbeda (Bab 14D, bab “Nilai tempat posisional”) adalah menguji latihan “ubah 51 ke basis tiga” dengan kunci 1220; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "Peran angka nol" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "Peran angka nol" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Fokus subbab Mengenal contoh pada basis berbeda (Bab 14D, bab “Nilai tempat posisional”) adalah menguji latihan “ubah 51 ke basis tiga” dengan kunci 1220; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil</h3></summary>
+  <summary><h3>E. Memeriksa hasil arti posisi angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2319,7 +2319,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai tempatnya pangkat tiga; sesudah itu lambang itu bernilai 58 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 2011 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 58 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 61 ke basis tiga. Kunci: 2021. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah lambang 2011 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 58 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 61 ke basis tiga. Kunci: 2021.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "penerapan Arti posisi angka pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2329,7 +2329,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Arti posisi angka pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Arti posisi angka pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2346,19 +2346,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan penerapan Arti posisi angka pada soal sehari-hari berjalan runtut: diawali nilai tempatnya pangkat tiga; diteruskan lambang itu bernilai 25 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 221 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 25 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 28 ke basis tiga. Kunci: 1001. Latihan memakai bilangan lain, antara lain 7 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Andi di taman dekat rumah menghadapi keadaan ini: bacalah lambang 1200 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 45 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Arti posisi angka pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: bacalah lambang 221 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 25 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 28 ke basis tiga. Kunci: 1001.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas penerapan Arti posisi angka pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Arti posisi angka" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Arti posisi angka". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Arti posisi angka pada soal sehari-hari adalah membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab penerapan Arti posisi angka pada soal sehari-hari adalah membaca nilai tempat basis lain dengan pangkat sepuluh seperti pada desimal. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti posisi angka</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Arti posisi angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2375,7 +2375,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pemeriksaan hasil pekerjaan tentang Arti posisi angka, langkah yang dilatih ialah: nilai tempatnya pangkat tiga; dilanjutkan lambang itu bernilai 35 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1022 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 35 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 38 ke basis tiga. Kunci: 1102. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah lambang 1022 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 35 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 38 ke basis tiga. Kunci: 1102.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Arti posisi angka; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan beberapa sistem".</p>
   <h4>Keterkaitan</h4>
@@ -2392,7 +2392,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui kecepatan berhitung; Peran nol; Sistem posisional; Contoh bilangan sama. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan beberapa sistem sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Kecepatan berhitung</h3></summary>
+  <summary><h3>A. Mengenal kecepatan berhitung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2409,19 +2409,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kecepatan berhitung mengikuti alur pengerjaan contohnya sendiri: mula-mula desimal menulisnya 23 memakai nilai tempat basis sepuluh; sesudah itu Romawi menulisnya XXIII dengan menjumlahkan lambang; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 23 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 23 memakai nilai tempat basis sepuluh; Romawi menulisnya XXIII dengan menjumlahkan lambang; biner menulisnya 10111 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 29 dalam angka Romawi dan biner. Kunci: XXIX dan 11101. Angka 6 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari taman dekat rumah yang melibatkan Putri: nyatakan bilangan 27 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 27 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVII dengan menjumlahkan lambang; biner menulisnya 11011 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Keadaan tambahan ini memperlihatkan bahwa kecepatan berhitung bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Lala di halaman sekolah: nyatakan bilangan 27 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 27 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVII dengan menjumlahkan lambang; biner menulisnya 11011 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang kecepatan berhitung tanpa bantuan lambang contoh utama.</p>
+  <p>Contoh: nyatakan bilangan 23 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 23 memakai nilai tempat basis sepuluh; Romawi menulisnya XXIII dengan menjumlahkan lambang; biner menulisnya 10111 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 29 dalam angka Romawi dan biner. Kunci: XXIX dan 11101. Satu lagi keadaan dari taman dekat rumah yang melibatkan Putri: nyatakan bilangan 27 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 27 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVII dengan menjumlahkan lambang; biner menulisnya 11011 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Keadaan tambahan ini memperlihatkan bahwa kecepatan berhitung bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas kecepatan berhitung; kelanjutannya pada "Peran nol" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Peran nol". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat kecepatan berhitung ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat kecepatan berhitung ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Peran nol</h3></summary>
+  <summary><h3>B. Mengenal peran nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2438,19 +2438,19 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan pengerjaan pada peran nol dapat dibaca dari contoh: pertama desimal menulisnya 26 memakai nilai tempat basis sepuluh; berikutnya Romawi menulisnya XXVI dengan menjumlahkan lambang; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 26 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 26 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVI dengan menjumlahkan lambang; biner menulisnya 11010 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 32 dalam angka Romawi dan biner. Kunci: XXXII dan 100000. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 5 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: nyatakan bilangan 26 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 26 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVI dengan menjumlahkan lambang; biner menulisnya 11010 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 32 dalam angka Romawi dan biner. Kunci: XXXII dan 100000.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya peran nol. Materi "Sistem posisional" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
   <p>Sesudah "Kecepatan berhitung", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Sistem posisional". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat peran nol ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat peran nol ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Sistem posisional</h3></summary>
+  <summary><h3>C. Mengenal sistem posisional</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2463,21 +2463,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami sistem posisional, pengertian pokok membandingkan beberapa sistem perlu ditegaskan lebih dulu. Sistem penulisan bilangan adalah kesepakatan lambang dan aturan nilai yang dipakai suatu masyarakat untuk menyatakan banyak. Ilustrasinya, bilangan 12 dapat ditulis XII dengan lambang Romawi.</p>
+  <p>Untuk memahami sistem posisional, pengertian pokok membandingkan beberapa sistem perlu ditegaskan lebih dulu. Sistem penulisan bilangan adalah kesepakatan lambang dan aturan nilai yang dipakai suatu masyarakat untuk menyatakan banyak. Ilustrasinya, bilangan 12 dapat ditulis XII dengan lambang Romawi. Khusus subbab Mengenal sistem posisional (Bab 15C, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “ubah 36 ke basis tiga” yang kunci akhirnya 1100; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur sistem posisional mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai tempatnya pangkat tiga; sesudah itu lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
+  <p>Prosedur sistem posisional mengikuti alur pengerjaan contohnya sendiri: mula-mula nilai tempatnya pangkat tiga; sesudah itu lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai. Khusus subbab Mengenal sistem posisional (Bab 15C, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “ubah 36 ke basis tiga” yang kunci akhirnya 1100; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1020 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 36 ke basis tiga. Kunci: 1100. Angka 6 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
+  <p>Contoh: bacalah lambang 1020 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 33 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 36 ke basis tiga. Kunci: 1100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas sistem posisional; kelanjutannya pada "Contoh bilangan sama" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas sistem posisional; kelanjutannya pada "Contoh bilangan sama" dibiarkan untuk subbab sesudahnya. Khusus subbab Mengenal sistem posisional (Bab 15C, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “ubah 36 ke basis tiga” yang kunci akhirnya 1100; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menyambung "Peran nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh bilangan sama". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Subbab ini menyambung "Peran nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh bilangan sama". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Khusus subbab Mengenal sistem posisional (Bab 15C, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “ubah 36 ke basis tiga” yang kunci akhirnya 1100; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>D. Contoh bilangan sama</h3></summary>
+  <summary><h3>D. Mengenal contoh bilangan sama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2504,7 +2504,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Menulis kesimpulan</h3></summary>
+  <summary><h3>E. Menulis kesimpulan tentang kecepatan berhitung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2531,7 +2531,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Kecepatan berhitung pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Kecepatan berhitung pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2544,17 +2544,17 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk memahami penerapan Kecepatan berhitung pada soal sehari-hari, pengertian pokok membandingkan beberapa sistem perlu ditegaskan lebih dulu. Sistem penulisan bilangan adalah kesepakatan lambang dan aturan nilai yang dipakai suatu masyarakat untuk menyatakan banyak. Ilustrasinya, bilangan 10 dapat ditulis X dengan lambang Romawi. Sisi khas penerapan Kecepatan berhitung pada soal sehari-hari tampak ketika bilangan 14 dapat ditulis XIV dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: bilangan 16 dapat ditulis XVI dengan lambang Romawi. Dari gambaran itu pembaca melihat wujud nyata penerapan Kecepatan berhitung pada soal sehari-hari dalam bab ini. Catatan pembeda subbab ini: bilangan 9 dapat ditulis IX dengan lambang Romawi; gambaran itu menegaskan sisi penerapan Kecepatan berhitung pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
+  <p>Untuk memahami penerapan Kecepatan berhitung pada soal sehari-hari, pengertian pokok membandingkan beberapa sistem perlu ditegaskan lebih dulu. Sistem penulisan bilangan adalah kesepakatan lambang dan aturan nilai yang dipakai suatu masyarakat untuk menyatakan banyak. Ilustrasinya, bilangan 10 dapat ditulis X dengan lambang Romawi. Sisi khas penerapan Kecepatan berhitung pada soal sehari-hari tampak ketika bilangan 14 dapat ditulis XIV dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: bilangan 16 dapat ditulis XVI dengan lambang Romawi. Dari gambaran itu pembaca melihat wujud nyata penerapan Kecepatan berhitung pada soal sehari-hari dalam bab ini. Catatan pembeda subbab ini: bilangan 9 dapat ditulis IX dengan lambang Romawi; gambaran itu menegaskan sisi penerapan Kecepatan berhitung pada soal sehari-hari yang tidak ditekankan subbab lain. Khusus subbab Menerapkan Kecepatan berhitung pada soal sehari-hari (Bab 15F, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “tuliskan 23 dalam angka Romawi dan biner” yang kunci akhirnya XXIII dan 10111; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk penerapan Kecepatan berhitung pada soal sehari-hari, langkah yang dilatih ialah: desimal menulisnya 17 memakai nilai tempat basis sepuluh; dilanjutkan Romawi menulisnya XVII dengan menjumlahkan lambang; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
+  <p>Untuk penerapan Kecepatan berhitung pada soal sehari-hari, langkah yang dilatih ialah: desimal menulisnya 17 memakai nilai tempat basis sepuluh; dilanjutkan Romawi menulisnya XVII dengan menjumlahkan lambang; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan. Khusus subbab Menerapkan Kecepatan berhitung pada soal sehari-hari (Bab 15F, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “tuliskan 23 dalam angka Romawi dan biner” yang kunci akhirnya XXIII dan 10111; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 17 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 17 memakai nilai tempat basis sepuluh; Romawi menulisnya XVII dengan menjumlahkan lambang; biner menulisnya 10001 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 23 dalam angka Romawi dan biner. Kunci: XXIII dan 10111. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal. Di kelas seusai pelajaran, Bagas menjumpai persoalan berikut: nyatakan bilangan 17 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 17 memakai nilai tempat basis sepuluh; Romawi menulisnya XVII dengan menjumlahkan lambang; biner menulisnya 10001 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di dapur rumah, Lala menjumpai persoalan berikut: nyatakan bilangan 20 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 20 memakai nilai tempat basis sepuluh; Romawi menulisnya XX dengan menjumlahkan lambang; biner menulisnya 10100 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: nyatakan bilangan 17 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 17 memakai nilai tempat basis sepuluh; Romawi menulisnya XVII dengan menjumlahkan lambang; biner menulisnya 10001 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 23 dalam angka Romawi dan biner. Kunci: XXIII dan 10111. Di kelas seusai pelajaran, Bagas menjumpai persoalan berikut: nyatakan bilangan 17 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 17 memakai nilai tempat basis sepuluh; Romawi menulisnya XVII dengan menjumlahkan lambang; biner menulisnya 10001 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di dapur rumah, Lala menjumpai persoalan berikut: nyatakan bilangan 20 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 20 memakai nilai tempat basis sepuluh; Romawi menulisnya XX dengan menjumlahkan lambang; biner menulisnya 10100 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada penerapan Kecepatan berhitung pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim konversi".</p>
+  <p>Pembahasan berhenti pada penerapan Kecepatan berhitung pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim konversi". Khusus subbab Menerapkan Kecepatan berhitung pada soal sehari-hari (Bab 15F, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “tuliskan 23 dalam angka Romawi dan biner” yang kunci akhirnya XXIII dan 10111; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim konversi". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Sesudah "Menulis kesimpulan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim konversi". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Khusus subbab Menerapkan Kecepatan berhitung pada soal sehari-hari (Bab 15F, bab “Membandingkan beberapa sistem”), penekanannya terletak pada latihan “tuliskan 23 dalam angka Romawi dan biner” yang kunci akhirnya XXIII dan 10111; penekanan ini membedakannya dari subbab lain dalam bab yang sama.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab penerapan Kecepatan berhitung pada soal sehari-hari adalah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab penerapan Kecepatan berhitung pada soal sehari-hari adalah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
@@ -2567,7 +2567,7 @@
 <p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui salah memilih basis; Salah urutan nilai tempat; Lupa menulis nol; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim konversi sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Salah memilih basis</h3></summary>
+  <summary><h3>A. Mengenal salah memilih basis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2584,7 +2584,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan salah memilih basis berjalan runtut: diawali nilai tempatnya pangkat tiga; diteruskan lambang itu bernilai 43 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1121 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 43 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 46 ke basis tiga. Kunci: 1201. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari dapur rumah yang melibatkan Bima: bacalah lambang 1112 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 41 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Keadaan tambahan ini memperlihatkan bahwa salah memilih basis bekerja juga di luar soal bersimbol.</p>
+  <p>Contoh: bacalah lambang 1121 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 43 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 46 ke basis tiga. Kunci: 1201. Satu lagi keadaan dari dapur rumah yang melibatkan Bima: bacalah lambang 1112 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 41 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Keadaan tambahan ini memperlihatkan bahwa salah memilih basis bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah memilih basis; pokok "Salah urutan nilai tempat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2594,7 +2594,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Salah urutan nilai tempat</h3></summary>
+  <summary><h3>B. Mengenal salah urutan nilai tempat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2611,7 +2611,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengerjaan salah urutan nilai tempat berjalan runtut: diawali nilai tempatnya pangkat tiga; diteruskan lambang itu bernilai 34 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bacalah lambang 1021 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 34 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 37 ke basis tiga. Kunci: 1101. Latihan memakai bilangan lain, antara lain 7 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Dedi di kelas seusai pelajaran menghadapi keadaan ini: bacalah lambang 220 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 24 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Keadaan keseharian semacam itu sengaja dipilih agar salah urutan nilai tempat terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: bacalah lambang 1021 pada basis tiga. Pengerjaan: nilai tempatnya pangkat tiga; lambang itu bernilai 34 pada desimal, diperiksa dengan menguadratkan dan mengkalikan tiap angka menurut tempatnya. Latihan: ubah 37 ke basis tiga. Kunci: 1101.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada salah urutan nilai tempat; pokok "Lupa menulis nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2621,7 +2621,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Lupa menulis nol</h3></summary>
+  <summary><h3>C. Mengenal lupa menulis nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2648,7 +2648,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Memeriksa hasil salah memilih basis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2665,7 +2665,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula desimal menulisnya 23 memakai nilai tempat basis sepuluh; sesudah itu Romawi menulisnya XXIII dengan menjumlahkan lambang; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 23 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 23 memakai nilai tempat basis sepuluh; Romawi menulisnya XXIII dengan menjumlahkan lambang; biner menulisnya 10111 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 29 dalam angka Romawi dan biner. Kunci: XXIX dan 11101. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Joko menjumpai persoalan berikut: nyatakan bilangan 23 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 23 memakai nilai tempat basis sepuluh; Romawi menulisnya XXIII dengan menjumlahkan lambang; biner menulisnya 10111 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
+  <p>Contoh: nyatakan bilangan 23 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 23 memakai nilai tempat basis sepuluh; Romawi menulisnya XXIII dengan menjumlahkan lambang; biner menulisnya 10111 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 29 dalam angka Romawi dan biner. Kunci: XXIX dan 11101. Di warung ibu, Joko menjumpai persoalan berikut: nyatakan bilangan 23 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 23 memakai nilai tempat basis sepuluh; Romawi menulisnya XXIII dengan menjumlahkan lambang; biner menulisnya 10111 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
   <p>Wilayah subbab ini hanya memeriksa hasil. Materi "Latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -2675,7 +2675,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Latihan bertingkat</h3></summary>
+  <summary><h3>E. Mengenal latihan bertingkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2732,7 +2732,7 @@
   <h4>Keterkaitan</h4>
   <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menulis tanggal lahir". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Satu jebakan yang perlu diwaspadai saat memilih sistem penulisan ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memilih sistem penulisan ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   
 
   </details>
@@ -2755,7 +2755,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menulis tanggal lahir, langkah yang dilatih ialah: desimal menulisnya 28 memakai nilai tempat basis sepuluh; dilanjutkan Romawi menulisnya XXVIII dengan menjumlahkan lambang; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 28 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 28 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVIII dengan menjumlahkan lambang; biner menulisnya 11100 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 34 dalam angka Romawi dan biner. Kunci: XXXIV dan 100010. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 2 menuntut pengerjaan baru dari awal.</p>
+  <p>Contoh: nyatakan bilangan 28 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 28 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVIII dengan menjumlahkan lambang; biner menulisnya 11100 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 34 dalam angka Romawi dan biner. Kunci: XXXIV dan 100010.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada menulis tanggal lahir; pokok "Menukar dengan teman" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2782,7 +2782,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menukar dengan teman, langkah yang dilatih ialah: desimal menulisnya 27 memakai nilai tempat basis sepuluh; dilanjutkan Romawi menulisnya XXVII dengan menjumlahkan lambang; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 27 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 27 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVII dengan menjumlahkan lambang; biner menulisnya 11011 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 33 dalam angka Romawi dan biner. Kunci: XXXIII dan 100001. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 6, agar ketepatan langkah pembaca teruji.</p>
+  <p>Contoh: nyatakan bilangan 27 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 27 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVII dengan menjumlahkan lambang; biner menulisnya 11011 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 33 dalam angka Romawi dan biner. Kunci: XXXIII dan 100001.</p>
   <h4>Batas Cakupan</h4>
   <p>Yang dibahas tuntas di sini sebatas menukar dengan teman; kelanjutannya pada "Menilai hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
@@ -2815,7 +2815,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Menukar dengan teman" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan di kelas". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan khas subbab menilai hasil adalah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  <p>Kesalahan khas subbab menilai hasil adalah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
   
 
   </details>
@@ -2848,7 +2848,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Memilih sistem penulisan pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Memilih sistem penulisan pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2871,7 +2871,7 @@
   <h4>Keterkaitan</h4>
   <p>Bekal dari "Menyajikan di kelas" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji sistem bilangan". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Memilih sistem penulisan pada soal sehari-hari ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Memilih sistem penulisan pada soal sehari-hari ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
@@ -2884,7 +2884,7 @@
 <p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Romawi, Babilonia, dan Cara Lain Menulis Bilangan" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui soal cepat; Soal konversi; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji sistem bilangan sebagai benang merah bahasannya.</p>
 
   <details>
-  <summary><h3>A. Soal cepat</h3></summary>
+  <summary><h3>A. Mengenal soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2897,21 +2897,21 @@
     <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sistem penulisan bilangan adalah kesepakatan lambang dan aturan nilai yang dipakai suatu masyarakat untuk menyatakan banyak. Tekanan subbab ini ada pada soal cepat: Ilustrasinya, bilangan 18 dapat ditulis XVIII dengan lambang Romawi. Sisi khas soal cepat tampak ketika bilangan 17 dapat ditulis XVII dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas soal cepat tampak ketika bilangan 19 dapat ditulis XIX dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas soal cepat tampak ketika bilangan 16 dapat ditulis XVI dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Sistem penulisan bilangan adalah kesepakatan lambang dan aturan nilai yang dipakai suatu masyarakat untuk menyatakan banyak. Tekanan subbab ini ada pada soal cepat: Ilustrasinya, bilangan 18 dapat ditulis XVIII dengan lambang Romawi. Sisi khas soal cepat tampak ketika bilangan 17 dapat ditulis XVII dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas soal cepat tampak ketika bilangan 19 dapat ditulis XIX dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas soal cepat tampak ketika bilangan 16 dapat ditulis XVI dengan lambang Romawi. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pada subbab Mengenal soal cepat (Bab 18A, bab “Menguji sistem bilangan”), pembaca diajak menelaah latihan “tuliskan 33 dalam angka Romawi dan biner” hingga memperoleh XXXIII dan 100001, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan pengerjaan pada soal cepat dapat dibaca dari contoh: pertama desimal menulisnya 27 memakai nilai tempat basis sepuluh; berikutnya Romawi menulisnya XXVII dengan menjumlahkan lambang; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
+  <p>Urutan pengerjaan pada soal cepat dapat dibaca dari contoh: pertama desimal menulisnya 27 memakai nilai tempat basis sepuluh; berikutnya Romawi menulisnya XXVII dengan menjumlahkan lambang; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah. Pada subbab Mengenal soal cepat (Bab 18A, bab “Menguji sistem bilangan”), pembaca diajak menelaah latihan “tuliskan 33 dalam angka Romawi dan biner” hingga memperoleh XXXIII dan 100001, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nyatakan bilangan 27 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 27 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVII dengan menjumlahkan lambang; biner menulisnya 11011 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 33 dalam angka Romawi dan biner. Kunci: XXXIII dan 100001. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Joko di warung ibu menghadapi keadaan ini: nyatakan bilangan 23 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 23 memakai nilai tempat basis sepuluh; Romawi menulisnya XXIII dengan menjumlahkan lambang; biner menulisnya 10111 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Keadaan keseharian semacam itu sengaja dipilih agar soal cepat terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Fajar di perpustakaan kecil menghadapi keadaan ini: nyatakan bilangan 26 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 26 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVI dengan menjumlahkan lambang; biner menulisnya 11010 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Keadaan keseharian semacam itu sengaja dipilih agar soal cepat terasa dekat dengan pengalaman pembaca.</p>
+  <p>Contoh: nyatakan bilangan 27 dalam tiga cara penulisan. Pengerjaan: desimal menulisnya 27 memakai nilai tempat basis sepuluh; Romawi menulisnya XXVII dengan menjumlahkan lambang; biner menulisnya 11011 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Latihan: tuliskan 33 dalam angka Romawi dan biner. Kunci: XXXIII dan 100001.</p>
   <h4>Batas Cakupan</h4>
-  <p>Yang dibahas tuntas di sini sebatas soal cepat; kelanjutannya pada "Soal konversi" dibiarkan untuk subbab sesudahnya.</p>
+  <p>Yang dibahas tuntas di sini sebatas soal cepat; kelanjutannya pada "Soal konversi" dibiarkan untuk subbab sesudahnya. Pada subbab Mengenal soal cepat (Bab 18A, bab “Menguji sistem bilangan”), pembaca diajak menelaah latihan “tuliskan 33 dalam angka Romawi dan biner” hingga memperoleh XXXIII dan 100001, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Soal konversi". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Soal konversi". Materi ini sejalan dengan Georges Ifrah, *The Universal History of Numbers*, Wiley (2000). Pada subbab Mengenal soal cepat (Bab 18A, bab “Menguji sistem bilangan”), pembaca diajak menelaah latihan “tuliskan 33 dalam angka Romawi dan biner” hingga memperoleh XXXIII dan 100001, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>B. Soal konversi</h3></summary>
+  <summary><h3>B. Mengenal soal konversi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2934,13 +2934,13 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Soal cerita". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal konversi ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada soal konversi ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>C. Soal cerita</h3></summary>
+  <summary><h3>C. Mengenal soal cerita</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3021,7 +3021,7 @@
   </details>
 
   <details>
-  <summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+  <summary><h3>F. Menerapkan Soal cepat pada soal sehari-hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3044,13 +3044,13 @@
   <h4>Keterkaitan</h4>
   <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Soal cepat". Sumber belajar yang sejalan: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah mengira semua peradaban memakai nilai tempat, padahal banyak sistem kuno bersifat penjumlahan lambang. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   
 
   </details>
 
   <details>
-  <summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
+  <summary><h3>G. Memeriksa hasil pekerjaan tentang Soal cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3069,9 +3069,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di lapangan kampung, Nina diminta menyelesaikan persoalan nyatakan bilangan 22 dalam tiga cara penulisan. Cara ia menyelesaikannya tertulis runtut: desimal menulisnya 22 memakai nilai tempat basis sepuluh; Romawi menulisnya XXII dengan menjumlahkan lambang; biner menulisnya 10110 memakai pangkat dua; ketiganya menyatakan banyak yang sama persis. Sebagai latihan mandiri ia kemudian mengerjakan tuliskan 28 dalam angka Romawi dan biner. Kunci: XXVIII dan 11100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bagian penutup buku ini".</p>
   <h4>Keterkaitan</h4>
-  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
+  <p>Bekal dari "penerapan Soal cepat pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "bagian penutup buku ini". Rujukan pendamping: Georges Ifrah, *The Universal History of Numbers*, Wiley (2000).</p>
   
 
   </details>
