@@ -2049,3 +2049,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Verifikasi Hasil: Uji Dimensi dan Uji Skala</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguji hasil, bukan menghitung ulang. Dua alat dipakai: uji dimensi memeriksa satuan, dan uji skala memeriksa perilaku hasil ketika ukuran benda diubah.</p>
+
+  <details>
+  <summary><h3>A. Uji dimensi pada luas dan volume</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa satuan hasil luas dan volume, lalu menemukan kekeliruan yang tertangkap olehnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan integran dikali satuan diferensial</li>
+    <li>Luas bersatuan kuadrat, volume bersatuan kubik</li>
+    <li>Contoh hasil yang bersatuan salah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji dimensi memeriksa apakah satuan hasil sesuai dengan besaran yang dicari. Hasil luas harus bersatuan kuadrat, dan hasil volume harus bersatuan kubik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa satuan integrannya, lalu periksa satuan diferensialnya, kemudian cocokkan hasilnya, misalnya luas dan volume.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integral panjang busur yang hasilnya bersatuan kuadrat menandakan ada jari-jari yang ikut terintegrasi. Latihan: periksa satuan hasil luas permukaan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas analisis dimensi secara formal; uji ini dipakai sebagai pemeriksaan praktis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi alat pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 uji dimensi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil tanpa memeriksa satuannya, sehingga kekeliruan dimensi lolos.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Uji skala pada luas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai uji skala pada luas, lalu menjelaskan mengapa hasilnya berubah kuadratik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbesaran dengan faktor k</li>
+    <li>Luas berubah sebanding k²</li>
+    <li>Contoh daerah yang diperbesar dua kali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila seluruh ukuran diperbesar dengan faktor k, luas berubah sebanding k². Uji ini menangkap kekeliruan yang membuat luas berubah linear.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung luas aslinya, lalu hitung luas setelah diperbesar, kemudian bandingkan rasionya, misalnya daerah yang diperbesar dua kali.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: luas daerah yang diperbesar dua kali menjadi empat kali, bukan dua kali. Latihan: hitung rasio luas bila faktornya tiga.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perbesaran yang tidak seragam; bentuk itu tidak memenuhi syarat uji skala.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi alat kedua. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 uji skala luas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan luas berubah linear, sehingga hasil yang sebenarnya benar dituduh salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji skala pada volume dan panjang busur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai uji skala pada volume dan panjang busur, lalu membedakan pangkat perubahannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Volume berubah sebanding k³</li>
+    <li>Panjang busur berubah sebanding k</li>
+    <li>Contoh tabung yang diperbesar dua kali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Volume berubah sebanding k³ karena tiga arah ikut diperbesar, sedangkan panjang busur hanya sebanding k karena satu arah. Perbedaan pangkat itu menjadi pemeriksaan yang kuat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan besaran yang dicari, lalu tentukan pangkat perubahannya, kemudian bandingkan hasilnya, misalnya volume tabung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung yang diperbesar dua kali memiliki volume delapan kali, bukan dua kali. Latihan: tentukan rasio panjang busur bila kurva diperbesar tiga kali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perbesaran sebagian arah; bentuk itu mengubah pangkat perubahannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi perluasan uji. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.2 uji skala volume.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pangkat perubahan yang sama untuk luas dan volume, sehingga pemeriksaan menjadi tidak peka.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membaca hasil yang gagal uji</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca tanda kegagalan uji, lalu menelusuri sumber kekeliruannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kegagalan uji sebagai petunjuk, bukan bukti</li>
+    <li>Penelusuran jari-jari, batas, atau penguadratan</li>
+    <li>Contoh hasil yang gagal uji dimensi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kegagalan uji menunjukkan adanya kekeliruan, tetapi kelulusan uji tidak membuktikan hasilnya benar. Penelusuran diarahkan pada unsur jari-jari, batas, dan penguadratan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama jalankan ujinya, lalu telusuri unsur yang paling mungkin keliru, kemudian perbaiki dan uji lagi, misalnya hasil yang gagal uji dimensi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil luas yang bersatuan kubik biasanya berasal dari jari-jari yang ikut diintegrasikan. Latihan: telusuri hasil volume yang gagal uji skala.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penelusuran sistematis melalui tabel; urutan unsur di atas sudah cukup praktis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi langkah penelusuran. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.1 membaca kegagalan uji.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kelulusan satu uji sebagai bukti kebenaran, sehingga kekeliruan lain terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemeriksaan melalui pendekatan sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai pendekatan sederhana sebagai pemeriksaan, lalu membandingkan hasilnya dengan hasil integral.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggantian kurva melengkung oleh garis</li>
+    <li>Selisih hasil sebagai ukuran kewajaran</li>
+    <li>Contoh daerah lengkung dan pendekatan trapesium</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengganti kurva melengkung oleh garis memberi nilai pendekatan yang mudah dihitung. Selisih yang wajar antara kedua hasil menandakan perhitungan integralnya berjalan benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung pendekatannya, lalu hitung integralnya, kemudian bandingkan selisihnya, misalnya daerah lengkung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah di bawah parabola dibandingkan dengan trapesium yang menghubungkan ujung-ujungnya. Latihan: bandingkan pendekatan dan hasil untuk daerah di bawah y = x³ pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas besar selisih yang dianggap wajar; penilaiannya bergantung pada kelengkungan kurvanya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab D dan menjadi pemeriksaan tambahan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 pendekatan sederhana.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima selisih yang sangat besar tanpa memeriksa batas atau metode yang dipakai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: uji yang tidak dapat dipakai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keadaan ketika uji dimensi dan uji skala tidak dapat dipakai, lalu memilih pemeriksaan lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model dengan satuan campuran</li>
+    <li>Benda yang tidak sebangun</li>
+    <li>Pilihan: pemeriksaan numerik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji dimensi dan uji skala memerlukan satuan yang seragam dan bentuk yang sebangun. Bila syarat itu tidak dipenuhi, pemeriksaan numerik menjadi pilihan yang lebih sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa syarat ujinya, lalu pilih pemeriksaan lain bila gagal, kemudian jalankan pemeriksaannya, misalnya model dengan satuan campuran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: model dengan panjang dalam meter dan lebar dalam sentimeter tidak dapat diuji skalanya tanpa konversi. Latihan: tentukan pemeriksaan untuk benda yang tidak sebangun.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan numerik secara rinci; cara itu sudah dibahas pada Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menjadi jembatan ke Bab 14. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 batas uji.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji skala pada benda yang tidak sebangun, sehingga kesimpulannya tidak sah.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Pendahuluan Integrasi Numerik untuk Luas dan Volume</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai integrasi numerik ketika antiturunannya tidak tersedia atau tidak praktis. Aturan titik tengah, trapesium, dan Simpson dipakai sebagai alat hitung, dan ketelitiannya dinyatakan.</p>
+
+  <details>
+  <summary><h3>A. Kapan integrasi numerik diperlukan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memutuskan kapan integrasi numerik diperlukan, lalu memilih alasannya dengan tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran tanpa antiturunan dasar</li>
+    <li>Integran yang antiturunannya terlalu rumit</li>
+    <li>Contoh panjang busur y = x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integrasi numerik diperlukan ketika antiturunannya tidak tersedia atau terlalu rumit untuk dipakai. Keputusan itu diambil setelah pemeriksaan ketersediaan antiturunan, bukan sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa antiturunannya, lalu putuskan perlunya numerik, kemudian pilih aturannya, misalnya panjang busur y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang busur y = x² pada [0, 1] memerlukan numerik karena integran akarnya tidak sederhana. Latihan: putuskan untuk luas permukaan y = x³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integrasi numerik adaptif; bentuk itu menjadi bahan cabang Analisis Numerik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab E dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §8.1 integrasi numerik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai numerik pada integran yang antiturunannya sederhana, sehingga ketelitiannya tidak perlu dikorbankan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Aturan titik tengah dan trapesium pada luas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai aturan titik tengah dan trapesium pada luas daerah, lalu membandingkan ketelitiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Partisi selang menjadi n bagian</li>
+    <li>Selisih kedua aturan pada fungsi melengkung</li>
+    <li>Contoh luas di bawah y = x² pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan titik tengah dan trapesium mendekati luas dengan potongan sederhana. Pada fungsi melengkung, titik tengah dan trapesium memberi hasil dari sisi yang berlawanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi selangnya, lalu hitung setiap aturan, kemudian bandingkan hasilnya, misalnya y = x² pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan n = 4, aturan titik tengah memberi 0,328125 dan trapesium memberi 0,34375, sedangkan nilai sebenarnya 1/3. Latihan: hitung kedua aturan untuk y = x³ pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas galat kedua aturan; batas itu sudah dibahas pada Buku 10 Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 aturan numerik luas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kedua aturan selalu memberi hasil yang sama, sehingga selisihnya tidak diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Aturan Simpson pada volume</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai aturan Simpson pada volume, lalu menjelaskan mengapa ketelitiannya lebih tinggi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Simpson memakai potongan parabola</li>
+    <li>Tepat untuk polinomial berderajat tiga</li>
+    <li>Contoh volume benda putar y = x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan Simpson mendekati integran dengan potongan parabola sehingga jauh lebih teliti daripada trapesium. Aturan itu tepat untuk polinomial berderajat tiga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi selangnya menjadi jumlah genap, lalu hitung dengan Simpson, kemudian bandingkan hasilnya, misalnya volume y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: volume benda putar y = x² pada [0, 1] terhadap sumbu x bernilai π/5, dan Simpson dengan n = 4 memberi taksiran yang sangat dekat. Latihan: hitung volume y = x³ pada [0, 2] dengan Simpson n = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas galat Simpson; batas itu sudah dibahas pada Buku 10 Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 16. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 aturan Simpson.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jumlah subselang ganjil pada Simpson, sehingga aturannya tidak dapat diterapkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ketelitian taksiran dan penyajiannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan ketelitian taksiran numerik, lalu menyajikan hasilnya dengan angka yang wajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Angka yang wajar sesuai ketelitian</li>
+    <li>Perbandingan dua nilai n</li>
+    <li>Contoh hasil 1,48 pada panjang busur</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Taksiran numerik harus disajikan dengan jumlah angka yang sesuai ketelitiannya. Menuliskan banyak angka di luar ketelitian memberi kesan presisi yang tidak ada.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan ketelitiannya, lalu bulatkan hasilnya, kemudian periksa dengan n yang lebih besar, misalnya panjang busur 1,48.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang busur y = x² pada [0, 1] sekitar 1,4789 sehingga 1,48 sudah memadai untuk banyak keperluan. Latihan: sajikan taksiran volume y = x³ pada [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas aturan pembulatan secara rinci; aturan itu menjadi bahan pelajaran umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi keterampilan penyajian. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.1 penyajian taksiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan delapan angka di belakang koma dari taksiran yang hanya teliti sampai dua angka.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemeriksaan hasil numerik melalui dua nilai n</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa kestabilan taksiran numerik melalui dua nilai n, lalu menyimpulkan kewajarannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan n kecil dan n besar</li>
+    <li>Kestabilan sebagai tanda kewajaran</li>
+    <li>Contoh panjang busur dengan n = 4 dan n = 8</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Taksiran numerik yang stabil antara dua nilai n menandakan hasilnya mendekati nilai sebenarnya. Perubahan besar menandakan n masih terlalu kecil atau integrannya berperilaku buruk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dengan n kecil, lalu hitung dengan n lebih besar, kemudian bandingkan hasilnya, misalnya panjang busur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang busur y = x² dengan n = 4 dan n = 8 hanya berbeda pada angka ketiga sehingga taksirannya stabil. Latihan: periksa kestabilan taksiran untuk y = x³ pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas percepatan konvergensi; bentuk itu menjadi bahan cabang Analisis Numerik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi pemeriksaan hasil. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §8.1 kestabilan taksiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu nilai n saja, sehingga kestabilan taksirannya tidak diketahui.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: integran yang berperilaku buruk</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integran yang berperilaku buruk, lalu memilih penanganan yang sesuai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran yang berubah cepat di sebagian selang</li>
+    <li>Integran yang turunannya besar</li>
+    <li>Contoh akar yang hampir tegak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran yang berubah cepat menuntut pembagian selang yang lebih rapat. Tanpa itu, aturan numerik memberi taksiran yang jauh dari nilai sebenarnya walaupun n tampak besar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa perilaku integrannya, lalu rapatkan pembagian di bagian itu, kemudian periksa kestabilannya, misalnya akar yang hampir tegak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integran akar yang hampir tegak di ujung selang memerlukan pembagian lebih rapat di dekat ujung itu. Latihan: tentukan bagian yang perlu dirapatkan untuk panjang busur y = √x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas metode adaptif; bentuk itu menjadi bahan cabang Analisis Numerik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 integran berperilaku buruk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pembagian seragam pada integran yang berubah cepat, sehingga taksirannya menyimpang.</p>
+
+  </details>
+
+</details>
