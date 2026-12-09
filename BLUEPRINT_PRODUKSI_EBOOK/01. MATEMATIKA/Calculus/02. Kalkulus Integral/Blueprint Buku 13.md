@@ -2749,3 +2749,675 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 17: Latihan Memilih Cakram, Cincin, Selimut, atau Penampang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini berisi latihan pemilihan metode pada bentuk-bentuk yang mirip. Yang dilatih bukan perhitungan panjang, melainkan ketepatan memilih alat sebelum menghitung.</p>
+
+  <details>
+  <summary><h3>A. Empat bentuk yang mirip dan metodenya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih metode untuk empat daerah yang mirip, lalu menuliskan alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daerah yang menyentuh sumbu dan yang berlubang</li>
+    <li>Potongan tegak lurus dan potongan sejajar</li>
+    <li>Contoh empat daerah pada sumbu yang sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Empat daerah yang mirip dapat menuntut metode berbeda karena letaknya terhadap sumbu dan arah potongannya. Alasannya ditulis bersama pilihan metodenya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa letak daerahnya, lalu periksa arah potongannya, kemudian pilih metodenya, misalnya empat daerah pada sumbu yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah yang menyentuh sumbu memakai cakram, sedangkan daerah berlubang memakai cincin. Latihan: pilih metode untuk daerah antara y = x² dan y = 2 − x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memuat kunci jawaban terpisah; alasan pemilihan menjadi bagian penilaiannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab B dan menjadi latihan pembuka. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 latihan metode.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih metode dari bentuk rumusnya, bukan dari letak daerah dan arah potongannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Daerah yang memerlukan penampang melintang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali soal yang menuntut penampang melintang, lalu menyusun luas penampangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk penampang disebutkan pada soal</li>
+    <li>Alas bebas dan bukan hasil putaran</li>
+    <li>Contoh alas lingkaran dengan penampang persegi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal dengan bentuk penampang yang disebutkan menuntut metode penampang melintang, bukan metode benda putar. Penentuan luas penampangnya menjadi inti pekerjaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama baca bentuk penampangnya, lalu susun luasnya, kemudian integralkan pada alas, misalnya alas lingkaran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alas lingkaran dengan penampang persegi menuntut luas sisi kuadrat, bukan luas lingkaran. Latihan: susun luas penampang untuk alas persegi dengan penampang segitiga.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penampang yang berubah bentuk sepanjang alas; bentuk itu jarang dan di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi latihan pembeda. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 latihan penampang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai metode benda putar pada soal penampang, sehingga unsur jari-jarinya tidak relevan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Latihan dengan satu daerah dan dua sumbu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung volume satu daerah terhadap dua sumbu berbeda, lalu membandingkan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumbu putar berbeda memberi benda berbeda</li>
+    <li>Metode yang sesuai untuk setiap sumbu</li>
+    <li>Contoh daerah antara y = x² dan y = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu daerah yang diputar terhadap sumbu berbeda menghasilkan benda yang berbeda. Perbandingan itu memperlihatkan bahwa sumbu putar adalah bagian dari soal, bukan pilihan bebas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan sumbunya, lalu pilih metodenya, kemudian hitung dan bandingkan, misalnya daerah antara y = x² dan y = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah antara y = x² dan y = 1 yang diputar terhadap sumbu x memberi cincin, dan terhadap sumbu y memberi selimut. Latihan: hitung volume daerah yang sama terhadap y = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas hasil numerik kedua volume; yang ditekankan adalah pemilihan metode.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 6 Subbab D. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.2 satu daerah dua sumbu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kedua sumbu memberi volume yang sama, sehingga salah satu hasilnya tidak diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan membaca soal cerita</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan soal cerita menjadi model integral, lalu memilih metodenya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kata kunci pada soal cerita</li>
+    <li>Penetapan sumbu dan batas dari cerita</li>
+    <li>Contoh tangki dan galian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal cerita menuntut penerjemahan kata kunci menjadi model: benda apa yang dibentuk, sumbu mana yang menjadi acuan, dan batas mana yang berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari kata kunci bentuknya, lalu tetapkan sumbu dan batasnya, kemudian susun integralnya, misalnya soal tangki.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal tentang tangki kerucut terbalik menetapkan sumbu tegak sebagai acuan dan jari-jari sebagai fungsi ketinggian. Latihan: terjemahkan soal galian trapesium menjadi model.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas soal cerita yang datanya tidak lengkap; bentuk itu memerlukan asumsi yang dinyatakan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan Bab 12 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.2 latihan soal cerita.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan sumbu tanpa dasar pada cerita, sehingga modelnya tidak sesuai benda yang dimaksud.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: soal yang menyebut metode tertentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani soal yang menyebut metode tertentu, lalu memeriksa apakah metodenya memang berlaku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Permintaan metode pada soal</li>
+    <li>Pemeriksaan keberlakuan metode itu</li>
+    <li>Contoh permintaan selimut pada daerah berlubang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal kadang menyebut metode tertentu. Metode itu tetap harus diperiksa keberlakuannya, karena permintaan pada soal tidak menjamin modelnya sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama baca permintaan metodenya, lalu periksa keberlakuannya, kemudian kerjakan atau jelaskan mengapa tidak berlaku, misalnya permintaan selimut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: permintaan selimut pada daerah yang melintasi garis putar tidak dapat dipenuhi dengan satu integral. Latihan: periksa permintaan cakram pada daerah berlubang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penilaian soal yang keliru; yang dilatih adalah kejujuran memeriksa keberlakuan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menjadi jembatan ke Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 metode yang diminta.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengerjakan metode yang diminta tanpa memeriksa apakah metode itu berlaku pada daerahnya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Aplikasi Terpadu dalam Satu Masalah Perancangan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyatukan luas, volume, panjang busur, dan luas permukaan dalam satu masalah perancangan. Setiap besaran dihitung dengan alatnya sendiri, lalu hasilnya ditafsirkan bersama.</p>
+
+  <details>
+  <summary><h3>A. Menetapkan besaran yang diperlukan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan besaran yang diperlukan pada masalah perancangan, lalu memilih alat untuk masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar besaran: luas, volume, panjang, permukaan</li>
+    <li>Pemetaan besaran ke alat integral</li>
+    <li>Contoh wadah berbentuk kerucut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Masalah perancangan menuntut daftar besaran lebih dahulu, baru pemilihan alat. Tanpa daftar itu, pekerjaan cenderung menghitung besaran yang tidak diperlukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama daftar besarannya, lalu petakan ke alatnya, kemudian hitung satu per satu, misalnya wadah kerucut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: wadah kerucut memerlukan volume untuk isi, luas permukaan untuk bahan, dan panjang busur untuk garis jahitan. Latihan: daftar besaran untuk tangki silinder dengan tutup.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas optimasi biaya; bentuk itu menjadi bahan buku lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi langkah pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 besaran perancangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung volume padahal yang diperlukan luas permukaan untuk bahan, sehingga pekerjaan tidak berguna.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menghitung volume isi wadah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung volume isi wadah pada masalah perancangan, lalu memeriksa hasilnya dengan uji skala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Metode cakram atau cincin sesuai bentuk</li>
+    <li>Uji skala sebagai pemeriksaan</li>
+    <li>Contoh wadah berbentuk dua kerucut terpancung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Volume isi wadah dihitung dengan metode yang sesuai bentuknya. Uji skala dipakai untuk memeriksa apakah hasilnya berubah secara kubik ketika ukurannya diperbesar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih metodenya, lalu hitung volumenya, kemudian periksa skalanya, misalnya wadah dua kerucut terpancung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: wadah yang diperbesar dua kali memiliki isi delapan kali, sesuai uji skala kubik. Latihan: periksa skala pada wadah berjari-jari 2 m dan tinggi 4 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas ketebalan dinding; bentuk itu diabaikan pada model sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 12 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 isi wadah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan isi tanpa memeriksa skalanya, sehingga kekeliruan pangkat tidak terdeteksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menghitung bahan melalui luas permukaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung bahan yang diperlukan melalui luas permukaan, lalu menambahkan bagian yang diperlukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Luas permukaan putar sebagai bahan</li>
+    <li>Bagian tambahan: tutup dan sambungan</li>
+    <li>Contoh wadah tanpa tutup</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bahan wadah dihitung dari luas permukaan putarnya, ditambah bagian yang tidak termasuk putaran. Bagian tambahan itu harus disebut agar hasilnya tidak menyesatkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung luas permukaan putarnya, lalu tambahkan bagian lain, kemudian jumlahkan, misalnya wadah tanpa tutup.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: wadah tanpa tutup memerlukan luas permukaan putar tanpa lingkaran tutupnya. Latihan: hitung bahan untuk wadah dengan tutup datar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas toleransi pemotongan bahan; bentuk itu menjadi bahan pekerjaan teknik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab B dan menjadi penerapan permukaan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.3 bahan wadah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tutup atau sambungan, sehingga bahan yang dilaporkan terlalu sedikit.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghitung panjang garis pada permukaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung panjang garis pada permukaan, lalu memakainya untuk keperluan jahitan atau potongan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Panjang busur sebagai panjang garis</li>
+    <li>Garis miring pada permukaan putar</li>
+    <li>Contoh garis pelukis kerucut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang garis pada permukaan dihitung dengan rumus panjang busur bila garis itu berupa kurva pada permukaan. Untuk garis lurus pelukis, panjangnya dihitung langsung dari geometri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan bentuk garisnya, lalu pilih alatnya, kemudian hitung panjangnya, misalnya garis pelukis kerucut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: garis pelukis kerucut berjari-jari 3 m dan tinggi 4 m panjangnya 5 m. Latihan: hitung panjang garis pelukis kerucut berjari-jari 5 m dan tinggi 12 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas garis yang melilit permukaan; bentuk itu memerlukan perhitungan tersendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab B dan menjadi penerapan busur. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.4 garis pada permukaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tinggi kerucut sebagai panjang garis pelukis, sehingga panjangnya terlalu pendek.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyusun laporan hasil perancangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan hasil perancangan, lalu menyatakan asumsi dan ketelitian setiap besaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyajian besaran beserta satuannya</li>
+    <li>Pernyataan asumsi model</li>
+    <li>Contoh laporan singkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan perancangan menyajikan setiap besaran beserta satuannya, disertai asumsi model dan ketelitian hasilnya. Tanpa asumsi, angka pada laporan tidak dapat dinilai pembaca lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun daftar besarannya, lalu tuliskan satuannya, kemudian nyatakan asumsinya, misalnya laporan wadah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan mencantumkan isi 18π m³, bahan sekitar 20,12π m², dan asumsi dinding tanpa ketebalan. Latihan: susun laporan untuk tangki silinder dengan tutup.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas format laporan teknik; yang dilatih adalah kelengkapan isinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi langkah penutup. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 laporan perancangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan angka tanpa satuan dan asumsi, sehingga hasilnya tidak dapat diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: besaran yang saling bergantung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali besaran yang saling bergantung pada perancangan, lalu menjelaskan akibatnya pada keputusan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perubahan ukuran memengaruhi beberapa besaran</li>
+    <li>Contoh tinggi yang menambah bahan dan isi sekaligus</li>
+    <li>Penjelasan tanpa optimasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada perancangan, satu perubahan ukuran memengaruhi beberapa besaran sekaligus. Buku ini hanya menghitung besarannya, sedangkan pemilihan ukuran terbaik menjadi persoalan optimasi di buku lanjutan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama daftar besarannya, lalu periksa keterkaitannya, kemudian hitung setiap kemungkinan, misalnya tinggi yang menambah bahan dan isi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menambah tinggi wadah menambah isi secara kubik tetapi menambah bahan secara kuadratik pada sisi tegak. Latihan: bandingkan kedua perubahan pada wadah berjari-jari tetap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas optimasi; bentuk itu menjadi bahan buku kalkulus lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menjadi jembatan ke Bab 19. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 besaran bergantung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah satu ukuran tanpa memeriksa akibatnya pada besaran lain, sehingga laporannya tidak konsisten.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Tinjauan Terpadu Luas, Volume, dan Panjang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh alat buku menjadi satu pandangan. Yang dilatih adalah pembacaan bentuk, pemilihan alat, dan pemeriksaan hasil dalam satu alur.</p>
+
+  <details>
+  <summary><h3>A. Peta besaran dan alatnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan setiap besaran geometri ke alat integralnya, lalu memakainya pada satu contoh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Luas, volume, panjang busur, dan luas permukaan</li>
+    <li>Alat untuk setiap besaran</li>
+    <li>Contoh satu daerah dengan empat besaran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap besaran geometri memiliki alat integralnya sendiri. Peta besaran dan alat mencegah pemakaian rumus yang tidak sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali besarannya, lalu pilih alatnya, kemudian hitung, misalnya satu daerah dengan empat besaran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu daerah dapat ditanyakan luasnya, volume putarnya, panjang batasnya, dan luas permukaan putarnya. Latihan: petakan empat besaran untuk daerah antara y = x² dan y = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas besaran lain di luar geometri; besaran fisis menjadi bahan Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 14. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 peta besaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus volume untuk besaran luas, sehingga hasilnya tidak sesuai besaran yang diminta.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pemeriksaan tiga tingkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil pada tiga tingkat, yaitu satuan, skala, dan kewajaran, lalu menyusun urutannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tingkat satuan, skala, dan kewajaran</li>
+    <li>Urutan dari cepat ke lambat</li>
+    <li>Contoh pemeriksaan volume</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan hasil dilakukan bertingkat: satuan paling cepat, lalu skala, lalu kewajaran angka. Urutan itu menangkap sebagian besar kekeliruan dengan biaya kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa satuannya, lalu periksa skalanya, kemudian periksa kewajaran angkanya, misalnya volume.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: volume yang bersatuan kuadrat langsung tertangkap pada tingkat pertama. Latihan: periksa hasil luas permukaan dengan tiga tingkat itu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 13 Subbab A sampai C dan menjadi patokan pemeriksaan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 tiga tingkat pemeriksaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa kewajaran angka lebih dahulu, sehingga kekeliruan satuan yang mudah terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Hubungan antar besaran pada satu benda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan hubungan antar besaran pada satu benda, lalu memakainya sebagai pemeriksaan silang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Luas permukaan dan volume pada benda yang sama</li>
+    <li>Rasio sebagai pemeriksaan</li>
+    <li>Contoh tabung berjari-jari 2 m dan tinggi 5 m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran pada satu benda saling terkait, sehingga rasionya dapat dipakai sebagai pemeriksaan silang. Rasio yang janggal menandakan salah satu hasilnya keliru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kedua besaran, lalu bandingkan rasionya, kemudian periksa kewajarannya, misalnya tabung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung berjari-jari 2 m dan tinggi 5 m memiliki volume 20π m³ dan permukaan 28π m², dengan rasio 5/7. Latihan: hitung rasio untuk tabung berjari-jari 1 m dan tinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rasio untuk benda yang tidak sebangun; rasio itu bergantung pada ukurannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi pemeriksaan silang. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 hubungan besaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan rasio dua benda berbeda, sehingga selisihnya tidak bermakna.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesalahan yang paling mahal dan penangkalnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali kekeliruan yang paling mahal, lalu menyebutkan penangkalnya masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas salah, jari-jari salah, dan lebar pita salah</li>
+    <li>Penangkal: gambar, uji ujung, dan pemeriksaan satuan</li>
+    <li>Contoh pekerjaan yang berputar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kekeliruan pada batas, jari-jari, dan lebar pita paling mahal karena mengubah hasil secara menyeluruh. Penangkalnya adalah gambar daerah, uji nilai di ujung, dan pemeriksaan satuan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali kekeliruannya, lalu jalankan penangkalnya, kemudian hitung, misalnya pekerjaan yang berputar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jari-jari yang diukur dari sumbu koordinat mengubah setiap suku volume secara sistematis. Latihan: tentukan penangkal untuk batas yang salah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas daftar lengkap kekeliruan; daftar itu sudah ada pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab A sampai G dan menjadi ringkasan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.1 kekeliruan mahal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang perhitungan tanpa memperbaiki sumber kekeliruannya, sehingga hasilnya tetap salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Meninjau kembali daerah yang tampak sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu meninjau kembali daerah sederhana, lalu menemukan hal yang terlewat pada pandangan pertama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh daerah segitiga dan daerah di bawah parabola</li>
+    <li>Peran titik potong yang berimpit dengan batas</li>
+    <li>Pemeriksaan ulang yang menghasilkan koreksi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daerah yang tampak sederhana sering menyimpan titik potong yang berimpit dengan batas atau perubahan posisi kurva. Peninjauan ulang dengan pertanyaan yang tepat menemukan hal itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tanyakan letak titik potongnya, lalu tanyakan urutan kurvanya, kemudian periksa batasnya, misalnya daerah di bawah parabola.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah di bawah y = x² pada [−1, 1] memuat titik potong dengan sumbu di tengah selang. Latihan: tinjau daerah antara y = x² dan y = x pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas peninjauan melalui grafik berskala; gambar hanya alat bantu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi latihan peninjauan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 peninjauan daerah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil pandangan pertama tanpa meninjau letak titik potongnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: benda yang volumenya nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bagaimana benda putar dapat bervolume nol, lalu memeriksa model yang memberinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daerah yang lebarnya nol</li>
+    <li>Kesalahan model yang menghasilkan volume nol</li>
+    <li>Contoh batas yang berimpit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Volume nol muncul bila daerahnya tidak memiliki lebar atau bila batas integralnya berimpit. Hasil semacam itu hampir selalu menandakan kekeliruan model, bukan benda yang benar-benar kosong.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa batas integralnya, lalu periksa lebar daerahnya, kemudian telusuri modelnya, misalnya batas berimpit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: batas yang tertulis dua kali sama membuat volume nol walaupun benda yang dimaksud jelas bervolume. Latihan: periksa hasil nol pada volume daerah antara y = x dan y = x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas benda yang memang kosong; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 volume nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan volume nol sebagai hasil sah tanpa memeriksa batas dan lebar daerahnya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Studi Kasus: Proyek Perancangan Benda Putar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menutup buku dengan satu proyek utuh. Proyek dimulai dari gambar penampang, dilanjutkan dengan pemilihan alat, dan ditutup dengan laporan besaran beserta pemeriksaannya.</p>
+
+  <details>
+  <summary><h3>A. Kasus 1: wadah berbentuk cekung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang wadah cekung sederhana, lalu menghitung isi dan bahannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penampang sebagai y = x² pada selang terbatas</li>
+    <li>Volume isi melalui cakram</li>
+    <li>Bahan melalui luas permukaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penampang cekung dinyatakan sebagai fungsi sederhana, sehingga volume isinya dihitung dengan cakram. Bahannya dihitung dari luas permukaan yang dibentuk kurva itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan penampangnya, lalu hitung isinya, kemudian hitung bahannya, misalnya y = x² pada [0, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penampang y = x² pada [0, 2] yang diputar terhadap sumbu y memberi isi 25,13 satuan volume. Latihan: hitung isi penampang y = x² pada [0, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas ketebalan bahan; bentuk itu diabaikan pada model sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab B dan Bab 9 Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 studi kasus wadah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung bahan dari volume, sehingga satuannya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kasus 2: tangki dengan penampang berubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang tangki dengan penampang berubah, lalu menghitung isi dan tinggi isi tertentu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jari-jari sebagai fungsi ketinggian</li>
+    <li>Isi penuh dan isi sebagian</li>
+    <li>Pemeriksaan melalui uji skala</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangki dengan penampang berubah menuntut jari-jari sebagai fungsi ketinggian. Isi sebagian dihitung dengan batas integral yang disesuaikan, dan hasilnya diperiksa melalui uji skala.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan jari-jarinya, lalu hitung isi penuh, kemudian hitung isi sebagian, misalnya tangki kerucut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki berbentuk kerucut terbalik berjari-jari puncak 2 m dan tinggi 4 m berisi 16π/3 m³, yaitu sekitar 16,76 m³. Latihan: hitung isi tangki serupa yang terisi setengah tinggi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk tangki yang tidak dapat dinyatakan fungsi tunggal; bentuk itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab C dan Bab 13 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 studi kasus tangki.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap isi sebagian sebanding dengan tinggi isi, sehingga hasilnya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kasus 3: lengkung jembatan dan panjang bahannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang lengkung jembatan sederhana, lalu menghitung panjang bahannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penampang lengkung sebagai parabola</li>
+    <li>Panjang busur sebagai panjang bahan</li>
+    <li>Pendekatan numerik bila perlu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lengkung jembatan dinyatakan sebagai fungsi, sehingga panjang bahannya dihitung dengan rumus panjang busur. Bila integralnya tidak tertutup, taksiran numerik dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan fungsi lengkungnya, lalu hitung panjang busurnya, kemudian periksa hasilnya, misalnya parabola.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lengkung y = 4 − x² pada [−2, 2] memiliki panjang sekitar 9,294 satuan. Latihan: hitung panjang lengkung y = 9 − x² pada [−3, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas beban dan kekuatan bahan; bentuk itu menjadi bahan teknik sipil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab B dan Bab 14 Subbab A. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.3 studi kasus lengkung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai lebar mendatar sebagai panjang bahan, sehingga bahannya terlalu pendek.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kasus 4: pelat berpenampang berubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang pelat dengan penampang berubah, lalu menghitung volumenya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Luas penampang sebagai fungsi posisi</li>
+    <li>Alas berbentuk daerah sederhana</li>
+    <li>Pemeriksaan melalui kubikasi kasar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelat dengan penampang berubah dihitung dengan menjumlahkan luas penampang. Kubikasi kasar dari balok pembatas dipakai untuk memeriksa hasilnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun luas penampangnya, lalu integralkan pada alasnya, kemudian periksa hasilnya, misalnya pelat dengan penampang persegi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pelat dengan alas persegi 2 kali 2 dan penampang persegi yang menyusut memberi volume tertentu yang diperiksa dengan balok pembatas. Latihan: hitung volume pelat dengan penampang segitiga.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pelat yang penampangnya berubah dua arah; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab C dan Bab 13 Subbab E. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.2 studi kasus pelat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai luas penampang terbesar untuk seluruh panjang, sehingga volumenya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyusun laporan proyek</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan proyek lengkap, lalu menyatakan asumsi dan hasil pemeriksaan setiap besaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar besaran, satuan, dan asumsi</li>
+    <li>Hasil pemeriksaan satuan dan skala</li>
+    <li>Contoh laporan singkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan proyek memuat daftar besaran, satuannya, asumsi modelnya, dan hasil pemeriksaan. Kelengkapan itu membuat laporan dapat diperiksa ulang oleh pembaca lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun daftar besarannya, lalu tuliskan satuannya, kemudian cantumkan pemeriksaannya, misalnya proyek wadah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan wadah mencantumkan isi, bahan, dan hasil uji skala kubik. Latihan: susun laporan untuk proyek lengkung jembatan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas format laporan teknik; yang dilatih adalah kelengkapan isinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 18 Subbab E dan menjadi langkah penutup. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 laporan proyek.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil tanpa pemeriksaan, sehingga kekeliruan yang sebenarnya mudah ditangkap tetap lolos.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: proyek yang berakhir dengan perubahan model</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menutup proyek yang berakhir dengan perubahan model, lalu menjelaskan alasan perubahannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model awal yang gagal uji</li>
+    <li>Perubahan model dan akibatnya pada hasil</li>
+    <li>Penutupan proyek yang jujur</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian proyek berakhir dengan perubahan model karena model awal gagal pada pemeriksaan. Perubahan itu dinyatakan beserta akibatnya pada besaran yang sudah dihitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat kegagalan ujinya, lalu ubah modelnya, kemudian hitung ulang dan laporkan, misalnya model yang gagal uji skala.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: model lebar yang menyusut linear menjadi negatif sehingga diganti model dengan lebar tetap. Latihan: tutup proyek dengan model yang gagal uji dimensi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan model terbaik; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 20 dan seluruh Buku 13 serta mengarahkan ke Buku 14. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 perubahan model.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempertahankan model yang gagal uji agar hasil lama tetap dipakai, sehingga laporannya menyesatkan.</p>
+
+  </details>
+
+</details>
