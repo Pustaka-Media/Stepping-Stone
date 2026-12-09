@@ -1853,3 +1853,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Uji Kekonvergenan untuk Integran Tak Bertanda</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap integran yang nilainya berubah tanda. Nilai mutlak menjadi jembatan, dan bila jembatan itu gagal, sifat ayunan tanda yang dipakai.</p>
+
+  <details>
+  <summary><h3>A. Mengapa uji lama tidak langsung berlaku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa uji perbandingan tidak berlaku langsung pada integran bertanda, lalu menyebutkan jalan keluarnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan menuntut integran tak negatif</li>
+    <li>Nilai mutlak sebagai jalan keluar pertama</li>
+    <li>Contoh sin x/x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji perbandingan dan uji pangkat dibangun untuk integran tak negatif. Pada integran bertanda, keduanya tidak dapat dipakai langsung dan memerlukan nilai mutlak sebagai perantara.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tandanya, lalu ambil nilai mutlak bila perlu, kemudian terapkan uji yang sesuai, misalnya sin x/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x/x² berubah tanda, tetapi |sin x/x²| dapat dibandingkan dengan 1/x². Latihan: periksa tanda cos x/√x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas uji yang langsung dirancang untuk integran bertanda; uji itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab A dan Bab 9 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 integran bertanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan uji perbandingan langsung pada integran bertanda, sehingga kesimpulannya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Jalan mutlak yang berhasil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan kekonvergenan melalui nilai mutlak, lalu menyatakan jenis konvergensinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembanding nilai mutlak yang konvergen</li>
+    <li>Kesimpulan konvergensi mutlak</li>
+    <li>Contoh sin x/x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila nilai mutlak integrannya lebih kecil daripada pembanding yang konvergen, integralnya konvergen mutlak. Kesimpulan itu lebih kuat daripada konvergensi biasa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil nilai mutlaknya, lalu bandingkan dengan pembanding, kemudian simpulkan kemutlakannya, misalnya sin x/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ sin x/x² dx konvergen mutlak karena dibatasi 1/x². Latihan: uji ∫₁^∞ cos 3x/x³ dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kasus pembanding yang hanya memberi konvergensi bersyarat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 jalan mutlak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan konvergensi tanpa menyebut jenisnya, sehingga kekuatan kesimpulannya tidak jelas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Jalan ayunan tanda ketika nilai mutlak gagal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan kekonvergenan yang hanya bersumber pada ayunan tanda, lalu menyebut syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sin x/x</li>
+    <li>Amplitudo yang mengecil menuju nol</li>
+    <li>Kesimpulan konvergensi bersyarat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika nilai mutlaknya divergen, kekonvergenan masih mungkin terjadi karena ayunan tanda. Syaratnya adalah amplitudo yang mengecil menuju nol secara teratur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tunjukkan nilai mutlaknya divergen, lalu periksa pengecilan amplitudonya, kemudian simpulkan, misalnya sin x/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ sin x/x dx konvergen bersyarat karena amplitudonya mengecil menuju nol. Latihan: tentukan jenis konvergensi ∫₁^∞ sin x/√x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti formal melalui uji Dirichlet; bukti itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 9 Subbab C. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 ayunan tanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergen dari divergensi nilai mutlak, padahal ayunan tanda masih dapat menyelamatkannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ayunan yang tidak menolong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali ayunan tanda yang tidak menolong, lalu menyimpulkan divergensi dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sin x dan cos x pada [0, ∞)</li>
+    <li>Amplitudo yang tidak mengecil</li>
+    <li>Bedanya dengan amplitudo mengecil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ayunan tanda hanya menolong bila amplitudonya mengecil menuju nol. Bila amplitudonya tetap, integralnya divergen walaupun tandanya berubah-ubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa amplitudonya, lalu tentukan apakah ia mengecil, kemudian simpulkan, misalnya sin x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ sin x dx divergen karena amplitudonya tetap satu. Latihan: tentukan status ∫₀^∞ sin x/√x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai utama; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi pasangan pembedanya. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 ayunan tanpa pengecilan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan konvergen hanya karena tandanya berganti-ganti, tanpa memeriksa amplitudonya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: ayunan yang berimpit dengan titik kejanggalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani ayunan tanda di dekat titik kejanggalan, lalu memisahkan kedua persoalan itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sin(1/x) di dekat nol</li>
+    <li>Persoalan kejanggalan dan persoalan ayunan</li>
+    <li>Pemecahan menjadi dua pemeriksaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ayunan tanda di dekat titik kejanggalan menuntut dua pemeriksaan terpisah: kejanggalannya dan ayunannya. Mencampur keduanya membuat kesimpulannya tidak sah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kejanggalannya, lalu periksa ayunannya, kemudian gabungkan kesimpulannya, misalnya sin(1/x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin(1/x) berayun tak terhingga di dekat nol sehingga integralnya divergen. Latihan: periksa x sin(1/x) di dekat nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi berayun tak terbatas secara formal; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 ayunan di dekat kejanggalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ayunan selalu menyelamatkan integral, sehingga kejanggalan yang sebenarnya diabaikan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Rangkuman Uji dan Urutan Pemeriksaan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun seluruh uji menjadi satu urutan pemeriksaan. Urutan itu diarahkan dari pemeriksaan termurah ke pemeriksaan termahal agar pekerjaan tidak berputar.</p>
+
+  <details>
+  <summary><h3>A. Urutan pemeriksaan dari murah ke mahal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan urutan pemeriksaan pada integral tak wajar yang belum dikenal, lalu menjelaskan alasan setiap tahap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggolongan jenis kejanggalan lebih dahulu</li>
+    <li>Uji pangkat sebelum uji perbandingan</li>
+    <li>Penilaian langsung sebagai tahap terakhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Urutan pemeriksaan disusun dari yang paling murah: golongkan jenisnya, terapkan uji pangkat, lalu uji perbandingan, dan nilai langsung bila perlu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama golongkan kejanggalannya, lalu terapkan uji pangkat, kemudian beralih ke perbandingan bila perlu, misalnya dx/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/(x² + 1) langsung dikenali konvergen melalui perbandingan dengan 1/x². Latihan: susun urutan untuk dx/(x ln x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas urutan yang berlaku untuk semua bentuk; urutan ini adalah anjuran praktis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 3 sampai Bab 13. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 urutan pemeriksaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memulai dengan penilaian langsung, sehingga pekerjaan panjang dilakukan padahal statusnya sudah dapat dibaca.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Tabel uji dan wilayah berlakunya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai tabel uji beserta wilayah berlakunya, lalu memilih uji yang tepat untuk sebuah integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji pangkat, perbandingan langsung, dan perbandingan limit</li>
+    <li>Syarat tak negatif dan syarat limit nisbah</li>
+    <li>Contoh empat integran berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap uji memiliki wilayah berlaku sendiri, dan memilih uji di luar wilayahnya membuat kesimpulan tidak sah. Tabel uji menampilkan syarat itu berdampingan dengan rumusnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa syarat uji, lalu pilih yang sesuai, kemudian terapkan, misalnya empat integran berbeda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integran bertanda memerlukan nilai mutlak sebelum perbandingan dapat dipakai. Latihan: pilih uji untuk 1/√(x³ + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memuat tabel sebagai hafalan; tabel dipakai sebagai alat bantu berpikir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 4 sampai Bab 9. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 tabel uji.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji tanpa memeriksa syaratnya, sehingga kesimpulan yang diperoleh tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membaca hasil uji sebagai keputusan akhir</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun keputusan akhir dari beberapa uji, lalu menuliskannya dengan alasan yang jelas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu kesimpulan per soal</li>
+    <li>Alasan yang menyertai kesimpulan</li>
+    <li>Contoh penulisan keputusan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keputusan akhir harus berupa satu kesimpulan disertai alasannya. Beberapa uji boleh dipakai, tetapi kesimpulan yang dilaporkan tetap satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama jalankan uji yang diperlukan, lalu susun alasannya, kemudian tuliskan kesimpulannya, misalnya dx/√(x³ + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/√(x³ + 1) konvergen karena nisbahnya terhadap 1/x^{1,5} berhingga dan positif. Latihan: tulis keputusan untuk ∫₁^∞ dx/(x + √x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penulisan bukti formal; yang dilatih adalah penulisan keputusan yang dapat diperiksa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan penulisan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 keputusan akhir.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan beberapa kesimpulan yang saling bertentangan tanpa memilih yang sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesalahan urutan yang mahal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali kesalahan urutan yang memakan banyak waktu, lalu memperbaiki kebiasaan pemeriksaannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menilai langsung tanpa memeriksa status</li>
+    <li>Mengulang uji yang sama pada bentuk setara</li>
+    <li>Contoh pekerjaan yang berputar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan urutan membuat pekerjaan berputar tanpa hasil. Pemeriksaan status lebih dahulu menghemat hampir seluruh pekerjaan penilaian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa statusnya, lalu pilih jalan penilaian, kemudian periksa hasilnya, misalnya integran rasional pada selang tak berhingga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menilai ∫₁^∞ dx/(x² + 1) dengan antiturunan sebelum memeriksa statusnya adalah pekerjaan yang sebenarnya tidak perlu. Latihan: tentukan urutan untuk ∫₀¹ dx/√(1 − x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penghematan waktu secara kuantitatif; yang ditekankan adalah urutan berpikir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi peringatan praktis. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 kesalahan urutan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang uji yang sama pada bentuk yang setara, sehingga pekerjaan tidak menambah informasi apa pun.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: uji yang saling bertentangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani dua uji yang memberi kesimpulan berbeda, lalu menemukan sumber pertentangannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh uji pangkat dan perbandingan yang berbeda</li>
+    <li>Sumber pertentangan pada syarat uji</li>
+    <li>Pemeriksaan ulang syarat sebagai jalan keluar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua uji yang saling bertentangan menandakan adanya syarat yang dilanggar pada salah satunya. Pemeriksaan ulang syarat uji menyelesaikan pertentangan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa syarat setiap uji, lalu temukan yang dilanggar, kemudian ulangi dengan uji yang sah, misalnya integran dengan logaritma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: uji pangkat memberi konvergen pada 1/(x ln x) karena ordenya dibaca salah. Latihan: periksa syarat pada uji untuk 1/(x ln²x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pertentangan yang berasal dari kekeliruan hitung; bentuk itu diperiksa pada Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 uji bertentangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih kesimpulan yang paling disukai ketika dua uji bertentangan, tanpa mencari sumbernya.</p>
+
+  </details>
+
+</details>
