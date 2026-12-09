@@ -593,3 +593,591 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 5: Sketsa Kurva dan Rentang Fungsi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggabungkan seluruh penanda dari Bab 1 sampai Bab 4 menjadi satu kurva yang utuh, lalu membaca rentang fungsi langsung dari gambar itu. Penekanannya pada urutan menggambar yang tidak melompat dan pada pemeriksaan bahwa gambar yang dihasilkan memang konsisten dengan tabel tanda.</p>
+
+  <details>
+  <summary><h3>A. Urutan baku menggambar kurva dari tabel tanda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan urutan baku sketsa kurva, yaitu menandai sumbu, titik penanda, garis bantu asimtot, lalu ruas antar-penanda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah satu sampai lima: domain, titik potong, titik kritis, titik belok, dan asimtot</li>
+    <li>Penggambaran ruas per selang mengikuti pasangan tanda f′ dan f″</li>
+    <li>Pemeriksaan akhir: apakah kurva memuat semua penanda dan tidak memotong garis bantu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sketsa baku adalah gambar kurva yang dibuat menurut urutan tetap: sumbu dan skala, titik penanda, garis bantu, ruas antar-penanda, lalu pemeriksaan. Urutan itu mencegah penggambaran ruas yang bertentangan dengan tanda turunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar sumbu dengan skala yang memuat seluruh penanda, lalu tandai titik potong, titik kritis, dan titik belok, kemudian gambar garis bantu asimtot, dan terakhir tarik ruas di tiap selang sesuai tabel tanda, misalnya f(x) = x³ − 3x digambar melalui (−1, 2) dan (1, −2) dengan titik belok di (0, 0).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sketsa f(x) = x³ − 3x dimulai dari sumbu, lalu titik potong di 0 dan ±√3, titik kritis di ±1, titik belok di 0, dan empat ruas yang berturut-turut naik cekung ke bawah, turun cekung ke bawah, turun cekung ke atas, serta naik cekung ke atas. Latihan: susun sketsa f(x) = x⁴ − 4x² dengan urutan yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Urutan ini bekerja untuk fungsi yang penandanya sudah diketahui; fungsi dengan asimtot miring dan fungsi implisit memerlukan langkah tambahan yang dibahas pada Bab 7 dan Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 4 dan menjadi acuan Bab 20, dengan garis bantu asimtot dipinjamkan dari Bab 6 sampai Bab 8. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 pedoman sketsa kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik ruas kurva lebih dahulu lalu menyesuaikan titik penandanya, sehingga gambar akhir bertentangan dengan tanda turunan yang sudah dihitung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Sketsa fungsi polinomial berderajat tiga dan empat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuat sketsa lengkap polinomial berderajat tiga dan empat dengan memanfaatkan perilaku ujung dan titik penandanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perilaku ujung polinomial: pangkat ganjil berlawanan arah, pangkat genap searah</li>
+    <li>Penerapan tabel tanda pada polinomial berderajat tiga dan empat</li>
+    <li>Contoh f(x) = x³ − 3x dan f(x) = x⁴ − 4x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perilaku ujung adalah arah nilai polinomial ketika x menuju ∞ dan −∞. Arah itu ditentukan oleh suku berpangkat tertinggi, yaitu pangkat ganjil memberi arah berlawanan dan pangkat genap memberi arah sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan perilaku ujung dari suku berpangkat tertinggi, lalu susun titik penanda, kemudian gambar ruas di antaranya, misalnya f(x) = x³ − 3x menuju −∞ di kiri dan ∞ di kanan, sedangkan f(x) = x⁴ − 4x² menuju ∞ di kedua ujung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x⁴ − 4x² mempunyai titik potong di x = 0 dan ±2, titik kritis di x = 0 dan ±√2, serta titik belok di x = ±√(2/3), dengan kedua ujung menuju ∞. Latihan: susun sketsa f(x) = x³ − 6x² + 9x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada polinomial berderajat tiga dan empat; polinomial berderajat lebih tinggi dengan akar tak rasional hanya disketsa secara kasar mengikuti pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pemfaktoran Bab 2 dan perilaku ujung yang juga dibahas pada Buku 01 Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 contoh sketsa polinomial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar ujung kurva sesuai kebiasaan, misalnya selalu naik di kanan, padahal arahnya ditentukan tanda koefisien suku tertinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membaca rentang fungsi dari sketsa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan rentang sebuah fungsi dari sketsa dan tabel tandanya, dengan memperhatikan nilai ekstrem serta perilaku ujungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penentuan nilai terkecil dan terbesar yang dicapai atau didekati</li>
+    <li>Pembedaan nilai yang dicapai dari nilai yang hanya didekati sebagai limit</li>
+    <li>Penulisan rentang dalam notasi selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rentang fungsi adalah himpunan seluruh nilai yang dicapai. Pada sketsa, rentang dibaca dari nilai terendah sampai nilai tertinggi yang dilalui kurva, termasuk batas yang hanya didekati bila kurvanya menuju asimtot.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari nilai ekstrem lokal beserta perilaku ujungnya, lalu tentukan nilai terkecil dan terbesar yang benar-benar dicapai, kemudian tuliskan rentang sebagai selang, misalnya f(x) = x² + 1 mempunyai rentang [1, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ − 3x mempunyai rentang seluruh bilangan real karena kedua ujungnya menuju tak hingga berlawanan arah, sedangkan f(x) = x² + 1 mempunyai rentang [1, ∞). Latihan: tentukan rentang f(x) = x⁴ − 4x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan rentang di sini memakai sketsa; fungsi dengan asimtot datar memerlukan pemeriksaan batas yang hanya didekati, dan pembahasannya menjadi isi Bab 6 serta Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai nilai ekstrem Bab 4 dan menjadi bahan Subbab D serta Bab 16. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 rentang fungsi dari grafik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan batas yang didekati asimtot sebagai nilai yang termasuk rentang, sehingga selangnya seharusnya terbuka ditulis tertutup.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa sketsa dengan nilai uji</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa kebenaran sebuah sketsa dengan menghitung nilai fungsi di beberapa titik uji dan mencocokkannya dengan gambar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan titik uji di tengah setiap selang, bukan di titik penandanya</li>
+    <li>Pencocokan nilai hasil hitung dengan posisi kurva pada gambar</li>
+    <li>Tindakan yang diambil ketika hasil hitung dan gambar tidak cocok</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan sketsa dengan nilai uji adalah pencocokan antara gambar dan nilai fungsi yang dihitung di beberapa titik. Ketidakcocokan menandakan salah satu dari keduanya perlu diperbaiki, dan yang diperbaiki bukan gambarnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih satu titik uji di tengah tiap selang, lalu hitung f di titik itu, kemudian bandingkan dengan posisi kurva pada gambar, dan bila berbeda periksa ulang tanda f′ atau f″, misalnya f(x) = x³ − 3x pada x = 2 harus bernilai 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada f(x) = x³ − 3x, titik uji x = −2 memberi −2, x = 0 memberi 0, dan x = 2 memberi 2, dan ketiga nilai itu harus tampak pada gambar. Latihan: periksa sketsa f(x) = x⁴ − 4x² dengan titik uji x = ±1 dan x = ±3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini bersifat berangka sederhana; pemeriksaan dengan bantuan tabel atau grafik alat hitung dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan pemeriksaan silang yang sudah dipakai pada Buku 05 Bab 20 Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 pemeriksaan sketsa dengan nilai uji.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membetulkan gambar agar sesuai nilai uji tanpa memeriksa ulang turunannya, sehingga kesalahan hitung tanda tetap tersembunyi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: sketsa fungsi yang sangat curam di dekat titik terlarang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambar fungsi yang nilainya membesar sangat cepat di dekat titik terlarang tanpa mengubah skalanya secara menyesatkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perilaku nilai mendekati titik terlarang dan akibatnya pada skala gambar</li>
+    <li>Pemilihan skala yang tetap memuat semua penanda penting</li>
+    <li>Penandaan garis bantu sebagai pengganti penggambaran nilai yang tak berhingga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik terlarang adalah titik yang tidak termasuk domain. Di dekatnya nilai fungsi dapat membesar tanpa batas, sehingga skala gambar harus dipilih agar penanda lain tetap terbaca.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik terlarang dan perilaku nilai di dekatnya, lalu pilih skala yang memuat seluruh penanda lain, kemudian gambar garis bantu tegak di titik terlarang itu, misalnya f(x) = 1/(x − 1)² membesar menuju tak hingga di kedua sisi x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1/(x − 1)² dengan skala 0 sampai 10 pada sumbu y tidak dapat memperlihatkan nilai di x = 1,2 yang sudah 25, sehingga garis bantu di x = 1 lebih jujur daripada kurva yang dipaksa muat. Latihan: gambar f(x) = 1/(x² − 1) dengan skala yang memuat penanda di x = ±1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggambaran perilaku di dekat titik terlarang secara rinci beserta asimtotnya menjadi isi Bab 8, dan pemilihan skala otomatis dengan alat hitung dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menyiapkan Bab 6 sampai Bab 8 yang membahas asimtot secara khusus. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.6 pemilihan jendela gambar pada fungsi dengan asimtot.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperbesar skala sampai penanda lain hilang dari gambar, sehingga sketsa hanya memperlihatkan satu bagian kurva.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Asimtot Datar dan Analisis Limit di Titik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan garis yang didekati kurva ketika x menjauh tanpa batas, yaitu asimtot datar, dan membaca perilaku kurva pada jarak yang cukup jauh. Alatnya limit di tak hingga, bukan turunan; turunan dipakai hanya untuk menentukan dari sisi mana kurva mendekati garis itu.</p>
+
+  <details>
+  <summary><h3>A. Limit fungsi di tak hingga dan arti asimtot datar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung limit fungsi di tak hingga dan menyimpulkan letak asimtot datarnya dari hasil limit itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian limit di tak hingga sebagai nilai yang didekati, bukan nilai yang dicapai</li>
+    <li>Aturan pembagian dengan pangkat tertinggi penyebut untuk fungsi rasional</li>
+    <li>Penerjemahan hasil limit menjadi persamaan garis y = L</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot datar adalah garis y = L yang didekati kurva ketika x menuju ∞ atau −∞, yaitu bila limit f(x) sama dengan L. Nilai L tidak pernah harus dicapai fungsi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan derajat pembilang dan penyebut, lalu bagi seluruh suku dengan pangkat tertinggi penyebut, kemudian hitung limitnya dan tuliskan y = L, misalnya f(x) = (3x² + 1)/(x² − 4) memberi limit 3 sehingga asimtotnya y = 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (2x + 1)/(x − 3) mempunyai asimtot datar y = 2 karena limitnya di kedua ujung bernilai 2. Latihan: tentukan asimtot datar f(x) = (5x² − 2)/(2x² + x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi rasional dan fungsi yang limitnya dapat dihitung langsung; aturan L'Hopital untuk bentuk tak tentu tidak dipakai di sini dan pembacaannya sebagai hampiran menjadi bahan Buku 08.</p>
+  <h4>Keterkaitan</h4>
+  <p>Limit di tak hingga sudah dibangun pada Buku 03 Bab 12, dan subbab ini menerjemahkannya menjadi garis bantu pada sketsa Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.6 asimtot datar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut asimtot sebagai garis yang tidak boleh dipotong kurva, padahal kurva dapat memotongnya di dekat titik asal dan hanya mendekatinya di kejauhan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Tiga kemungkinan derajat pada fungsi rasional</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan ada tidaknya asimtot datar fungsi rasional dari perbandingan derajat pembilang dan penyebut, lalu menyimpulkan bentuk ujung kurvanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Derajat pembilang lebih kecil daripada penyebut sehingga asimtotnya y = 0</li>
+    <li>Derajat sama sehingga asimtotnya hasil bagi koefisien terdepan</li>
+    <li>Derajat pembilang lebih besar sehingga tidak ada asimtot datar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Derajat polinomial adalah pangkat tertinggi peubahnya. Pada fungsi rasional, ketiga kemungkinan perbandingan derajat menentukan ada tidaknya asimtot datar dan nilainya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan derajat pembilang dan penyebut, lalu terapkan aturan sesuai kemungkinannya, kemudian tuliskan hasilnya, misalnya f(x) = 1/x² memberi y = 0, f(x) = (3x²+1)/(x²−4) memberi y = 3, dan f(x) = x²/(x−1) tidak mempunyai asimtot datar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x + 1)/(x² + 3) mempunyai asimtot datar y = 0, sedangkan f(x) = x³/(x² + 1) tidak mempunyai asimtot datar dan ujungnya menyerupai garis miring. Latihan: tentukan asimtot datar f(x) = (2x³ + 1)/(4x³ − x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ketiga kemungkinan ini hanya untuk fungsi rasional; fungsi transenden seperti eksponensial dan logaritma memerlukan pemeriksaan limit tersendiri yang dibahas pada Bab 11 serta Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memperluas Subbab A dan menyiapkan kasus derajat lebih besar yang menjadi asimtot miring pada Bab 7. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 perbandingan derajat pada fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap fungsi rasional pasti mempunyai asimtot datar, sehingga fungsi seperti x²/(x − 1) digambar dengan ujung mendatar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Dari sisi mana kurva mendekati asimtot datar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah kurva mendekati asimtot datarnya dari atas atau dari bawah, dengan memeriksa tanda selisih f(x) − L.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan tanda selisih f(x) − L untuk x yang sangat besar dan sangat kecil</li>
+    <li>Penentuan sisi pendekatan tanpa menggambar kurva</li>
+    <li>Contoh f(x) = (2x + 1)/(x − 3) yang mendekati y = 2 dari atas di kanan dan dari bawah di kiri</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sisi pendekatan adalah arah datangnya kurva menuju garis asimtot, yaitu dari atas bila f(x) > L atau dari bawah bila f(x) < L pada jarak yang cukup jauh. Tandanya dibaca dari selisih f(x) − L.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung L dari limit, lalu susun selisih f(x) − L sebagai satu pecahan, kemudian periksa tandanya untuk x besar positif dan x besar negatif, misalnya pada f(x) = (2x + 1)/(x − 3) selisihnya 7/(x − 3) sehingga positif di kanan dan negatif di kiri.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (2x + 1)/(x − 3) mendekati y = 2 dari atas ketika x → ∞ dan dari bawah ketika x → −∞, karena selisihnya 7/(x − 3). Latihan: tentukan sisi pendekatan f(x) = (3x² + 1)/(x² − 4) terhadap y = 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penentuan sisi ini hanya melengkapi gambar; pemeriksaan keberadaan asimtot miring dan tegak dibahas pada Bab 7 serta Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pembacaan tanda yang sama seperti Bab 2 Subbab C dan melengkapi Bab 5. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 perilaku ujung fungsi rasional pada sketsa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kurva selalu mendekati asimtot dari bawah, sehingga gambar ujung kanan dan kiri menjadi simetris padahal tidak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Asimtot datar fungsi transenden</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan asimtot datar fungsi eksponensial dan fungsi berpangkat negatif dengan memeriksa limitnya, lalu membedakannya dari fungsi yang tidak mempunyai asimtot.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asimtot y = 0 pada fungsi e^{−x} ketika x menuju tak hingga</li>
+    <li>Perilaku fungsi logaritma yang tidak mempunyai asimtot datar</li>
+    <li>Pemeriksaan limit satu arah untuk fungsi yang hanya berasimtot di satu sisi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi transenden adalah fungsi trigonometri, eksponensial, dan logaritma. Asimtot datarnya hanya ada bila limit di tak hingga bernilai hingga, sehingga fungsi seperti e^x hanya berasimtot di satu arah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung limit fungsi di ∞ dan −∞ secara terpisah, lalu tentukan sisi yang memberi nilai hingga, kemudian tuliskan asimtotnya beserta sisi berlakunya, misalnya e^{−x} menuju 0 ketika x → ∞ sehingga y = 0 asimtot di kanan saja.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = e^{−x} mempunyai asimtot datar y = 0 untuk x → ∞, tetapi di kiri nilainya membesar tanpa batas sehingga tidak ada asimtot di sana. Latihan: tentukan asimtot datar f(x) = 2 + 3e^{−2x} dan f(x) = ln x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi yang limitnya dapat dibaca langsung; bentuk tak tentu dan penyelesaiannya dengan aturan L'Hopital menjadi bahan Buku 08 Bab 17, sedangkan bentuk kurva transenden dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai limit fungsi transenden dari Buku 03 Bab 13 dan menjadi bahan Bab 11 serta Bab 13. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.6 asimtot datar fungsi transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi eksponensial selalu mempunyai asimtot datar di kedua arah, padahal e^x membesar tanpa batas di kanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: asimtot datar yang dipotong kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa kurva dapat memotong asimtot datarnya, lalu menjelaskan mengapa hal itu tidak membatalkan status asimtotnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = (x² + 1)/(x² − 1) yang memotong asimtotnya sendiri</li>
+    <li>Penyelesaian f(x) = L untuk mencari titik potong itu</li>
+    <li>Pembedaan asimtot datar dari asimtot tegak yang tidak pernah dipotong</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik potong asimtot adalah titik dengan f(x) = L pada jarak berhingga. Asimtot datar hanya mensyaratkan nilai yang didekati di kejauhan, sehingga pemotongan di dekat titik asal tidak membatalkan statusnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan L dari limit, lalu selesaikan f(x) = L, kemudian periksa apakah penyelesaiannya berhingga dan termasuk domain, misalnya (x² + 1)/(x² − 1) = 1 tidak mempunyai penyelesaian sehingga kurvanya tidak memotong asimtotnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (2x² + 1)/(x² + 1) mempunyai asimtot y = 2 dan nilai fungsinya selalu di bawah 2, sehingga tidak memotong; sebaliknya f(x) = (x² − 1)/(x² − 4) dengan asimtot y = 1 memotong garis itu di x = 0. Latihan: periksa apakah f(x) = (x³ + 1)/(x³ − 1) memotong asimtotnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan titik potong; asimtot tegak yang tidak pernah dipotong dibahas pada Bab 8, dan asimtot miring diperiksa dengan cara serupa pada Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan mengoreksi anggapan bahwa asimtot adalah garis larangan yang dipakai lagi pada Bab 7 serta Bab 8. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 catatan tentang perpotongan kurva dengan asimtot datar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menolak hasil limit sebagai asimtot karena kurvanya memotong garis itu, padahal pemotongan di dekat titik asal tidak mengubah perilaku di kejauhan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Asimtot Miring dan Pendekatan Garis Bantu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani ujung kurva yang tidak mendatar, yaitu ketika selisih antara kurva dan sebuah garis lurus mengecil menuju nol. Alatnya pembagian polinomial dan selisih terhadap garis calon, sehingga asimtot miring dapat ditetapkan tanpa menebak dari gambar.</p>
+
+  <details>
+  <summary><h3>A. Pengertian asimtot miring dan syaratnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan syarat sebuah garis miring menjadi asimtot dan menunjukkan mengapa syarat itu berbeda dari syarat asimtot datar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat: selisih f(x) − (mx + b) menuju nol ketika x menuju tak hingga</li>
+    <li>Kemunculan asimtot miring pada fungsi rasional berderajat pembilang satu lebih tinggi</li>
+    <li>Perbedaan asimtot miring dari garis yang hanya menyinggung kurva di satu titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot miring adalah garis y = mx + b dengan m ≠ 0 yang didekati kurva di kejauhan, yaitu bila selisih f(x) − (mx + b) menuju nol. Syarat itu lebih lemah daripada kesamaan nilai, sehingga garisnya tidak harus berpotongan dengan kurva.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tebak bentuk garis dari perilaku ujung, lalu hitung selisih f(x) − (mx + b), kemudian periksa apakah selisihnya menuju nol, misalnya f(x) = (x² + 1)/x = x + 1/x mendekati garis y = x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 1)/x mempunyai asimtot miring y = x karena selisihnya 1/x menuju nol ketika x membesar. Latihan: periksa apakah y = x merupakan asimtot miring f(x) = (x² + 3)/x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Syarat di sini hanya dipakai untuk mengenali asimtot miring; cara menemukan garisnya secara sistematis dibahas pada Subbab B, dan asimtot miring pada kurva parametrik berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan kasus derajat lebih besar yang disisakan Bab 6 Subbab B. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 asimtot miring melalui pembagian polinomial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap garis yang memotong kurva di dua titik sebagai asimtot, padahal kedekatan di kejauhan yang menjadi syaratnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menemukan garis miring dengan pembagian polinomial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan persamaan asimtot miring fungsi rasional dengan membagi pembilang oleh penyebut dan mengambil bagian hasil bagi linear.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pelaksanaan pembagian polinomial panjang pada pembilang dan penyebut</li>
+    <li>Pembacaan hasil bagi sebagai garis dan sisa sebagai selisih yang menuju nol</li>
+    <li>Contoh f(x) = (x² + 2x + 3)/(x − 1) yang memberi asimtot y = x + 3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembagian polinomial memecah f menjadi hasil bagi q(x) ditambah sisa r(x)/penyebut. Bila derajat hasil bagi satu, bagian itu menjadi asimtot miring dan sisa itu yang mengecil menuju nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi pembilang oleh penyebut, lalu ambil bagian hasil bagi berderajat satu sebagai garis, kemudian periksa bahwa sisa dibagi penyebut menuju nol, misalnya (x² + 2x + 3)/(x − 1) = x + 3 + 6/(x − 1) sehingga asimtotnya y = x + 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 2x + 3)/(x − 1) mempunyai asimtot miring y = x + 3 dan asimtot tegak x = 1. Latihan: tentukan asimtot miring f(x) = (2x² − 3x + 1)/(x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembagian panjang di sini dipakai sebagai alat; landasan formalnya sudah dibahas pada Buku 01 Bab 5 dan tidak diulang, dan asimtot miring fungsi non-rasional tidak dibahas di bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menjadi alat utama Bab 7 dan memakai pembagian polinomial Buku 01 Bab 5. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 pembagian polinomial untuk asimtot miring.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil seluruh hasil bagi termasuk sisa sebagai persamaan garis, sehingga garisnya memuat pecahan dan bukan garis lurus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Fungsi yang ujungnya menyerupai kurva lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kurva pendekat sebuah fungsi yang ujungnya bukan garis lurus, misalnya parabola, dan menyatakan selisih yang mengecil menuju nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pendekatan ujung oleh kurva berderajat lebih tinggi, misalnya y = x²</li>
+    <li>Penyusunan selisih terhadap kurva calon dan pemeriksaan limitnya</li>
+    <li>Contoh f(x) = x² + 1/x yang ujungnya menyerupai parabola y = x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva pendekat adalah kurva selain garis lurus yang didekati fungsi di kejauhan, dengan selisih menuju nol. Pada fungsi rasional, bentuk pendekatnya dibaca dari bagian hasil bagi berderajat lebih dari satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi pembilang oleh penyebut, lalu ambil bagian hasil bagi yang berderajat lebih tinggi sebagai kurva pendekat, kemudian periksa sisa yang menuju nol, misalnya f(x) = (x³ + 1)/x = x² + 1/x sehingga ujungnya menyerupai parabola y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x³ + 1)/x mempunyai kurva pendekat y = x² dengan selisih 1/x yang menuju nol ketika x membesar. Latihan: tentukan kurva pendekat f(x) = (x⁴ + 3x)/x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada fungsi rasional dengan hasil bagi polinomial; pendekatan ujung oleh fungsi transenden tidak dibahas, sedangkan perbandingan laju pertumbuhan menjadi isi Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memperluas gagasan asimtot miring dan menyiapkan Bab 13 tentang perbandingan pertumbuhan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 pendekatan ujung fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut parabola pendekat sebagai asimtot, padahal istilah asimtot lazim dipakai untuk garis lurus saja.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menggambar kurva bersama asimtot miringnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambar kurva yang mempunyai asimtot miring sekaligus asimtot tegak, dengan urutan langkah yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggambaran garis asimtot lebih dahulu sebagai kerangka</li>
+    <li>Penempatan titik penanda kurva terhadap garis asimtot itu</li>
+    <li>Pemeriksaan bahwa ruas kurva mendekati garis tanpa memotongnya di kejauhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sketsa dengan asimtot miring dibuat dengan menggambar kedua garis bantu lebih dahulu, lalu menempatkan titik penanda, kemudian menarik ruas yang mendekati garis-garis itu di kejauhan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar asimtot miring dan asimtot tegak, lalu tandai titik potong sumbu dan titik kritis, kemudian gambar ruas yang mendekati garis bantu, misalnya f(x) = (x² + 2x + 3)/(x − 1) dengan asimtot y = x + 3 dan x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 2x + 3)/(x − 1) mempunyai titik potong sumbu y di −3, asimtot tegak x = 1, dan asimtot miring y = x + 3, sehingga kedua ruas kurvanya mendekati garis miring itu di kejauhan. Latihan: susun sketsa f(x) = (x² + 1)/x dengan asimtot y = x dan x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggambaran perilaku dekat asimtot tegak secara rinci menjadi isi Bab 8, dan pemeriksaan titik kritis fungsi rasional sudah dibahas pada Buku 05 Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyatukan Bab 5, Bab 6, dan Bab 7, dan menjadi contoh pertama gambar yang memakai dua jenis asimtot sekaligus. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 sketsa fungsi rasional dengan asimtot miring.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik ruas kurva memotong asimtot miring di kejauhan, padahal selisihnya harus mengecil menuju nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi dengan asimtot miring di satu sisi saja</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang mempunyai asimtot miring hanya untuk x menuju tak hingga positif, lalu menjelaskan penyebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi yang memuat akar sehingga bentuk ujungnya berbeda di kiri dan kanan</li>
+    <li>Pemeriksaan limit di kedua arah secara terpisah</li>
+    <li>Kesimpulan bahwa asimtot harus disebut beserta sisi berlakunya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot satu sisi adalah asimtot yang hanya berlaku untuk x menuju ∞ atau hanya untuk x menuju −∞. Keadaan itu muncul ketika bentuk fungsi berubah menurut tanda x, misalnya pada fungsi yang memuat akar dari x².</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis fungsi dalam bentuk yang membedakan tanda x, lalu hitung limit di kedua arah, kemudian tetapkan asimtot beserta sisinya, misalnya f(x) = x + √(x² + 1) menyerupai 2x di kanan dan 0 di kiri.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = √(x² + 1) mempunyai asimtot y = x untuk x → ∞ dan y = −x untuk x → −∞, sehingga tidak ada satu garis miring yang berlaku di kedua sisi. Latihan: tentukan asimtot satu sisi f(x) = x − √(x² + 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua keluarga fungsi; asimtot fungsi implisit menjadi isi Bab 15, dan pemeriksaan limit yang dipakai sudah dibangun pada Buku 03 Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menegaskan bahwa asimtot wajib disebut bersama sisinya, pesan yang dipakai pada Bab 14. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 asimtot pada fungsi berakar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan satu persamaan asimtot miring untuk kedua sisi, padahal bentuk ujungnya berbeda karena tanda akar.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Asimtot Tegak dan Perilaku Ujung Kurva</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membaca perilaku kurva di dekat titik terlarang, yaitu apakah nilainya membesar atau mengecil tanpa batas dan dari sisi mana. Perilakunya ditetapkan dengan limit satu sisi, sehingga tidak bergantung pada tebakan dari gambar.</p>
+
+  <details>
+  <summary><h3>A. Limit satu sisi dan asimtot tegak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan asimtot tegak sebuah fungsi dengan menghitung limit satu sisi di titik terlarangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi asimtot tegak melalui limit satu sisi yang menuju tak hingga</li>
+    <li>Pembedaan asimtot tegak dari titik lubang yang juga berasal dari penyebut nol</li>
+    <li>Contoh f(x) = 1/(x − 2) dengan asimtot tegak x = 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot tegak adalah garis x = a tempat nilai f membesar atau mengecil tanpa batas ketika x mendekati a dari salah satu sisi. Syaratnya salah satu limit satu sisi di a bernilai tak hingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik dengan penyebut nol, lalu hitung limit satu sisi di titik itu, kemudian tetapkan asimtot tegak bila salah satu limitnya tak hingga, misalnya f(x) = 1/(x − 2) memberi limit −∞ dari kiri dan ∞ dari kanan sehingga x = 2 asimtot tegak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x + 1)/(x² − 1) = 1/(x − 1) untuk x ≠ −1 mempunyai asimtot tegak x = 1, sedangkan x = −1 hanya titik lubang. Latihan: tentukan seluruh asimtot tegak f(x) = (x² + 1)/(x² − 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penetapan asimtot tegak di sini memakai limit satu sisi; perlakuan titik lubang yang muncul dari faktor sekutu sudah dibahas pada Buku 01 Bab 21 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Limit satu sisi sudah dibangun pada Buku 03 Bab 3, dan hasilnya menjadi garis bantu pada sketsa Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.6 penentuan asimtot tegak dengan limit satu sisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut setiap titik penyebut nol sebagai asimtot tegak, padahal faktor sekutu hanya menghasilkan titik lubang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Arah nilai di sekitar asimtot tegak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan tanda nilai fungsi di kiri dan kanan asimtot tegak, lalu menggambarkan empat kemungkinan arah datangnya kurva.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat kemungkinan pasangan arah: naik di kedua sisi, turun di kedua sisi, atau berlawanan</li>
+    <li>Pembacaan tanda pembilang dan penyebut di dekat titik asimtot</li>
+    <li>Contoh f(x) = 1/(x − 2)² yang menuju tak hingga di kedua sisi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arah di sekitar asimtot tegak adalah kecenderungan nilai f ketika x mendekati titik itu, yaitu menuju ∞ atau −∞ dari kiri dan dari kanan. Arahnya dibaca dari tanda pembilang dan penyebut pada sisi itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan pembilang dan penyebut, lalu periksa tanda masing-masing di kiri dan kanan titik asimtot, kemudian simpulkan arah nilainya, misalnya f(x) = 1/(x − 2)² menuju ∞ dari kedua sisi karena penyebutnya selalu positif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1/(x − 2) menuju −∞ dari kiri dan ∞ dari kanan, sedangkan f(x) = 1/(x − 2)² menuju ∞ dari kedua sisi. Latihan: tentukan arah nilai f(x) = (x + 1)/(x² − 1) di sekitar x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan arah ini hanya melengkapi gambar; penentuan asimtot tegak itu sendiri sudah dikerjakan pada Subbab A, dan perilaku di kejauhan dibahas pada Bab 6 serta Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi Subbab A dan menjadi bahan gambar Bab 5 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 perilaku fungsi di dekat asimtot tegak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap asimtot tegak selalu didekati dari atas, padahal fungsi dengan penyebut berpangkat ganjil didekati dari dua arah berlawanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Perilaku ujung kurva secara utuh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkum perilaku kurva di keempat arah jauh, yaitu kiri, kanan, atas, dan bawah, lalu menyatakannya sebagai kalimat yang dapat diperiksa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan ujung kiri dan kanan melalui limit di tak hingga</li>
+    <li>Pemeriksaan ujung atas dan bawah melalui arah nilai di dekat asimtot tegak</li>
+    <li>Penyusunan empat kalimat ujung sebagai ringkasan perilaku kurva</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perilaku ujung kurva adalah ringkasan kecenderungan kurva di keempat arah jauh. Keempatnya ditetapkan oleh limit di tak hingga dan limit satu sisi di titik asimtot tegak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung limit di ∞ dan −∞, lalu hitung limit satu sisi di setiap asimtot tegak, kemudian susun empat kalimat ringkasannya, misalnya f(x) = (x² + 1)/(x − 1) menuju ∞ di kedua ujung mendatar dan berlawanan arah di dekat x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 1)/(x − 1) menuju ∞ ketika x → ∞ dan x → −∞, serta menuju −∞ dari kiri x = 1 dan ∞ dari kanannya. Latihan: susun perilaku ujung f(x) = x/(x² − 1) secara lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan ini hanya menyebut kecenderungan; gambar akhirnya tetap disusun pada Bab 5, dan perbandingan laju pertumbuhan antar-fungsi menjadi isi Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan Bab 6 dan Bab 7 ke dalam satu ringkasan yang dipakai pada Bab 14. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 perilaku ujung fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan perilaku ujung hanya untuk sisi kanan, sehingga bagian kiri kurva tidak pernah diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hubungan asimtot dengan titik kritis dan kemonotonan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memadukan hasil Bab 3 dengan asimtot tegak, lalu menjelaskan bahwa arah kurva harus dibaca per penggal di antara asimtot.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan domain oleh asimtot tegak sebelum penentuan kemonotonan</li>
+    <li>Kemungkinan fungsi tetap monoton pada satu penggal tanpa titik kritis</li>
+    <li>Contoh f(x) = 1/x yang turun pada kedua penggal secara terpisah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggal domain adalah bagian domain yang dipisahkan oleh asimtot tegak. Arah kurva ditetapkan per penggal, dan kesimpulan satu penggal tidak boleh digabungkan dengan penggal lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah domain pada semua asimtot tegak, lalu tentukan tanda f′ pada tiap penggal, kemudian simpulkan arah masing-masing, misalnya f(x) = 1/x memberi f′(x) = −1/x² yang selalu negatif sehingga f turun pada (−∞, 0) dan pada (0, ∞) secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1/x tidak mempunyai titik kritis dan turun pada kedua penggalnya, tetapi tidak dapat dikatakan turun pada seluruh domainnya karena f(−1) < f(1). Latihan: tentukan arah f(x) = (x² + 1)/(x − 1) pada setiap penggalnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemecahan penggal; pembacaan kemonotonan fungsi rasional lengkap beserta seluruh penandanya menjadi isi Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyatukan Bab 3 dengan Bab 8, dan menjadi contoh bahwa penggal domain adalah satuan kerja analisis kualitatif. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 kemonotonan pada penggal domain.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan kesimpulan dua penggal menjadi satu, sehingga fungsi 1/x dikira turun pada seluruh domainnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: asimtot tegak yang berimpit dengan titik ujung domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani fungsi yang asimtot tegaknya sekaligus menjadi titik ujung domain, misalnya pada fungsi logaritma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = ln x yang berasimtot tegak di x = 0 sekaligus berdomain x > 0</li>
+    <li>Pembedaan asimtot tegak dari titik ujung yang nilainya berhingga</li>
+    <li>Penyusunan kalimat kesimpulan yang menyebut kedua sifat itu sekaligus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot tegak di titik ujung domain terjadi ketika titik terlarang sekaligus menjadi batas domain, sehingga kurva hanya mendekatinya dari satu sisi. Pada keadaan itu kalimat kesimpulan harus menyebut kedua sifatnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan domain, lalu periksa limit satu sisi di ujung domain itu, kemudian nyatakan garisnya sebagai asimtot sekaligus batas domain, misalnya f(x) = ln x berdomain x > 0 dan menuju −∞ ketika x → 0⁺.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = ln x mempunyai asimtot tegak x = 0 sekaligus batas domain, dan f(x) = log(x − 2) mempunyai asimtot tegak x = 2 dengan domain x > 2. Latihan: tentukan asimtot tegak dan domain f(x) = ln(x² − 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan keadaan itu; bentuk kurva fungsi logaritma secara rinci dibahas pada Bab 11, dan perilaku ujungnya pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menyiapkan Bab 9 yang membahas fungsi non-polinomial secara lebih luas. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.6 asimtot tegak pada fungsi logaritma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut asimtot tegak sebagai titik yang termasuk domain, sehingga fungsi logaritma dikira terdefinisi di nol.</p>
+
+  </details>
+
+</details>
