@@ -1356,3 +1356,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 10: Turunan Invers Trigonometri Dasar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengembangkan turunan arcsin, arccos, dan arctan dari rumus invers umum beserta bentuk penyederhanaannya. Turunan di sini dibangun dari rumus invers yang sudah dibuktikan pada Bab 9, bukan dari pengantar Buku 04, sehingga batas perkenalan tetap berada di sana.</p>
+
+  <details>
+  <summary><h3>A. Turunan arcsin dan arccos</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan arcsin dan arccos melalui rumus invers umum, lalu menjelaskan mengapa kedua hasilnya hanya berbeda tanda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan arcsin sebesar 1/√(1 − x²)</li>
+    <li>Hasil turunan arccos sebesar −1/√(1 − x²)</li>
+    <li>Contoh penurunan arcsin melalui rumus 1/f′(g(x))</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan arcsin x adalah 1/√(1 − x²) untuk |x| < 1, sedangkan turunan arccos x adalah −1/√(1 − x²). Keduanya berlaku hanya di dalam selang terbuka karena di x = ±1 garis singgungnya tegak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis f(x) = sin x dan g = arcsin beserta hubungan cos(g(x)) = √(1 − x²), lalu pakai rumus 1/f′(g(x)), kemudian sederhanakan, misalnya 1/cos(arcsin x) = 1/√(1 − x²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arcsin x di x = 0,5 bernilai 1/√(1 − 0,25) = 1,1547, dan turunan arccos x di titik yang sama bernilai −1,1547. Latihan: turunkan arcsin(3x) dengan aturan rantai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pengenalan invers trigonometri yang sudah ada pada Buku 04 Bab 10; di sini rumusnya diturunkan dari rumus invers umum dan diberi bentuk bakunya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai rumus invers Bab 9 Subbab B dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 turunan arcsin dan arccos.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa hasilnya hanya berlaku untuk |x| < 1, sehingga nilai di x = 1 dihitung seolah-olah terdefinisi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan arctan dan bentuk bakunya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan arctan melalui rumus invers umum, lalu menjelaskan mengapa hasilnya terdefinisi di seluruh garis bilangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan arctan sebesar 1/(1 + x²)</li>
+    <li>Sebab hasilnya terdefinisi di semua x: 1 + tan² sudut = sec² sudut yang tak pernah nol</li>
+    <li>Contoh turunan arctan(2x) dengan aturan rantai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan arctan x adalah 1/(1 + x²). Bentuk ini terdefinisi untuk setiap x karena penyebutnya selalu positif, berbeda dari arcsin dan arccos yang terbatas pada selang tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis f(x) = tan x dan g = arctan, lalu pakai hubungan 1 + tan²(g(x)) = 1 + x², kemudian pakai rumus invers umum, misalnya hasilnya 1/(1 + x²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arctan x di x = 1 bernilai 0,5, dan turunan arctan(2x) bernilai 2/(1 + 4x²). Latihan: turunkan arctan(x/3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan ini memakai bentuk baku sebagai hasil akhir; penyederhanaan lain melalui identitas trigonometri tidak dituntut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hasil Subbab A sebagai pembanding dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 turunan arctan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan turunan arctan sebagai 1/(1 + x)² yang mengacaukan letak kuadrat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan aturan rantai pada invers trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan bentuk seperti arcsin(u(x)) dan arctan(u(x)) dengan menyertakan turunan fungsi dalamnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk umum turunan arcsin(u) sebesar u′/√(1 − u²)</li>
+    <li>Bentuk umum turunan arctan(u) sebesar u′/(1 + u²)</li>
+    <li>Contoh arcsin(x²) dan arctan(e^x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk umum turunan invers trigonometri adalah hasil kali turunan fungsi dalam dengan turunan bentuk dasarnya. Fungsi dalam boleh berupa polinomial, eksponensial, atau fungsi lain yang terturunkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai fungsi dalam u(x), lalu hitung u′, kemudian kalikan dengan turunan bentuk dasarnya, misalnya arcsin(x²) menjadi 2x/√(1 − x⁴).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arcsin(x²) adalah 2x/√(1 − x⁴) untuk |x| < 1, dan turunan arctan(e^x) adalah e^x/(1 + e^{2x}). Latihan: turunkan arccos(1 − x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada satu lapis komposisi; komposisi berlapis dengan invers di tengah dibahas pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Buku 04 Bab 3 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.5 komposisi dengan invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan fungsi dalam tetapi lupa membagi dengan akar, sehingga hasilnya tidak lagi berupa turunan invers trigonometri.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil melalui nilai di titik tertentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa turunan invers trigonometri dengan menghitung nilainya di satu atau dua titik dan membandingkannya dengan kemiringan yang terbaca pada grafik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan melalui nilai numerik di titik yang mudah dihitung</li>
+    <li>Perbandingan dengan kemiringan grafik pada titik yang sama</li>
+    <li>Contoh pemeriksaan turunan arcsin di x = 0 dan arctan di x = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan titik adalah cara memastikan hasil turunan dengan menghitung nilainya di titik yang mudah dan membandingkannya dengan kemiringan yang tampak pada grafik fungsi inversnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik yang nilainya mudah, lalu hitung turunan menurut rumus, kemudian bandingkan dengan kemiringan grafik, misalnya turunan arcsin di x = 0 bernilai 1 dan grafiknya memang berkemiringan 1 di sana.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arctan di x = 1 bernilai 0,5 dan grafik arctan di titik itu memang lebih landai daripada garis y = x. Latihan: periksa turunan arccos di x = 0 dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya memakai satu atau dua titik; jaminan berlaku di seluruh selang berasal dari penurunan pada Subbab A sampai C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup pemeriksaan Bab 10 dan menjadi kebiasaan yang dipakai pada Bab 21. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 pemeriksaan turunan invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan rumus salah karena satu titik uji tidak cocok, padahal kesalahannya hanya pada pembulatan nilainya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: turunan di titik ujung selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa turunan arcsin dan arccos tidak terdefinisi di x = ±1, lalu menjelaskan hubungannya dengan garis singgung tegak pada grafiknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyebut √(1 − x²) yang menjadi nol di x = ±1</li>
+    <li>Garis singgung tegak pada grafik arcsin di titik ujung</li>
+    <li>Perbandingan dengan arctan yang turunannya terdefinisi di semua x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan invers trigonometri tidak terdefinisi di titik ujung selangnya karena penyebutnya menjadi nol. Secara geometri grafiknya bergaris singgung tegak di titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa titik yang membuat penyebut nol, lalu periksa apakah titik itu termasuk daerah hasil yang dibahas, kemudian simpulkan sifatnya, misalnya arcsin tidak terturunkan di x = ±1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: grafik arcsin mendekati tegak ketika x mendekati 1, sedangkan grafik arctan tetap landai di mana pun. Latihan: tentukan titik tempat turunan arccos tidak terdefinisi dan jelaskan gambarnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan keadaan itu; perilaku asimtot dan titik ujung fungsi invers dibahas pada Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menyiapkan Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 titik ujung pada turunan invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan arcsin tidak terdefinisi di x = 1, padahal nilainya ada, hanya turunannya yang tidak ada di sana.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Turunan arccot, arcsec, dan arccsc</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung turunan arccot, arcsec, dan arccsc, membandingkan tanda hasilnya dengan kelompok dasar, serta menegaskan konvensi cabang dan pemakaian nilai mutlak pada turunan sekan invers. Ketiga fungsi ini jarang dipakai, sehingga kesalahan kecil pada tanda dan nilai mutlak mudah lolos tanpa diperiksa.</p>
+
+  <details>
+  <summary><h3>A. Turunan arccot dan konvensi cabangnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan arccot beserta tanda hasilnya, lalu menjelaskan mengapa tanda itu bergantung pada konvensi cabang yang dipilih.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan arccot sebesar −1/(1 + x²)</li>
+    <li>Dua konvensi cabang arccot yang mengubah tanda hasil</li>
+    <li>Contoh perbandingan dengan turunan arctan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan arccot x adalah −1/(1 + x²) pada konvensi cabang (0, π). Konvensi lain memilih cabang berbeda sehingga tandanya berubah, dan pilihan konvensi harus disebutkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan konvensi cabang yang dipakai, lalu turunkan melalui rumus invers umum, kemudian periksa tandanya terhadap arctan, misalnya arccot x = π/2 − arctan x pada satu konvensi sehingga turunannya −1/(1 + x²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan arccot x = π/2 − arctan x diperoleh turunan −1/(1 + x²), yang besarnya sama dengan turunan arctan tetapi tandanya berlawanan. Latihan: turunkan arccot(2x) dan periksa tandanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memilih satu konvensi sebagai satu-satunya yang sah; yang dituntut hanya konsistensi pemakaian konvensi di dalam satu pekerjaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai rumus invers Bab 9 Subbab B dan melengkapi kelompok dasar Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 turunan arccot dan konvensi cabangnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin turunan arctan untuk arccot tanpa memeriksa tanda, sehingga hasilnya berlawanan dengan yang seharusnya pada konvensi yang dipakai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Nilai mutlak pada turunan arcsec dan arccsc</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan arcsec dan arccsc beserta nilai mutlak pada penyebutnya, lalu menjelaskan asal nilai mutlak itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan arcsec sebesar 1/(|x|√(x² − 1))</li>
+    <li>Hasil turunan arccsc sebesar −1/(|x|√(x² − 1))</li>
+    <li>Asal nilai mutlak dari tanda sekan yang bergantung pada kuadran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai mutlak pada turunan arcsec muncul karena sekan bernilai positif di kuadran pertama dan negatif di kuadran kedua, sedangkan hasil turunannya harus berlaku di kedua cabang sekaligus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan melalui rumus invers umum, lalu periksa tanda sekan di kedua bagian domain, kemudian tulis hasilnya dengan nilai mutlak, misalnya turunan arcsec adalah 1/(|x|√(x² − 1)).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arcsec di x = 2 bernilai 1/(2√3) ≈ 0,2887, dan di x = −2 bernilai sama karena nilai mutlaknya. Latihan: turunkan arccsc(3x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan ulang sifat sekan di kedua kuadran; sifat itu sudah dibahas pada Buku 02 Bab 14 dan hanya dipakai sebagai alasan nilai mutlak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hasil Subbab A dan menjadi bahan perbandingan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 turunan arcsec dan arccsc.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan nilai mutlak pada penyebut, sehingga turunan di x negatif menjadi bertanda salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membandingkan tanda hasil dengan kelompok dasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tabel pembanding tanda keenam turunan invers trigonometri, lalu memakainya untuk memeriksa hasil sendiri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel tanda: arcsin positif, arccos negatif, arctan positif, arccot negatif</li>
+    <li>Tanda arcsec positif dan arccsc negatif pada kedua bagian domain</li>
+    <li>Contoh pemeriksaan cepat melalui tabel itu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel pembanding tanda adalah daftar keenam turunan invers trigonometri beserta tandanya. Tabel itu memudahkan pemeriksaan hasil, karena kekeliruan tanda adalah kesalahan paling sering pada kelompok fungsi ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis hasil turunan yang diperoleh, lalu bandingkan tandanya dengan tabel, kemudian periksa ulang penurunannya bila tandanya berbeda, misalnya turunan arccos harus negatif di seluruh selang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arccot yang ditulis positif langsung ketahuan keliru dari tabel, dan turunan arccsc yang ditulis positif juga keliru. Latihan: periksa tanda hasil turunan keenam fungsi itu pada x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tabel ini tidak menggantikan penurunan; ia hanya alat pemeriksaan cepat sebelum hasil dipakai lebih lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyatukan Bab 10 dan Bab 11 dalam satu tabel pemeriksaan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.5 tabel turunan invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tabel sebagai pengganti penurunan, sehingga fungsi dengan argumen bersusun diturunkan tanpa aturan rantai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Domain dan batas keberlakuan ketiga turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan domain setiap turunan pada kelompok ini, lalu menjelaskan mengapa batasnya berbeda dari kelompok dasar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Domain arcsec dan arccsc: |x| > 1 sehingga penyebutnya tak pernah nol</li>
+    <li>Domain arccot: seluruh bilangan karena penyebutnya 1 + x²</li>
+    <li>Contoh pemeriksaan nilai di x = 1 dan x = 0,5 pada arcsec</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Domain turunan pada kelompok ini berbeda-beda. Turunan arcsec dan arccsc hanya berlaku untuk |x| > 1, sedangkan turunan arccot berlaku di seluruh bilangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa penyebut hasil turunan, lalu tentukan nilai yang membuatnya nol atau tak terdefinisi, kemudian tuliskan domainnya, misalnya arcsec memerlukan |x| > 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arcsec tidak terdefinisi di x = 1 dan tidak berlaku untuk |x| < 1, sedangkan turunan arccot terdefinisi di semua x. Latihan: tentukan domain turunan arccsc(2x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya pada penetapan domain; perilaku grafik di dekat batas domain dibahas pada Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi Subbab A dan B dan menyiapkan pemeriksaan pada Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 domain turunan fungsi invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai turunan arcsec di x = 0,5 tanpa memeriksa domain, padahal di sana fungsinya tidak terdefinisi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: turunan yang berubah tanda di antara dua cabang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa turunan arcsec dan arccsc berubah tanda di antara cabang positif dan negatif, lalu menjelaskan cara menuliskannya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua cabang arcsec: x ≥ 1 dan x ≤ −1</li>
+    <li>Penulisan hasil dengan nilai mutlak yang menyatukan kedua cabang</li>
+    <li>Contoh perbandingan penulisan dengan dan tanpa nilai mutlak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perubahan tanda antara dua cabang adalah keadaan ketika hasil turunan berbeda tanda pada x positif dan x negatif. Nilai mutlak pada penyebut menyatukan kedua bentuk itu menjadi satu rumus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung turunan pada cabang positif, lalu hitung pada cabang negatif, kemudian bandingkan hasilnya dan tuliskan bentuk bersamanya, misalnya arcsec memberi 1/(x√(x² − 1)) di cabang positif dan −1/(x√(x² − 1)) di cabang negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di x = 2 turunan arcsec bernilai 1/(2√3), dan di x = −2 bernilai 1/(2√3) pula karena |x| = 2, sehingga penulisan tanpa nilai mutlak akan memberi tanda berlawanan. Latihan: periksa penulisan turunan arccsc di x = −3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penyatuan penulisan; turunan fungsi invers trigonometri yang lebih rumit dibahas sejauh diperlukan pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menegaskan pentingnya nilai mutlak. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 penyatuan dua cabang turunan sekan invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan satu rumus tanpa nilai mutlak lalu memakainya di kedua cabang, sehingga turunan di x negatif bertanda salah.</p>
+
+  </details>
+
+</details>
