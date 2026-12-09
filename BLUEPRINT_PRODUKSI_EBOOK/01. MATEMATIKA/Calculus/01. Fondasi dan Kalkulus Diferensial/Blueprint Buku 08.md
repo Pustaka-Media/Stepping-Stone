@@ -2504,3 +2504,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 18: Tinjauan Terpadu Aproksimasi dan Teorema Nilai Rata-Rata</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merangkum alur dari pendekatan linear sampai teorema nilai rata-rata beserta kapan tiap alat dipakai. Isinya bukan ringkasan definisi, melainkan peta keputusan: pertanyaan apa yang dijawab alat mana, dan kesalahan apa yang muncul bila alatnya tertukar.</p>
+
+  <details>
+  <summary><h3>A. Peta alat: hampiran, batas galat, ketaksamaan, dan teorema</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan empat kelompok alat buku ini ke pertanyaan yang dijawabnya, lalu memilih alat yang tepat untuk satu pertanyaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hampiran linear dan diferensial untuk menaksir nilai atau perubahan</li>
+    <li>Batas galat dan ketaksamaan untuk menjamin ketelitian</li>
+    <li>Teorema nilai rata-rata dan konsekuensinya untuk membuktikan sifat fungsi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta alat adalah daftar yang menghubungkan setiap kelompok alat dengan jenis pertanyaan yang dijawabnya. Peta itu mencegah pemakaian alat yang sah tetapi tidak menjawab pertanyaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis pertanyaannya, yaitu menaksir, menjamin, atau membuktikan, lalu pilih kelompok alatnya, kemudian jalankan langkah bakunya, misalnya pertanyaan “seberapa teliti” dijawab oleh batas galat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pertanyaan tentang nilai √(4,1) dijawab hampiran linear, pertanyaan tentang ketelitiannya dijawab batas galat, dan pertanyaan tentang arah fungsi dijawab turunan. Latihan: tentukan alat untuk pertanyaan “apakah ln(1 + x) selalu di bawah x”.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang rincian setiap alat; peta ini hanya menunjukkan tempatnya, dan rinciannya tetap berada pada bab masing-masing.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 2 sampai Bab 11 dan menjadi kerangka Subbab B sampai E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 1 peta alat aproksimasi dan analisis galat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hampiran untuk menjawab pertanyaan tentang jaminan, sehingga hasilnya berupa angka tanpa batas kesalahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Alur kerja lengkap satu soal hampiran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan alur kerja lima langkah untuk satu soal hampiran, mulai dari pemilihan titik sentuh sampai pelaporan batas galat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah satu sampai lima: titik sentuh, hampiran, galat, batas, dan laporan</li>
+    <li>Pemeriksaan akhir bahwa batas galat tidak dilampaui</li>
+    <li>Contoh alur lengkap untuk √(26)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alur kerja hampiran adalah urutan lima langkah yang dijalankan pada setiap soal hampiran. Urutan itu memastikan soal tidak berhenti pada angka tanpa keterangan ketelitian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik sentuh terdekat yang mudah dihitung, lalu susun hampirannya, kemudian hitung galat dan batasnya, dan tutup dengan laporan, misalnya √26 dari a = 25.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √26 dihampiri dari a = 25 dengan L(x) = 5 + (x − 25)/10 sehingga L(26) = 5,1, sedangkan nilai sebenarnya 5,09902 dan batas galat pada selang itu 0,01. Latihan: jalankan alur yang sama untuk ln 1,02.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah langkah lain; alur ini sudah mencakup kelima langkah yang dituntut buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi contoh baku Subbab C sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 alur kerja hampiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada langkah kedua, sehingga hasilnya berupa angka tanpa keterangan ketelitian maupun batasnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Alur kerja lengkap satu soal pembuktian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan alur kerja empat langkah untuk soal pembuktian ketaksamaan atau kemonotonan, mulai dari fungsi bantu sampai kesimpulan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah satu sampai empat: fungsi bantu, titik awal, tanda turunan, kesimpulan</li>
+    <li>Pemeriksaan selang keberlakuan sebelum menyimpulkan</li>
+    <li>Contoh alur lengkap untuk e^x ≥ 1 + x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alur kerja pembuktian adalah urutan empat langkah yang dijalankan pada soal yang menuntut bukti, bukan taksiran. Urutan itu memastikan kesimpulan selalu disertai selang keberlakuannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi bantu, lalu periksa nilainya di titik awal, kemudian periksa tanda turunannya, dan tutup dengan kesimpulan berselang, misalnya e^x − 1 − x ≥ 0 untuk semua x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk membuktikan e^x ≥ 1 + x, fungsi bantu e^x − 1 − x bernilai nol di 0, turunannya e^x − 1 berganti tanda di 0, sehingga ketaksamaannya berlaku untuk semua x. Latihan: jalankan alur yang sama untuk ln(1 + x) ≤ x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada ketaksamaan satu fungsi bantu; soal yang menuntut lebih dari satu fungsi bantu dikerjakan bertahap dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi contoh baku Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 alur pembuktian ketaksamaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan ketaksamaan tanpa menyebut selangnya, sehingga pernyataannya salah di luar selang itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih antara menghampiri, menjamin, dan membuktikan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih di antara tiga sikap kerja, yaitu menghampiri, menjamin, dan membuktikan, lalu menjelaskan akibat pemilihan yang keliru.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghampiri: menghasilkan angka dengan galat yang dilaporkan</li>
+    <li>Menjamin: menghasilkan batas yang berlaku untuk semua titik</li>
+    <li>Membuktikan: menghasilkan pernyataan yang berlaku di seluruh selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga sikap kerja itu berbeda hasilnya. Menghampiri memberi satu angka, menjamin memberi batas, dan membuktikan memberi pernyataan umum, sehingga pertukaran di antaranya mengubah sifat hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apa yang diminta soal, lalu pilih sikap kerjanya, kemudian periksa apakah hasilnya sesuai bentuk yang diminta, misalnya soal yang meminta bukti tidak dapat dijawab dengan satu angka hampiran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal “taksir √26” dijawab dengan 5,099, soal “jamin ketelitiannya” dijawab dengan batas 0,01, dan soal “buktikan √(1 + x) ≤ 1 + x/2” dijawab dengan fungsi bantu. Latihan: tentukan sikap kerja untuk soal “periksa apakah sin x ≤ x pada [0, 1]”.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas soal yang menuntut ketiga sikap sekaligus; soal semacam itu dikerjakan bertahap dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan daftar keputusan Subbab E. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 1 perbedaan taksiran, jaminan, dan bukti.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab soal pembuktian dengan satu contoh angka, sehingga pernyataannya tidak berlaku umum.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar keputusan dan pemeriksaan akhir</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai daftar keputusan enam butir untuk memilih alat dan memeriksa hasil, lalu menjalankannya pada satu soal campuran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Enam butir: jenis pertanyaan, titik sentuh, target akurasi, selang, alat, dan bentuk laporan</li>
+    <li>Pemeriksaan akhir bahwa hasil sesuai bentuk yang diminta</li>
+    <li>Contoh penerapan daftar itu pada satu soal campuran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar keputusan adalah rangkaian enam pertanyaan yang dijawab sebelum pekerjaan dimulai. Daftar itu menggabungkan pemilihan alat dengan penetapan selang dan bentuk laporan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis pertanyaannya, lalu tetapkan titik sentuh dan target akurasi bila perlu, kemudian tetapkan selang dan alatnya, dan terakhir tentukan bentuk laporannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal “taksir ln 1,05 dan jamin ketelitiannya” memilih hampiran linear dengan titik sentuh 1, target 10⁻³, selang [1; 1,1], dan laporan berisi batas galat. Latihan: jalankan daftar keputusan untuk soal “buktikan x − x³/6 ≤ sin x pada [0, 1]”.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah butir lain; keenam butir itu sudah mencakup seluruh keputusan yang dibahas pada buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 pemeriksaan akhir pekerjaan analisis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewati butir target akurasi, sehingga hasil akhirnya tidak dapat dinilai memadai atau tidak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: soal yang tidak dapat dijawab oleh alat mana pun dalam buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan soal yang menuntut alat di luar cakupan buku ini, lalu menyebutkan ke mana soal itu diarahkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh soal yang menuntut bentuk sisa Taylor untuk sembarang orde</li>
+    <li>Contoh soal yang menuntut bukti formal epsilon-delta</li>
+    <li>Pengarahan ke Buku 32 dan Buku 39</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas cakupan buku adalah kumpulan soal yang tidak dapat dijawab dengan alat yang dibangun di sini. Mengetahuinya penting agar pekerjaan tidak berhenti tanpa arah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah soal menuntut jaminan orde tinggi atau bukti formal, lalu bila ya arahkan ke buku yang memuat alatnya, kemudian jelaskan alasannya, misalnya soal bentuk sisa orde lima diarahkan ke Buku 32.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal “batasi galat hampiran orde lima” tidak dapat dijawab dengan Bab 11 karena bentuk sisa umum ada di Buku 32, sedangkan bukti epsilon-delta ada di Buku 39. Latihan: arahkan soal “buktikan setiap fungsi kontinu di selang tertutup mencapai nilai maksimum” ke buku yang tepat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengarahan; isi buku tujuan tidak dijelaskan di sini karena menjadi cakupan buku itu sendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menegaskan batas cakupan yang sudah dinyatakan pada awal buku. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §11.10 batas antara hampiran bertingkat dan teorema Taylor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan alat dari buku ini pada soal yang menuntutnya lebih, sehingga hasilnya berupa bukti yang tidak lengkap.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Studi Kasus: Memilih Aproksimasi yang Tepat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membandingkan beberapa tingkat aproksimasi pada satu masalah nyata dan menentukan pilihan yang paling efisien. Spesifikasi kasusnya ditetapkan lebih dahulu, yaitu satu acuan analitik sebagai pembanding verifikasi hasil aproksimasi, sehingga penutup buku ini berakhir pada satu keputusan yang dapat diperiksa.</p>
+
+  <details>
+  <summary><h3>A. Spesifikasi kasus dan acuan analitik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan spesifikasi kasus pemilihan aproksimasi, yaitu besaran yang ditaksir, target akurasi, dan acuan analitiknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan besaran yang ditaksir dan target akurasinya</li>
+    <li>Penetapan acuan analitik sebagai pembanding</li>
+    <li>Contoh penaksiran √(1,2) dengan target galat 10⁻⁴</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spesifikasi kasus adalah penetapan lebih dahulu apa yang ditaksir dan dengan ketelitian berapa. Acuan analitik adalah nilai yang dianggap benar dan dipakai untuk memeriksa hasil hampiran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan besarannya, lalu tetapkan target akurasinya, kemudian pilih acuan yang dapat dihitung dengan teliti, misalnya √(1,2) dengan acuan 1,0954451.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(1,2) ditaksir dengan target galat 10⁻⁴ dan acuan analitik 1,0954451 dari perangkat hitung yang teliti. Latihan: tetapkan spesifikasi untuk ln 1,3 dan tuliskan acuannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menetapkan spesifikasi; perhitungan acuan dengan perangkat tidak dibahas karena bukan inti persoalan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai daftar keputusan Bab 18 Subbab E dan menjadi dasar Subbab B sampai F. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 acuan analitik dan verifikasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih acuan dari hampiran yang sedang diuji, sehingga pemeriksaan menjadi berputar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Membandingkan tingkat aproksimasi pada satu titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan galat hampiran linear, kuadrat, dan kubik pada satu titik, lalu memilih tingkat yang memenuhi target.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penghitungan galat ketiga tingkat pada titik yang sama</li>
+    <li>Pemilihan tingkat terkecil yang memenuhi target</li>
+    <li>Contoh √(1,2) pada tiga tingkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan tingkat adalah kegiatan menghitung beberapa hampiran pada satu titik dengan target yang sama. Tingkat dipilih sekecil mungkin, yaitu tingkat terkecil yang galatnya sudah di bawah target.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung hampiran setiap tingkat, lalu hitung galatnya terhadap acuan, kemudian pilih tingkat terkecil yang memenuhi target, misalnya untuk target 10⁻⁴ tingkat kuadrat sudah cukup.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(1,2) memberi galat sekitar 0,00466 pada hampiran linear, 0,000163 pada kuadrat, dan 0,0005 pada kubik dengan suku x³ bertanda keliru. Latihan: bandingkan tiga tingkat untuk ln 1,3 dengan target 10⁻³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membandingkan tingkat satu sampai tiga; tingkat lebih tinggi menuntut teorema Taylor dan menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab A dan B serta Subbab A bab ini, lalu menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 perbandingan tingkat hampiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih tingkat tertinggi tanpa alasan, padahal tingkat yang lebih rendah sudah memenuhi target.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menetapkan radius pemakaian untuk target yang dipilih</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan radius pemakaian hampiran terpilih pada target akurasi kasus ini, lalu memeriksanya terhadap titik yang hendak dihitung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan batas galat sebagai fungsi jarak</li>
+    <li>Penyelesaian ketaksamaan untuk memperoleh radius</li>
+    <li>Contoh radius untuk tingkat kuadrat dengan target 10⁻⁴</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Radius pemakaian pada kasus ini adalah jarak terjauh yang masih memenuhi target 10⁻⁴. Radius itu ditetapkan dari batas galat tingkat terpilih, bukan dari tingkat lainnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun batas galat tingkat terpilih, lalu selesaikan ketaksamaannya terhadap jarak, kemudian periksa apakah titik yang dihitung berada di dalam radius itu, misalnya jarak 0,2 masih memenuhi target.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk tingkat kuadrat √(1 + x) dengan batas M = 3/8, target 10⁻⁴ tercapai bila |x| ≤ 0,086, sehingga x = 0,2 memerlukan tingkat kubik. Latihan: tentukan radius tingkat kubik untuk target 10⁻⁵.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai batas galat tingkat tiga; penetapan radius untuk orde lebih tinggi memakai pola yang sama dengan bentuk sisa Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab C dan menjadi bahan keputusan Subbab D. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 radius pemakaian pada target akurasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan radius dari galat sebenarnya di satu titik, sehingga radiusnya terlalu kecil atau terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih pilihan paling efisien beserta alasannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih tingkat hampiran yang paling efisien untuk kasus ini, lalu menuliskan alasannya secara singkat dan dapat diperiksa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kriteria efisiensi: tingkat terkecil yang memenuhi target pada radius yang dibutuhkan</li>
+    <li>Perbandingan biaya hitung antar-tingkat</li>
+    <li>Contoh keputusan akhir untuk √(1,2) dengan target 10⁻⁴</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efisiensi hampiran adalah perbandingan antara ketelitian yang dicapai dan usaha hitung yang diperlukan. Hampiran paling efisien adalah yang memenuhi target dengan tingkat dan usaha paling kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kumpulkan tingkat yang memenuhi target, lalu bandingkan usaha hitungnya, kemudian pilih yang paling sederhana, misalnya tingkat kuadrat dipilih karena hanya menuntut satu turunan kedua tambahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk √(1,2) dengan target 10⁻⁴, tingkat kuadrat memenuhi target dan hanya menuntut nilai f″ di titik sentuh, sehingga dipilih tanpa perlu tingkat kubik. Latihan: tentukan pilihan efisien untuk ln 1,3 dengan target 10⁻⁴.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas biaya hitung perangkat secara rinci; biaya diukur dari banyaknya turunan yang harus dihitung, bukan dari waktu komputasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi keputusan akhir kasus. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 1 pertimbangan efisiensi pada aproksimasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih tingkat tertinggi karena dianggap selalu lebih akurat, padahal targetnya sudah terpenuhi pada tingkat lebih rendah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Memverifikasi hasil terhadap acuan analitik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi hampiran terpilih terhadap acuan analitik, lalu menyatakan hasilnya beserta batas galatnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan hasil hampiran dengan acuan</li>
+    <li>Pernyataan hasil beserta batas galat dan satuannya</li>
+    <li>Pemeriksaan bahwa batas galat memang tidak dilampaui</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi terhadap acuan adalah langkah terakhir yang memastikan hampiran terpilih benar-benar memenuhi target. Hasilnya dinyatakan sebagai nilai hampiran beserta batas galatnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung hampiran terpilih, lalu bandingkan dengan acuan, kemudian nyatakan hasilnya beserta batas galat, misalnya 1,0954 dengan batas 0,0002.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hampiran kuadrat √(1,2) memberi 1,095375, sedangkan acuannya 1,0954451 sehingga galatnya 0,00007 dan batas yang dinyatakan 0,0002 memang tidak dilampaui. Latihan: verifikasi hampiran ln 1,3 yang Anda pilih.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai perbandingan langsung dengan acuan; analisis galat yang lebih rinci sudah dibahas pada Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab D dan menjadi bahan Subbab F. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 verifikasi hasil hampiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan batas galat lebih kecil daripada galat sebenarnya, sehingga jaminannya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: target yang tidak dapat dicapai dengan tingkat tiga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika target akurasi tidak tercapai pada tingkat tiga di dalam radius yang dibutuhkan, lalu menentukan jalan keluar yang tersedia.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh target 10⁻¹² dengan radius 0,5</li>
+    <li>Jalan keluar: menambah tingkat, memperkecil radius, atau memakai acuan lain</li>
+    <li>Pernyataan batas cakupan buku pada keadaan itu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target yang tidak tercapai adalah keadaan ketika batas galat tingkat tiga masih di atas target di dalam radius yang dibutuhkan. Pada keadaan itu pilihannya menambah tingkat, memperkecil radius, atau mengakui soal itu di luar cakupan buku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung batas galat tingkat tiga pada radius yang diminta, lalu bandingkan dengan target, kemudian tentukan jalan keluarnya, misalnya target 10⁻¹² menuntut tingkat jauh lebih tinggi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: target 10⁻¹² pada radius 0,5 tidak tercapai dengan tingkat tiga, sehingga soal itu diarahkan ke Buku 32 untuk bentuk sisa umum. Latihan: tentukan tingkat yang diperlukan untuk target 10⁻⁸ pada radius 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengarahan; penambahan tingkat secara umum menuntut teorema Taylor dan menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup buku dengan keputusan yang jujur tentang batas alat yang dibangun. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 batas ketelitian metode aproksimasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan tingkat tiga untuk target yang jauh lebih kecil, sehingga laporan menjanjikan ketelitian yang tidak dicapai.</p>
+
+  </details>
+
+</details>
