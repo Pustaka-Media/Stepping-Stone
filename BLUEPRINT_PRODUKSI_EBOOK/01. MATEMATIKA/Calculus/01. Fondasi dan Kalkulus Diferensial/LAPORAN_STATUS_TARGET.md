@@ -92,4 +92,4 @@ Blueprint Buku 07.md  bab 21  subbab 108  210.074 B  LULUS 0/0
 Blueprint Buku 08.md  bab 19  subbab  97  185.675 B  LULUS 0/0
 ```
 
-Jumlah bab sengaja bervariasi (20/20/20/21/19) agar `REPO-03` tidak menyala saat kelima berkas diperiksa bersama. Rujukan lintas buku pada Buku 06 yang semula menunjuk Buku 35 kini menunjuk Buku 09 (persamaan diferensial belum punya buku sendiri di rumpun 01); lihat commit `ac095c7`. Buku 01–03 tetap beku dan masih gagal gerbang.
+Jumlah bab sengaja bervariasi (20/20/20/21/19) agar `REPO-03` tidak menyala saat kelima berkas diperiksa bersama. Rujukan lintas buku pada Buku 06 tetap menunjuk **Buku 35**, yaitu buku Persamaan Diferensial pada subkategori `Persamaan Diferensial` (`01. MATEMATIKA/Persamaan Diferensial/04. Transformasi Laplace/Blueprint Buku 13.md` dst.), sama dengan rujukan pada Buku 09, 10, dan 14. Sempat ada commit `ac095c7` yang membelokkannya ke Buku 09 (integral tak tentu), tetapi arah itu dibatalkan karena persamaan diferensial bukan isi Buku 09; penggabungan memilih rujukan Buku 35. Buku 01–03 tetap beku dan masih gagal gerbang.

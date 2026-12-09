@@ -705,7 +705,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penurunan rumus unsur panjang; rumus itu sudah dibahas pada Buku 13 Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 13 Bab 7. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 massa kawat melengkung.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 13 Bab 7. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 massa kawat melengkung.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai dx sebagai panjang potongan pada kawat melengkung, sehingga massanya terlalu kecil.</p>
 
@@ -852,7 +852,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pelat yang batasnya berpotongan di dalam selang; bentuk itu memerlukan pemecahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Bab 13 Bab 1. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 massa pelat berbatas kurva.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 13 Bab 1. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 massa pelat berbatas kurva.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu kurva sebagai panjang jalur, sehingga massa pelat terlalu besar.</p>
 
@@ -1909,7 +1909,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bentuk tangki yang tidak sebangun; bentuk itu memerlukan fungsi luas tersendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan Bab 13 Bab 12. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 pompa pada tangki berubah.</p>
+  <p>Subbab ini memakai Subbab B dan Buku 13 Bab 12. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 pompa pada tangki berubah.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai jari-jari puncak untuk seluruh lapisan, sehingga kerjanya terlalu besar.</p>
 
