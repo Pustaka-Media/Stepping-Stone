@@ -2210,3 +2210,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 16: Pengantar Optimasi Multivariabel</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memberikan gambaran tentang apa yang berubah ketika sasaran optimasi bergantung pada dua peubah bebas: titik kritis menjadi pasangan nilai, dan pemeriksaan jenisnya memerlukan turunan parsial orde dua. Bab ini adalah jembatan, bukan sumber prasyarat: turunan parsial dibangun di Buku 16 dan penggolongan lengkap dengan matriks Hessian menjadi milik Buku 18.</p>
+
+  <details>
+  <summary><h3>A. Fungsi dua peubah dan titik kritisnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan fungsi sasaran dua peubah bebas dan menyebutkan syarat yang harus dipenuhi titik kritisnya, yaitu kedua turunan parsial sama dengan nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian turunan parsial sebagai turunan terhadap satu peubah dengan peubah lain dianggap tetap</li>
+    <li>Syarat titik kritis dua peubah: fx = 0 dan fy = 0 secara bersama</li>
+    <li>Contoh f(x, y) = x² + y² − 4x − 6y dengan titik kritis (2, 3)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan parsial fx adalah turunan f terhadap x dengan y dianggap tetap. Titik kritis fungsi dua peubah adalah pasangan (x, y) yang memenuhi fx = 0 dan fy = 0 sekaligus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan f terhadap x dengan y dianggap tetap, lalu turunkan f terhadap y dengan x dianggap tetap, kemudian selesaikan kedua persamaan itu bersama, misalnya f = x² + y² − 4x − 6y memberi fx = 2x − 4 dan fy = 2y − 6 sehingga titik kritisnya (2, 3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x, y) = x² + y² − 4x − 6y mempunyai titik kritis (2, 3) dengan nilai f(2, 3) = −13. Latihan: tentukan titik kritis f(x, y) = x² + 2y² + 2x − 8y.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penetapan titik kritis di sini memakai turunan parsial yang dibangun pada Buku 16 Bab 2; pemeriksaan jenis titiknya memerlukan matriks Hessian yang dibahas pada Buku 18 Bab 8 dan hanya digambarkan pada Subbab C di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menjadi pintu masuk bab dan memakai pola titik kritis satu peubah dari Bab 1. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.1 fungsi dua peubah dan turunan parsial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan terhadap x lalu menyelesaikan persamaannya saja tanpa menyelesaikan persamaan terhadap y, sehingga titik kritisnya belum lengkap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pembacaan titik kritis pada peta kontur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca letak ekstrem fungsi dua peubah dari peta konturnya, yaitu pada pusat lingkaran kontur yang tertutup atau pada titik pelana di antara dua bukit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian kurva kontur f(x, y) = k sebagai garis dengan nilai fungsi tetap</li>
+    <li>Ciri peta kontur pada maksimum lokal, minimum lokal, dan titik pelana</li>
+    <li>Contoh kontur lingkaran x² + y² yang memusat di titik minimum</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva kontur adalah himpunan titik dengan f(x, y) = k. Pada maksimum lokal, kontur berupa lingkaran tertutup yang mengecil menuju titik puncak; pada titik pelana, kontur berbentuk seperti dua lembah yang berhadapan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar beberapa kontur pada nilai k yang berbeda, lalu amati arah mengecil atau membesarnya nilai, kemudian tentukan titik pusatnya dan bandingkan dengan hasil turunan parsial, misalnya f = x² + y² memberi kontur lingkaran berpusat di (0, 0) yang mengecil menuju nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kontur f(x, y) = x² + y² berupa lingkaran yang mengecil menuju titik (0, 0) sehingga titik itu minimum, sedangkan f(x, y) = x² − y² memberi kontur hiperbola dengan titik pelana di (0, 0). Latihan: gambarkan tiga kontur f(x, y) = x² + 4y² dan tentukan jenis titik kritisnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan kontur di sini hanya dipakai sebagai gambaran; penggambaran kurva tingkat secara lengkap dan hubungannya dengan gradien menjadi bahan Buku 16 dan Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memberi cara memeriksa hasil Subbab A secara visual, dan bahan kontur yang dipakai melanjutkan pembacaan grafik Buku 02 Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.1 peta kontur fungsi dua peubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan maksimum dari kontur yang membesar ke luar, padahal arah nilai itulah yang menentukan jenis titik pusatnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pratinjau uji turunan kedua dengan matriks Hessian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebutkan bentuk uji turunan kedua dua peubah dan memakainya pada contoh sederhana, sambil menyatakan bahwa pembuktian serta kasus rumitnya berada di Buku 18.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Susunan turunan parsial orde dua fxx, fyy, dan fxy</li>
+    <li>Penentu D = fxx·fyy − (fxy)² dan aturan tandanya</li>
+    <li>Contoh f = x² + y² dengan D = 4 > 0 dan fxx > 0 yang menandakan minimum</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penentu Hessian dua peubah adalah D = fxx·fyy − (fxy)². Bila D > 0 dan fxx > 0, titik itu minimum lokal; bila D > 0 dan fxx < 0, titik itu maksimum lokal; bila D < 0, titik itu titik pelana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung fxx, fyy, dan fxy, lalu susun D, kemudian terapkan aturan tanda pada titik kritis yang diperiksa, misalnya f = x² + y² − 4x − 6y memberi fxx = 2, fyy = 2, fxy = 0 sehingga D = 4 > 0 dan titik (2, 3) adalah minimum.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x, y) = x² + y² − 4x − 6y mempunyai D = 4 > 0 dan fxx = 2 > 0 sehingga (2, 3) minimum dengan nilai −13; sedangkan f = x² − y² memberi D = −4 < 0 sehingga (0, 0) titik pelana. Latihan: periksa jenis titik kritis f(x, y) = x² + 2y² + 2x − 8y.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji ini diperkenalkan tanpa pembuktian dan tanpa kasus D = 0; pembuktian, bentuk matriks Hessian lengkap, serta kendala lebih dari satu menjadi milik Aljabar Linier Buku 18 Bab 8, dan pemakaian optimasi skala besar di Ilmu Komputer Buku 33.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pratinjau ini menutup Bab 16 dan menjadi tanda bahwa bab ini jembatan, sebagaimana dinyatakan pada Batas Cakupan buku. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 syarat orde kedua pada optimasi tanpa kendala.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap D > 0 selalu berarti maksimum, padahal jenisnya ditentukan juga oleh tanda fxx di titik itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membandingkan optimasi satu peubah dan dua peubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebutkan perbedaan-perbedaan pokok antara masalah optimasi satu peubah dan dua peubah, lalu menyatakan alat mana yang tetap berlaku dan mana yang tidak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan titik kritis: satu bilangan versus pasangan bilangan</li>
+    <li>Alat yang tetap berlaku, yaitu penyusunan fungsi sasaran dan pemeriksaan batas</li>
+    <li>Alat yang tidak dapat dipindahkan, yaitu uji turunan pertama berbasis selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Optimasi satu peubah mencari satu bilangan x, sedangkan optimasi dua peubah mencari pasangan (x, y). Konsep maksimum lokal dan global tetap sama, tetapi cara memeriksanya berbeda karena tidak ada garis bilangan tunggal untuk diuji.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sebut jumlah peubah keputusan, lalu tentukan alat yang sesuai dengan jumlah itu, kemudian periksa apakah daerah layaknya berupa selang atau bidang, misalnya masalah kotak bervolume tetap tetap satu peubah setelah kendala dipakai, sedangkan memilih dua ukuran bebas sekaligus menjadi masalah dua peubah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memaksimumkan x·y dengan kendala x + y = 10 dapat dikerjakan sebagai satu peubah lewat substitusi atau sebagai dua peubah lewat Lagrange, dan keduanya memberi jawaban x = y = 5. Latihan: sebutkan dua masalah pada bab ini yang tetap dapat diselesaikan sebagai satu peubah beserta alasannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan di sini hanya menyangkut pilihan alat; pembahasan tuntas optimasi dua peubah tanpa kendala menjadi bahan Buku 18, dan pembahasannya dengan kendala lebih dari satu juga menjadi milik Buku 18 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum posisi Bab 14 sampai Bab 16 dan menegaskan jalur baca ke Buku 18 sebelum pemakaian teknisnya. Sumber: Boyd dan Vandenberghe, *Convex Optimization*, Cambridge University Press (2004), Bab 1 perbandingan masalah optimasi menurut jumlah peubah keputusan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memindahkan uji turunan pertama berbasis selang ke masalah dua peubah, padahal pada dua peubah tidak ada selang tunggal yang dapat diuji.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik kritis dua peubah yang tidak menghasilkan nilai ekstrem</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan contoh titik kritis dua peubah yang bukan ekstrem, yaitu titik pelana, dan menjelaskan cirinya dengan dua arah pemeriksaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x, y) = x² − y² dengan titik pelana di (0, 0)</li>
+    <li>Pemeriksaan dua arah: sepanjang sumbu x fungsi minimum, sepanjang sumbu y maksimum</li>
+    <li>Kesimpulan bahwa satu titik dapat berperilaku berbeda menurut arah pendekatan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik pelana adalah titik kritis yang bukan maksimum maupun minimum karena fungsi naik pada satu arah dan turun pada arah lain. Namanya diambil dari bentuk pelana kuda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan titik kritisnya, lalu periksa nilai fungsi sepanjang dua garis lurus yang melewati titik itu, kemudian bandingkan hasilnya, misalnya f = x² − y² memberi minimum di sepanjang sumbu x dan maksimum di sepanjang sumbu y pada titik (0, 0).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x, y) = x² − y² mempunyai titik pelana di (0, 0) karena f(x, 0) = x² mencapai minimum di x = 0 sedangkan f(0, y) = −y² mencapai maksimum di y = 0. Latihan: periksa titik kritis f(x, y) = xy dan sebutkan jenisnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan titik pelana; penggolongan umum dan bentuk permukaan di sekitar titik itu menjadi bahan Buku 18 Bab 8 serta Buku 16 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dengan contoh yang menjelaskan mengapa uji turunan kedua dua peubah memerlukan penentu D, berbeda dari uji satu peubah. Sumber: Strang dan Herman, *Calculus Volume 3*, OpenStax (2016), §4.7 titik pelana fungsi dua peubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik kritis dua peubah sebagai ekstrem hanya karena kedua turunan parsialnya nol, sehingga titik pelana dilaporkan sebagai maksimum.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Optimasi Numerik: Metode Newton dan Sekan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini berpindah dari penyelesaian eksak ke hampiran berulang: titik kritis yang tidak dapat diselesaikan secara aljabar dicari dengan pendekatan garis singgung (Newton) atau dengan pendekatan garis potong (sekan). Penekanannya pada susunan langkah, kriteria berhenti, dan cara mengenali kegagalan, bukan pada pembuktian laju konvergensi yang menjadi bahan analisis numerik lanjut.</p>
+
+  <details>
+  <summary><h3>A. Masalah yang menuntut penyelesaian numerik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keadaan ketika titik kritis tidak dapat dicari secara eksak, lalu memutuskan bahwa pendekatan berulang diperlukan beserta alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri fungsi yang titik kritisnya tidak dapat dinyatakan dalam bentuk tertutup</li>
+    <li>Contoh f′(x) = x⁵ − x − 1 yang akarnya tidak dapat ditulis dengan akar sederhana</li>
+    <li>Pernyataan bahwa jawaban numerik selalu disertai batas ketelitian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyelesaian numerik adalah hampiran nilai yang dicari melalui langkah berulang sampai memenuhi batas ketelitian. Hasilnya selalu berupa nilai hampiran dengan galat yang dapat diperkirakan, bukan nilai eksak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama coba selesaikan persamaannya secara aljabar, lalu bila bentuknya tidak dapat dipecahkan dengan cara elementer, tentukan batas ketelitian yang diminta, kemudian pilih metode berulang yang sesuai, misalnya akar x⁵ − x − 1 = 0 dicari dengan batas 10⁻⁶.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: persamaan x⁵ − x − 1 = 0 tidak dapat diselesaikan dengan rumus akar sederhana, sehingga pendekatan berulang diperlukan dan jawabannya dilaporkan sebagai x ≈ 1,167304 dengan galat. Latihan: sebutkan mengapa x³ − 2x − 5 = 0 juga menuntut pendekatan serupa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengenalan keadaan ini tidak menyelesaikan apa pun; metodenya disusun pada Subbab B sampai D, dan pembahasan galat secara formal menjadi bahan analisis numerik lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab D Bab 4 yang sudah menyebut penyelesaian tanpa bentuk tertutup, dan memakai bahan persamaan polinomial dari Buku 01 Bab 6. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 2 pengantar penyelesaian persamaan tak linear.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil pendekatan sebagai nilai eksak tanpa menyebutkan batas ketelitiannya, sehingga angka yang dilaporkan terkesan lebih tepat daripada kenyataannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Metode Newton berdasarkan garis singgung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan metode Newton pada sebuah fungsi dan menyusun rumus perulangannya dari persamaan garis singgung di titik tebakan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan rumus perulangan xn+1 = xn − f(xn)/f′(xn) dari garis singgung</li>
+    <li>Pengerjaan tiga langkah pertama pada contoh f(x) = x² − 2 dengan tebakan awal 1</li>
+    <li>Pemeriksaan hasil dengan menghitung f(xn) pada langkah terakhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode Newton memakai perulangan xn+1 = xn − f(xn)/f′(xn), yaitu titik potong garis singgung di xn dengan sumbu x. Metode ini dipakai mencari titik kritis dengan menerapkannya pada f′.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan tebakan awal x₀, lalu hitung f(xn) dan f′(xn), kemudian susun xn+1 dengan rumus perulangan dan ulangi sampai selisih dua langkah kecil, misalnya f(x) = x² − 2 memberi x₁ = 1,5 dan x₂ ≈ 1,4167.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mencari akar f(x) = x² − 2 dari x₀ = 1 memberi x₁ = 1,5, x₂ ≈ 1,41667, dan x₃ ≈ 1,41422 yang sudah dekat √2 ≈ 1,414214. Latihan: jalankan tiga langkah metode Newton untuk f(x) = x³ − 2 dari x₀ = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode ini dipakai sebagai alat hitung tanpa pembahasan laju konvergensinya; bukti konvergensi kuadratik dan penanganan akar berganda menjadi bahan Burden Bab 2.4 yang tidak disalin di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan turunan dari Buku 04 Bab 2 dan garis singgung dari Buku 04 Bab 4, lalu hasilnya dipakai Subbab C sampai E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 2.3 metode Newton.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi dengan f′(xn) sehingga perulangannya berhenti di nilai yang sama, atau memakai f alih-alih f′ pada pembaginya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Metode sekan sebagai pengganti turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan metode sekan pada fungsi yang turunannya mahal atau tidak tersedia, dan menjelaskan perbedaannya dengan metode Newton.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus perulangan sekan xn+1 = xn − f(xn)(xn − xn−1)/(f(xn) − f(xn−1))</li>
+    <li>Kebutuhan dua tebakan awal, berbeda dari Newton yang cukup satu</li>
+    <li>Pengerjaan pada contoh yang sama dengan Subbab B agar dapat dibandingkan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode sekan menghampiri turunan dengan hasil bagi beda hingga antara dua titik terakhir, sehingga tidak memerlukan f′. Rumusnya memakai dua nilai awal x₀ dan x₁.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan dua tebakan awal, lalu hitung f di keduanya, kemudian susun xn+1 dengan rumus sekan dan ulangi, misalnya f(x) = x² − 2 dari x₀ = 1 dan x₁ = 2 memberi x₂ ≈ 1,3333.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: akar f(x) = x² − 2 dari x₀ = 1 dan x₁ = 2 memberi x₂ ≈ 1,33333, x₃ ≈ 1,40000, dan x₄ ≈ 1,41463, lebih lambat daripada Newton tetapi tanpa memerlukan turunan. Latihan: jalankan dua langkah metode sekan untuk f(x) = x³ − 2 dari x₀ = 1 dan x₁ = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan laju kedua metode hanya disebut secara kualitatif; orde konvergensi 1,618 pada sekan dan 2 pada Newton tidak dibuktikan di sini dan menjadi bahan Burden Bab 2.4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memberi alternatif ketika f′ sukar dihitung, melanjutkan Subbab B dan memakai hasil bagi beda hingga dari Buku 01 Bab 23. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 2.3 metode sekan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu tebakan awal saja pada metode sekan sehingga rumusnya tidak dapat dijalankan, atau menukar urutan pengurangan pada pembilang sehingga tandanya terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kriteria berhenti dan tafsiran galat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan kriteria berhenti sebuah perulangan dan melaporkan hasil hampiran beserta galat yang menyertainya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga kriteria berhenti: selisih dua langkah, besar f(xn), dan jumlah langkah maksimum</li>
+    <li>Hubungan selisih dua langkah dengan galat sebenarnya yang tidak diketahui</li>
+    <li>Penulisan hasil akhir beserta batas ketelitiannya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kriteria berhenti adalah syarat yang dipakai menghentikan perulangan, misalnya |xn+1 − xn| < ε dengan ε batas ketelitian. Selisih dua langkah itu bukan galat sebenarnya, melainkan perkiraan galat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan ε dan jumlah langkah maksimum, lalu jalankan perulangan sampai salah satu syarat terpenuhi, kemudian laporkan hasil bersama banyaknya langkah, misalnya mencari akar x² − 2 dengan ε = 10⁻⁶ berhenti setelah empat langkah pada x ≈ 1,414214.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada pencarian akar x² − 2 dengan ε = 10⁻⁶, perulangan berhenti di x₄ ≈ 1,414214 dengan selisih langkah terakhir sekitar 4 × 10⁻⁷, dan galat terhadap √2 hanya sekitar 3 × 10⁻⁷. Latihan: tentukan banyaknya langkah yang diperlukan bila ε = 10⁻³ pada soal yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan galat dibatasi pada perkiraan praktis; batas galat yang dibuktikan secara formal dan analisis orde konvergensi menjadi bahan analisis numerik lanjut, sedangkan galat pembulatan pada hitungan desimal dibahas pada Buku 08 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup rangkaian metode Subbab B dan C dengan syarat praktis yang dipakai pada setiap perhitungan berulang, termasuk metode gradien Bab 18. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 3 kriteria berhenti pada algoritme iteratif.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan perulangan karena dua langkah berturut-turut sama padahal fungsinya belum mendekati nol, sehingga kegagalan metode dilaporkan sebagai keberhasilan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: kegagalan metode Newton pada turunan nol dan tebakan jauh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali dua penyebab kegagalan metode Newton, yaitu f′(xn) = 0 dan tebakan awal yang terlalu jauh, lalu menyatakan tindakan yang harus diambil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kegagalan berupa pembagian oleh nol ketika f′(xn) = 0</li>
+    <li>Contoh f(x) = x³ − 2x + 1 dari tebakan 1 yang berakhir di titik kritis f′</li>
+    <li>Tindakan: ganti tebakan awal atau beralih ke metode yang lebih aman</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kegagalan metode Newton terjadi ketika f′(xn) = 0 sehingga pembaginya nol, atau ketika perulangannya berayun jauh dari akar karena tebakan awal tidak cukup dekat. Metode ini tidak dijamin konvergen untuk sembarang tebakan awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa f′ di sekitar tebakan awal, lalu bila ada titik dengan f′ = 0 di dekatnya pilih tebakan lain, kemudian pantau nilai f(xn) pada setiap langkah dan hentikan bila nilainya membesar, misalnya f(x) = x³ − 2x + 1 dari x₀ = 1 memberi f′(1) = 1 sehingga aman, tetapi dari x₀ = 0,577 hampir gagal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ − 2x + 1 mempunyai akar dekat 1,618; tebakan awal 1 memberi deretan yang konvergen, sedangkan tebakan awal 0,577 membuat f′ hampir nol sehingga langkahnya melompat jauh. Latihan: jelaskan mengapa tebakan awal 0 pada f(x) = x³ − 3x gagal dipakai pada metode Newton.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan dua penyebab kegagalan; syarat cukup konvergensi dan metode yang dijamin konvergen seperti bagi dua menjadi bahan Burden Bab 2.1 dan Bab 2.4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan memberi alasan mengapa Bab 18 memakai metode yang berbeda, yaitu metode gradien yang tidak memerlukan turunan kedua. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 2.3 kasus kegagalan metode Newton.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hasil perulangan yang berayun sebagai jawaban, padahal nilainya belum menuju akar dan selisih dua langkahnya hanya kebetulan kecil.</p>
+
+  </details>
+
+</details>
