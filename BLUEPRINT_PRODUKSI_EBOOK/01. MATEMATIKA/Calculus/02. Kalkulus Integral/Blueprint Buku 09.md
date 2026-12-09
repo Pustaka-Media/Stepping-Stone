@@ -1181,3 +1181,472 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Antiturunan Logaritma dan Bentuk arctan Dasar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melengkapi daftar bentuk dasar dengan keluarga yang hasilnya memuat logaritma dan arctangen. Keduanya berasal dari penyebut kuadrat yang tidak dapat difaktorkan lagi.</p>
+
+  <details>
+  <summary><h3>A. Antiturunan 1/(x + a) dan peran konstanta geser</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan bentuk 1/(x + a) sebagai logaritma nilai mutlak, lalu memeriksa hasil dengan penurunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola 1/(x + a) sebagai turunan ln|x + a|</li>
+    <li>Pengaruh geseran pada penyebut</li>
+    <li>Contoh ∫dx/(x + 3) dan ∫dx/(2x + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut linear menghasilkan logaritma nilai mutlak dengan argumen yang sama seperti penyebutnya. Konstanta geser tidak mengubah bentuk hasil, hanya argumen logaritmanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali penyebut linear, lalu tuliskan logaritma atas nilai mutlak penyebutnya, kemudian periksa faktor koefisiennya, misalnya 1/(x + 3) menjadi ln|x + 3|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(x + 3) = ln|x + 3| + C, dan ∫dx/(2x + 1) = ½ ln|2x + 1| + C. Latihan: hitung ∫dx/(x − 5).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyebut linear berulang; bentuk itu memerlukan pecahan parsial pada Buku 11 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi dasar pecahan parsial. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 bentuk logaritma dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan faktor ½ pada penyebut berkoefisien 2, sehingga hasilnya dua kali terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Antiturunan 1/(x² + a²) sebagai arctangen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai bentuk baku arctangen pada penyebut kuadrat tanpa faktor, lalu memeriksa hasilnya pada satu titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk baku 1/(x² + a²) dan hasil arctangen</li>
+    <li>Peran a pada pembagi di luar arctangen</li>
+    <li>Contoh ∫dx/(x² + 4) dan ∫dx/(x² + 9)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut kuadrat yang tidak dapat difaktorkan menghasilkan arctangen, bukan logaritma. Faktor pembagi di luar arctangen berasal dari akar konstanta pada penyebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali bentuk x² + a², lalu tentukan a, kemudian tuliskan hasil dengan pembagi a, misalnya x² + 4 memberi a = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(x² + 4) = ½ arctan(x/2) + C, dan ∫₀² dx/(x² + 4) = π/8 ≈ 0,3927. Latihan: hitung ∫dx/(x² + 9).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyebut kuadrat yang dapat difaktorkan; bentuk itu diselesaikan dengan pecahan parsial pada Buku 11 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pembanding bagi Bab 7 Subbab C. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 bentuk arctangen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hasil sebagai logaritma karena penyebutnya kuadrat, padahal bentuk itu tidak dapat difaktorkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bentuk 1/(x² − a²) dan pemfaktoran penyebut</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan penyebut x² − a² dari x² + a², lalu memilih pemfaktoran sebagai jalan penyelesaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemfaktoran x² − a² = (x − a)(x + a)</li>
+    <li>Hasil berupa selisih dua logaritma</li>
+    <li>Contoh ∫dx/(x² − 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut berbentuk selisih kuadrat dapat difaktorkan, sehingga hasilnya berupa logaritma, bukan arctangen. Pemilihan bentuk hasil bergantung sepenuhnya pada tanda konstanta.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tanda konstanta pada penyebut, lalu faktorkan bila selisih kuadrat, kemudian tuliskan hasilnya sebagai selisih logaritma, misalnya x² − 1 menjadi dua suku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(x² − 1) = ½ ln|x − 1| − ½ ln|x + 1| + C. Latihan: hitung ∫dx/(x² − 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penyebut dua faktor linear; penyebut dengan lebih dari dua faktor memerlukan pecahan parsial pada Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Buku 11 Bab 6. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 selisih kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai bentuk arctangen pada penyebut yang dapat difaktorkan, sehingga hasilnya mengandung arctan yang tidak seharusnya muncul.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Antiturunan logaritma dan bentuk x ln x</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan bahwa ln x tidak memiliki antiturunan dasar sederhana, lalu mengenali bentuk bakunya bila muncul pada tabel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan ln x tidak masuk daftar dasar</li>
+    <li>Bentuk baku x ln x − x</li>
+    <li>Contoh ∫ln x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan logaritma natural memuat hasil kali x dengan ln x itu sendiri. Bentuk ini tidak dapat diperoleh dari aturan pangkat maupun linearitas saja.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali bahwa integran berupa logaritma tunggal, lalu cari bentuk bakunya, kemudian periksa dengan penurunan, misalnya ln x menjadi x ln x − x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫ln x dx = x ln x − x + C, dan ∫₁^e ln x dx = 1. Latihan: periksa hasil itu dengan menurunkannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan bentuk baku tersebut; penurunannya memerlukan integrasi parsial pada Buku 11 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi alasan pencantuman bentuk pada tabel Bab 19. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 antiturunan logaritma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan antiturunan ln x sebagai 1/x, padahal 1/x adalah turunannya sehingga arahnya terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: penyebut kuadrat dengan suku linear</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali penyebut kuadrat yang memuat suku linear, lalu memilih penyelesaian kuadrat sempurna sebagai langkah pertama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk x² + bx + c yang memerlukan kuadrat sempurna</li>
+    <li>Perubahan menjadi (x + b/2)² + sisa</li>
+    <li>Contoh ∫dx/(x² + 2x + 5)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut kuadrat dengan suku linear tidak langsung berbentuk baku. Kuadrat sempurna mengubahnya menjadi bentuk baku sehingga aturan arctangen dapat dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama lengkapi kuadrat pada penyebut, lalu kenali bentuk bakunya, kemudian integrasikan, misalnya x² + 2x + 5 menjadi (x + 1)² + 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(x² + 2x + 5) = ½ arctan((x + 1)/2) + C. Latihan: hitung ∫dx/(x² + 4x + 8).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembilang yang memuat suku x; bentuk itu memerlukan pemisahan menjadi dua bagian pada Buku 11 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menjadi jembatan ke pemeriksaan Bab 10. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 kuadrat sempurna pada penyebut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penyebut yang memuat suku linear dapat langsung memakai bentuk baku tanpa melengkapi kuadrat.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Pemeriksaan Balik dan Verifikasi Hasil Integral</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menjadikan pemeriksaan sebagai langkah wajib, bukan tambahan. Setiap antiturunan yang ditulis diperiksa dengan menurunkannya kembali, sehingga kesalahan tertangkap sebelum hasilnya dipakai.</p>
+
+  <details>
+  <summary><h3>A. Pemeriksaan dasar: turunkan hasil dan bandingkan dengan integran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan pemeriksaan balik pada setiap antiturunan, lalu menyatakan lulus atau gagal beserta alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah tunggal: turunkan hasil, bandingkan dengan integran</li>
+    <li>Pemeriksaan konstanta yang harus hilang</li>
+    <li>Contoh pemeriksaan x³/3 + C untuk integran x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan balik memakai definisi antiturunan itu sendiri. Bila turunan hasil sama dengan integran di seluruh selang, hasilnya sah; bila tidak, hasilnya salah tanpa perlu diperdebatkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasil antiturunan, lalu sederhanakan, kemudian bandingkan dengan integran awal, misalnya x³/3 diturunkan menjadi x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x³/3 + C lulus pemeriksaan untuk x², sedangkan x³/2 + C gagal karena turunannya 3x²/2. Latihan: periksa hasil ∫6x dx = 3x² + C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui grafik; cara itu sudah dipakai pada Bab 1 Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai definisi Bab 1 dan menjadi patokan seluruh bab berikutnya. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan antiturunan melalui penurunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa dengan mengintegrasikan ulang hasilnya, sehingga kesalahan yang sama dapat terulang tanpa terdeteksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pemeriksaan pada beberapa titik dan selang berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih titik uji yang mewakili setiap selang, lalu menjalankan pemeriksaan numerik yang murah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan titik uji: nol, satu, dan titik negatif</li>
+    <li>Pemeriksaan pada selang berbeda untuk fungsi bernilai mutlak</li>
+    <li>Contoh pemeriksaan antiturunan 1/x pada x = 1 dan x = −1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan simbolik mungkin panjang, sedangkan pemeriksaan numerik pada dua atau tiga titik jauh lebih cepat. Titik uji dipilih yang mewakili setiap selang tanda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik uji dari setiap selang, lalu hitung turunan hasil di titik itu, kemudian bandingkan dengan nilai integran, misalnya 1/x diuji pada x = 1 dan x = −1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan ln|x| diuji pada x = 1 memberi 1 dan pada x = −1 memberi −1, sesuai nilai 1/x di kedua titik. Latihan: uji antiturunan tan x pada x = 0,5 dan x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan otomatis dengan perangkat lunak; hal itu menjadi bahan Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Bab 12. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 pemeriksaan numerik antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguji hanya pada x = 0, tempat banyak kesalahan tidak terlihat karena nilai integran atau hasilnya nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membedakan kesalahan koefisien dari kesalahan tanda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali gejala kedua jenis kesalahan, lalu memilih perbaikan yang sesuai tanpa mengulang seluruh pekerjaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala kesalahan koefisien: turunan kelipatan integran</li>
+    <li>Gejala kesalahan tanda: turunan berlawanan tanda</li>
+    <li>Contoh perbaikan cepat pada kedua kasus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan koefisien membuat turunan hasil menjadi kelipatan tetap integran, sedangkan kesalahan tanda membuatnya berlawanan tanda. Keduanya dapat diperbaiki dengan satu faktor pengali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan turunan hasil dengan integran, lalu tentukan jenis selisihnya, kemudian perbaiki dengan faktor tetap, misalnya 3x²/2 diperbaiki menjadi x³/3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil 3x²/2 untuk integran x² cukup dikali 2/3, sedangkan hasil cos x untuk integran sin x cukup diberi tanda negatif. Latihan: perbaiki hasil −ln|cos x| untuk integran tan x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kesalahan yang berasal dari salah membaca soal; jenis itu dibahas pada Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bekal Bab 18. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 perbaikan faktor tetap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang seluruh perhitungan padahal kesalahannya hanya satu faktor tetap yang mudah diperbaiki.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil yang memuat logaritma dan nilai mutlak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil yang memuat logaritma nilai mutlak pada kedua selang, lalu memastikan tanda mutlaknya diperlukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Turunan ln|u| sebagai u′/u</li>
+    <li>Pemeriksaan pada x negatif</li>
+    <li>Contoh pemeriksaan 3 ln|x| untuk integran 3/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil yang memuat logaritma nilai mutlak hanya dapat diperiksa dengan benar bila kedua selang diuji. Pemeriksaan pada satu selang saja sering meloloskan kesalahan tanda mutlak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasil pada x positif, lalu ulangi pada x negatif, kemudian bandingkan keduanya dengan integran, misalnya 3 ln|x| memberi 3/x di kedua selang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 3 ln|x| lulus pemeriksaan untuk 3/x pada x = 1 dan x = −2. Latihan: periksa hasil ½ ln|2x + 1| untuk integran 1/(2x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penurunan ln|u| secara formal; penurunannya ada pada Buku 04 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi pemeriksaan wajib bagi Bab 12. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan hasil logaritma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melepas nilai mutlak pada hasil lalu menganggapnya tetap sah, sehingga pemeriksaan pada x negatif gagal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: pemeriksaan yang lolos pada satu selang tetapi gagal pada selang lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan antiturunan yang hanya sah pada sebagian domain, lalu memperbaikinya dengan konstanta terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh antiturunan yang gagal di satu sisi nol</li>
+    <li>Perbaikan dengan konstanta berbeda per selang</li>
+    <li>Contoh antiturunan x^{−1} pada domain terputus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan yang hanya dijalankan pada satu selang dapat meloloskan hasil yang sebenarnya tidak sah di selang lain. Antiturunan pada domain terputus memerlukan konstanta terpisah untuk setiap selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa seluruh domain, lalu tentukan selang yang gagal, kemudian tuliskan konstanta terpisah, misalnya x^{−1} pada (−∞, 0) dan (0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan 1/x yang ditulis ln x gagal pada x < 0, sedangkan ln|x| lulus di kedua selang. Latihan: periksa antiturunan 1/x² pada x = −1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi sepotong yang menyusun dua cabang; bentuk itu menjadi bahan Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 18. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 pemeriksaan pada domain terputus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hasil sudah benar setelah satu pemeriksaan pada satu titik, padahal titik itu berada di selang yang paling mudah.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Peta Bentuk Dasar dan Keterbacaan Notasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengumpulkan seluruh bentuk dasar yang sudah dibahas menjadi satu peta, sekaligus mengatur cara menuliskannya. Peta itu menjadi rujukan cepat pada bab-bab berikutnya.</p>
+
+  <details>
+  <summary><h3>A. Peta bentuk dasar: dari pangkat sampai arctangen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih bentuk dasar yang tepat untuk sebuah integran tanpa menelusuri seluruh bab, lalu menjelaskan dasar pemilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengelompokan bentuk dasar menurut jenis fungsi</li>
+    <li>Urutan pemeriksaan yang efisien</li>
+    <li>Contoh pemilihan bentuk untuk x⁵, e^x, sin x, dan 1/(x² + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta bentuk dasar menyusun seluruh antiturunan yang sudah dibahas menurut jenis fungsinya. Urutan pemeriksaan yang tetap membuat pemilihan berlangsung cepat dan dapat diperiksa ulang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis fungsi pada integran, lalu pilih kelompok bentuknya, kemudian cocokkan dengan bentuk baku, misalnya x⁵ masuk kelompok pangkat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x⁵ memakai aturan pangkat, e^x memakai keluarga eksponensial, dan 1/(x² + 1) memakai arctangen. Latihan: tentukan bentuk dasar untuk 1/x³, cos x, dan 1/(x² + 9).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Peta ini hanya memuat bentuk yang sudah dibahas; bentuk yang belum muncul diserahkan ke Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 4 sampai Bab 9 dan menjadi rujukan Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 tabel rumus antiturunan dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih bentuk dasar hanya dari kemiripan huruf tanpa memeriksa jenis fungsinya, sehingga 1/x² disamakan dengan 1/x.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menuliskan hasil dalam bentuk yang paling terbaca</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih penulisan hasil yang paling mudah dibaca dan diperiksa, lalu menjelaskan alasan pilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk pangkat negatif atau pecahan</li>
+    <li>Penggabungan pecahan dengan penyebut sama</li>
+    <li>Contoh penulisan hasil ∫x^{−2} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk hasil yang berbeda dapat sama nilainya, tetapi tidak sama keterbacaannya. Penulisan yang terbaik adalah yang paling mudah diperiksa dengan penurunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah hasilnya dapat digabung, lalu pilih bentuk yang paling sedikit memuat tanda, kemudian periksa dengan penurunan, misalnya −1/x ditulis sebagai −x^{−1}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x^{−2} dx dapat ditulis −1/x + C atau −x^{−1} + C, dan keduanya sah. Latihan: tuliskan hasil ∫x^{−3} dx dalam dua bentuk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menetapkan satu bentuk baku untuk seluruh buku; pilihan disesuaikan dengan pemakaian berikutnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pedoman penulisan Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 penulisan hasil antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan pecahan dengan penyebut berbeda tanpa menyamakan penyebut, sehingga bentuknya berubah nilai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keberlakuan setiap bentuk dasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebutkan batas keberlakuan bentuk dasar yang dipakai, lalu menunjukkan contoh yang gagal bila batas itu dilanggar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas pangkat pada n = −1</li>
+    <li>Batas arctangen pada penyebut yang dapat difaktorkan</li>
+    <li>Contoh 1/x² dan 1/(x² − 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap bentuk dasar memiliki syarat yang membatasinya. Batas itu tidak selalu tertulis pada tabel, sehingga harus diingat bersama bentuknya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama baca bentuk dasarnya, lalu sebutkan syaratnya, kemudian periksa apakah integran memenuhi syarat itu, misalnya 1/x² tidak dapat memakai bentuk logaritma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/x² memakai aturan pangkat, bukan logaritma, dan 1/(x² − 1) memakai pemfaktoran, bukan arctangen. Latihan: sebutkan batas bentuk arctangen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas syarat analitis yang menuntut bukti; syarat di sini dinyatakan secara praktis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 18 Subbab B. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 batas keberlakuan bentuk dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai bentuk dasar di luar batasnya karena tabel hanya dibaca pada kolom hasil tanpa kolom syarat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Konsistensi lambang dan penulisan konstanta</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan konstanta integrasi dengan lambang yang konsisten, lalu menjelaskan mengapa lambang yang berganti-ganti menyulitkan pembaca.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu lambang konstanta untuk satu hasil</li>
+    <li>Penulisan C, C₁, dan C₂ ketika ada beberapa selang atau tahap</li>
+    <li>Contoh penulisan hasil yang memuat dua kali integrasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lambang konstanta yang berganti-ganti tanpa penjelasan membuat hasil sulit dibaca dan sering disalahartikan sebagai konstanta berbeda. Kesepakatan lambang menjaga keterbacaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan lambang untuk konstanta, lalu gunakan lambang berbeda hanya bila memang berbeda, kemudian jelaskan perbedaannya, misalnya C₁ dan C₂ pada dua selang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil pada dua selang ditulis dengan C₁ dan C₂, sedangkan hasil satu selang cukup dengan C. Latihan: tuliskan hasil dua kali integrasi berturut-turut pada x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengatur tata tulis buku secara menyeluruh; aturan di sini hanya berlaku pada penulisan antiturunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pedoman Bab 16 sampai Bab 17. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 penulisan konstanta integrasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan C dan K untuk hal yang sama dalam satu hasil, sehingga pembaca mengira keduanya berbeda peran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Notasi mana yang dipakai pada penulisan lanjut</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih antara notasi integral dan notasi turunan terbalik pada penulisan lanjut, lalu menjelaskan kelebihan masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Notasi ∫f(x) dx dan notasi F′(x) = f(x)</li>
+    <li>Kelebihan notasi integral pada perhitungan bertahap</li>
+    <li>Kelebihan notasi turunan terbalik pada pembuktian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi integral lebih ringkas untuk perhitungan, sedangkan notasi turunan terbalik lebih jelas untuk pembuktian dan pemeriksaan. Keduanya menyatakan hal yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan tujuan penulisannya, lalu pilih notasi yang sesuai, kemudian jaga konsistensi di dalam satu paragraf, misalnya pembuktian memakai F′(x) = f(x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pembuktian memakai pernyataan F′(x) = f(x), sedangkan perhitungan memakai ∫f(x) dx = F(x) + C. Latihan: tuliskan antiturunan 4x³ dalam kedua notasi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas notasi Leibniz pada tingkat lanjut; bentuk itu menjadi bahan Buku 11 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab D dan menjadi jembatan ke penulisan formal Bab 16. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 notasi antiturunan dan notasi integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur kedua notasi dalam satu persamaan, sehingga persamaan menjadi tidak sah secara penulisan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: tabel yang memuat bentuk di luar cakupan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bentuk pada tabel yang belum dibahas, lalu memutuskan untuk menundanya sampai Buku 11.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk yang memerlukan teknik khusus</li>
+    <li>Tanda bahwa sebuah bentuk berada di luar cakupan</li>
+    <li>Contoh bentuk yang ditunda ke Buku 11</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel antiturunan yang lengkap memuat banyak bentuk yang belum dapat diturunkan dengan alat buku ini. Mengenali tanda itu mencegah pembaca memaksakan aturan yang tidak berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah bentuknya termasuk tujuh kelompok dasar, lalu periksa apakah penulisan ulang sederhana dapat menjangkaunya, kemudian tunda bila keduanya gagal, misalnya x sin x dan ln(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x sin x dan ln(x² + 1) memerlukan teknik pada Buku 11, sedangkan x² tetap terjangkau di sini. Latihan: tandai bentuk yang ditunda pada tabel yang memuat enam baris.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memberi jalan pintas untuk bentuk tunda; seluruhnya diserahkan ke Buku 11 Bab 1 sampai Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menjadi peta jalan menuju buku berikutnya. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 bentuk yang memerlukan teknik khusus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan aturan pangkat pada x sin x karena bentuknya memuat pangkat, sehingga hasilnya tidak dapat diperiksa.</p>
+
+  </details>
+
+</details>
