@@ -2238,3 +2238,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 16: Turunan Implisit melalui Turunan Parsial</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan rumus dy/dx = −(Fx/Fy) sebagai jalan pintas untuk persamaan F(x, y) = 0, dengan mendefinisikan turunan parsial Fx dan Fy secara lokal di bawah syarat F terturunkan secara sinambung dan Fy tidak nol. Pembuktian penuh rumus itu menjadi milik Buku 16 Bab 10, sehingga di sini rumus diterima sebagai pratinjau dan dipakai dengan hati-hati.</p>
+
+  <details>
+  <summary><h3>A. Turunan parsial sebagai turunan dengan satu peubah ditahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung Fx dan Fy dari sebuah fungsi dua peubah dengan menahan peubah lainnya, lalu membedakannya dari turunan biasa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian Fx: turunkan terhadap x sambil menahan y</li>
+    <li>Pengertian Fy: turunkan terhadap y sambil menahan x</li>
+    <li>Contoh F(x, y) = x² + y² − 25 yang memberi Fx = 2x dan Fy = 2y</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan parsial adalah turunan fungsi dua peubah terhadap satu peubah sementara peubah lain dianggap tetap. Fx adalah turunan terhadap x, dan Fy adalah turunan terhadap y.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih peubah yang diturunkan, lalu perlakukan peubah lain sebagai tetapan, kemudian turunkan seperti biasa, misalnya F = x² + y² − 25 memberi Fx = 2x dan Fy = 2y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: F(x, y) = x²y + y³ memberi Fx = 2xy dan Fy = x² + 3y², sehingga di titik (1, 2) nilainya Fx = 4 dan Fy = 13. Latihan: hitung Fx dan Fy dari F(x, y) = x³y² − y.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai turunan parsial sebagai alat hitung; definisi formal, sifat, dan pembuktiannya menjadi isi Buku 16 Bab 10 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan turunan Buku 04 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 turunan parsial tingkat pertama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan terhadap x tetapi tetap menyertakan faktor dy/dx, sehingga hasilnya bukan turunan parsial melainkan turunan total.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rumus dy/dx = −Fx/Fy dan syaratnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai rumus dy/dx = −Fx/Fy pada persamaan F(x, y) = 0, lalu memeriksa bahwa syarat Fy ≠ 0 terpenuhi sebelum rumus dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk rumus dan letak tanda negatifnya</li>
+    <li>Syarat Fy ≠ 0 sebagai syarat keberlakuan</li>
+    <li>Contoh x² + y² = 25 yang memberi dy/dx = −x/y</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus turunan implisit melalui turunan parsial adalah dy/dx = −Fx/Fy untuk persamaan F(x, y) = 0. Rumus ini hanya berlaku bila Fy tidak nol, yaitu ketika kurvanya tidak bergaris singgung tegak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun F sebagai selisih kedua ruas, lalu hitung Fx dan Fy, kemudian periksa Fy ≠ 0 dan hitung hasilnya, misalnya F = x² + y² − 25 memberi dy/dx = −2x/2y = −x/y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 rumus memberi −x/y sehingga di titik (3, 4) nilainya −0,75, sama dengan hasil penurunan langsung. Latihan: pakai rumus itu pada x³ + y³ = 9 di titik (2, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian penuh rumus ini, termasuk alasan tanda negatifnya, berada pada Buku 16 Bab 10; di sini rumus diterima dan dipakai dengan syarat yang sudah disebut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksa cepat bagi Bab 1 sampai Bab 5. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 rumus turunan implisit melalui turunan parsial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan tanda negatif pada rumus, sehingga tanda kemiringan selalu berlawanan dengan yang sebenarnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membandingkan hasil dengan penurunan langsung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan hasil rumus turunan parsial dengan hasil penurunan langsung, lalu menjelaskan mengapa keduanya harus sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan bentuk hasil pada dua persamaan berbeda</li>
+    <li>Alasan kesamaan: keduanya menurunkan relasi yang sama</li>
+    <li>Contoh perbandingan pada x²y + y³ = 8</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesamaan hasil adalah keadaan ketika rumus turunan parsial dan penurunan langsung memberi bentuk yang sama setelah penyederhanaan. Kesamaan itu harus terjadi karena keduanya menurunkan relasi yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dengan penurunan langsung, lalu hitung dengan rumus Fx dan Fy, kemudian bandingkan bentuknya, misalnya x²y + y³ = 8 memberi −2xy/(x² + 3y²) pada kedua cara.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x²y + y³ = 8 penurunan langsung dan rumus turunan parsial sama-sama memberi −2xy/(x² + 3y²). Latihan: bandingkan kedua cara pada x² + xy = 6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas keadaan ketika kedua hasil tampak berbeda karena belum disederhanakan; perbandingan dilakukan setelah penyederhanaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hasil Bab 5 Subbab D dan menjadi jembatan ke Bab 17. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 perbandingan dua cara turunan implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan rumus turunan parsial salah karena bentuknya berbeda, padahal perbedaannya hanya pada penyederhanaan yang belum dilakukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Rumus turunan parsial untuk turunan kedua</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai turunan parsial untuk memeriksa hasil turunan kedua secara cepat, lalu menjelaskan batas pemakaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan tanda turunan kedua melalui Fx, Fy, dan turunan lanjutnya</li>
+    <li>Batas pemakaian: hanya sebagai pemeriksaan, bukan pengganti penurunan penuh</li>
+    <li>Contoh pemeriksaan pada x² + y² = 25</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan turunan kedua melalui turunan parsial adalah cara memastikan tanda d²y/dx² tanpa menurunkan seluruh bentuk. Caranya memakai turunan parsial orde kedua dari F dan hasil dy/dx.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung Fx, Fy, dan turunan parsial orde kedua yang diperlukan, lalu susun tanda d²y/dx², kemudian bandingkan dengan hasil penurunan penuh, misalnya x² + y² = 25 memberi tanda negatif pada cabang atas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 di titik (3, 4) pemeriksaan itu memberi tanda negatif, sesuai dengan y″ = −25/64. Latihan: periksa tanda turunan kedua x²y + y³ = 8 di titik (1, 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan rumus turunan kedua secara penuh melalui turunan parsial; yang dipakai hanya pemeriksaan tanda, dan penurunannya menjadi bahan Buku 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi alat pemeriksaan Bab 21. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §14.3 pemeriksaan turunan kedua melalui turunan parsial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pemeriksaan tanda sebagai nilai turunan kedua, sehingga angkanya tidak pernah cocok dengan hasil penurunan penuh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: Fy = 0 dan hubungannya dengan garis singgung tegak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa rumus turunan parsial gagal ketika Fy = 0, lalu menghubungkan keadaan itu dengan garis singgung tegak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyebut Fy = 0 yang membuat rumus tidak terdefinisi</li>
+    <li>Hubungan Fy = 0 dengan garis singgung tegak pada kurva</li>
+    <li>Contoh x² + y² = 25 di titik (0, ±5)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keadaan Fy = 0 menandakan bahwa rumus turunan parsial tidak dapat dipakai. Secara geometri keadaan itu berpadanan dengan garis singgung tegak, sehingga kemiringannya memang tidak berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung Fy, lalu cari titik pada kurva yang membuatnya nol, kemudian tetapkan bahwa di titik itu garis singgungnya tegak, misalnya x² + y² = 25 memberi Fy = 2y yang nol di y = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 titik (0, 5) dan (0, −5) membuat Fy = 0 sehingga rumus gagal dan garis singgungnya tegak. Latihan: cari titik dengan Fy = 0 pada x² + 4y² = 16.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas keadaan Fx = Fy = 0 yang menandakan titik singular; keadaan itu sudah dibahas pada Bab 6 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menyambung Bab 3 Subbab A dengan Bab 6. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 keadaan ketika Fy nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus meskipun Fy = 0, sehingga hasilnya berupa pembagian oleh nol yang ditulis sebagai bilangan biasa.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Identitas Implisit dan Pembuktian Sifat Fungsi Invers</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai diferensiasi implisit untuk membuktikan identitas dan sifat invers tanpa menuliskan invers secara eksplisit. Caranya tetap dan sederhana: turunkan kedua ruas identitas, lalu periksa apakah hasilnya berupa pernyataan benar atau nol.</p>
+
+  <details>
+  <summary><h3>A. Membuktikan identitas dengan penurunan kedua ruas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan sebuah identitas dengan menurunkan kedua ruasnya, lalu memeriksa apakah hasilnya menjadi pernyataan yang selalu benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah baku: turunkan kedua ruas, sederhanakan, periksa kesamaan</li>
+    <li>Pemeriksaan tambahan di satu titik untuk menutup kemungkinan selisih tetapan</li>
+    <li>Contoh arcsin x + arccos x = π/2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembuktian melalui penurunan adalah cara memastikan dua bentuk selalu bernilai sama dengan menurunkan keduanya. Bila turunannya sama, kedua bentuk hanya mungkin berbeda oleh tetapan, dan tetapan itu ditetapkan dengan satu titik uji.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan ruas kiri dan kanan, lalu periksa apakah hasilnya sama, kemudian tetapkan tetapan melalui satu titik uji, misalnya arcsin x + arccos x memberi 1/√(1 − x²) − 1/√(1 − x²) = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena turunan arcsin x + arccos x nol, jumlahnya tetapan, dan di x = 0 nilainya π/2 sehingga identitasnya terbukti. Latihan: buktikan arctan x + arctan(1/x) = π/2 untuk x > 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas identitas yang ruasnya tidak terturunkan pada sebagian domain; identitas semacam itu diperiksa per penggal seperti pada Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan Bab 10 dan menjadi pola Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 pembuktian identitas invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan dua bentuk sama hanya karena turunannya sama, padahal keduanya masih dapat berbeda tetapan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Membuktikan rumus turunan invers tanpa bentuk eksplisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan rumus turunan invers dengan memakai persamaan f(g(x)) = x dan turunan implisit, lalu menuliskan langkah pembuktiannya secara utuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah pembuktian: turunkan f(g(x)) = x secara implisit</li>
+    <li>Penyelesaian g′(x) dari persamaan hasil penurunan</li>
+    <li>Contoh pembuktian untuk f(x) = x³ + x yang sulit dibalik secara eksplisit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembuktian tanpa bentuk eksplisit adalah cara menetapkan rumus turunan invers walaupun inversnya tidak dapat ditulis sebagai rumus sederhana. Caranya memakai persamaan f(g(x)) = x dan menurunkannya secara implisit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis persamaan f(g(x)) = x, lalu turunkan kedua ruas, kemudian selesaikan g′(x), misalnya f(x) = x³ + x memberi (3g(x)² + 1)g′(x) = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk f(x) = x³ + x diperoleh g′(x) = 1/(3g(x)² + 1), dan di x = 2 dengan g(2) = 1 hasilnya 1/4. Latihan: buktikan rumus turunan invers f(x) = x⁵ + x³ di x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pembuktian rumus umum yang sudah dikerjakan pada Bab 9; di sini langkahnya dinyatakan utuh sebagai pembuktian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi contoh penerapan Subbab A. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 pembuktian rumus turunan invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan rumus tanpa menunjukkan langkah penurunannya, sehingga pembaca tidak dapat memeriksa keberlakuannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sifat kemiringan pada fungsi naik dan turun</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa invers fungsi naik tegas juga naik tegas, lalu memakai sifat itu untuk menetapkan tanda turunannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan sifat: bila f naik tegas maka f⁻¹ naik tegas</li>
+    <li>Akibatnya turunan invers bernilai positif</li>
+    <li>Contoh f(x) = x³ + x yang naik tegas di seluruh garis bilangan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sifat kemonotonan invers adalah pernyataan bahwa arah fungsi terbawa oleh inversnya. Bila f naik tegas, maka f⁻¹ juga naik tegas, sehingga turunannya tidak pernah negatif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kemonotonan f melalui tanda f′, lalu simpulkan kemonotonan inversnya, kemudian periksa tanda g′ dari rumus 1/f′(g(x)), misalnya f(x) = x³ + x naik tegas sehingga inversnya juga naik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ + x naik tegas karena f′(x) = 3x² + 1 > 0, sehingga g′(x) = 1/(3g(x)² + 1) selalu positif. Latihan: tentukan arah invers f(x) = x + e^x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan sifat itu melalui definisi limit; buktinya cukup melalui tanda turunan, dan pembuktian formal yang lebih ketat menjadi bahan Buku 08.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menjadi bahan pemeriksaan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §0.3 kemonotonan fungsi invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan invers fungsi naik dapat turun di sebagian domain, padahal arahnya selalu terbawa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa identitas melalui titik uji dan grafik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa identitas yang telah dibuktikan dengan titik uji dan grafik, lalu menjelaskan batas pemeriksaan semacam itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan numerik di beberapa titik sebagai penunjang</li>
+    <li>Pembacaan grafik dua ruas identitas sebagai penunjang</li>
+    <li>Contoh pemeriksaan arctan x + arctan(1/x) di x = 1 dan x = 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan identitas adalah kegiatan memastikan hasil pembuktian melalui bilangan dan gambar. Pemeriksaan ini menunjang, tetapi tidak menggantikan pembuktian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kedua ruas di beberapa titik, lalu gambar kedua ruas pada satu bidang, kemudian simpulkan kesesuaiannya, misalnya arctan 1 + arctan 1 = π/2 ≈ 1,5708.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arctan 2 + arctan 0,5 ≈ 1,1071 + 0,4636 = 1,5707, sesuai dengan π/2 sampai pembulatan. Latihan: periksa arcsin 0,6 + arccos 0,6 di dua titik berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya menunjang; identitas yang berlaku di seluruh domain tetap harus dibuktikan melalui penurunan pada Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi kebiasaan yang dipakai pada Bab 21. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 pemeriksaan numerik identitas invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan identitas benar hanya karena cocok di dua titik, padahal dua titik tidak menjamin kesamaan di seluruh domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: identitas yang hanya berlaku pada sebagian domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan identitas yang berubah bentuk pada penggal domain yang berbeda, lalu menuliskan bentuknya per penggal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh arctan x + arctan(1/x) yang bernilai π/2 untuk x > 0 dan −π/2 untuk x < 0</li>
+    <li>Pemeriksaan per penggal melalui titik uji di setiap sisi</li>
+    <li>Contoh arcsin(sin x) yang berbentuk x hanya pada satu selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas berpenggal adalah identitas yang bentuknya berbeda pada penggal domain yang berbeda. Bentuknya ditetapkan per penggal, dan setiap penggal diperiksa sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik tempat bentuk identitas berubah, lalu periksa satu titik di setiap penggal, kemudian tuliskan bentuknya per penggal, misalnya arctan x + arctan(1/x) bernilai π/2 untuk x > 0 dan −π/2 untuk x < 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arcsin(sin x) bernilai x pada [−π/2, π/2], tetapi bernilai π − x pada [π/2, 3π/2]. Latihan: tuliskan bentuk arccos(cos x) pada dua penggal pertama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua penggal; identitas dengan lebih banyak penggal diperiksa dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menegaskan pentingnya menyebut domain. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 identitas invers yang bergantung pada cabang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan identitas tanpa syarat, sehingga bentuk yang salah dipakai di penggal lain.</p>
+
+  </details>
+
+</details>
