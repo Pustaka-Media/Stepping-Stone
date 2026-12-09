@@ -17,6 +17,8 @@ from bab11.bab11_c12 import BAB as C12
 from bab11.bab11_c13 import BAB as C13
 from bab11.bab11_c14 import BAB as C14
 from bab11.bab11_c15 import BAB as C15
+from bab11.bab11_c16 import BAB as C16
+from bab11.bab11_c17 import BAB as C17
 
 BUKU = {
     "nomor": "11",
@@ -50,5 +52,5 @@ BUKU = {
         "Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 04 dan Buku 07 pada "
         "rumpun 01 memuat prasyarat yang dipakai, yaitu aturan diferensiasi dan invers fungsi trigonometri."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15, C16, C17],
 }

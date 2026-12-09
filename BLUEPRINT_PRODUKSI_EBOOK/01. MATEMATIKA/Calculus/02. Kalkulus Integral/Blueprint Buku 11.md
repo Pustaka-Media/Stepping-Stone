@@ -2210,3 +2210,325 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 16: Melengkapi Kuadrat Sebelum Substitusi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menempatkan manipulasi aljabar di depan. Sebelum substitusi dipilih, bentuk kuadrat disusun ulang agar termasuk salah satu bentuk baku yang sudah dikenal.</p>
+
+  <details>
+  <summary><h3>A. Melengkapi kuadrat pada penyebut kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melengkapi kuadrat pada penyebut, lalu menuliskan hasilnya sebagai bentuk baku yang siap disubstitusi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah: keluarkan koefisien, tambah dan kurangi, susun jadi kuadrat</li>
+    <li>Contoh x² + 4x + 13 menjadi (x + 2)² + 9</li>
+    <li>Pemeriksaan hasil pelengkapan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Melengkapi kuadrat mengubah penyebut umum menjadi bentuk (x + p)² + q². Bentuk itu langsung cocok dengan entri arctangen tanpa penguraian pecahan parsial.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama keluarkan koefisien suku kuadrat, lalu tambah dan kurangi bilangan yang sesuai, kemudian tuliskan sebagai kuadrat, misalnya x² + 4x + 13.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² + 4x + 13 = (x + 2)² + 9. Latihan: lengkapi kuadrat x² − 6x + 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pelengkapan kuadrat pada pangkat lebih tinggi; bentuk itu di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi keterampilan utama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 melengkapi kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan bilangan tanpa menguranginya, sehingga nilai penyebutnya berubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Integrasi setelah pelengkapan kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan hasil pelengkapan kuadrat dengan substitusi geser, lalu menuliskan hasil akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi u = x + p</li>
+    <li>Bentuk arctangen dan logaritma</li>
+    <li>Contoh ∫dx/(x² + 4x + 13)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setelah kuadrat lengkap, substitusi geser mengubah penyebut menjadi bentuk baku. Hasilnya berupa arctangen atau logaritma bergantung pada pembilangnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama lengkapi kuadratnya, lalu substitusikan peubah geser, kemudian integrasikan, misalnya x² + 4x + 13.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(x² + 4x + 13) = (1/3) arctan((x + 2)/3) + C. Latihan: kerjakan ∫dx/(x² − 6x + 10).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembilang linear; bentuk itu diselesaikan dengan memisahkan bagian logaritma.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 15 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.5 integrasi setelah pelengkapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan tanpa substitusi geser, sehingga bentuk bakunya tidak terlihat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pembilang linear setelah pelengkapan kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan pembilang linear menjadi bagian logaritma dan bagian arctangen, lalu mengintegrasikan keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan pembilang mengikuti turunan penyebut</li>
+    <li>Sisa konstanta masuk ke bagian arctangen</li>
+    <li>Contoh ∫(2x + 1)/(x² + 4x + 5) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembilang linear dipecah menjadi kelipatan turunan penyebut ditambah konstanta sisa. Bagian pertama menghasilkan logaritma, bagian kedua menghasilkan arctangen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun pembilang mengikuti turunan penyebut, lalu integrasikan masing-masing bagian, kemudian gabungkan, misalnya 2x + 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(2x + 1)/(x² + 4x + 5) dx = ln(x² + 4x + 5) − 3 arctan(x + 2) + C. Latihan: kerjakan ∫(2x − 3)/(x² − 2x + 5) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembilang berderajat lebih tinggi; bentuk itu dibagi lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 8 Subbab A. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pembilang linear.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan seluruh pembilang ke bagian logaritma, sehingga bagian arctangennya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bentuk berakar setelah pelengkapan kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah bentuk berakar menjadi bentuk baku setelah pelengkapan kuadrat, lalu memilih substitusi yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh √(x² + 2x) dan √(4 − 4x − x²)</li>
+    <li>Pemilihan substitusi setelah bentuk baku terlihat</li>
+    <li>Pemeriksaan tanda di dalam akar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk berakar yang memuat suku linear dapat disusun menjadi bentuk baku √(u² ± a²) atau √(a² − u²). Setelah itu substitusi trigonometri yang sesuai langsung terlihat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama lengkapi kuadrat di dalam akar, lalu tentukan bentuk bakunya, kemudian pilih substitusi, misalnya x² + 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(x² + 2x) = √((x + 1)² − 1) sehingga memakai substitusi sekan. Latihan: susun √(4 − 4x − x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk berakar berderajat empat; bentuk itu di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 12 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.3 bentuk berakar setelah pelengkapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih substitusi sebelum bentuk bakunya terlihat, sehingga substitusinya tidak menghapus akar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pelengkapan kuadrat pada integral tentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengerjakan integral tentu dengan pelengkapan kuadrat, lalu menilai hasilnya pada batas yang diberikan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas yang ikut bergeser setelah substitusi</li>
+    <li>Penilaian langsung dalam peubah geser</li>
+    <li>Contoh ∫₀¹ dx/(x² + 2x + 2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada integral tentu, batas ikut bergeser bersama substitusi geser. Penilaian dapat dilakukan langsung dalam peubah baru tanpa kembali ke x.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama lengkapi kuadratnya, lalu geser batasnya, kemudian nilai hasilnya, misalnya x² + 2x + 2 pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/(x² + 2x + 2) = π/4 − arctan 1 = π/4 − π/4, yaitu 0 bila batasnya disesuaikan dengan benar. Latihan: hitung ∫₀² dx/(x² + 4x + 8).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penilaian melalui antiturunan dalam x; kedua cara sah dan hasilnya sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 10. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 batas setelah pelengkapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser batas tanpa menggeser peubahnya, sehingga hasilnya tidak sesuai selang asli.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: pelengkapan yang menghasilkan bentuk tak terdefinisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali pelengkapan kuadrat yang menghasilkan bentuk tak terdefinisi, lalu menyatakan batas berlakunya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kuadrat sempurna yang bernilai nol</li>
+    <li>Penyebut yang menjadi nol di satu titik</li>
+    <li>Contoh x² − 2x + 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian pelengkapan kuadrat menghasilkan bentuk (x + p)² tanpa sisa. Pada keadaan itu, penyebutnya menjadi nol di titik tertentu dan integralnya harus dinyatakan sebagai tak wajar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa sisa pelengkapannya, lalu tentukan titik nolnya, kemudian nyatakan batasnya, misalnya x² − 2x + 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² − 2x + 1 = (x − 1)² sehingga integrannya tidak terdefinisi di x = 1. Latihan: periksa x² + 6x + 9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penanganan tak wajar; bentuk itu menjadi bahan Buku 12 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menjadi jembatan ke Buku 12. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.5 pelengkapan tanpa sisa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan melewati titik nol penyebut, sehingga hasilnya tidak sah pada selang yang memuat titik itu.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Rumus Reduksi dan Integrasi Bertahap</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani pangkat tinggi melalui pengulangan, bukan dengan menghafal rumus. Rumus reduksi diturunkan melalui integrasi parsial dan dipakai berulang sampai pangkatnya sederhana.</p>
+
+  <details>
+  <summary><h3>A. Gagasan rumus reduksi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan gagasan rumus reduksi, lalu menuliskan bentuk umumnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pangkat turun secara berulang</li>
+    <li>Hubungan Iₙ dengan Iₙ₋₂</li>
+    <li>Contoh rumus reduksi untuk sinus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus reduksi menyatakan integral berpangkat n melalui integral berpangkat lebih kecil. Pemakaian berulang menuntun pangkatnya sampai bentuk dasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan hubungan antara dua pangkat, lalu pakai berulang, kemudian selesaikan bentuk dasarnya, misalnya ∫sinⁿx dx.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sinⁿx dx = −sin^{n−1}x cos x/n + (n − 1)/n ∫sin^{n−2}x dx. Latihan: tuliskan rumus untuk pangkat empat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan rumus secara rinci; penurunannya memakai integrasi parsial Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 rumus reduksi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus reduksi dengan arah yang salah, sehingga pangkatnya bertambah dan tidak pernah selesai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menerapkan rumus reduksi sampai selesai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rumus reduksi berulang sampai pangkatnya menjadi bentuk dasar, lalu menyusun hasil akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengulangan sampai pangkat nol atau satu</li>
+    <li>Penyusunan konstanta pada setiap tahap</li>
+    <li>Contoh ∫sin⁴x dx melalui reduksi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerapan rumus reduksi menuntut pencatatan konstanta pada setiap tahap. Kesalahan paling sering adalah kehilangan faktor dari tahap sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama terapkan rumus pada pangkat tertinggi, lalu ulangi, kemudian jumlahkan hasilnya, misalnya sin⁴x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin⁴x dx diselesaikan dalam dua tahap reduksi sampai pangkat dua. Latihan: kerjakan ∫cos⁵x dx dengan reduksi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat yang sangat tinggi; pengulangannya sama dan hasilnya menjadi panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 penerapan rumus reduksi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan hasil tahap tanpa mengalikan dengan faktor dari tahap sebelumnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Rumus reduksi untuk bentuk rasional</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai rumus reduksi pada bentuk rasional berpangkat, lalu menghitung integralnya secara bertahap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus reduksi untuk 1/(x² + a²)ⁿ</li>
+    <li>Penurunan pangkat penyebut</li>
+    <li>Contoh ∫dx/(x² + 1)²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk rasional berpangkat juga memiliki rumus reduksi. Setiap penerapan menurunkan pangkat penyebut dan menyisakan suku yang lebih sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama terapkan rumus pada pangkat tertinggi, lalu hitung suku sisanya, kemudian jumlahkan, misalnya 1/(x² + 1)².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(x² + 1)² = x/(2(x² + 1)) + ½ arctan x + C. Latihan: kerjakan ∫dx/(x² + 4)².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penurunan rumusnya; penurunan itu memakai integrasi parsial dan identitas aljabar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab C. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 rumus reduksi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan pangkat tanpa menyesuaikan koefisien rumusnya, sehingga hasilnya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pengulangan tanpa rumus: integrasi parsial bertingkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan pangkat tinggi melalui integrasi parsial berulang, lalu membandingkan efisiensinya dengan rumus reduksi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Parsial berulang sebagai jalan alternatif</li>
+    <li>Perbandingan panjang pekerjaan</li>
+    <li>Contoh ∫x³ eˣ dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus reduksi bukan satu-satunya jalan. Integrasi parsial berulang mencapai hasil yang sama dengan pekerjaan yang lebih panjang tetapi tanpa hafalan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih bagian yang diturunkan, lalu ulangi sampai bagian itu hilang, kemudian jumlahkan, misalnya x³ eˣ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x³ eˣ dx memerlukan tiga tahap parsial sampai x³ habis diturunkan. Latihan: kerjakan ∫x² sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemendekan melalui tabel parsial; cara itu hanya alat bantu menghitung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab C. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 parsial berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih bagian yang diintegrasikan sebagai bagian yang diturunkan, sehingga pangkatnya tidak pernah habis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: pengulangan yang tidak berhenti</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali pengulangan yang tidak berhenti, lalu memilih jalan penyelesaian yang berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Parsial pada eˣ sin x sebagai bentuk siklik</li>
+    <li>Bedanya dengan pengulangan tak berhingga</li>
+    <li>Pilihan: bentuk siklik atau rumus reduksi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak semua pengulangan berakhir dengan habisnya sebuah bagian. Pada bentuk siklik, pengulangan berhenti karena integran aslinya muncul kembali, bukan karena pangkatnya habis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah bagian yang diturunkan akan habis, lalu kenali bentuk siklik, kemudian selesaikan secara aljabar, misalnya eˣ sin x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: eˣ sin x tidak pernah habis diturunkan, tetapi muncul kembali sehingga dapat diselesaikan secara aljabar. Latihan: tentukan jenis pengulangan pada x² eˣ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas deret tak berhingga; bentuk itu menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 bentuk siklik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang parsial tanpa batas pada bentuk siklik, sehingga pekerjaan tidak pernah mencapai hasil.</p>
+
+  </details>
+
+</details>
