@@ -971,3 +971,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 7: Urutan Pertumbuhan Eksponensial, Pangkat, dan Logaritma</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun urutan pertumbuhan fungsi di ujung selang. Urutan itu menjelaskan mengapa sebagian integral konvergen walau integrannya lambat mengecil, dan sebagian lain divergen walau tampak kecil.</p>
+
+  <details>
+  <summary><h3>A. Urutan pertumbuhan di tak hingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengurutkan laju pertumbuhan logaritma, pangkat, dan eksponen, lalu memakainya untuk menaksir perilaku integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Logaritma paling lambat, eksponen paling cepat</li>
+    <li>Pangkat di antara keduanya</li>
+    <li>Contoh ln x, x, dan eˣ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di tak berhingga, logaritma tumbuh paling lambat, pangkat di tengah, dan eksponen paling cepat. Urutan itu menentukan suku mana yang menentukan perilaku integran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan jenis fungsinya, lalu tentukan suku yang dominan, kemudian taksir perilakunya, misalnya ln x, x, dan eˣ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x³ tumbuh lebih cepat daripada ln¹⁰x, dan eˣ tumbuh lebih cepat daripada x¹⁰⁰. Latihan: urutkan √x, (ln x)³, dan e^{0,1x}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan urutan itu secara formal; pembuktiannya memakai aturan L'Hôpital berulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Buku 04 Bab 9 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 urutan pertumbuhan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurutkan berdasarkan nilai pada x kecil, padahal urutan yang dimaksud berlaku di tak berhingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Integran dengan eksponen yang meredam pangkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa faktor eksponen negatif meredam pertumbuhan pangkat, lalu menyimpulkan kekonvergenan integralnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk xⁿ e^{−x}</li>
+    <li>Peran eksponen dalam meredam</li>
+    <li>Contoh ∫₀^∞ x e^{−x} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor eksponen negatif meredam pertumbuhan pangkat apa pun di tak berhingga. Akibatnya integral berbentuk xⁿ e^{−x} selalu konvergen, berapa pun pangkatnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali faktor peredamnya, lalu pilih jalan penilaian, kemudian simpulkan, misalnya x e^{−x}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ x e^{−x} dx = 1. Latihan: hitung ∫₀^∞ x² e^{−x} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi gamma secara rinci; bentuk umumnya di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 6 Subbab D. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 faktor peredam eksponen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergen karena pangkatnya besar, tanpa memperhitungkan faktor peredamnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Integran dengan logaritma yang memperlambat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa faktor logaritma memperlambat peluruhan, lalu menjelaskan akibatnya pada kekonvergenan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk 1/(x ln x)</li>
+    <li>Logaritma memperlambat peluruhan</li>
+    <li>Contoh 1/(x ln²x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor logaritma pada penyebut memperlambat peluruhan integran. Akibatnya sebagian bentuk yang tampak seperti pangkat satu justru divergen, sedangkan bentuk dengan pangkat logaritma lebih tinggi konvergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa keberadaan faktor logaritma, lalu taksir peluruhannya, kemudian simpulkan, misalnya 1/(x ln x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₂^∞ dx/(x ln x) divergen, sedangkan ∫₂^∞ dx/(x ln²x) konvergen ke 1/ln 2. Latihan: tentukan status ∫₂^∞ dx/(x ln³x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas uji integral untuk deret; bentuk itu menjadi bahan Buku 30.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab E. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 logaritma pada penyebut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan faktor logaritma pada penyebut, sehingga bentuk yang divergen dinyatakan konvergen.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan dengan eksponen yang menyempit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai integral dengan eksponen negatif berpangkat, lalu membedakannya dari eksponen linear.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh e^{−x²} dan e^{−x}</li>
+    <li>Eksponen berpangkat menyempit lebih cepat</li>
+    <li>Kekonvergenan keduanya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Eksponen negatif berpangkat menyempit jauh lebih cepat daripada eksponen linear. Kedua bentuk konvergen, tetapi jalannya penilaian berbeda karena antiturunannya tidak selalu tersedia.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali bentuk eksponennya, lalu pilih jalan penilaian atau perbandingan, kemudian simpulkan, misalnya e^{−x²}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ e^{−x²} dx berhingga walaupun antiturunannya bukan fungsi dasar. Latihan: bandingkan ∫₁^∞ e^{−x²} dx dengan ∫₁^∞ e^{−x} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai eksak integral Gauss; nilai itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan perbandingan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 eksponen berpangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergen karena antiturunannya tidak tersedia, padahal integralnya berhingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: gabungan yang memerlukan dua patokan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai integran yang memuat dua jenis fungsi sekaligus, lalu memilih patokan yang menentukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x e^{−√x} dan ln x/√x</li>
+    <li>Patokan mana yang dominan</li>
+    <li>Penyusunan pembanding yang sesuai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran gabungan memerlukan pemilihan patokan yang dominan. Patokan yang dipilih harus yang menentukan perilaku di ujung, bukan yang tampak paling rumit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama urutkan jenis fungsinya, lalu pilih patokan dominan, kemudian susun pembandingnya, misalnya x e^{−√x}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x e^{−√x} konvergen karena faktor eksponen meredam pertumbuhan pangkat. Latihan: tentukan status ∫₁^∞ ln x/x² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas taksiran melalui substitusi; bentuk itu menjadi bahan Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menjadi latihan pemilihan patokan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 patokan dominan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih patokan dari fungsi yang paling rumit, padahal yang menentukan justru fungsi yang paling sederhana.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Singularitas di Tengah Selang dan Pemecahan Selang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani integran yang meledak di dalam selang. Integral semacam itu harus dipecah di titik kejanggalan, dan setiap bagian dinilai sebagai integral tak wajar tersendiri.</p>
+
+  <details>
+  <summary><h3>A. Menemukan letak titik kejanggalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan titik kejanggalan yang berada di dalam selang, lalu memastikan letaknya terhadap batas integrasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencarian titik nol penyebut di dalam selang</li>
+    <li>Pembedaan titik di dalam dan titik di luar selang</li>
+    <li>Contoh 1/x pada [−1, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik kejanggalan di dalam selang tidak boleh dilewati, karena integralnya tidak terdefinisi di titik itu. Titik tersebut harus ditemukan dan dijadikan titik pemecah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik nol penyebutnya, lalu periksa letaknya, kemudian tetapkan titik pemecah, misalnya 1/x pada [−1, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/x meledak di x = 0 yang berada di dalam selang [−1, 1]. Latihan: periksa titik kejanggalan 1/(x² − 4) pada [−1, 5].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas titik kejanggalan yang tak terhingga jumlahnya di dalam selang; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 kejanggalan di tengah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan titik nol penyebut di dalam selang, sehingga integralnya dinilai seolah-olah terdefinisi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pemecahan selang di titik kejanggalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah integral di titik kejanggalan menjadi dua bagian, lalu menuliskan setiap bagian sebagai limit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua bagian dengan limit masing-masing</li>
+    <li>Arah pendekatan dari dalam setiap bagian</li>
+    <li>Contoh ∫₀² dx/(x − 1)²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemecahan di titik kejanggalan menghasilkan dua integral dengan limit masing-masing. Keduanya harus konvergen sendiri-sendiri agar integral aslinya konvergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah di titik kejanggalan, lalu tuliskan limit setiap bagian, kemudian nilai keduanya, misalnya 1/(x − 1)² pada [0, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀² dx/(x − 1)² divergen karena kedua bagiannya menuju tak hingga. Latihan: pecah ∫₀² dx/∛x di titik x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemecahan di beberapa titik sekaligus; prinsipnya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 pemecahan selang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan satu limit untuk dua bagian, sehingga bagian yang divergen dapat saling menutupi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bahaya saling menutupi antara dua bagian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bagaimana dua bagian divergen dapat tampak saling menghapus, lalu menjelaskan mengapa tidak sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh 1/x pada [−1, 1]</li>
+    <li>Penghapusan simetris yang tidak sah</li>
+    <li>Kewajiban menilai setiap bagian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua bagian yang divergen tidak boleh dijumlahkan menjadi nol walaupun tampak simetris. Setiap bagian harus dinilai sendiri, dan bila salah satunya divergen, integral aslinya divergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nilai setiap bagian, lalu periksa keberhinggaannya, kemudian simpulkan tanpa menjumlahkan yang divergen, misalnya 1/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫_{−1}¹ dx/x divergen walaupun luas di kedua sisi tampak saling menghapus. Latihan: tentukan status ∫_{−1}¹ dx/x³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai utama Cauchy; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi peringatan utama bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 penghapusan tidak sah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan dua bagian divergen menjadi nol karena simetri, sehingga integral divergen dinyatakan konvergen.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Singularitas yang tetap konvergen setelah dipecah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan integral dengan kejanggalan di tengah yang tetap konvergen, lalu menghitung nilainya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh 1/∛x pada [−1, 1]</li>
+    <li>Peluruhan yang cukup cepat di kedua sisi</li>
+    <li>Penjumlahan dua bagian yang berhingga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kejanggalan di tengah tidak selalu membuat integral divergen. Bila kedua bagiannya berhingga, integralnya konvergen dan nilainya adalah jumlah kedua bagian itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah di titik kejanggalan, lalu nilai setiap bagian, kemudian jumlahkan bila keduanya berhingga, misalnya 1/∛x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫_{−1}¹ dx/∛x = 0 karena kedua bagiannya berhingga dan saling berlawanan tanda. Latihan: hitung ∫_{−1}¹ dx/∛(x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kejanggalan berorde tepat satu di tengah; bentuk itu selalu divergen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi pasangan sahnya. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 kejanggalan tengah yang konvergen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan dua bagian tanpa memeriksa keberhinggaannya lebih dahulu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: lebih dari satu titik kejanggalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah integral dengan lebih dari satu titik kejanggalan, lalu menilai setiap bagian secara terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh 1/(x² − 1) pada [0, 2]</li>
+    <li>Pemecahan berurutan di setiap titik</li>
+    <li>Kesimpulan divergen bila satu bagian divergen</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran dengan beberapa titik kejanggalan dipecah di setiap titik itu. Keseluruhan integral konvergen hanya bila semua bagiannya konvergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari semua titik kejanggalannya, lalu pecah di setiap titik, kemudian nilai semua bagiannya, misalnya 1/(x² − 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/(x² − 1) meledak di x = 1 pada selang [0, 2], sehingga integralnya divergen. Latihan: pecah ∫₀³ dx/(x² − 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas titik kejanggalan yang berimpit dengan batas integral; bentuk itu sudah dibahas pada Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 beberapa kejanggalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memecah hanya di satu titik padahal ada titik lain, sehingga sebagian selang dinilai tanpa limit.</p>
+
+  </details>
+
+</details>
