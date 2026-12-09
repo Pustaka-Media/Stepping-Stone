@@ -705,3 +705,325 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 5: Volume dengan Penampang Melintang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperumum metode volume. Yang dijumlahkan bukan lagi cakram atau cincin, melainkan luas penampang yang bentuknya diberikan, dan alasnya cukup berupa daerah datar sembarang.</p>
+
+  <details>
+  <summary><h3>A. Gagasan penampang melintang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan volume sebagai jumlah luas penampang, lalu menyusun integralnya dari luas itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penampang tegak lurus sumbu tertentu</li>
+    <li>Luas penampang sebagai fungsi posisi</li>
+    <li>Contoh penampang persegi pada alas segitiga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Benda dengan penampang melintang dapat dihitung volumenya dengan menjumlahkan luas penampang sepanjang sumbu. Bentuk penampangnya bebas, asalkan luasnya dapat dinyatakan sebagai fungsi posisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan arah penampangnya, lalu nyatakan luasnya, kemudian integralkan pada selang alasnya, misalnya penampang persegi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alas berbentuk segitiga dengan penampang persegi tegak lurus sumbu x memberi volume tertentu yang dihitung dari luas persegi. Latihan: susun luas penampang bila bentuknya setengah lingkaran.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas benda dengan penampang yang berubah arah; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi gagasan pokok bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 penampang melintang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan panjang sisi penampang, bukan luasnya, sehingga hasilnya bukan volume.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penampang persegi dan persegi panjang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun luas penampang persegi dari panjang sisi alas, lalu menghitung volumenya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sisi persegi sebagai panjang potongan alas</li>
+    <li>Luas penampang = s²</li>
+    <li>Contoh alas daerah antara y = x dan y = x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penampang persegi memiliki luas sisi kuadrat, dan sisinya ditentukan oleh panjang potongan alas. Karena itu volumenya memuat kuadrat panjang potongan, bukan panjangnya sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan panjang potongan alas, lalu kuadratkan sebagai luas penampang, kemudian integralkan, misalnya daerah antara y = x dan y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alas antara y = x dan y = x² dengan penampang persegi tegak lurus sumbu x memberi volume 1/30 satuan kubik. Latihan: hitung volume bila penampangnya persegi panjang dengan tinggi dua kali lebarnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penampang yang bentuknya berubah sepanjang sumbu; bentuk itu jarang dan di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan pertama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 penampang persegi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan panjang sisi tanpa menguadratkannya, sehingga hasilnya bukan volume.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penampang segitiga dan setengah lingkaran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun luas penampang segitiga sama sisi dan setengah lingkaran, lalu menghitung volumenya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Luas segitiga sama sisi dari sisinya</li>
+    <li>Luas setengah lingkaran dari diameternya</li>
+    <li>Contoh alas yang sama dengan bentuk berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk penampang menentukan rumus luasnya. Segitiga sama sisi memakai faktor akar tiga, sedangkan setengah lingkaran memakai seperdelapan π kali kuadrat sisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih rumus luas penampangnya, lalu susun fungsinya, kemudian integralkan, misalnya segitiga sama sisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penampang segitiga sama sisi pada alas yang sama memberi volume akar tiga per empat kali volume penampang persegi. Latihan: hitung volume dengan penampang setengah lingkaran pada alas yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penampang yang tidak seragam sepanjang sumbu; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi perluasan bentuk. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.2 penampang segitiga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus luas segitiga sembarang, sehingga faktor akar tiganya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penampang tegak lurus sumbu y</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun integral volume ketika penampangnya tegak lurus sumbu y, lalu menyesuaikan peubahnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Panjang potongan mendatar sebagai sisi penampang</li>
+    <li>Integral terhadap y</li>
+    <li>Contoh alas x = y² dan x = y + 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penampang yang tegak lurus sumbu y memiliki sisi berupa potongan mendatar alas. Integralnya disusun terhadap y, dan batasnya diambil dari rentang y alas itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan panjang potongan mendatarnya, lalu susun luas penampangnya, kemudian integralkan terhadap y, misalnya alas antara x = y² dan x = y + 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alas antara x = y² dan x = y + 2 dengan penampang persegi memberi volume yang dihitung terhadap y. Latihan: susun luas penampang untuk alas antara x = y² dan x = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penampang yang miring terhadap sumbu; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 1 Subbab D. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.2 penampang pada sumbu y.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan terhadap x padahal penampangnya tegak lurus sumbu y.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membaca alas dari gambar dan dari pertidaksamaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca alas benda dari gambar maupun pertidaksamaan, lalu memastikan batas dan panjang potongannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan batas dari gambar</li>
+    <li>Pembacaan batas dari pertidaksamaan</li>
+    <li>Contoh alas berbentuk daerah di antara dua kurva</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alas benda dapat dinyatakan melalui gambar atau pertidaksamaan. Keduanya harus memberi batas dan panjang potongan yang sama sebelum integralnya disusun.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama baca batasnya, lalu tentukan panjang potongannya, kemudian susun integralnya, misalnya alas antara dua kurva.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alas yang dinyatakan 0 ≤ x ≤ 1 dan x² ≤ y ≤ x memberi potongan setinggi x − x². Latihan: baca alas yang dinyatakan 0 ≤ y ≤ 2 dan y² ≤ x ≤ 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas alas dengan batas yang berubah bentuk; bentuk itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi keterampilan pembacaan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 membaca alas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca batas dari gambar tanpa mencocokkannya dengan pertidaksamaan, sehingga panjang potongannya salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: penampang yang luasnya nol di satu ujung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani benda yang penampangnya menyusut menjadi nol di satu ujung, lalu menjelaskan bentuknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ujung yang meruncing</li>
+    <li>Luas penampang nol tanpa mengubah rumus</li>
+    <li>Contoh alas berbentuk segitiga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Benda dengan penampang yang menyusut menjadi nol memiliki ujung meruncing. Rumus volume tetap berlaku, dan titik nol itu tidak menuntut penanganan khusus karena luasnya berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa titik tempat luas penampang nol, lalu tetap pakai rumusnya, kemudian periksa bentuk ujungnya, misalnya alas berbentuk segitiga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alas segitiga dengan penampang tegak lurus salah satu sisinya memberi ujung meruncing di titik sudut. Latihan: periksa ujung benda dengan alas berbentuk trapesium.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penampang yang luasnya nol di seluruh selang; bentuk itu berarti bendanya tidak ada.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 penampang menyusut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap luas penampang nol di satu ujung membuat volumenya tak wajar, sehingga rumusnya ditinggalkan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Pemilihan Metode Volume dan Peta Keputusan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun keempat metode volume menjadi satu peta keputusan. Metode dipilih dari letak daerah terhadap sumbu putar dan dari kemudahan penulisan fungsinya.</p>
+
+  <details>
+  <summary><h3>A. Dua pertanyaan penentu pilihan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan dua pertanyaan penentu pilihan metode, lalu memakainya pada satu contoh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Apakah daerah menyentuh sumbu putar</li>
+    <li>Apakah fungsi mudah ditulis terhadap peubah integrasi</li>
+    <li>Contoh daerah antara y = x dan y = x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan metode hanya bergantung pada dua pertanyaan: apakah daerah menyentuh sumbu putar, dan apakah fungsinya mudah ditulis terhadap peubah integrasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tanyakan letak daerahnya, lalu tanyakan kemudahan penulisannya, kemudian pilih metodenya, misalnya y = x dan y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah antara y = x dan y = x² menyentuh titik asal sehingga memakai cincin dengan jari-jari dalam nol di satu titik. Latihan: tetapkan dua pertanyaan itu untuk daerah antara y = x² dan y = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan melalui gambar berskala; gambar hanya alat bantu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 sampai Bab 5 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 peta metode.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih metode berdasarkan kebiasaan, bukan berdasarkan dua pertanyaan penentu itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Peta keputusan cakram, cincin, dan selimut</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai peta keputusan untuk memilih antara cakram, cincin, dan selimut, lalu menuliskan alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cakram: daerah menyentuh sumbu putar dan potongan tegak lurus</li>
+    <li>Cincin: daerah berlubang dengan potongan tegak lurus</li>
+    <li>Selimut: potongan sejajar sumbu putar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta keputusan memetakan letak daerah dan arah potongan ke metode yang dipakai. Arah potongan menentukan apakah metode cakram-cincin atau selimut yang dipilih.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa arah potongannya, lalu periksa letak daerahnya, kemudian pilih metodenya, misalnya tiga daerah berbeda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: potongan tegak lurus pada daerah berlubang memakai cincin, sedangkan potongan sejajar sumbu memakai selimut. Latihan: pilih metode untuk daerah antara y = x² dan y = 2x terhadap sumbu x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas metode penampang melintang di dalam peta; metode itu dipakai bila bentuk penampangnya diberikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab E serta Bab 4 Subbab D. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 peta keputusan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih selimut pada potongan yang tegak lurus sumbu putar, sehingga unsur selimutnya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Peta keputusan untuk penampang melintang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menempatkan metode penampang melintang pada peta, lalu memakainya ketika bentuk penampang diberikan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penampang diberikan bentuknya</li>
+    <li>Alas bebas, bukan daerah antara dua kurva</li>
+    <li>Contoh alas segitiga dengan penampang persegi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode penampang melintang dipakai ketika bentuk penampangnya diberikan, bukan ketika daerahnya diputar. Alasnya boleh berupa daerah apa pun yang batasnya jelas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah bentuk penampang diberikan, lalu susun luasnya, kemudian integralkan pada alas, misalnya alas segitiga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alas segitiga dengan penampang persegi tidak termasuk benda putar, tetapi tetap dihitung dengan prinsip penjumlahan. Latihan: pilih metode untuk alas lingkaran dengan penampang persegi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas benda yang penampangnya diberikan hanya melalui gambar tanpa ukuran; bentuk itu memerlukan pembacaan tambahan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 5 Subbab A. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.2 peta penampang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai metode benda putar pada alas yang bentuk penampangnya diberikan, sehingga modelnya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan panjang pekerjaan dua metode</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan panjang pekerjaan dua metode pada satu daerah, lalu memilih yang lebih efisien.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh daerah antara y = x² dan y = 2 − x</li>
+    <li>Selimut dengan satu integral</li>
+    <li>Cincin dengan penguraian fungsi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian daerah dapat dihitung dengan dua metode, tetapi salah satunya jauh lebih panjang. Perbandingan dilakukan sebelum memulai, bukan setelah pekerjaan selesai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun kedua integralnya, lalu bandingkan panjangnya, kemudian pilih yang lebih singkat, misalnya y = x² dan y = 2 − x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah antara y = x² dan y = 2 − x lebih singkat dengan selimut terhadap sumbu y. Latihan: bandingkan untuk daerah antara y = x² dan y = 4 terhadap sumbu x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengukur panjang pekerjaan secara kuantitatif; yang dibandingkan adalah jumlah langkah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan pemilihan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.2 perbandingan metode.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memulai dengan metode yang lebih panjang tanpa membandingkan, sehingga pekerjaan berlipat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: dua metode yang sama panjangnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani keadaan ketika dua metode sama panjangnya, lalu memilih berdasarkan risiko keliru.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh daerah simetris</li>
+    <li>Risiko keliru pada masing-masing metode</li>
+    <li>Pilihan berdasarkan pemeriksaan yang tersedia</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika dua metode sama panjang, pilihan dijatuhkan pada metode dengan risiko keliru lebih kecil. Pemeriksaan yang tersedia, misalnya uji dimensi, ikut menentukan pilihan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan panjangnya, lalu bandingkan risikonya, kemudian pilih, misalnya daerah simetris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada daerah simetris, metode cincin lebih mudah diperiksa dengan uji skala daripada selimut. Latihan: pilih metode untuk daerah antara y = x² dan y = 1 terhadap sumbu x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan melalui perangkat lunak; pilihan tetap dibuat oleh perancang soal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menjadi jembatan ke Bab 7. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 risiko metode.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih metode yang lebih rawan keliru hanya karena tampak lebih singkat pada awalnya.</p>
+
+  </details>
+
+</details>
