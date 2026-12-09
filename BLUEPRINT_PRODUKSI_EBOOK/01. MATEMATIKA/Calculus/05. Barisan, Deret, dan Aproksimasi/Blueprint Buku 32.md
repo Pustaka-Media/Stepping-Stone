@@ -749,6 +749,34 @@
 
   </details>
 
+  <details>
+  <summary><h3>F. Deret binomial untuk akar pangkat tiga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai deret binomial berpangkat sepertiga untuk menaksir akar pangkat tiga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pangkat 1/3</li>
+    <li>Tiga suku pertama</li>
+    <li>Pemilihan titik pusat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Deret binomial berpangkat sepertiga memakai koefisien 1/3, −1/9, dan 5/81. Deret itu dipakai menaksir akar pangkat tiga bilangan yang dekat dengan satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis bilangan sebagai pangkat tiga dikali (1 + x), terapkan deret binomial, lalu kalikan kembali pangkat tiganya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∜16,8 ditaksir lewat bentuk 2(1 + 0,05)^{1/4} dan memberi 2,02455. Latihan: taksir ∛1,2 dengan tiga suku.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan titik pusat selain satu; penggeseran pangkat dilakukan lewat pemfaktoran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab A sampai D dan melengkapi contoh pangkat pecah. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §11.10 deret binomial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan kembali pangkat tiga di luar kurung sehingga hasilnya jauh terlalu kecil.</p>
+
+  </details>
+
 </details>
 
 <details>
@@ -1491,6 +1519,34 @@
   <p>Subbab ini menutup Bab 10 dan menyambung ke pemakaian deret untuk limit Bab 11. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §6.3 contoh tandingan pada representasi Taylor.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai aproksimasi Taylor pada fungsi tanpa memeriksa syarat representasinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Fungsi tandingan yang bernilai nol di sekitar satu titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa fungsi yang nol pada suatu selang tetap memiliki deret Taylor trivial.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nilai nol pada selang</li>
+    <li>Turunan semuanya nol</li>
+    <li>Deret yang lenyap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi yang bernilai nol pada seluruh selang di sekitar satu titik memiliki semua turunan nol di titik itu, sehingga deret Taylor-nya lenyap. Deret itu benar di titik pusatnya, tetapi tidak mewakili fungsi di luar titik tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa nilai fungsi pada selang, periksa turunannya di titik pusat, lalu bandingkan deret dengan fungsi di titik lain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi yang bernilai nol untuk x ≤ 0 dan e^{−1/x²} untuk x > 0 memiliki seluruh turunan nol di titik asal. Latihan: jelaskan mengapa deretnya tidak mewakili fungsi di x = 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan bentuk fungsi secara penuh; sifat nolnya dipakai sebagai penjelas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab A sampai D dan menjadi contoh kedua fungsi tandingan. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §6.3 contoh tandingan pada representasi Taylor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan deret Taylor selalu mewakili fungsi karena koefisiennya terdefinisi.</p>
 
   </details>
 

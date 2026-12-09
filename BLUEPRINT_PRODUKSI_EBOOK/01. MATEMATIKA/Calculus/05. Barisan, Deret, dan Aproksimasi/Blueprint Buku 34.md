@@ -302,6 +302,34 @@
 
   </details>
 
+  <details>
+  <summary><h3>F. Ortogonalitas pada periode umum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa ortogonalitas gelombang dasar ketika periodenya bukan 2π.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Panjang periode 2L</li>
+    <li>Pembagi L</li>
+    <li>Hasil nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada periode 2L, gelombang dasarnya adalah cos(nπx/L) dan sin(nπx/L). Hasil kali dua gelombang berbeda frekuensi tetap berintegral nol, tetapi integral kuadrat fungsi itu bernilai L, bukan π.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan L, susun integral hasil kali pada satu periode, lalu periksa hasil nol atau nilai L.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada periode 4 dengan L = 2, integral cos²(πx/2) dari −2 sampai 2 bernilai 2. Latihan: periksa ortogonalitas cos(πx/2) dan cos(πx).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan ulang rumus ortogonalitas; hasilnya diperiksa lewat contoh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi Subbab C sampai E dan menyambung ke periode umum Bab 4. Sumber: Paul's Online Math Notes, *Differential Equations — Fourier Series*, perhitungan integral hasil kali sinus dan kosinus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai π sebagai hasil integral kuadrat padahal periodenya bukan 2π.</p>
+
+  </details>
+
 </details>
 
 <details>
@@ -2615,9 +2643,37 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memakai batas sisa yang ketat; penjumlahan amplitudo dipakai sebagai taksiran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menyambung ke deret Fourier kompleks Bab 18. Sumber: MIT OpenCourseWare 18.03SC, *Notes: Fourier Series*, penyajian amplitudo harmonik sebagai spektrum.</p>
+  <p>Subbab ini melanjutkan Subbab D dan menyambung ke penyajian spektrum. Sumber: MIT OpenCourseWare 18.03SC, *Notes: Fourier Series*, penyajian amplitudo harmonik sebagai spektrum.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan ekor deret yang jumlahnya masih di atas toleransi yang diminta.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Menyajikan spektrum dalam tabel dan gambar batang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyajikan spektrum dalam tabel dan gambar batang sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumbu indeks</li>
+    <li>Tinggi batang</li>
+    <li>Pembacaan cepat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spektrum disajikan dengan indeks harmonik pada sumbu mendatar dan amplitudo pada sumbu tegak. Penyajian batang memudahkan pembacaan harmonik dominan tanpa menghitung ulang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel amplitudo, gambar batang pada tiap indeks, lalu tandai harmonik terbesar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: spektrum gelombang persegi hanya memiliki batang pada indeks 1, 3, 5, dan seterusnya. Latihan: gambar spektrum gelombang segitiga.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memakai perangkat lunak penggambar; gambar batang dibuat dengan tangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab A sampai D dan menutup Bab 17. Sumber: Paul's Online Math Notes, *Differential Equations — Fourier Series*, catatan penurunan besaran koefisien terhadap indeks.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar batang pada indeks genap untuk gelombang persegi sehingga spektrumnya keliru.</p>
 
   </details>
 

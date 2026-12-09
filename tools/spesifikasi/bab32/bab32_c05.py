@@ -84,4 +84,17 @@ BAB = bab(
         "Memakai x yang tidak kecil sehingga banyak suku diperlukan dan galat membesar.",
         S2,
     ),
+    s(
+        "Deret binomial untuk akar pangkat tiga",
+        "Pembaca mampu memakai deret binomial berpangkat sepertiga untuk menaksir akar pangkat tiga.",
+        ["Pangkat 1/3", "Tiga suku pertama", "Pemilihan titik pusat"],
+        "Deret binomial berpangkat sepertiga memakai koefisien 1/3, −1/9, dan 5/81. Deret itu dipakai menaksir akar pangkat "
+        "tiga bilangan yang dekat dengan satu.",
+        "Tulis bilangan sebagai pangkat tiga dikali (1 + x), terapkan deret binomial, lalu kalikan kembali pangkat tiganya.",
+        "Contoh: ∜16,8 ditaksir lewat bentuk 2(1 + 0,05)^{1/4} dan memberi 2,02455. Latihan: taksir ∛1,2 dengan tiga suku.",
+        "Pembahasan tidak membahas pemilihan titik pusat selain satu; penggeseran pangkat dilakukan lewat pemfaktoran.",
+        "Subbab ini melanjutkan Subbab A sampai D dan melengkapi contoh pangkat pecah.",
+        "Lupa mengalikan kembali pangkat tiga di luar kurung sehingga hasilnya jauh terlalu kecil.",
+        S1,
+    ),
 )

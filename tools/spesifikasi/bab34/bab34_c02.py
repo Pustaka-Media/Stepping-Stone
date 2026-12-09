@@ -82,4 +82,18 @@ BAB = bab(
         "Menganggap integral kuadrat juga nol sehingga pembagian koefisien menjadi tak terdefinisi.",
         S4,
     ),
+    s(
+        "Ortogonalitas pada periode umum",
+        "Pembaca mampu memeriksa ortogonalitas gelombang dasar ketika periodenya bukan 2π.",
+        ["Panjang periode 2L", "Pembagi L", "Hasil nol"],
+        "Pada periode 2L, gelombang dasarnya adalah cos(nπx/L) dan sin(nπx/L). Hasil kali dua gelombang berbeda frekuensi "
+        "tetap berintegral nol, tetapi integral kuadrat fungsi itu bernilai L, bukan π.",
+        "Tentukan L, susun integral hasil kali pada satu periode, lalu periksa hasil nol atau nilai L.",
+        "Contoh: pada periode 4 dengan L = 2, integral cos²(πx/2) dari −2 sampai 2 bernilai 2. Latihan: periksa ortogonalitas "
+        "cos(πx/2) dan cos(πx).",
+        "Pembahasan tidak menurunkan ulang rumus ortogonalitas; hasilnya diperiksa lewat contoh.",
+        "Subbab ini melengkapi Subbab C sampai E dan menyambung ke periode umum Bab 4.",
+        "Memakai nilai π sebagai hasil integral kuadrat padahal periodenya bukan 2π.",
+        S2,
+    ),
 )

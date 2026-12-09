@@ -85,4 +85,19 @@ BAB = bab(
         "Memakai aproksimasi Taylor pada fungsi tanpa memeriksa syarat representasinya.",
         S2,
     ),
+    s(
+        "Fungsi tandingan yang bernilai nol di sekitar satu titik",
+        "Pembaca mampu menjelaskan mengapa fungsi yang nol pada suatu selang tetap memiliki deret Taylor trivial.",
+        ["Nilai nol pada selang", "Turunan semuanya nol", "Deret yang lenyap"],
+        "Fungsi yang bernilai nol pada seluruh selang di sekitar satu titik memiliki semua turunan nol di titik itu, sehingga "
+        "deret Taylor-nya lenyap. Deret itu benar di titik pusatnya, tetapi tidak mewakili fungsi di luar titik tersebut.",
+        "Periksa nilai fungsi pada selang, periksa turunannya di titik pusat, lalu bandingkan deret dengan fungsi di titik "
+        "lain.",
+        "Contoh: fungsi yang bernilai nol untuk x ≤ 0 dan e^{−1/x²} untuk x > 0 memiliki seluruh turunan nol di titik asal. "
+        "Latihan: jelaskan mengapa deretnya tidak mewakili fungsi di x = 0,1.",
+        "Pembahasan tidak menurunkan bentuk fungsi secara penuh; sifat nolnya dipakai sebagai penjelas.",
+        "Subbab ini melanjutkan Subbab A sampai D dan menjadi contoh kedua fungsi tandingan.",
+        "Menyimpulkan deret Taylor selalu mewakili fungsi karena koefisiennya terdefinisi.",
+        S2,
+    ),
 )

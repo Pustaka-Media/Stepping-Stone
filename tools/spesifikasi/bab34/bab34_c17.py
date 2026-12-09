@@ -80,8 +80,22 @@ BAB = bab(
         "Contoh: pada gelombang persegi, harmonik kesebelas beramplitudo 0,1157 sehingga suku setelahnya dapat diabaikan untuk "
         "ketelitian 0,1. Latihan: tentukan jumlah suku untuk ketelitian 0,05.",
         "Pembahasan tidak memakai batas sisa yang ketat; penjumlahan amplitudo dipakai sebagai taksiran.",
-        "Subbab ini menutup Bab 17 dan menyambung ke deret Fourier kompleks Bab 18.",
+        "Subbab ini melanjutkan Subbab D dan menyambung ke penyajian spektrum.",
         "Mengabaikan ekor deret yang jumlahnya masih di atas toleransi yang diminta.",
         S2,
+    ),
+    s(
+        "Menyajikan spektrum dalam tabel dan gambar batang",
+        "Pembaca mampu menyajikan spektrum dalam tabel dan gambar batang sederhana.",
+        ["Sumbu indeks", "Tinggi batang", "Pembacaan cepat"],
+        "Spektrum disajikan dengan indeks harmonik pada sumbu mendatar dan amplitudo pada sumbu tegak. Penyajian batang "
+        "memudahkan pembacaan harmonik dominan tanpa menghitung ulang.",
+        "Susun tabel amplitudo, gambar batang pada tiap indeks, lalu tandai harmonik terbesar.",
+        "Contoh: spektrum gelombang persegi hanya memiliki batang pada indeks 1, 3, 5, dan seterusnya. Latihan: gambar "
+        "spektrum gelombang segitiga.",
+        "Pembahasan tidak memakai perangkat lunak penggambar; gambar batang dibuat dengan tangan.",
+        "Subbab ini melanjutkan Subbab A sampai D dan menutup Bab 17.",
+        "Menggambar batang pada indeks genap untuk gelombang persegi sehingga spektrumnya keliru.",
+        S3,
     ),
 )
