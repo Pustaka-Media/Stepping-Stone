@@ -887,3 +887,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 7: Ketaksamaan Dasar dari Teorema Nilai Rata-Rata</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan batas atas dan batas bawah nilai fungsi dari besaran turunannya pada sebuah selang. Hasilnya berupa ketaksamaan yang berlaku menyeluruh, bukan sekadar perkiraan di satu titik, sehingga dapat dipakai sebagai jaminan.</p>
+
+  <details>
+  <summary><h3>A. Bentuk dasar ketaksamaan dari MVT</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan bentuk dasar |f(b) − f(a)| ≤ M |b − a| dari teorema nilai rata-rata, lalu menjelaskan arti setiap lambangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas M sebagai batas |f′| pada selang</li>
+    <li>Penghilangan titik c melalui pertidaksamaan</li>
+    <li>Contoh fungsi dengan |f′| ≤ 2 pada selang panjang 0,3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketaksamaan dasar menyatakan bahwa selisih nilai fungsi di dua titik tidak melebihi batas turunannya dikalikan jarak kedua titik. Bentuknya |f(b) − f(a)| ≤ M|b − a| dengan M batas |f′| pada selang itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan batas M untuk |f′| pada selang, lalu kalikan dengan jarak kedua titik, kemudian nyatakan hasilnya sebagai batas selisih nilai fungsi, misalnya |f′| ≤ 2 dan jarak 0,3 memberi batas 0,6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila |f′| ≤ 2 pada [1; 1,3], maka |f(1,3) − f(1)| ≤ 0,6 tanpa perlu mengetahui nilai c. Latihan: batasi |sin 0,2 − sin 0| dengan cara ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai ketaksamaan orde satu; bentuk berorde lebih tinggi yang memuat turunan kedua dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai teorema nilai rata-rata Bab 6 Subbab C dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 ketaksamaan dari teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai turunan di satu titik sebagai M, padahal M harus batas pada seluruh selang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menetapkan batas M pada selang yang dibahas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan batas M untuk turunan sebuah fungsi pada selang tertentu, lalu menjelaskan mengapa batas itu harus berlaku di seluruh selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencarian nilai terbesar |f′| pada selang</li>
+    <li>Pemeriksaan titik ujung dan titik stasioner turunan</li>
+    <li>Contoh M untuk f(x) = √x pada [1, 4]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas M adalah bilangan yang tidak dilampaui oleh |f′| di seluruh selang. Nilainya ditetapkan dengan memeriksa titik ujung dan titik stasioner turunannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsinya, lalu periksa |f′| di titik ujung dan titik tempat f″ = 0, kemudian ambil nilai terbesarnya sebagai M, misalnya √x pada [1, 4] memberi M = 1/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = √x pada [1, 4] mempunyai |f′| = 1/(2√x) yang terbesar di x = 1, sehingga M = 0,5. Latihan: tentukan M untuk f(x) = ln x pada [1, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi yang turunannya tak terbatas pada selang; keadaan itu sudah disinggung pada Bab 3 Subbab E dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pemeriksaan nilai ekstrem Buku 06 Bab 16 dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 batas turunan pada selang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil nilai |f′| di titik sentuh sebagai M, sehingga batasnya terlalu kecil dan ketaksamaannya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ketaksamaan untuk fungsi yang naik dan turun</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun ketaksamaan satu sisi untuk fungsi yang diketahui naik atau turun pada selang, lalu memakainya untuk membandingkan nilai fungsi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketaksamaan f(b) ≥ f(a) untuk fungsi naik dan b > a</li>
+    <li>Pemakaian batas turunan untuk memperkuat ketaksamaan</li>
+    <li>Contoh ln(1 + x) ≤ x untuk x ≥ 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketaksamaan satu sisi adalah perbandingan yang hanya berlaku pada satu arah karena fungsi naik atau turun pada selangnya. Arahnya ditetapkan dari tanda turunannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tanda turunan pada selang, lalu tetapkan arah ketaksamaannya, kemudian kuatkan dengan batas turunan bila perlu, misalnya ln(1 + x) ≤ x untuk x ≥ 0 karena turunannya 1/(1 + t) ≤ 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ln(1,1) ≈ 0,0953 ≤ 0,1 sehingga ketaksamaan ln(1 + x) ≤ x terpenuhi, dan selisihnya sekitar 0,0047. Latihan: buktikan e^x ≥ 1 + x untuk semua x dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menyusun ketaksamaan dari batas turunan; pembuktian ketaksamaan yang lebih rumit dilakukan pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B serta kemonotonan Buku 06 Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 ketaksamaan dari teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik arah ketaksamaan ketika mengalikan dengan bilangan negatif, sehingga hasilnya tidak lagi sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membaca ketaksamaan sebagai jaminan ketelitian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai ketaksamaan dari MVT untuk menjamin ketelitian sebuah hampiran, lalu menyatakan jaminan itu secara kuantitatif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan ketaksamaan pada hampiran linear dan pada nilai fungsi</li>
+    <li>Penyebutan angka jaminan, bukan perkiraan</li>
+    <li>Contoh jaminan ketelitian hampiran sin x ≈ x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jaminan ketelitian adalah pernyataan bahwa hasil sebuah hampiran menyimpang tidak lebih dari angka tertentu. Ketaksamaan dari teorema nilai rata-rata memberi jaminan semacam itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi selisih antara nilai sebenarnya dan hampirannya, lalu batasi turunannya, kemudian kalikan dengan jarak untuk memperoleh jaminan, misalnya |sin x − x| ≤ x²/2 pada selang kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk |x| ≤ 0,2 diperoleh |sin x − x| ≤ 0,02 sehingga hampiran sin x ≈ x menyimpang paling besar 0,02. Latihan: jamin ketelitian hampiran e^x ≈ 1 + x untuk |x| ≤ 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai batas orde satu; batas yang lebih tajam untuk hampiran bertingkat memakai Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi bahan Bab 18. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 jaminan ketelitian melalui ketaksamaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut jaminan tanpa angka, sehingga ketelitiannya tidak dapat diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: ketaksamaan yang gagal karena selang terlalu lebar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan ketaksamaan yang tetap sah tetapi menjadi terlalu longgar pada selang lebar, lalu menjelaskan akibatnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh batas |sin x − x| ≤ x²/2 yang menjadi sangat longgar pada x besar</li>
+    <li>Pembedaan ketaksamaan yang salah dan ketaksamaan yang longgar</li>
+    <li>Kesimpulan bahwa ketaksamaan longgar tetap sah, tetapi kurang berguna</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketaksamaan longgar adalah ketaksamaan yang benar tetapi batasnya jauh lebih besar daripada kenyataan. Ketaksamaan semacam itu tetap sah dan tetap memberi jaminan, hanya jaminannya lemah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kebenaran ketaksamaan, lalu bandingkan batasnya dengan nilai sebenarnya, kemudian simpulkan kegunaannya, misalnya |sin x − x| ≤ x²/2 memberi batas 0,5 pada x = 1 sedangkan selisih sebenarnya 0,1585.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = 1 batas x²/2 = 0,5 sudah lebih besar daripada nilai |sin x| sendiri, sehingga jaminannya hampir tidak berguna. Latihan: periksa batas yang sama pada x = 0,5 dan nilai sebenarnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada satu contoh; pemilihan lebar selang yang wajar menjadi bahan Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menegaskan bahwa ketaksamaan yang sah belum tentu berguna. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 ketaksamaan yang longgar pada selang lebar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan ketaksamaan salah karena batasnya jauh dari kenyataan, padahal kesalahannya hanya pada kegunaan, bukan pada kebenaran.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Membuktikan Ketaksamaan dan Kemonotonan dengan MVT</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai teorema nilai rata-rata untuk membuktikan ketaksamaan dan sifat naik-turun yang lazim muncul dalam analisis. Bab ini khusus membahas pembuktian ketaksamaan konkret dengan teorema nilai rata-rata, sedangkan bukti monoton tidak diulang di sini karena sudah ditetapkan pada bab berikutnya.</p>
+
+  <details>
+  <summary><h3>A. Pola pembuktian ketaksamaan dengan fungsi bantu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun fungsi bantu untuk membuktikan sebuah ketaksamaan, lalu memakai turunannya untuk menetapkan tandanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan fungsi bantu sebagai selisih kedua ruas</li>
+    <li>Pemeriksaan nilai fungsi bantu di titik awal selang</li>
+    <li>Contoh pembuktian e^x ≥ 1 + x melalui f(x) = e^x − 1 − x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi bantu adalah fungsi yang dibentuk dari selisih kedua ruas ketaksamaan. Bila fungsi bantu bernilai nol di titik awal dan turunannya tidak negatif sesudahnya, ketaksamaannya terbukti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi bantu sebagai selisih ruas kiri dan ruas kanan, lalu hitung nilainya di titik awal, kemudian periksa tanda turunannya, misalnya e^x − 1 − x bernilai 0 di x = 0 dengan turunan e^x − 1 ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = e^x − 1 − x bernilai 0 di x = 0 dan naik sesudahnya karena f′(x) = e^x − 1 ≥ 0, sehingga e^x ≥ 1 + x untuk x ≥ 0. Latihan: buktikan ln(1 + x) ≤ x dengan pola yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas ketaksamaan yang menuntut lebih dari satu fungsi bantu; pola dasarnya sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menjadi pola Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 pembuktian ketaksamaan dengan turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun fungsi bantu dengan urutan terbalik, sehingga tanda turunannya menjadi berlawanan dan kesimpulannya terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pembuktian ketaksamaan melalui nilai rata-rata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan ketaksamaan dengan menerapkan teorema nilai rata-rata pada dua titik, lalu membatasi turunannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan MVT pada [0, x] atau [1, 1 + x]</li>
+    <li>Pembatasan turunan pada titik c yang dijamin ada</li>
+    <li>Contoh pembuktian √(1 + x) ≤ 1 + x/2 untuk x ≥ 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembuktian melalui nilai rata-rata adalah cara menyimpulkan ketaksamaan dari hubungan f(x) − f(0) = f′(c)x. Karena c hanya dijamin ada, kesimpulannya diperoleh dengan membatasi f′(c).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama terapkan MVT pada selang yang sesuai, lalu batasi f′(c) dengan nilai terbesarnya, kemudian susun ketaksamaannya, misalnya √(1 + x) memberi 1/(2√(1 + c)) ≤ 1/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari MVT pada √(1 + x) diperoleh √(1 + x) − 1 = x/(2√(1 + c)) ≤ x/2 sehingga √(1 + x) ≤ 1 + x/2. Latihan: buktikan sin x ≤ x untuk x ≥ 0 dengan cara ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai MVT sekali; ketaksamaan yang menuntut penerapan berulang tidak dibahas karena jarang dipakai pada tingkat ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 pembuktian ketaksamaan melalui nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai f′ di titik ujung sebagai batas, padahal c berada di dalam selang dan batas harus berlaku untuk semua kemungkinan c.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ketaksamaan yang membandingkan dua fungsi berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan dua fungsi berbeda pada satu selang melalui fungsi bantu, lalu menetapkan fungsi mana yang lebih besar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan fungsi bantu dari selisih dua fungsi berbeda</li>
+    <li>Pemeriksaan titik potong kedua fungsi sebagai titik awal</li>
+    <li>Contoh perbandingan x dan sin x pada [0, π/2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan dua fungsi adalah penetapan fungsi mana yang lebih besar pada suatu selang. Caranya sama dengan pembuktian ketaksamaan, hanya saja kedua ruasnya berupa fungsi yang berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik potong kedua fungsi, lalu susun fungsi bantu dari selisihnya, kemudian periksa tanda turunannya, misalnya sin x ≤ x pada [0, π/2] karena turunan x − sin x adalah 1 − cos x ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [0, π/2] berlaku sin x ≤ x dengan kesamaan hanya di x = 0, dan pada selang yang sama x ≤ tan x. Latihan: bandingkan ln x dan √x pada [1, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada dua fungsi yang berpapasan di satu titik; perbandingan yang berpapasan di beberapa titik diperiksa per penggal dan tidak dirinci di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 perbandingan dua fungsi dengan turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan satu fungsi selalu lebih besar setelah memeriksa satu titik, padahal urutannya dapat berbalik di tempat lain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kemonotonan sebagai akibat langsung teorema nilai rata-rata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai teorema nilai rata-rata untuk menjelaskan mengapa tanda turunan menentukan arah fungsi, lalu menuliskannya sebagai alasan yang singkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan: f(b) − f(a) = f′(c)(b − a) dengan c di antara a dan b</li>
+    <li>Akibat tanda turunan positif pada kenaikan fungsi</li>
+    <li>Contoh f(x) = x + sin x yang naik tegas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemonotonan sebagai akibat MVT adalah hubungan langsung antara tanda turunan dan arah fungsi. Bila f′ > 0 di seluruh selang, maka f(b) − f(a) selalu positif untuk b > a.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tanda f′ pada selang, lalu pakai MVT untuk menyimpulkan arah fungsi, kemudian periksa kasus khusus ketika f′ nol di beberapa titik, misalnya x + sin x naik tegas walaupun f′ nol di titik tertentu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x + sin x mempunyai f′(x) = 1 + cos x ≥ 0 yang nol hanya di titik terpisah, sehingga f naik tegas. Latihan: jelaskan mengapa x³ naik tegas walaupun f′(0) = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian monoton secara menyeluruh sudah ditetapkan pada Bab 10; di sini teorema nilai rata-rata hanya dipakai sebagai alasan singkat, dan pembahasan tuntasnya tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menyerahkan pembahasan tuntasnya kepada Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 kemonotonan melalui teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak naik karena turunannya nol di satu titik, padahal fungsi dapat tetap naik tegas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: ketaksamaan yang hanya berlaku pada satu sisi titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan ketaksamaan yang berlaku hanya untuk x ≥ 0 atau hanya untuk x ≤ 0, lalu menjelaskan sebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh e^x ≥ 1 + x yang berlaku di semua x tetapi pembuktiannya berbeda per sisi</li>
+    <li>Contoh ln(1 + x) ≤ x yang hanya berlaku untuk x > −1</li>
+    <li>Peran titik awal selang pada arah ketaksamaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketaksamaan satu sisi adalah ketaksamaan yang arah dan keberlakuannya bergantung pada sisi titik awal. Sebabnya, fungsi bantu hanya bernilai nol di satu titik dan arah naiknya berbeda di kedua sisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik awal yang menjadi tempat kesamaan, lalu periksa tanda turunan di setiap sisi, kemudian nyatakan keberlakuan ketaksamaannya per sisi, misalnya ln(1 + x) ≤ x hanya untuk x > −1 karena domainnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ln(1 + x) ≤ x berlaku untuk x > −1 dan kesamaannya hanya di x = 0, sedangkan e^x ≥ 1 + x berlaku untuk semua x. Latihan: tentukan selang keberlakuan sin x ≤ x dan jelaskan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penentuan selang; penggambaran daerah keberlakuannya memakai kaidah Buku 06 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menyiapkan Bab 9. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 keberlakuan ketaksamaan per sisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan ketaksamaan tanpa selang keberlakuannya, sehingga pernyataannya menjadi salah di luar selang itu.</p>
+
+  </details>
+
+</details>
