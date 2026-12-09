@@ -1622,3 +1622,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 12: Substitusi Trigonometri untuk Bentuk x² ± a²</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melengkapi keluarga substitusi trigonometri dengan bentuk yang memuat tanda tambah dan tanda kurang di dalam akar. Pemilihan substitusinya bergantung pada tanda itu.</p>
+
+  <details>
+  <summary><h3>A. Bentuk x² + a² dan substitusi tangen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai substitusi tangen untuk menghapus akar x² + a², lalu melanjutkan integrasinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identitas 1 + tan²θ = sec²θ</li>
+    <li>Penghapusan akar melalui sekan</li>
+    <li>Contoh √(x² + 4) dengan x = 2 tan θ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi tangen mengubah x² + a² menjadi a² sec²θ sehingga akarnya hilang. Hasil integrasinya berupa keluarga sekan yang diselesaikan dengan Bab 8.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan x = a tan θ, lalu ganti integran, kemudian sederhanakan akarnya, misalnya √(x² + 4) menjadi 2 sec θ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan x = 2 tan θ, bentuk √(x² + 4) menjadi 2 sec θ. Latihan: ubah √(x² + 9) dengan substitusi yang sesuai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk pangkat sekan yang lebih tinggi; bentuk itu memerlukan Bab 8 sebagai pendahuluan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab A dan Bab 8 Subbab D. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 substitusi tangen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai substitusi sinus pada bentuk bertanda tambah, sehingga akarnya tidak terhapus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bentuk x² − a² dan substitusi sekan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai substitusi sekan untuk menghapus akar x² − a², lalu menyebutkan batas θ yang diperlukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identitas sec²θ − 1 = tan²θ</li>
+    <li>Batas θ yang membuat tangen tak negatif</li>
+    <li>Contoh √(x² − 9) dengan x = 3 sec θ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi sekan mengubah x² − a² menjadi a² tan²θ. Batas θ harus dipilih agar tangennya tak negatif sehingga akarnya dapat dibuka.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan x = a sec θ, lalu ganti integran, kemudian periksa tanda akarnya, misalnya √(x² − 9) menjadi 3 tan θ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan x = 3 sec θ, bentuk √(x² − 9) menjadi 3 tan θ. Latihan: ubah √(x² − 1) dengan substitusi yang sesuai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas daerah x negatif; pada daerah itu batas θ berubah dan tandanya menyesuaikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 11 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 substitusi sekan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai substitusi tangen pada bentuk selisih kuadrat, sehingga akarnya tidak terhapus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengembalikan hasil melalui segitiga bantu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengembalikan hasil substitusi tangen dan sekan ke peubah asal melalui segitiga bantu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Segitiga untuk tangen dan untuk sekan</li>
+    <li>Pengembalian θ melalui fungsi invers</li>
+    <li>Contoh pengembalian pada √(x² + 4)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segitiga bantu menampilkan hubungan antara θ dan x untuk kedua substitusi. Setiap fungsi trigonometri ditulis ulang dalam x, dan θ dikembalikan melalui fungsi inversnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar segitiga yang sesuai, lalu baca nilai fungsinya, kemudian ganti ke x, misalnya tan θ = x/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = 2 tan θ, berlaku tan θ = x/2 dan sec θ = √(x² + 4)/2. Latihan: kembalikan hasil untuk x = 3 sec θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengembalian melalui identitas tanpa gambar; kedua cara sah dan setara.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi langkah penutup. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 segitiga bantu bentuk tambah kurang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar sisi segitiga bantu, sehingga nilai fungsi trigonometrinya menjadi kebalikan dari yang benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan tiga substitusi trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih substitusi yang tepat untuk ketiga bentuk akar, lalu menjelaskan dasar pemilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sinus untuk a² − x², tangen untuk x² + a², sekan untuk x² − a²</li>
+    <li>Pemeriksaan tanda di dalam akar sebagai penentu</li>
+    <li>Contoh tiga bentuk yang mirip</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketiga substitusi trigonometri dipilih berdasarkan tanda dan susunan suku di dalam akar. Salah memilih substitusi membuat akarnya tidak terhapus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bentuk di dalam akar, lalu pilih substitusi yang sesuai, kemudian lanjutkan seperti biasa, misalnya √(a² − x²) memakai sinus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(4 − x²) memakai sinus, √(x² + 4) memakai tangen, dan √(x² − 4) memakai sekan. Latihan: pilih substitusi untuk √(25 − x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk akar dengan koefisien pada x²; bentuk itu disesuaikan lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B serta Bab 11 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.3 pemilihan substitusi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih substitusi hanya dari kemiripan bentuk akar tanpa memeriksa tandanya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: koefisien pada suku kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyesuaikan substitusi ketika suku kuadratnya berkoefisien, lalu melanjutkan integrasinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan 4x² + 9 sebagai (2x)² + 3²</li>
+    <li>Penyesuaian peubah bantu</li>
+    <li>Contoh ∫dx/√(4x² + 9)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koefisien pada suku kuadrat mengubah panjang sisi dalam substitusi. Penulisan sebagai kuadrat lengkap memperlihatkan bentuk bakunya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan suku kuadrat sebagai bentuk baku, lalu tetapkan substitusi dengan koefisien yang benar, kemudian integrasikan, misalnya 4x² + 9.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/√(4x² + 9) = ½ ln(2x + √(4x² + 9)) + C. Latihan: kerjakan ∫dx/√(9x² + 16).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas koefisien yang tidak berbentuk kuadrat sempurna; bentuk itu ditulis ulang lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 koefisien suku kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan koefisien pada suku kuadrat, sehingga substitusi yang dipakai tidak menghapus akar.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Rasionalisasi dan Bentuk Akar Kubik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap integran yang memuat akar tetapi tidak termasuk keluarga kuadrat. Rasionalisasi dan substitusi pangkat menjadi dua alat utamanya.</p>
+
+  <details>
+  <summary><h3>A. Rasionalisasi bentuk sekawan sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merasionalkan integran dengan bentuk sekawan, lalu mengintegrasikan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perkalian dengan sekawan pembilang atau penyebut</li>
+    <li>Penghapusan akar kuadrat</li>
+    <li>Contoh ∫dx/(1 + √x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasionalisasi menghilangkan akar dari pembilang atau penyebut dengan memakai bentuk sekawannya. Setelah itu integran menjadi bentuk rasional atau pangkat yang mudah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan bagian yang memuat akar, lalu kalikan dengan sekawannya, kemudian sederhanakan, misalnya 1/(1 + √x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(1 + √x) = 2√x − 2 ln(1 + √x) + C. Latihan: kerjakan ∫dx/(√x − 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sekawan yang melibatkan akar pangkat tiga; bentuk itu dibahas pada Subbab C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi alat pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 rasionalisasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan hanya pembilang dengan sekawan, sehingga nilai integran berubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Substitusi untuk akar pangkat tiga sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghapus akar pangkat tiga melalui substitusi pangkat, lalu mengintegrasikan bentuk hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan u sebagai akar pangkat tiga</li>
+    <li>Penyelesaian x dalam u</li>
+    <li>Contoh ∫∛x dx dan ∫dx/(1 + ∛x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Akar pangkat tiga dihapus dengan menetapkan peubah bantu sama dengan akar itu. Sisa peubah dinyatakan melalui pangkat tiga peubah bantu tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan u sebagai akarnya, lalu selesaikan x = u³, kemudian ganti seluruh integran, misalnya u = ∛x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(1 + ∛x) menjadi integral rasional dalam u setelah substitusi. Latihan: kerjakan ∫∛(x + 1) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas akar berpangkat lebih tinggi dari tiga; polanya sama dengan substitusi pangkat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi perluasan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 akar pangkat tiga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti akar tanpa menyelesaikan x dalam u, sehingga sisa peubah tidak dapat dihilangkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bentuk yang memuat dua akar berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatukan dua akar berbeda dengan substitusi pangkat bersama, lalu mengintegrasikan bentuk hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kelipatan pangkat bersama sebagai peubah bantu</li>
+    <li>Contoh √x dan ∛x pada satu integran</li>
+    <li>Pemeriksaan bahwa semua akar hilang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua akar dengan pangkat berbeda disatukan melalui peubah bantu berpangkat kelipatan bersama. Setelah itu semua akar berubah menjadi pangkat bulat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari kelipatan pangkat bersama, lalu tetapkan substitusinya, kemudian ganti seluruh akar, misalnya u = x^{1/6}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan u = x^{1/6}, akar pangkat dua dan pangkat tiga berubah menjadi pangkat bulat dalam u. Latihan: tentukan substitusi untuk x^{1/2} dan x^{1/4}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas lebih dari dua akar berbeda; kelipatan bersama tetap dapat dipakai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 2 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 dua akar berbeda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kelipatan pangkat yang tidak mencakup kedua akar, sehingga salah satu akar masih tertinggal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil melalui penurunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil integrasi bentuk berakar melalui penurunan, lalu menunjukkan kesesuaiannya dengan integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan dengan aturan rantai pada bentuk berakar</li>
+    <li>Kesalahan yang tertangkap oleh pemeriksaan</li>
+    <li>Contoh pemeriksaan pada hasil Subbab A</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil integrasi bentuk berakar dapat diperiksa dengan menurunkannya. Aturan rantai akan memunculkan kembali akar dan penyebut yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasilnya, lalu sederhanakan, kemudian bandingkan dengan integran, misalnya hasil Subbab A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil 2√x − 2 ln(1 + √x) diturunkan kembali menghasilkan 1/(1 + √x). Latihan: periksa hasil ∫∛(x + 1) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup rangkaian. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 pemeriksaan hasil bentuk berakar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hasil tanpa aturan rantai, sehingga faktor turunan akar tidak ikut diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: bentuk berakar yang tidak tertutup</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bentuk berakar yang tetap tidak tertutup setelah rasionalisasi, lalu memilih jalan lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh √(1 + x³) dan √(sin x)</li>
+    <li>Rasionalisasi tidak menolong pada akar tak linear</li>
+    <li>Pilihan: numerik atau deret</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasionalisasi dan substitusi pangkat hanya menolong pada akar yang berbentuk pangkat atau linear. Akar dari fungsi yang lebih rumit tetap tidak tertutup.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bentuk di dalam akar, lalu periksa apakah substitusi pangkat berlaku, kemudian pilih jalan lain, misalnya √(1 + x³).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(1 + x³) dan √(sin x) tidak tertutup dengan teknik bab ini. Latihan: tentukan apakah √(1 + x²) tertutup.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integral eliptik; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 batas rasionalisasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan rasionalisasi pada akar tak linear, sehingga pekerjaan berlangsung tanpa hasil.</p>
+
+  </details>
+
+</details>
