@@ -105,7 +105,7 @@ BAB = bab(
         "penggambaran dengan bantuan perangkat lunak dibahas pada Bab 17.",
         "Subbab ini memakai Bab 5 Subbab A sampai D dan Bab 7 Subbab D untuk menghasilkan satu gambar "
         "yang dapat diperiksa.",
-        "Menambahkan ciri yang tidak berasal dari hitungan, misalnya titik belok yang dikarang supaya "
+        "Menambahkan ciri yang tidak berasal dari hitungan, misalnya titik belok yang ditambahkan tanpa dasar hitungan supaya "
         "gambar tampak lebih lengkung.",
         "Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 sketsa "
         "akhir beserta daftar ciri.",

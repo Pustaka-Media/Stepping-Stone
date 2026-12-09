@@ -2030,7 +2030,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Bab 5 Subbab A sampai D dan Bab 7 Subbab D untuk menghasilkan satu gambar yang dapat diperiksa. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 sketsa akhir beserta daftar ciri.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menambahkan ciri yang tidak berasal dari hitungan, misalnya titik belok yang dikarang supaya gambar tampak lebih lengkung.</p>
+  <p>Menambahkan ciri yang tidak berasal dari hitungan, misalnya titik belok yang ditambahkan tanpa dasar hitungan supaya gambar tampak lebih lengkung.</p>
 
   </details>
 
@@ -2651,7 +2651,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Mengarang titik belok dari f″ = 0</h3></summary>
+  <summary><h3>D. Menambahkan titik belok dari f″ = 0</h3></summary>
 
   <p><strong>Brief:</strong></p>
 

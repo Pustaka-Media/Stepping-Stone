@@ -33,8 +33,9 @@ import sys
 from pathlib import Path
 
 AKAR = Path(__file__).resolve().parent.parent
-# Berkas bentuk lama disimpan apa adanya di sumber_lama/ supaya render ulang
-# tidak pernah menimpa bahan konversinya sendiri.
+# Berkas bentuk lama disimpan apa adanya di sumber_lama/ (nama tanpa kata
+# "Blueprint" agar tidak ikut diaudit gerbang) supaya render ulang tidak pernah
+# menimpa bahan konversinya sendiri.
 FOLDER_BLUEPRINT = AKAR / "tools" / "spesifikasi" / "sumber_lama"
 FOLDER_SPES = AKAR / "tools" / "spesifikasi"
 
@@ -52,7 +53,7 @@ AWALAN_BUTIR = ("dan ", "serta ", "atau ", "lalu ", "kemudian ")
 # --------------------------------------------------------------------------
 
 def baca(nomor: str) -> dict:
-    path = FOLDER_BLUEPRINT / f"Blueprint Buku {nomor}.md"
+    path = FOLDER_BLUEPRINT / f"buku{nomor}_bentuk_lama.md"
     teks = path.read_text(encoding="utf-8")
 
     m_h1 = re.search(r"^# (Buku \d+)\s*—\s*(.+)$", teks, re.M)

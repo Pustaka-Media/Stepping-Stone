@@ -88,7 +88,7 @@ BAB = bab(
         "sketsa.",
     ),
     s(
-        "Mengarang titik belok dari f″ = 0",
+        "Menambahkan titik belok dari f″ = 0",
         "Pembaca mampu memeriksa calon titik belok dengan syarat perpindahan tanda, lalu membuang calon "
         "yang ternyata bukan titik belok.",
         [
