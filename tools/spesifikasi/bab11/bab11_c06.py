@@ -23,7 +23,7 @@ BAB = bab(
         "sin 3x sin x.",
         "Contoh: sin 3x sin x = ½[cos 2x − cos 4x]. Latihan: ubah cos 5x cos x dengan rumus yang sesuai.",
         "Pembahasan tidak membahas penurunan rumus; penurunannya memakai rumus jumlah sudut.",
-        "Subbab ini memakai Bab 5 Subbab E dan menjadi alat utama bab ini.",
+        "Subbab ini memakai Bab 5 Subbab F dan menjadi alat utama bab ini.",
         "Menukar tanda pada selisih argumen, sehingga suku hasilnya menjadi keliru.",
         "Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 hasil kali ke jumlah.",
     ),
@@ -45,6 +45,26 @@ BAB = bab(
         "Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 integrasi hasil pengubahan.",
     ),
     s(
+        "Hasil kali yang memuat pangkat pada faktor",
+        "Pembaca mampu menggabungkan pengubahan hasil kali ke jumlah dengan penurunan pangkat, lalu menyusun urutan "
+        "langkah yang paling singkat.",
+        [
+            "Urutan: turunkan pangkat, lalu ubah hasil kalinya",
+            "Pilihan urutan sebaliknya dan akibatnya",
+            "Contoh sin²x cos 3x",
+        ],
+        "Hasil kali yang memuat pangkat dapat diselesaikan dalam dua urutan. Menurunkan pangkat lebih dahulu biasanya "
+        "lebih singkat karena jumlah sukunya lebih sedikit.",
+        "Pertama turunkan pangkat faktornya, lalu ubah hasil kalinya dengan rumus, kemudian integrasikan, misalnya "
+        "sin²x cos 3x.",
+        "Contoh: sin²x cos 3x diubah lebih dahulu menjadi bentuk linear, lalu dipecah dengan rumus hasil kali ke jumlah. "
+        "Latihan: pilih urutan untuk cos²x sin 4x.",
+        "Pembahasan tidak membahas hasil kali tiga faktor berpangkat; bentuk itu diurai bertahap dengan pola yang sama.",
+        "Subbab ini memakai Subbab A dan Bab 5 Subbab C.",
+        "Mengubah hasil kali lebih dahulu tanpa menurunkan pangkatnya, sehingga jumlah suku menjadi berlipat.",
+        "Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 urutan pengubahan.",
+    ),
+    s(
         "Identitas sudut ganda dan sudut rangkap",
         "Pembaca mampu memilih di antara identitas sudut ganda dan rumus hasil kali ke jumlah sesuai bentuk integran.",
         [
@@ -59,7 +79,7 @@ BAB = bab(
         "Contoh: sin²x cos²x memakai sudut ganda pada kedua faktor, sedangkan sin 2x cos 3x memakai hasil kali ke jumlah. "
         "Latihan: tentukan urutan untuk sin²2x cos x.",
         "Pembahasan tidak membahas identitas jumlah ke hasil kali; arah itu jarang dipakai pada integrasi.",
-        "Subbab ini memakai Subbab A dan Bab 5 Subbab B.",
+        "Subbab ini memakai Subbab A sampai Subbab C dan Bab 5 Subbab C.",
         "Memakai identitas yang salah jenis, sehingga bentuk integran tidak berubah ke arah yang diinginkan.",
         "Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemilihan identitas.",
     ),

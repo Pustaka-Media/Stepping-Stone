@@ -98,8 +98,8 @@ BAB = bab(
         "Pada integral tentu, batas ikut bergeser bersama substitusi geser. Penilaian dapat dilakukan langsung dalam "
         "peubah baru tanpa kembali ke x.",
         "Pertama lengkapi kuadratnya, lalu geser batasnya, kemudian nilai hasilnya, misalnya x² + 2x + 2 pada [0, 1].",
-        "Contoh: ∫₀¹ dx/(x² + 2x + 2) = π/4 − arctan 1 = π/4 − π/4, yaitu 0 bila batasnya disesuaikan dengan benar. "
-        "Latihan: hitung ∫₀² dx/(x² + 4x + 8).",
+        "Contoh: ∫₀¹ dx/(x² + 2x + 2) = arctan 2 − π/4, yaitu sekitar 0,3218. Latihan: hitung "
+        "∫₀² dx/(x² + 4x + 8).",
         "Pembahasan tidak membahas penilaian melalui antiturunan dalam x; kedua cara sah dan hasilnya sama.",
         "Subbab ini memakai Subbab B dan Buku 10 Bab 10.",
         "Menggeser batas tanpa menggeser peubahnya, sehingga hasilnya tidak sesuai selang asli.",

@@ -101,7 +101,7 @@ BAB = bab(
         "misalnya x² cos(x²).",
         "Contoh: ∫x² cos(x²) dx tidak tersederhanakan dengan u = x² karena sisa x tidak dapat dinyatakan dengan mudah. "
         "Latihan: tentukan apakah ∫x³ e^{x²} dx dapat disubstitusi.",
-        "Pembahasan tidak memberi teknik lain pada subbab ini; teknik parsiil dibahas pada Bab 3.",
+        "Pembahasan tidak memberi teknik lain pada subbab ini; teknik parsial dibahas pada Bab 3.",
         "Subbab ini menutup Bab 1 dan menandai batas substitusi.",
         "Melanjutkan substitusi yang gagal karena sudah terlanjur menulis u, sehingga pekerjaan tidak pernah selesai.",
         "Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.3 batas substitusi.",

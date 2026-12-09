@@ -71,6 +71,25 @@ BAB = bab(
         "Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemilihan cara trigonometri.",
     ),
     s(
+        "Bentuk yang memuat selisih kosinus di penyebut",
+        "Pembaca mampu menangani integran dengan selisih di penyebut, lalu memakai substitusi tangen separuh tanpa "
+        "terjebak bentuk tak terdefinisi.",
+        [
+            "Contoh 1/(1 − cos x)",
+            "Penyederhanaan sebelum substitusi",
+            "Pemeriksaan titik nol penyebut",
+        ],
+        "Selisih kosinus di penyebut menuntut pemeriksaan titik nol sebelum substitusi. Setelah aman, substitusi tangen "
+        "separuh berjalan seperti biasa.",
+        "Pertama periksa titik nol penyebutnya, lalu sederhanakan bila mungkin, kemudian substitusikan, misalnya "
+        "1/(1 − cos x).",
+        "Contoh: ∫dx/(1 − cos x) = −cot(x/2) + C. Latihan: kerjakan ∫dx/(1 − sin x).",
+        "Pembahasan tidak membahas bentuk berpenyebut jumlah dan selisih sekaligus; bentuk itu dipecah lebih dahulu.",
+        "Subbab ini memakai Subbab A dan Subbab B serta titik nol penyebut dari Buku 10 Bab 2.",
+        "Mensubstitusikan tanpa memeriksa titik nol penyebut, sehingga hasilnya melampaui titik tak terdefinisi.",
+        "Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 selisih kosinus.",
+    ),
+    s(
         "Penyederhanaan integran rasional hasil substitusi",
         "Pembaca mampu menyederhanakan integran rasional yang muncul, lalu memilih cara integrasi yang tepat untuknya.",
         [

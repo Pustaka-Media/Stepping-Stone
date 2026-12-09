@@ -82,9 +82,28 @@ BAB = bab(
         "Pertama ubah kedua faktor, lalu kalikan, kemudian sederhanakan suku silangnya, misalnya sin²x cos²x.",
         "Contoh: ∫sin²x cos²x dx = x/8 − sin(4x)/32 + C. Latihan: kerjakan ∫sin²x cos⁴x dx.",
         "Pembahasan tidak membahas pangkat campuran yang sangat besar; bentuk itu memerlukan rumus reduksi.",
-        "Subbab ini memakai Subbab B dan menjadi latihan aljabar.",
+        "Subbab ini memakai Subbab C dan menjadi latihan aljabar.",
         "Melupakan suku silang setelah perkalian, sehingga hasilnya kehilangan sebagian suku.",
         "Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 kedua pangkat genap.",
+    ),
+    s(
+        "Pangkat ganjil dengan argumen berskala",
+        "Pembaca mampu menangani pangkat ganjil yang argumennya berskala, lalu menyesuaikan diferensialnya sebelum "
+        "substitusi.",
+        [
+            "Bentuk sin³(2x) dan cos⁵(3x)",
+            "Faktor skala pada diferensial",
+            "Contoh ∫sin³(2x) dx",
+        ],
+        "Argumen berskala menambahkan faktor pada diferensial. Faktor itu harus disertakan agar substitusinya sah, dan "
+        "kekeliruan pada tahap ini mengubah hasil secara keseluruhan.",
+        "Pertama pisahkan satu faktor seperti biasa, lalu sesuaikan diferensial argumennya, kemudian substitusikan, "
+        "misalnya sin³(2x).",
+        "Contoh: ∫sin³(2x) dx = −cos(2x)/2 + cos³(2x)/6 + C. Latihan: kerjakan ∫cos³(3x) dx.",
+        "Pembahasan tidak membahas argumen yang memuat geseran; geseran tidak mengubah faktor skalanya.",
+        "Subbab ini memakai Subbab A dan aturan rantai Buku 04 Bab 8.",
+        "Menghilangkan faktor skala argumen, sehingga hasilnya berbeda sebesar konstanta tetap.",
+        "Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 argumen berskala.",
     ),
     s(
         "Kasus batas: pangkat yang memuat argumen berbeda",

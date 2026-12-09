@@ -82,7 +82,7 @@ BAB = bab(
         "Contoh: ∫₀¹ x e^x dx = 1. Latihan: hitung ∫₁^e ln x dx.",
         "Pembahasan tidak membahas pemilihan mana yang lebih murah antara parsial dan substitusi pada integral tentu; "
         "perbandingan itu dibahas pada Bab 15.",
-        "Subbab ini memakai Bab 10 Bab 7 dan Subbab A.",
+        "Subbab ini memakai Subbab D dan Subbab A.",
         "Menilai batas hanya pada suku uv tanpa menilai integral sisanya, sehingga hasilnya tidak lengkap.",
         "Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 parsial pada integral tentu.",
     ),

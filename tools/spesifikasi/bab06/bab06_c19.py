@@ -53,7 +53,7 @@ BAB = bab(
         "tanpa pernah mencapainya. Latihan: tentukan asimtot datar dan arah model "
         "T(t) = 20 + 60 e^{−0,2t}.",
         "Pembahasan tidak menurunkan hukum pendinginan dari azas fisika; yang dibahas hanya bentuk "
-        "kurvanya, sedangkan penurunan persamaan diferensialnya menjadi bahan Buku 09.",
+        "kurvanya, sedangkan penurunan persamaan diferensialnya menjadi bahan Buku 35.",
         "Subbab ini memakai asimtot datar Bab 6 dan kemonotonan Bab 3 pada fungsi eksponensial.",
         "Menyimpulkan suhu benda akan turun di bawah suhu lingkungan karena kurva terus menurun pada "
         "gambar yang jendelanya terlalu pendek.",
