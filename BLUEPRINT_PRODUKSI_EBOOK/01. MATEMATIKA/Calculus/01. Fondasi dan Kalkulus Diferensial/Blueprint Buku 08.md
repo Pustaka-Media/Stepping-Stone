@@ -1769,3 +1769,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Estimasi Nilai Akar Persamaan Nonlinear</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai aproksimasi dan teorema nilai rata-rata untuk menaksir akar persamaan f(x) = 0 tanpa solusi tertutup. Pekerjaannya selalu dua lapis: menetapkan bahwa akarnya ada, lalu mendekatinya sampai ketelitian yang dinyatakan.</p>
+
+  <details>
+  <summary><h3>A. Menetapkan keberadaan akar melalui perubahan tanda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan keberadaan akar sebuah persamaan kontinu dengan memeriksa perubahan tanda pada sebuah selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat keberadaan: tanda berbeda di kedua ujung selang</li>
+    <li>Peran kekontinuan pada kesimpulan itu</li>
+    <li>Contoh f(x) = x³ + x − 3 yang berubah tanda di [1, 2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perubahan tanda adalah keadaan ketika nilai fungsi di kedua ujung selang berbeda tanda. Bila fungsinya kontinu, keadaan itu menjamin adanya paling sedikit satu akar di dalam selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih selang, lalu hitung nilai fungsi di kedua ujungnya, kemudian periksa tandanya, misalnya x³ + x − 3 memberi f(1) = −1 dan f(2) = 7 sehingga akarnya ada di [1, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ + x − 3 berubah tanda pada [1, 2] dan akarnya sekitar 1,2134. Latihan: tunjukkan x³ − 2x − 5 = 0 berakar di [2, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas teorema nilai antara secara formal; penggunaannya di sini hanya sebagai alasan keberadaan akar, dan pembuktiannya menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kekontinuan Buku 03 Bab 9 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.5 keberadaan akar melalui perubahan tanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan akar hanya ada satu karena tandanya berubah sekali, padahal perubahan tanda hanya menjamin paling sedikit satu akar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menaksir akar melalui hampiran linear</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir akar persamaan dengan memakai hampiran linear di satu titik, lalu memperbaiki taksirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan hampiran f(x) ≈ f(x₀) + f′(x₀)(x − x₀)</li>
+    <li>Penyelesaian hampiran itu untuk x sebagai taksiran akar</li>
+    <li>Contoh penaksiran akar x³ + x − 3 = 0 dari x₀ = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penaksiran akar melalui hampiran linear adalah cara memakai garis singgung untuk mendekati titik potong sumbu x. Hasilnya berupa satu nilai yang kemudian dapat diperbaiki dengan pengulangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik awal, lalu susun hampiran linearnya, kemudian selesaikan persamaan hampiran itu untuk x, misalnya dari x₀ = 1 diperoleh x₁ = 1 + 1/4 = 1,25.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x₀ = 1 pada f(x) = x³ + x − 3 diperoleh x₁ = 1,25, kemudian dari x₁ diperoleh x₂ ≈ 1,2143. Latihan: taksir akar x³ − 2x − 5 = 0 dari x₀ = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai satu dan dua langkah perbaikan; metode Newton secara menyeluruh sudah dibahas pada Buku 05 Bab 17 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 penaksiran akar dengan hampiran linear.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hampiran linear di titik yang jauh dari akar, sehingga taksirannya tidak membaik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membatasi galat taksiran akar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membatasi galat taksiran akar dengan memakai kemiringan fungsi di sekitar akar, lalu menyatakan ketelitiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan galat akar dengan galat nilai fungsi melalui kemiringan</li>
+    <li>Bentuk batas: galat akar ≈ galat nilai / kemiringan terkecil</li>
+    <li>Contoh batas galat taksiran akar x³ + x − 3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat taksiran akar adalah jarak antara taksiran dan akar sebenarnya. Besarnya berbanding terbalik dengan kemiringan fungsi di sekitar akar, sehingga fungsi yang landai memberi taksiran yang lebih kasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai fungsi di taksiran, lalu tentukan kemiringan terkecil di sekitar akar, kemudian bagi keduanya, misalnya galat nilai 0,02 dengan kemiringan 5,4 memberi galat akar sekitar 0,0037.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila f(1,25) = 0,2031 dan f′ di sekitar akar sekitar 5,4, maka galat akar taksiran 1,25 sekitar 0,038. Latihan: batasi galat akar taksiran dari x₀ = 2 pada x³ − 2x − 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai perbandingan sederhana; analisis galat yang lebih teliti memakai teorema nilai rata-rata pada Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §2.3 batas galat taksiran akar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi galat nilai dengan kemiringan di titik awal, padahal yang dipakai adalah kemiringan di sekitar akar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyempitkan selang sampai ketelitian yang diminta</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyempitkan selang akar secara bertahap sampai lebar yang diminta, lalu melaporkan hasilnya beserta selangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyempitan selang dengan membagi dua berulang</li>
+    <li>Pelaporan akar beserta selang yang memuatnya</li>
+    <li>Contoh penyempitan untuk x³ + x − 3 = 0 sampai lebar 0,01</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyempitan selang adalah cara memperbaiki taksiran dengan memilih bagian selang yang masih berubah tanda. Lebar selang terakhir menjadi ukuran ketelitian, bukan banyaknya angka yang ditulis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih selang yang berubah tanda, lalu bagi dua dan pilih bagian yang tetap berubah tanda, kemudian ulangi sampai lebar yang diminta, misalnya [1,21; 1,22] memberi akar 1,213 ± 0,005.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk x³ + x − 3 = 0, akarnya berada di [1,213; 1,214] setelah beberapa penyempitan, sehingga dapat dilaporkan 1,2135 ± 0,0005. Latihan: sempitkan selang akar x³ − 2x − 5 sampai lebar 0,01.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai pembagian dua sederhana; metode lain sudah dibahas pada Buku 05 Bab 17 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan C dan menjadi bahan Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 penyempitan selang akar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan akar dengan enam angka setelah penyempitan hanya sampai lebar 0,1, sehingga angkanya melebihi ketelitian yang dicapai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: akar ganda yang tidak mengubah tanda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan akar yang tidak mengubah tanda fungsi, lalu menjelaskan mengapa pemeriksaan perubahan tanda tidak menemukannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = (x − 2)² yang akarnya tidak mengubah tanda</li>
+    <li>Pemeriksaan melalui nilai minimum fungsi dan turunannya</li>
+    <li>Contoh f(x) = x³ − 3x + 2 yang berakar ganda di 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Akar ganda adalah akar yang muncul lebih dari sekali, sehingga grafiknya hanya menyentuh sumbu x tanpa melewatinya. Akibatnya pemeriksaan perubahan tanda tidak menemukan akar itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah fungsi dapat difaktorkan, lalu cari titik dengan nilai nol tanpa perubahan tanda, kemudian pastikan melalui turunan, misalnya (x − 2)² bernilai nol di 2 dengan turunan juga nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ − 3x + 2 = (x − 1)²(x + 2) mempunyai akar ganda di 1, yang tidak terdeteksi dari perubahan tanda pada [−3, 3]. Latihan: temukan akar ganda pada f(x) = x⁴ − 2x² + 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan keadaan itu; penggolongan multiplisitas secara umum sudah dibahas pada Buku 06 Bab 2 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan agar keberadaan akar tidak hanya diperiksa dari tanda. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.5 akar ganda dan perubahan tanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tidak ada akar karena tandanya tidak berubah, padahal akar ganda tetap ada di titik sentuh sumbu.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Galat Pembulatan dan Propagasi Galat dalam Hitungan Nyata</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung pengaruh pembulatan operasi hitung terhadap galat akhir sebuah perhitungan berantai. Pesan utamanya sederhana: galat kecil pada masukan dapat membesar, mengecil, atau berbalik tanda setelah melewati beberapa operasi.</p>
+
+  <details>
+  <summary><h3>A. Galat pembulatan pada satu operasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir galat pembulatan satu operasi hitung, lalu menyatakan batasnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas galat pembulatan dari banyaknya angka yang disimpan</li>
+    <li>Pembulatan setengah ke atas sebagai aturan yang dipakai</li>
+    <li>Contoh pembulatan 1/3 pada empat angka</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat pembulatan adalah selisih antara nilai yang disimpan dan nilai sebenarnya akibat keterbatasan angka. Besarnya paling besar setengah satuan angka terakhir yang disimpan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan banyak angka yang disimpan, lalu tetapkan satuan angka terakhirnya, kemudian ambil setengahnya sebagai batas galat, misalnya 1/3 pada empat angka memberi 0,3333 dengan batas galat 0,00005.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2/3 pada tiga angka disimpan sebagai 0,667 dengan galat 0,00033, sedangkan batasnya 0,0005 sehingga pembulatannya masih aman. Latihan: taksir galat pembulatan π pada dua dan empat angka.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas representasi bilangan di dalam komputer; yang dibahas hanya pembulatan pada hitungan tangan dan lembar hitung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A Bab 1 dan menjadi dasar Subbab B sampai E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 galat pembulatan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pembulatan tidak menimbulkan galat karena angkanya tampak rapi, padahal setiap pembulatan menyimpan selisih.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Propagasi galat pada penjumlahan dan pengurangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung batas galat hasil penjumlahan dan pengurangan dari batas galat masukannya, lalu menjelaskan mengapa pengurangan dapat memperbesar galat relatif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas galat jumlah: jumlah batas galat masing-masing</li>
+    <li>Pengurangan dua bilangan berdekatan yang memperbesar galat relatif</li>
+    <li>Contoh 1,234 − 1,232 dengan galat masing-masing 0,0005</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Propagasi galat adalah perambatan galat dari masukan ke hasil. Pada penjumlahan dan pengurangan, batas galat hasil adalah jumlah batas galat semua masukannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat batas galat setiap masukan, lalu jumlahkan untuk memperoleh batas galat hasil, kemudian periksa galat relatifnya bila hasilnya kecil, misalnya 1,234 − 1,232 = 0,002 dengan batas galat 0,001.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: selisih 1,234 − 1,232 bernilai 0,002 tetapi batas galatnya 0,001, sehingga galat relatifnya mencapai 50%. Latihan: hitung batas galat dan galat relatif 5,67 − 5,65 dengan dua angka di belakang koma.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai aturan jumlah batas; pembahasan galat dalam arti statistika tidak dipakai karena di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta D. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 propagasi galat pada penjumlahan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pengurangan tidak menambah galat karena angkanya lebih kecil, padahal galat relatifnya justru membesar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Propagasi galat pada perkalian dan pembagian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung batas galat relatif hasil perkalian dan pembagian, lalu memakainya untuk menilai ketelitian hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas galat relatif perkalian: jumlah galat relatif masukan</li>
+    <li>Batas galat relatif pembagian: juga jumlah galat relatif masukan</li>
+    <li>Contoh 2,54 × 3,16 dengan galat masing-masing 0,005</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada perkalian dan pembagian, yang dijumlahkan bukan galat absolut melainkan galat relatif. Akibatnya hasil perkalian tidak dapat lebih teliti daripada masukan yang paling kasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung galat relatif setiap masukan, lalu jumlahkan, kemudian kalikan dengan hasil untuk memperoleh batas galat absolutnya, misalnya 2,54 × 3,16 = 8,0264 dengan galat relatif sekitar 0,0036.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2,54 × 3,16 dengan galat relatif masing-masing 0,002 dan 0,0016 memberi galat relatif hasil sekitar 0,0036 sehingga hasilnya 8,03 ± 0,03. Latihan: hitung batas galat hasil 12,5/3,2 dengan galat relatif masing-masing 0,004.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas korelasi antar-masukan; seluruh masukan dianggap bebas sehingga batasnya dijumlahkan langsung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B sebagai pembanding dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 galat relatif pada perkalian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan galat absolut pada perkalian, sehingga batas galat hasilnya terlalu kecil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Propagasi galat melalui fungsi: diferensial sebagai alat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai diferensial untuk menaksir galat hasil sebuah fungsi ketika masukannya bergalat, lalu menyatakan hasilnya dalam bentuk batas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk taksiran galat: |dy| ≈ |f′(x)| |dx|</li>
+    <li>Pemakaian batas turunan pada seluruh selang masukan</li>
+    <li>Contoh galat luas lingkaran akibat galat jari-jari</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Propagasi melalui fungsi adalah perambatan galat masukan menjadi galat keluaran melalui turunan fungsi. Besarnya galat keluaran sebanding dengan galat masukan dikalikan besar turunannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan fungsi yang mengubah masukan menjadi keluaran, lalu hitung turunannya, kemudian kalikan dengan batas galat masukan, misalnya L = πr² memberi |dL| ≈ 2πr|dr|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jari-jari 10 cm dengan galat 0,05 cm memberi galat luas sekitar 2π(10)(0,05) ≈ 3,14 cm². Latihan: taksir galat isi bola berjari-jari 5 cm dengan galat 0,02 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai turunan pertama; galat orde lebih tinggi diabaikan dan pengabaian itu sah selama galat masukannya kecil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai diferensial Bab 2 Subbab B dan menjadi bahan Subbab E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 propagasi galat melalui diferensial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan galat masukan dengan fungsi itu sendiri, bukan dengan turunannya, sehingga taksiran galatnya salah besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: galat yang saling membatalkan dan galat yang saling memperkuat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika galat dua masukan saling membatalkan, lalu menjelaskan mengapa batas jumlah galat tetap dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh pengurangan dua bilangan yang galatnya berlawanan tanda</li>
+    <li>Batasan batas galat: selalu menganggap kasus terburuk</li>
+    <li>Contoh perhitungan yang hasil sebenarnya lebih teliti daripada batasnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat yang saling membatalkan adalah keadaan ketika galat dua masukan berlawanan tanda sehingga hasilnya lebih teliti daripada batas. Karena tanda galat tidak diketahui, batas galat tetap disusun untuk kasus terburuk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung batas galat menurut aturan, lalu bandingkan dengan galat sebenarnya bila tanda galatnya diketahui, kemudian simpulkan bahwa batas tetap sah tetapi tidak ketat, misalnya 1,234 − 1,232 dengan galat berlawanan tanda memberi hasil yang lebih teliti.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila kedua bilangan dibulatkan ke bawah, selisihnya justru lebih teliti daripada batas 0,001, sedangkan bila satu ke atas dan satu ke bawah, hasilnya tepat pada batas itu. Latihan: susun contoh penjumlahan yang galatnya saling memperkuat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pembedaan batas dan galat sebenarnya; penanganan galat secara statistika tidak dibahas karena di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menegaskan bahwa batas galat selalu bersifat konservatif. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 pembatalan galat dan batas terburuk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan batas galat salah karena hasil sebenarnya lebih teliti, padahal batas itu memang disusun untuk kasus terburuk.</p>
+
+  </details>
+
+</details>

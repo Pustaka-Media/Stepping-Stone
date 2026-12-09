@@ -14,6 +14,8 @@ from bab08.bab08_c09 import BAB as C09
 from bab08.bab08_c10 import BAB as C10
 from bab08.bab08_c11 import BAB as C11
 from bab08.bab08_c12 import BAB as C12
+from bab08.bab08_c13 import BAB as C13
+from bab08.bab08_c14 import BAB as C14
 
 BUKU = {
     "nomor": "08",
@@ -50,5 +52,5 @@ BUKU = {
         "01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu grafik, limit, "
         "kekontinuan, dan nilai mutlak."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14],
 }
