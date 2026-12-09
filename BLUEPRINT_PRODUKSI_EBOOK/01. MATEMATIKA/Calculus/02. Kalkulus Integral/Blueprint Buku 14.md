@@ -2119,3 +2119,500 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 15: Kesalahan Umum Model, Satuan, dan Batas Integral</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengumpulkan kekeliruan yang paling sering muncul pada besaran kumulatif. Setiap kekeliruan dikaitkan dengan pemeriksaan yang dapat menangkapnya sebelum hasil dilaporkan.</p>
+
+  <details>
+  <summary><h3>A. Satuan yang tidak diselaraskan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi satuan yang tidak diselaraskan, lalu menyelaraskannya sebelum mengintegralkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Campuran meter dan sentimeter</li>
+    <li>Contoh kepadatan per sentimeter dengan panjang meter</li>
+    <li>Penyelarasan sebagai langkah pertama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satuan yang tidak diselaraskan membuat hasil integral keliru sebesar faktor konversi. Penyelarasan harus dilakukan sebelum integran disusun, bukan setelah hasilnya diperoleh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa satuan setiap besaran, lalu selaraskan, kemudian susun integrannya, misalnya kepadatan per sentimeter.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kepadatan 2 gram per sentimeter pada batang 3 meter harus diselaraskan menjadi batang 300 sentimeter. Latihan: selaraskan kepadatan 4 gram per meter pada batang 200 sentimeter.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas satuan nonmetrik; penyelarasan mengikuti faktor baku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab D dan menjadi kekeliruan pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 kesalahan satuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan satuan yang berbeda, sehingga hasilnya meleset sebesar faktor konversi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Memakai gaya pada satu titik untuk seluruh jarak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi pemakaian gaya pada satu titik, lalu menggantinya dengan integral gaya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gaya terbesar sebagai pengganti seluruh gaya</li>
+    <li>Akibat pada hasil kerja</li>
+    <li>Contoh gaya linear</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memakai gaya pada satu titik untuk seluruh jarak mengabaikan perubahan gaya. Kesalahan itu membuat kerja terlalu besar atau terlalu kecil bergantung titik yang dipilih.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah gayanya tetap, lalu susun integralnya bila berubah, kemudian periksa hasilnya, misalnya gaya linear.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gaya linear dari 0 N ke 20 N sepanjang 4 m memberi kerja 40 J, bukan 80 J. Latihan: hitung kerja gaya linear dari 0 N ke 30 N sepanjang 5 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas gaya yang berubah tidak linear; bentuk itu tetap memakai integral.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab B dan menjadi kekeliruan kedua. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.4 kesalahan gaya tetap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan gaya terbesar dengan jarak, sehingga kerja yang dilaporkan dua kali nilai sebenarnya pada gaya linear.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Jarak angkat yang dipakai seragam</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi jarak angkat yang dipakai seragam, lalu menyusunnya sebagai fungsi ketinggian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak angkat bergantung ketinggian lapisan</li>
+    <li>Contoh tangki setinggi 4 m</li>
+    <li>Pemeriksaan pada dua lapisan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memakai satu jarak angkat untuk semua lapisan mengabaikan posisi lapisan. Jarak angkat harus dinyatakan sebagai fungsi ketinggian, dan pemeriksaan pada dua lapisan menangkap kekeliruan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa jarak pada lapisan bawah, lalu periksa pada lapisan atas, kemudian susun fungsinya, misalnya tangki setinggi 4 m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada tangki setinggi 4 m, lapisan bawah diangkat 4 m dan lapisan atas 0 m. Latihan: tentukan jarak angkat lapisan pada ketinggian 1 m untuk tangki setinggi 6 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas tangki yang dipompa melewati bibir atas; bentuk itu menambah jarak tetap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 13 Subbab A dan menjadi kekeliruan ketiga. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 kesalahan jarak angkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jarak angkat lapisan bawah untuk seluruh lapisan, sehingga kerjanya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Momen yang dihitung tanpa lengan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi momen yang dihitung tanpa lengan, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Momen sebagai massa kali jarak</li>
+    <li>Akibat pada letak pusat massa</li>
+    <li>Contoh pelat dengan dua jalur</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Momen selalu memuat lengan, yaitu jarak ke sumbu acuan. Menghilangkan lengan membuat pusat massa tidak bergeser walaupun sebaran massanya berubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah lengannya ada, lalu susun momennya, kemudian bagi dengan massanya, misalnya pelat dengan dua jalur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pelat yang massanya menumpuk di satu sisi memiliki pusat massa bergeser ke sisi itu karena lengannya ikut dihitung. Latihan: periksa momen terhadap sumbu y untuk pelat simetris.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas momen inersia; bentuk itu menjadi bahan buku lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi kekeliruan keempat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 kesalahan momen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan massa sebagai momen, sehingga pusat massanya selalu berada di titik tengah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Batas integral yang tidak mengikuti benda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi batas integral yang tidak mengikuti benda, lalu menyesuaikannya dengan bentuk nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tinggi isi dan tinggi dinding</li>
+    <li>Kedalaman dan ketinggian</li>
+    <li>Contoh dinding terisi sebagian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas integral harus mengikuti bagian benda yang benar-benar terlibat, misalnya tinggi isi pada dinding terisi sebagian. Memakai tinggi seluruh benda membuat hasilnya terlalu besar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bagian benda yang terlibat, lalu susun batasnya, kemudian hitung, misalnya dinding terisi sebagian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dinding berlebar 4 m dan tinggi 3 m yang terisi 2 m menerima gaya 78.400 newton, bukan gaya dinding penuh. Latihan: hitung gaya pada dinding berlebar 3 m dan tinggi 4 m yang terisi 2 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas benda yang terisi dua fluida; bentuk itu dijumlahkan dari dua bagian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab E dan menjadi kekeliruan kelima. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 kesalahan batas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tinggi benda sebagai batas integral walaupun hanya sebagian yang terlibat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Rata-rata yang dibagi panjang yang salah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi pembagi yang salah pada nilai rata-rata, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Panjang selang sebagai pembagi</li>
+    <li>Banyak titik sampel sebagai pembagi yang keliru</li>
+    <li>Contoh rata-rata y = x² pada [0, 3]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai rata-rata fungsi dibagi oleh panjang selangnya, bukan oleh banyak titik sampel. Pembagi yang salah membuat hasilnya tidak berdimensi sama dengan fungsinya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa pembaginya, lalu bagi integralnya, kemudian periksa satuannya, misalnya y = x² pada [0, 3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata y = x² pada [0, 3] adalah 3, bukan 9 atau 1. Latihan: hitung rata-rata y = x² pada [0, 6] dengan pembagi yang benar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu dibahas pada Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab B dan menjadi kekeliruan keenam. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.5 kesalahan pembagi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi integral dengan banyak titik sampel, sehingga hasilnya tidak berdimensi fungsi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Kasus batas: dua kekeliruan yang saling menutupi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali dua kekeliruan yang saling menutupi, lalu memeriksa setiap komponen secara terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh gaya terlalu besar dengan jarak terlalu kecil</li>
+    <li>Pemeriksaan komponen satu per satu</li>
+    <li>Bahaya hasil yang tampak wajar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua kekeliruan dapat saling menutupi sehingga hasilnya tampak wajar. Pemeriksaan terpisah pada gaya, jarak, dan batas menemukan kekeliruan semacam itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa gayanya, lalu periksa jaraknya, kemudian periksa batasnya, misalnya hasil yang tampak wajar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gaya terbesar dengan jarak setengah dapat menghasilkan kerja yang mirip nilai sebenarnya. Latihan: periksa ketiga komponen pada hasil kerja memompa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan otomatis; pola ini dirancang untuk perhitungan tangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menjadi jembatan ke Bab 16. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 kekeliruan menutupi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil karena angkanya tampak wajar, tanpa memeriksa komponennya satu per satu.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Peta Keputusan Pemilihan Model Integral</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun seluruh model besaran menjadi satu peta keputusan. Pertanyaan pertama bukan rumus mana yang dipakai, melainkan besaran apa yang diminta dan laju apa yang tersedia.</p>
+
+  <details>
+  <summary><h3>A. Dua pertanyaan pembuka</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan dua pertanyaan pembuka pada soal besaran, lalu memakainya untuk memilih model.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Besaran apa yang diminta</li>
+    <li>Laju atau sebaran apa yang tersedia</li>
+    <li>Contoh kerja, massa, dan rata-rata</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan model dimulai dari besaran yang diminta dan laju atau sebaran yang tersedia. Kedua jawaban itu menentukan integrannya, dan rumus baru dipilih setelahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tanyakan besarannya, lalu tanyakan lajunya, kemudian pilih modelnya, misalnya kerja dan rata-rata.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal yang meminta kerja menyediakan gaya, sedangkan soal yang meminta rata-rata menyediakan fungsi nilainya. Latihan: tetapkan dua pertanyaan itu untuk soal massa pelat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas soal yang menyediakan dua besaran sekaligus; bentuk itu dipecah menjadi dua bagian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 peta model.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih rumus lebih dahulu, lalu mencocokkan soal dengan rumus itu, sehingga modelnya sering tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Peta model kerja</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih bentuk integral kerja yang sesuai, lalu menuliskan unsur gaya dan jaraknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gaya berubah terhadap posisi</li>
+    <li>Gaya berat lapisan fluida</li>
+    <li>Contoh pegas dan tangki</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model kerja memiliki dua bentuk utama: integral gaya terhadap perpindahan, dan integral berat lapisan terhadap jarak angkat. Pilihan bentuknya bergantung pada penyajian soalnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa penyajian soalnya, lalu pilih bentuk integralnya, kemudian susun unsurnya, misalnya pegas dan tangki.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal pegas menyediakan gaya sebagai fungsi simpangan, sedangkan soal tangki menyediakan lapisan fluida. Latihan: pilih bentuk untuk soal mengangkat benda dengan tali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kerja oleh gaya gesek; bentuk itu menjadi bahan pelajaran fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 2 sampai Bab 4 serta Bab 13. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 peta kerja.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai bentuk gaya terhadap perpindahan pada soal tangki, sehingga unsur lapisannya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Peta model massa dan pusat massa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih model massa dan pusat massa, lalu menuliskan unsur kepadatan serta lengannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kawat, pelat, dan media berlapis</li>
+    <li>Lengan momen untuk pusat massa</li>
+    <li>Contoh kawat dan pelat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model massa bergantung pada bentuk bahannya: garis, bidang, atau lapisan. Pusat massa menambahkan lengan momen pada model massa yang sudah dipilih.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan bentuk bahannya, lalu susun model massanya, kemudian tambahkan lengannya bila perlu, misalnya kawat dan pelat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kawat memakai unsur panjang dx, pelat memakai jalur setinggi selisih kurva. Latihan: pilih model untuk media berlapis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bahan tiga dimensi; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 5 sampai Bab 7 serta Bab 11. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 peta massa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai unsur panjang pada pelat, sehingga massanya tidak memperhitungkan lebar jalurnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Peta model nilai rata-rata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih model nilai rata-rata, lalu memastikan pembaginya sesuai besaran yang diminta.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rata-rata fungsi pada selang</li>
+    <li>Rata-rata laju sebagai laju tetap setara</li>
+    <li>Contoh laju produksi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model nilai rata-rata hanya memiliki satu bentuk integral, tetapi pembaginya bergantung pada besaran yang diminta. Rata-rata laju memakai panjang waktu, sedangkan rata-rata per satuan memakai jumlah satuan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan besaran yang dirata-ratakan, lalu pilih pembaginya, kemudian hitung, misalnya laju produksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata laju produksi dibagi panjang waktu, sedangkan rata-rata biaya per satuan dibagi jumlah satuan. Latihan: pilih pembagi untuk rata-rata kepadatan penduduk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 8 sampai Bab 10. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 peta rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai panjang waktu sebagai pembagi rata-rata biaya per satuan, sehingga hasilnya tidak sesuai besaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: soal yang meminta dua besaran sekaligus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah soal yang meminta dua besaran, lalu menyusun dua model yang berbeda dari satu penyajian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu penyajian, dua besaran</li>
+    <li>Pemisahan pekerjaan menjadi dua bagian</li>
+    <li>Contoh tangki yang diminta volume dan kerja pompanya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal yang meminta dua besaran menuntut dua model, walaupun penyajiannya satu. Pekerjaan dipecah menjadi dua bagian, dan setiap bagian memakai alatnya sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama daftar besarannya, lalu susun model setiap besaran, kemudian hitung terpisah, misalnya volume dan kerja pompa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal tangki yang meminta isi dan kerja pompa memakai model volume pada Buku 13 dan model kerja di sini. Latihan: pecah soal yang meminta massa dan pusat massa pelat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyajian gabungan dalam satu laporan; bentuk itu dibahas pada Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menjadi jembatan ke Bab 17. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 dua besaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu model untuk dua besaran, sehingga salah satu hasilnya tidak sesuai besaran yang diminta.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Verifikasi Hasil melalui Uji Skala dan Pendekatan Kasar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memeriksa hasil besaran fisis tanpa menghitung ulang integralnya. Uji skala memeriksa perilaku hasil ketika ukuran diubah, dan pendekatan kasar memberi batas yang mudah dihitung.</p>
+
+  <details>
+  <summary><h3>A. Uji skala pada besaran fisis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan uji skala pada besaran fisis, lalu menyebutkan pangkat perubahan setiap besaran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbesaran ukuran dengan faktor k</li>
+    <li>Kerja, massa, dan rata-rata memiliki pangkat berbeda</li>
+    <li>Contoh tangki yang diperbesar dua kali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap besaran fisis berubah dengan pangkat tertentu ketika ukuran benda diperbesar. Kerja dan massa berubah kubik, sedangkan nilai rata-rata tidak berubah karena pembilang dan pembaginya sama-sama berubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan besarannya, lalu tentukan pangkat perubahannya, kemudian bandingkan hasilnya, misalnya tangki yang diperbesar dua kali.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja memompa tangki yang diperbesar dua kali menjadi delapan kali, sedangkan rata-rata tekanannya menjadi dua kali. Latihan: tentukan pangkat perubahan massa pelat yang diperbesar tiga kali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perbesaran sebagian arah; bentuk itu mengubah pangkat perubahannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 13 Subbab D dan menjadi alat pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 uji skala besaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan semua besaran berubah dengan pangkat yang sama, sehingga pemeriksaannya menjadi tidak peka.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pendekatan kasar melalui besaran tetap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun pendekatan kasar dengan menganggap besaran tetap, lalu membandingkannya dengan hasil integral.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gaya tetap sebagai pendekatan gaya berubah</li>
+    <li>Tekanan pada kedalaman rata-rata</li>
+    <li>Contoh kerja pompa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pendekatan kasar dibuat dengan mengganti besaran yang berubah oleh nilai tetap, misalnya gaya rata-rata atau tekanan pada kedalaman rata-rata. Selisih yang wajar menandakan integralnya berjalan benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih nilai tetapnya, lalu hitung pendekatannya, kemudian bandingkan dengan hasil, misalnya kerja pompa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja pompa tangki silinder didekati dengan mengangkat seluruh air dari pusat massanya, dan hasilnya berada di dekat nilai integral. Latihan: dekati kerja gaya linear dengan gaya tetap di tengahnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas besar selisih yang dianggap wajar; penilaiannya bergantung pada bentuk fungsinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan kasar. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 pendekatan kasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima selisih yang sangat besar tanpa memeriksa ulang modelnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pemeriksaan tanda dan arah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa tanda dan arah hasil besaran, lalu menjelaskan makna tanda negatif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kerja bertanda menurut arah</li>
+    <li>Gaya yang menahan memberi kerja negatif</li>
+    <li>Contoh gaya pemulih pegas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanda hasil besaran fisis memiliki makna arah. Kerja negatif berarti gaya menahan perpindahan, dan tanda itu harus ditafsirkan, bukan dibuang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa arah gayanya, lalu periksa tanda hasilnya, kemudian tafsirkan, misalnya gaya pemulih pegas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja oleh gaya pemulih pegas saat ditarik bertanda negatif karena arahnya berlawanan dengan perpindahan. Latihan: tentukan tanda kerja gaya gesek.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kerja oleh gaya yang arahnya berubah terus; bentuk itu dipecah pada titik balik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan tanda. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 pemeriksaan tanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang tanda negatif, sehingga arah gayanya tidak lagi terbaca dari hasil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan melalui besaran pembanding</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil melalui besaran pembanding yang sudah diketahui, lalu menafsirkan selisihnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Berat total sebagai pembanding kerja minimum</li>
+    <li>Volume sebagai pembanding massa</li>
+    <li>Contoh tangki dan pelat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran pembanding yang mudah dihitung memberi batas bagi hasil integral. Kerja memompa tidak mungkin lebih kecil daripada berat total dikali jarak terpendek, dan massa pelat tidak mungkin melebihi kepadatan terbesar dikali luasnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih pembandingnya, lalu hitung batasnya, kemudian bandingkan dengan hasil, misalnya tangki dan pelat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja pompa selalu lebih besar daripada berat total air dikali jarak dari pusat massanya. Latihan: periksa massa pelat dengan kepadatan terbesar sebagai batas atas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas yang lebih tajam; batas kasar sudah cukup untuk menangkap kekeliruan besar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan batas. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 besaran pembanding.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil di luar batas pembandingnya tanpa memeriksa modelnya kembali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: uji skala yang tidak berlaku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keadaan ketika uji skala tidak berlaku, lalu memilih pemeriksaan lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Benda yang tidak sebangun</li>
+    <li>Besaran yang bergantung pada bahan</li>
+    <li>Pilihan: pemeriksaan melalui pendekatan kasar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji skala menuntut benda yang diperbesar secara seragam. Bila bentuknya berubah atau bahannya berbeda, uji skala tidak berlaku dan pendekatan kasar menjadi pilihan yang lebih sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kesebangunan bentuknya, lalu periksa kesamaan bahannya, kemudian pilih pemeriksaannya, misalnya benda tidak sebangun.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pelat yang diperbesar hanya pada satu arah tidak mengikuti uji skala kubik. Latihan: tentukan pemeriksaan untuk tangki dengan bahan berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perbesaran sebagian arah secara rinci; bentuk itu menjadi kasus tersendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menjadi jembatan ke Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 batas uji skala.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji skala pada benda yang tidak sebangun, sehingga kesimpulannya tidak sah.</p>
+
+  </details>
+
+</details>
