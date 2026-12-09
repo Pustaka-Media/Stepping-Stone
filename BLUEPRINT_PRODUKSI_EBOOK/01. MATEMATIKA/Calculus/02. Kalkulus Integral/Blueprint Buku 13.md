@@ -2399,3 +2399,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 15: Batas Cakupan: Apa yang Tidak Diselesaikan Integral Satu Peubah</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menandai tepi buku. Sebagian persoalan geometri tampak cocok dengan integral satu peubah, tetapi sesungguhnya menuntut alat lain, dan pengakuan itu mencegah pemaksaan model.</p>
+
+  <details>
+  <summary><h3>A. Persoalan yang menuntut integral lipat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali persoalan yang menuntut integral lipat, lalu menyebutkan buku yang membahasnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Volume benda dengan penampang yang berubah dua arah</li>
+    <li>Luas permukaan yang tidak dibentuk putaran</li>
+    <li>Contoh volume balok yang dipotong miring dua arah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persoalan yang berubah pada dua arah tidak dapat diselesaikan integral satu peubah. Alatnya adalah integral lipat yang menjadi bahan Buku 19.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa jumlah arah perubahannya, lalu pilih alat yang sesuai, kemudian arahkan pembaca, misalnya volume dengan dua arah perubahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: volume daerah yang batasnya berubah pada dua arah menuntut integral lipat, bukan integral tunggal. Latihan: tentukan jumlah arah perubahan pada luas permukaan bola.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integral lipat; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi batas pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §15.1 batas integral tunggal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan integral satu peubah pada persoalan dua arah, sehingga sebagian perubahan diabaikan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Persoalan yang menuntut geometri ruang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilah persoalan yang menuntut geometri ruang, lalu menjelaskan alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ukuran bangun ruang yang tidak dibentuk putaran</li>
+    <li>Luas permukaan bangun sembarang</li>
+    <li>Contoh luas permukaan limas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian persoalan geometri ruang tidak berasal dari putaran dan tidak memerlukan integral. Penyelesaiannya menjadi bahan Buku 15, dan integral hanya dipakai bila bentuknya memang dibentuk kurva.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa asal bentuknya, lalu pilih alatnya, kemudian arahkan pembaca, misalnya luas permukaan limas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: luas permukaan limas dihitung dengan geometri ruang, bukan dengan integral permukaan putar. Latihan: tentukan alat untuk volume prisma miring.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas geometri ruang secara rinci; bentuk itu menjadi bahan Buku 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi batas kedua. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 batas geometri ruang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus permukaan putar pada bangun yang tidak dibentuk putaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Persoalan fisis yang menuntut besaran lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan persoalan fisis yang menuntut kerja, massa, atau rata-rata, lalu mengarahkannya ke Buku 14.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kerja, massa, dan pusat massa</li>
+    <li>Nilai rata-rata sebagai besaran tersendiri</li>
+    <li>Contoh kerja memompa air</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persoalan fisis yang menuntut kerja, massa, atau nilai rata-rata bukan cakupan buku ini. Pembahasannya ada pada Buku 14, walaupun alat integralnya sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali besarannya, lalu arahkan ke buku yang sesuai, kemudian lanjutkan dengan alat yang sama, misalnya kerja memompa air.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja memompa air dari tangki dibahas pada Buku 14, bukan di sini. Latihan: tentukan besaran pada soal massa kawat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kerja dan massa; keduanya menjadi bahan Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi batas ketiga. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 batas besaran fisis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan persoalan kerja dengan rumus volume, sehingga besarannya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Persoalan yang menuntut deret dan aproksimasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali persoalan yang menuntut deret, lalu mengarahkannya ke buku yang sesuai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi yang dinyatakan melalui deret</li>
+    <li>Aproksimasi fungsi dengan polinomial</li>
+    <li>Contoh integran yang hanya diketahui melalui deret</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran hanya diketahui melalui deret, sehingga integrasinya menuntut alat dari Buku 32. Pengenalan dini mencegah pemaksaan teknik integrasi yang tidak berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa penyajian integrannya, lalu pilih alatnya, kemudian arahkan pembaca, misalnya integran berbentuk deret.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integran yang hanya tersedia sebagai deret pangkat diselesaikan dengan integrasi suku demi suku. Latihan: tentukan alat untuk integran yang dinyatakan sebagai polinomial Taylor.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas deret pangkat; bentuk itu menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi batas keempat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.1 batas deret.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai teknik integrasi dasar pada integran yang hanya diketahui melalui deret, sehingga hasilnya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: persoalan yang tampak satu peubah tetapi bukan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali persoalan yang tampak satu peubah tetapi sebenarnya bukan, lalu menjelaskan sumber kekeliruannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Benda yang bentuknya berubah pada dua arah</li>
+    <li>Daerah yang batasnya bergantung pada dua peubah</li>
+    <li>Contoh permukaan yang tidak simetris</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian persoalan tampak satu peubah karena penyajiannya sederhana, padahal perubahannya terjadi pada dua arah. Pengenalan itu menuntut pemeriksaan batas dan bentuknya lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa batasnya, lalu periksa arah perubahannya, kemudian pilih alatnya, misalnya permukaan tidak simetris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: permukaan yang tidak simetris terhadap sumbu putar tidak dapat dihitung dengan rumus permukaan putar. Latihan: periksa simetri pada daerah yang batasnya dua kurva miring.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas uji simetri secara formal; pemeriksaan dilakukan dengan membandingkan kedua sisi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi Bab 16. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 batas simetri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap persoalan geometri cocok dengan integral satu peubah karena bentuk rumusnya mirip.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Kesalahan Umum Batas Integral dan Arah Rotasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengumpulkan kekeliruan yang paling sering muncul pada aplikasi geometri. Setiap kekeliruan dikaitkan dengan pemeriksaan yang dapat menangkapnya.</p>
+
+  <details>
+  <summary><h3>A. Batas yang dipakai tanpa titik potong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi batas yang dipakai tanpa memeriksa titik potong, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas dari soal dan batas dari titik potong</li>
+    <li>Contoh daerah antara y = x dan y = x²</li>
+    <li>Pemeriksaan melalui gambar daerah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas integral untuk luas daerah harus berasal dari titik potong bila batasnya tidak diberikan. Memakai batas sebarang membuat luasnya tidak sesuai daerah yang dimaksud.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik potongnya, lalu bandingkan dengan batas pada soal, kemudian pakai batas yang benar, misalnya y = x dan y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memakai batas [0, 2] pada daerah antara y = x dan y = x² menghitung daerah yang salah. Latihan: tentukan batas untuk y = x² dan y = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas yang diberikan sebagian; bentuk itu dilengkapi dengan titik potong.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi kekeliruan pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.1 kesalahan batas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas dari soal tanpa memeriksa apakah kedua kurva berpotongan di dalamnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Jari-jari yang diukur dari sumbu yang salah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi jari-jari yang diukur dari sumbu yang salah, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jari-jari diukur dari garis putar</li>
+    <li>Contoh pemutaran terhadap y = −1</li>
+    <li>Pemeriksaan melalui nilai jari-jari di ujung selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jari-jari selalu diukur dari garis putar, bukan dari sumbu koordinat. Kekeliruan pada titik ini membuat volumenya salah secara sistematis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan garis putarnya, lalu ukur jarak kurva ke garis itu, kemudian periksa nilainya di ujung selang, misalnya pemutaran terhadap y = −1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada pemutaran terhadap y = −1, jari-jari kurva y = √x adalah √x + 1, bukan √x. Latihan: tentukan jari-jari untuk pemutaran terhadap x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemutaran terhadap garis miring; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab D dan menjadi kekeliruan kedua. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 kesalahan jari-jari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jari-jari dari sumbu koordinat walaupun garis putarnya bukan sumbu itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penguadratan yang salah tempat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa letak penguadratan pada rumus cakram dan selimut, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penguadratan pada cakram dan cincin</li>
+    <li>Tidak ada penguadratan pada selimut</li>
+    <li>Contoh hasil yang berbeda jauh</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus cakram dan cincin memuat kuadrat jari-jari, sedangkan rumus selimut tidak. Menempatkan penguadratan pada rumus yang salah mengubah hasil secara besar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan metodenya, lalu periksa letak penguadratannya, kemudian hitung, misalnya cakram dan selimut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memakai π∫y² dx pada metode selimut memberi hasil yang jauh berbeda dari π∫2xy dx. Latihan: periksa letak penguadratan pada rumus cincin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penurunan rumus; bentuk rumusnya dipakai sebagai hasil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab B dan Bab 4 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.2 kesalahan penguadratan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguadratkan jari-jari pada rumus selimut karena terbawa kebiasaan rumus cakram.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memakai dx sebagai lebar pita permukaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi pemakaian dx pada luas permukaan, lalu menggantinya dengan unsur panjang busur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lebar pita adalah ds</li>
+    <li>Akibat pada permukaan yang miring</li>
+    <li>Contoh y = x pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lebar pita permukaan adalah unsur panjang busur, bukan dx. Memakai dx membuat permukaan miring terhitung lebih kecil daripada seharusnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun unsur panjangnya, lalu periksa apakah dx masih dipakai, kemudian ganti dengan ds, misalnya y = x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memakai dx pada permukaan y = x memberi π alih-alih π√2. Latihan: periksa hasil permukaan y = 2x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pita yang lebarnya sama dengan dx; keadaan itu hanya terjadi pada kurva mendatar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi kekeliruan keempat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.4 kesalahan lebar pita.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dx pada luas permukaan, sehingga hasilnya hilang faktor akar dari turunannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Arah rotasi yang tidak memengaruhi hasil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bahwa arah rotasi tidak memengaruhi volume, lalu membedakannya dari kesalahan yang benar-benar berpengaruh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah putar tidak mengubah volume</li>
+    <li>Yang berpengaruh: letak sumbu dan daerah</li>
+    <li>Contoh dua arah pada daerah yang sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arah perputaran tidak mengubah volume maupun luas permukaan, karena benda yang terbentuk sama. Yang berpengaruh adalah letak sumbu putar dan bentuk daerahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa letak sumbu, lalu periksa daerahnya, kemudian hitung tanpa mempersoalkan arah putar, misalnya daerah yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memutar daerah ke kiri atau ke kanan menghasilkan benda yang sama sehingga volumenya sama. Latihan: tentukan unsur yang berpengaruh pada hasil luas permukaan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas orientasi permukaan berarah; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan C serta Bab 10 Subbab D. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 arah putar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap arah putar mengubah volume, sehingga pekerjaan diulang tanpa manfaat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Satuan yang tidak konsisten pada model nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa konsistensi satuan pada model nyata, lalu menemukan sumber ketidaksesuaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan panjang dan satuan turunan luas</li>
+    <li>Contoh denah dengan satuan campuran</li>
+    <li>Pemeriksaan sebelum pelaporan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model nyata sering mencampur satuan, misalnya panjang dalam meter dan lebar dalam sentimeter. Hasil integralnya hanya bermakna bila satuannya diseragamkan lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa satuan setiap sumbu, lalu seragamkan, kemudian hitung dan laporkan, misalnya denah dengan satuan campuran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lebar 200 cm harus diubah menjadi 2 m sebelum diintegralkan bersama panjang dalam meter. Latihan: seragamkan satuan pada denah 50 m kali 3.000 mm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas konversi satuan secara rinci; konversi mengikuti faktor baku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab B dan Bab 12 Subbab D. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 satuan model nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan sumbu dengan satuan berbeda, sehingga hasilnya keliru sebesar faktor konversi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Kasus batas: kekeliruan yang saling menutupi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali dua kekeliruan yang saling menutupi, lalu memeriksa keduanya secara terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh jari-jari salah dengan batas salah</li>
+    <li>Pemeriksaan terpisah setiap unsur</li>
+    <li>Bahaya hasil yang tampak wajar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua kekeliruan dapat saling menutupi sehingga hasilnya tampak wajar. Pemeriksaan terpisah pada setiap unsur, yaitu batas, jari-jari, dan metode, menemukan kekeliruan semacam itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa batasnya, lalu periksa jari-jarinya, kemudian periksa metodenya, misalnya hasil yang tampak wajar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jari-jari yang terlalu kecil dengan batas yang terlalu lebar dapat menghasilkan volume yang tampak masuk akal. Latihan: periksa ketiga unsur pada hasil luas permukaan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan otomatis; pola ini dirancang untuk perhitungan tangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menjadi jembatan ke Bab 17. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 kekeliruan menutupi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil karena angkanya tampak wajar, tanpa memeriksa unsur-unsurnya secara terpisah.</p>
+
+  </details>
+
+</details>
