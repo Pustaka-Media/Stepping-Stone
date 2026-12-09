@@ -2385,3 +2385,381 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 17: Pemeriksaan Kewajaran Hasil Turunan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengumpulkan pemeriksaan murah yang dapat dijalankan setelah turunan dihitung, sebelum hasilnya dipakai. Pemeriksaan ini tidak menggantikan penurunan yang benar, tetapi menangkap sebagian besar kesalahan tanda, faktor, dan pangkat.</p>
+
+  <details>
+  <summary><h3>A. Memeriksa tanda turunan pada fungsi yang diketahui naik atau turun</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai arah naik atau turun sebuah fungsi untuk menguji tanda turunannya, lalu menyimpulkan apakah hasil penurunan wajar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi yang jelas naik di seluruh domainnya harus berturunan positif</li>
+    <li>Fungsi yang jelas turun harus berturunan negatif</li>
+    <li>Contoh e^x dan ln x sebagai pembanding tanda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan tanda memanfaatkan pengetahuan tentang bentuk fungsi sebelum menurunkan. Bila arah fungsi sudah diketahui, tanda turunan yang berlawanan menunjukkan kesalahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan arah fungsi dari bentuknya, lalu periksa tanda turunan hasil hitung, kemudian cari penyebabnya bila tandanya berlawanan, misalnya e^x selalu naik sehingga turunannya harus positif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan e^x yang dilaporkan sebagai −e^x jelas salah karena fungsinya naik. Latihan: periksa tanda turunan y = ln x yang dilaporkan sebagai −1/x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya menangkap kesalahan tanda; kesalahan besar kecilnya nilai tidak tertangkap dan diperiksa pada Subbab B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai tafsiran laju Bab 8 dan menjadi pemeriksaan pertama pada Subbab B sampai F. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §3.2 pemeriksaan tanda turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil bertanda negatif untuk fungsi yang jelas naik karena bentuk aljabarnya tampak rapi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menguji hasil pada satu titik dengan hasil bagi selisih</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan nilai turunan hasil hitung dengan hasil bagi selisih di sekitar sebuah titik, lalu menilai kewajarannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil bagi selisih sebagai hampiran turunan di satu titik</li>
+    <li>Pemilihan titik yang mudah dihitung</li>
+    <li>Contoh pemeriksaan turunan x³ di x = 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil bagi selisih menghampiri turunan dengan cukup baik pada selang kecil. Perbandingan keduanya menangkap kesalahan faktor dan kesalahan pangkat yang tidak terlihat dari pemeriksaan tanda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik yang nilainya mudah dihitung, lalu hitung hasil bagi selisih dengan selang kecil, kemudian bandingkan dengan turunan hasil hitung, misalnya x³ di sekitar x = 2 memberi sekitar 12.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan x³ di x = 2 adalah 12, dan hasil bagi selisih dengan h = 0,01 memberi 12,06 sehingga hasil 12 wajar. Latihan: periksa turunan x² di x = 3 yang dilaporkan 9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas taksiran galat hampiran; hal itu dibahas pada Buku 08 Bab 2 dan Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai definisi turunan Bab 1 dan menjadi pemeriksaan kedua pada Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.1 pemeriksaan melalui hasil bagi selisih.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih selang yang terlalu lebar, sehingga selisih hasil bagi besar walaupun turunannya benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Memeriksa satuan dan pangkat hasil turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa satuan dan pangkat setiap suku hasil turunan, lalu menunjukkan suku yang tidak konsisten.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan turunan sebagai hasil bagi satuan keluaran dan masukan</li>
+    <li>Konsistensi pangkat pada suku-suku sejenis</li>
+    <li>Contoh pemeriksaan turunan V(r) = (4/3)πr³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap suku hasil turunan harus memiliki satuan yang sama. Suku yang satuannya berbeda menunjukkan kesalahan pada penurunan atau pada penulisan soal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis satuan setiap suku, lalu bandingkan, kemudian periksa pangkat peubahnya, misalnya turunan V(r) = (4/3)πr³ bersatuan m² terhadap r bersatuan m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: V′(r) = 4πr² bersatuan m², dan suku tambahan bersatuan m akan langsung tampak salah. Latihan: periksa satuan turunan A(r) = πr² terhadap r.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan satuan; penafsiran satuan secara lengkap sudah dibahas pada Bab 8 Subbab B dan C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab B dan menjadi pemeriksaan ketiga pada Subbab D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.7 pemeriksaan satuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan dua suku yang satuannya berbeda karena keduanya berbentuk angka tanpa satuan tertulis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membandingkan turunan hasil hitung dengan bentuk fungsi asalnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan derajat dan bentuk turunan dari bentuk fungsi asalnya, lalu memeriksa apakah hasil hitung sesuai perkiraan itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan menurunkan derajat polinomial sebanyak satu</li>
+    <li>Turunan hasil kali memuat dua suku dan turunan hasil bagi memuat pengurangan</li>
+    <li>Contoh pemeriksaan pada y = x⁴ + 3x dan y = x e^x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk turunan dapat diperkirakan sebelum dihitung. Perkiraan itu menjadi pembanding yang cepat dan menangkap kesalahan struktural seperti hilangnya satu suku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama perkirakan derajat dan jumlah suku, lalu bandingkan dengan hasil hitung, kemudian periksa suku yang hilang, misalnya x⁴ + 3x harus menghasilkan derajat tiga dengan dua suku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan x⁴ + 3x harus berbentuk ax³ + b, dan turunan x e^x harus memuat dua suku berbentuk e^x. Latihan: perkirakan bentuk turunan y = x² ln x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perkiraan bentuk untuk fungsi implisit atau parametrik; keduanya sudah dibahas pada Buku 07 dan Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan pangkat dan hasil kali Bab 2 dan Bab 3 dan menjadi pemeriksaan keempat. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.2 pemeriksaan bentuk turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima turunan polinomial berderajat sama dengan aslinya karena hasilnya tampak masuk akal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menurunkan ulang dengan cara berbeda sebagai pemeriksaan silang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih cara penurunan kedua yang setara, lalu membandingkan hasilnya dengan cara pertama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan lebih dahulu sebagai cara kedua</li>
+    <li>Diferensiasi logaritmik sebagai pembanding pada hasil kali panjang</li>
+    <li>Contoh pemeriksaan y = x²(x + 1) dengan dua cara</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan silang memakai dua jalur yang berbeda untuk fungsi yang sama. Kesepakatan hasil keduanya memberi keyakinan jauh lebih besar daripada satu kali hitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih jalur kedua yang setara, lalu kerjakan sampai bentuk akhirnya, kemudian samakan kedua hasil, misalnya x²(x + 1) diuraikan menjadi x³ + x² sehingga turunannya 3x² + 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x²(x + 1) memberi 3x² + 2x baik melalui aturan hasil kali maupun melalui penguraian. Latihan: periksa y = x/(x + 1) dengan dua cara.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menganjurkan pemeriksaan silang untuk setiap soal; cara ini dipakai pada soal yang hasilnya diragukan atau dipakai untuk laporan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 15 Subbab C dan Bab 16 Subbab A dan menjadi pemeriksaan terakhir sebelum pelaporan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §3.3 pemeriksaan silang hasil turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dua jalur yang sebenarnya sama, sehingga kesalahan yang sama terulang dan pemeriksaan kehilangan gunanya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: pemeriksaan yang memberi kesan salah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keadaan ketika pemeriksaan kewajaran menyesatkan, lalu memutuskan kapan pemeriksaan itu tidak dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi berosilasi yang tandanya berganti-ganti</li>
+    <li>Fungsi dengan turunan nol di hampir semua titik yang diperiksa</li>
+    <li>Contoh pemeriksaan pada sin x dan |x|</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan kewajaran mengandalkan dugaan tentang bentuk fungsi. Pada fungsi berosilasi atau fungsi dengan titik tak terturunkan, dugaan itu dapat menyesatkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah fungsinya berosilasi atau memiliki titik tak terturunkan, lalu pilih pemeriksaan lain, kemudian catat alasan pemeriksaan tidak dipakai, misalnya sin x berturunan cos x yang tandanya berganti.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tanda turunan sin x memang berganti-ganti, sehingga pemeriksaan tanda tidak dapat dipakai; demikian pula pada |x| di x = 0. Latihan: tentukan pemeriksaan yang cocok untuk y = x sin x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemilihan pemeriksaan; penggolongan titik tak terturunkan sudah dibahas pada Bab 10 sampai Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menjadi bahan Bab 18 Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.5 batas pemeriksaan kewajaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa pemeriksaan tanda pada fungsi berosilasi, lalu menyimpulkan turunannya salah padahal benar.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Kesalahan Umum pada Aturan Diferensiasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun galeri kesalahan yang paling sering muncul pada penurunan fungsi, beserta gejala dan cara memperbaikinya. Setiap kesalahan dipilih karena lolos dari pemeriksaan sepintas dan baru ketahuan ketika hasilnya dipakai.</p>
+
+  <details>
+  <summary><h3>A. Menurunkan hasil kali dan hasil bagi sebagai penjumlahan atau pembagian turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali kesalahan distribusi aturan pada hasil kali dan hasil bagi, lalu menuliskan bentuk yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kekeliruan (uv)′ = u′v′ dan (u/v)′ = u′/v′</li>
+    <li>Gejala: derajat hasil turunan terlalu rendah</li>
+    <li>Contoh (x²)(x³) yang dihitung 2x · 3x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan distribusi terjadi ketika aturan hasil kali dan hasil bagi diperlakukan seperti aturan jumlah. Pada aturan jumlah, penurunan boleh dilakukan suku per suku, sedangkan pada hasil kali dan hasil bagi tidak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali bentuk hasil kali atau hasil bagi, lalu tuliskan aturan yang berlaku, kemudian periksa derajat hasilnya, misalnya (x²)(x³) = x⁵ berturunan 5x⁴ dan bukan 6x³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (x²)(x³) yang diturunkan sebagai 2x · 3x² = 6x³ salah, sedangkan hasil benarnya 5x⁴. Latihan: perbaiki penurunan (x + 1)/(x − 1) yang ditulis 1/1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penurunan aturan hasil kali dan hasil bagi; keduanya sudah dibahas pada Bab 3 dan Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab B dan Bab 5 Subbab A dan menjadi kesalahan pertama pada galeri ini. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.2 kesalahan lazim aturan hasil kali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal (uv)′ = u′v′ karena bentuknya tampak sejalan dengan aturan jumlah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Melupakan turunan fungsi dalam pada aturan rantai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan faktor yang hilang pada aturan rantai, lalu melengkapinya dengan turunan fungsi dalam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: hasil terlalu sederhana dan kehilangan faktor konstan</li>
+    <li>Perbandingan sin(2x) dengan sin x</li>
+    <li>Contoh e^{3x} dan (2x + 1)⁵</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan ini muncul ketika lapisan dalam dianggap turunannya satu. Fungsi dengan koefisien di dalam, seperti 2x atau 3x, selalu menyumbang faktor tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai lapisan dalam, lalu turunkan lapisan itu, kemudian kalikan hasilnya, misalnya sin(2x) memberi faktor 2 dari turunan 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan sin(2x) adalah 2 cos(2x), bukan cos(2x), dan turunan e^{3x} adalah 3e^{3x}. Latihan: lengkapi turunan (5x − 1)⁴ yang ditulis 4(5x − 1)³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang aturan rantai berlapis; urutan lapisannya sudah dibahas pada Bab 15 Subbab B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 15 Subbab A dan menjadi kesalahan kedua pada galeri. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.5 kesalahan lazim aturan rantai.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan fungsi dalam sebagai satu karena bentuknya hanya satu huruf, misalnya 3x dikira berturunan 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mencampur aturan pangkat dengan aturan eksponensial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan penurunan pangkat peubah dari pangkat konstan, lalu memperbaiki hasil yang tertukar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kekeliruan menurunkan x^n sebagai n^x dan sebaliknya</li>
+    <li>Gejala: hasil memuat ln pada fungsi pangkat atau tidak memuatnya pada fungsi eksponen</li>
+    <li>Contoh x³, 3^x, dan x^x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan pangkat berlaku ketika peubah berada di basis, sedangkan aturan eksponensial berlaku ketika peubah berada di pangkat. Tertukarnya keduanya menghasilkan bentuk yang tidak mungkin benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan letak peubahnya, lalu pilih aturannya, kemudian periksa hasilnya pada satu titik, misalnya x³ berturunan 3x² tanpa ln, sedangkan 3^x berturunan 3^x ln 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x³ berturunan 3x², 3^x berturunan 3^x ln 3, dan x^x memerlukan diferensiasi logaritmik. Latihan: perbaiki turunan x^5 yang ditulis 5^x ln 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada tiga bentuk itu; bentuk lain yang mirip sudah dibahas pada Bab 15 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab C dan Bab 15 Subbab E dan menjadi kesalahan ketiga pada galeri. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.9 kesalahan lazim fungsi eksponen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pola yang sama untuk semua bentuk berpangkat tanpa memeriksa letak peubahnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesalahan tanda pada penurunan fungsi trigonometri dan hasil bagi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan tanda pada turunan kosinus, tangen, dan hasil bagi, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kekeliruan tanda pada turunan cos x dan pada pembilang aturan hasil bagi</li>
+    <li>Gejala: fungsi yang seharusnya turun justru dilaporkan naik</li>
+    <li>Contoh cos x dan tan x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan tanda sering muncul karena turunan kosinus bertanda negatif dan aturan hasil bagi memuat pengurangan. Tanda yang hilang membuat arah fungsi terbalik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan bentuk turunan yang benar, lalu periksa tandanya pada satu titik, kemudian bandingkan dengan arah fungsi, misalnya cos x turun di sekitar nol sehingga turunannya negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan cos x adalah −sin x, bukan sin x, dan turunan tan x adalah sec²x yang selalu positif. Latihan: perbaiki turunan 1/x yang ditulis 1/x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penurunan aturan hasil bagi; bentuknya sudah dibahas pada Bab 5 Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 dan Bab 6 dan menjadi kesalahan keempat pada galeri. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §3.5 kesalahan tanda fungsi trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang tanda negatif karena dianggap hanya hiasan, sehingga arah fungsi seluruhnya terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menurunkan fungsi yang tidak terturunkan di suatu titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali titik yang tidak boleh dimasuki ke rumus turunan, lalu memilih cara lain untuk titik itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik sudut, titik ujung, dan titik dengan garis singgung tegak</li>
+    <li>Gejala: hasil di titik itu bertentangan dengan grafik</li>
+    <li>Contoh |x| di x = 0 dan ∛x di x = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus turunan hanya berlaku di titik yang termasuk daerah terturunkan. Memasukkan titik sudut ke rumus menghasilkan nilai yang tidak bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah titik itu berada di daerah terturunkan, lalu pilih cara lain bila tidak, kemudian laporkan hasilnya secara eksplisit, misalnya |x| tidak terturunkan di x = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |x| diturunkan menjadi 1 untuk x > 0 dan −1 untuk x < 0, tetapi tidak ada di x = 0; ∛x mempunyai garis singgung tegak di x = 0. Latihan: periksa turunan √x di x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penggolongan titik tak terturunkan; hal itu sudah dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 10 sampai Bab 12 dan menjadi kesalahan kelima pada galeri. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 kesalahan pada titik tak terturunkan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus turunan tanpa memeriksa domainnya, sehingga titik sudut dilaporkan memiliki turunan tertentu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Menganggap hasil turunan selalu dapat disederhanakan lebih jauh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan bentuk yang masih dapat disederhanakan dari bentuk yang sudah final, lalu berhenti pada waktu yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan berlebihan yang menghilangkan tanda atau domain</li>
+    <li>Gejala: pekerjaan panjang tanpa perubahan nilai yang berarti</li>
+    <li>Contoh turunan x/(x² + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak setiap bentuk hasil turunan perlu disederhanakan lebih jauh. Penyederhanaan yang berlebihan menghabiskan waktu dan membuka peluang kesalahan baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah penyederhanaan mengubah nilai atau domain, lalu berhenti bila tidak ada manfaat, kemudian tuliskan bentuk akhir yang paling terbaca, misalnya (1 − x²)/(x² + 1)² sudah final.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan x/(x² + 1) adalah (1 − x²)/(x² + 1)² dan tidak perlu dipecah menjadi dua pecahan. Latihan: tentukan bentuk akhir turunan x²/(x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; keadaan itu sudah dibahas pada Bab 16 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab D dan menjadi kesalahan keenam pada galeri. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.3 bentuk akhir hasil turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memecah pecahan hasil turunan menjadi dua suku yang justru menyulitkan penentuan tanda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Kasus batas: kesalahan yang hanya muncul pada fungsi majemuk panjang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan yang tersembunyi pada fungsi majemuk panjang, lalu memilih pemeriksaan yang paling mungkin menangkapnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesalahan yang tidak muncul pada soal pendek</li>
+    <li>Pemeriksaan bertahap per lapisan</li>
+    <li>Contoh y = ln(√(x² + 1)) sin(2x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian kesalahan hanya muncul ketika beberapa aturan dipakai bersamaan. Pada bentuk semacam itu, pemeriksaan bertahap per lapisan lebih berguna daripada pemeriksaan menyeluruh di akhir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah fungsi menjadi lapisan, lalu periksa turunan setiap lapisan, kemudian susun kembali, misalnya ln(√(x² + 1)) disederhanakan menjadi ½ ln(x² + 1) lebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = ln(√(x² + 1)) sin(2x) lebih mudah diperiksa setelah lapisan logaritmanya disederhanakan. Latihan: tentukan urutan pemeriksaan untuk y = e^{sin(x²)}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pilihan pemeriksaan; penyusunan laporan pemeriksaan dibahas pada Bab 20.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menjadi bahan Bab 19 dan Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §3.6 kesalahan pada fungsi majemuk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hasil akhir secara menyeluruh tanpa memeriksa lapisan, sehingga kesalahan kecil sulit dilacak.</p>
+
+  </details>
+
+</details>
