@@ -299,3 +299,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 3: Integrasi Parsial: Dasar dan Pemilihan u serta dv</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus integrasi parsial dari aturan hasil kali, lalu melatih pemilihan bagian yang diturunkan dan bagian yang diintegrasikan. Pemilihan itulah yang menentukan berhasil atau tidaknya cara ini.</p>
+
+  <details>
+  <summary><h3>A. Rumus integrasi parsial dari aturan hasil kali</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan rumus integrasi parsial dari aturan hasil kali, lalu menuliskannya dalam bentuk yang siap dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan hasil kali sebagai asal rumus</li>
+    <li>Bentuk ∫u dv = uv − ∫v du</li>
+    <li>Contoh ∫x e^x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integrasi parsial berasal dari aturan hasil kali yang diintegrasikan pada kedua ruas. Rumusnya memindahkan kesulitan dari satu integral ke integral lain yang diharapkan lebih sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih u dan dv, lalu hitung du dan v, kemudian susun hasilnya, misalnya u = x dan dv = e^x dx.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x e^x dx = x e^x − e^x + C. Latihan: kerjakan ∫x cos x dx dengan rumus yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan rumus secara formal; penurunannya menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil kali Buku 04 Bab 3 dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 rumus integrasi parsial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar peran u dan dv, sehingga integral baru menjadi lebih rumit daripada aslinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Memilih u dengan patokan LIATE</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih u menurut urutan logaritma, invers trigonometri, aljabar, trigonometri, dan eksponensial, lalu menjelaskan alasan urutan itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan LIATE dan alasan pemilihannya</li>
+    <li>Fungsi yang turunannya menjadi lebih sederhana diletakkan sebagai u</li>
+    <li>Contoh ∫x ln x dx dan ∫x² e^x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Patokan LIATE memilih u dari jenis fungsi yang turunannya paling menyederhana. Urutan itu bukan aturan mutlak, tetapi mempersingkat percobaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis kedua fungsi, lalu pilih u menurut urutan LIATE, kemudian periksa apakah integral baru lebih sederhana, misalnya x ln x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada ∫x ln x dx dipilih u = ln x sehingga hasilnya x² ln x/2 − x²/4 + C. Latihan: pilih u untuk ∫x sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk yang tidak mengikuti LIATE; pada bentuk itu pemilihan dilakukan dengan mencoba.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi patokan kerja. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 pemilihan u.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih u dari jenis eksponensial, sehingga turunannya tidak menyederhanakan bentuk integral baru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bentuk yang memerlukan parsial sekali dan berhenti</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bentuk yang selesai setelah satu kali parsial, lalu memeriksa hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri: integral baru termasuk bentuk dasar</li>
+    <li>Pemeriksaan hasil dengan penurunan</li>
+    <li>Contoh ∫ln x dx dan ∫x e^{2x} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian bentuk selesai setelah satu kali integrasi parsial karena integral baru yang muncul sudah termasuk bentuk dasar. Pengenalan ciri ini menghemat langkah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama lakukan satu kali parsial, lalu periksa bentuk integral barunya, kemudian selesaikan bila sudah sederhana, misalnya ln x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫ln x dx = x ln x − x + C. Latihan: kerjakan ∫x e^{2x} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk yang memerlukan parsial berulang; bentuk itu dibahas pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi penerapan pertama. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.4 parsial sekali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang parsial pada integral yang sudah termasuk bentuk dasar, sehingga pekerjaan berputar tanpa hasil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Parsial pada integral dengan batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan integrasi parsial pada integral tentu, lalu menilai batasnya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus parsial dengan batas pada kedua suku</li>
+    <li>Penilaian uv di batas dan integral sisanya</li>
+    <li>Contoh ∫₀¹ x e^x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada integral tentu, suku uv ikut dinilai di batas, sedangkan integral sisanya masih memuat batas yang sama. Keduanya harus diselesaikan sebelum hasilnya ditulis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan u dan dv, lalu nilai uv di batas, kemudian hitung integral sisanya pada batas yang sama, misalnya x e^x pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x e^x dx = 1. Latihan: hitung ∫₁^e ln x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan mana yang lebih murah antara parsial dan substitusi pada integral tentu; perbandingan itu dibahas pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 10 Bab 7 dan Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 parsial pada integral tentu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai batas hanya pada suku uv tanpa menilai integral sisanya, sehingga hasilnya tidak lengkap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: pemilihan yang membuat integral berputar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali pemilihan u dan dv yang menghasilkan bentuk berputar, lalu memperbaikinya dengan menukar peran keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: integral baru menyerupai integral awal dengan peran tertukar</li>
+    <li>Perbaikan: tukar pilihan u dan dv</li>
+    <li>Contoh ∫e^x cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian pemilihan menghasilkan integral baru yang menyerupai aslinya. Menukar peran u dan dv biasanya memperbaiki keadaan itu, dan bentuk sikliknya diselesaikan pada Bab 4.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bentuk integral baru, lalu tukar pilihan bila perlu, kemudian periksa apakah integralnya menjadi lebih sederhana, misalnya e^x cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada ∫e^x cos x dx pemilihan u = e^x membuat bentuk berputar, sehingga urutan LIATE perlu diikuti. Latihan: tentukan pilihan u untuk ∫e^x sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menyelesaikan bentuk siklik di sini; penyelesaiannya ada pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 3 dan menjadi jembatan ke Bab 4. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 kesalahan pemilihan u.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempertahankan pilihan yang membuat bentuk berputar, sehingga integralnya tidak pernah selesai.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Integrasi Parsial Berulang dan Bentuk Siklik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap dua keadaan lanjut: bentuk yang memerlukan beberapa kali parsial, dan bentuk yang kembali ke dirinya sendiri sehingga harus diselesaikan sebagai persamaan.</p>
+
+  <details>
+  <summary><h3>A. Parsial berulang pada pangkat polinomial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan integrasi parsial beberapa kali sampai pangkat polinomialnya habis, lalu menuliskan hasil lengkapnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setiap kali parsial menurunkan pangkat polinomial sebanyak satu</li>
+    <li>Pemeriksaan jumlah langkah</li>
+    <li>Contoh ∫x² e^x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Polinomial berpangkat n memerlukan n kali parsial agar pangkatnya habis. Setiap langkah menurunkan pangkat satu dan menambah satu suku pada hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan u sebagai polinomialnya, lalu ulangi parsial sampai pangkatnya nol, kemudian kumpulkan suku, misalnya x² e^x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x² e^x dx = (x² − 2x + 2)e^x + C. Latihan: kerjakan ∫x³ e^x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rumus tabel parsial berulang; pola langkah sudah cukup untuk kasus buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab B dan menjadi penerapan berulang. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 parsial berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti setelah satu kali parsial pada polinomial berpangkat dua, sehingga integral sisanya masih memuat x.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bentuk siklik dan penyelesaian sebagai persamaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan bentuk siklik dengan memindahkan integral ke ruas kiri, lalu membagi dengan koefisiennya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri bentuk siklik: integral baru sama dengan integral awal</li>
+    <li>Penyelesaian sebagai persamaan</li>
+    <li>Contoh ∫e^x cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada bentuk siklik, integrasi parsial mengembalikan integral awal. Integral itu diperlakukan sebagai peubah dalam sebuah persamaan, lalu diselesaikan dengan membagi koefisiennya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama lakukan parsial dua kali, lalu tuliskan persamaan yang memuat integral awal, kemudian selesaikan, misalnya e^x cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫e^x cos x dx = e^x(sin x + cos x)/2 + C. Latihan: kerjakan ∫e^x sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk siklik yang memerlukan tiga kali parsial; bentuk itu diselesaikan dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab E dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 bentuk siklik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang integral awal dari persamaan karena dianggap sudah selesai, sehingga hasilnya kehilangan separuh nilainya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bentuk siklik dengan koefisien dan pemeriksaan hasil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan bentuk siklik berkoefisien, lalu memeriksa hasilnya melalui penurunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perpindahan suku dengan koefisien</li>
+    <li>Pembagian dengan koefisien hasil</li>
+    <li>Contoh ∫e^{2x} sin x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koefisien pada bentuk siklik muncul dari turunan argumen dan harus dipindahkan dengan benar. Pemeriksaan penurunan memastikan pembagiannya tepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama lakukan dua kali parsial, lalu pindahkan suku ke ruas kiri, kemudian bagi dengan koefisiennya, misalnya e^{2x} sin x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫e^{2x} sin x dx = e^{2x}(2 sin x − cos x)/5 + C. Latihan: kerjakan ∫e^{3x} cos x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk siklik dengan argumen berbeda pada kedua fungsi; bentuk itu jarang dan diselesaikan dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan ketelitian. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.4 bentuk siklik berkoefisien.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi dengan koefisien hasil, sehingga turunannya menjadi kelipatan dari integran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Parsial pada bentuk logaritma dan invers trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan parsial pada integran yang hanya memuat logaritma atau invers trigonometri, lalu menyelesaikan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>dv = dx ketika integran berupa satu fungsi</li>
+    <li>Hasil yang memuat bentuk rasional</li>
+    <li>Contoh ∫ln x dx dan ∫arctan x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran yang hanya memuat satu fungsi masih dapat diparsialkan dengan mengambil dv = dx. Cara itu mengubah integran menjadi bentuk rasional yang lebih mudah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil u sebagai fungsinya dan dv = dx, lalu lakukan parsial, kemudian sederhanakan hasilnya, misalnya arctan x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫arctan x dx = x arctan x − ½ ln(1 + x²) + C. Latihan: kerjakan ∫ln(2x) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk yang memerlukan substitusi lebih dahulu; bentuk itu dibahas pada Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi perluasan pemakaian parsial. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.1 parsial dengan dv = dx.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap integran satu fungsi tidak dapat diparsialkan, sehingga bentuk itu ditinggalkan tanpa alasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: parsial berulang yang tidak pernah berhenti</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bentuk yang tidak berhenti setelah beberapa kali parsial, lalu memilih penyelesaian berupa persamaan atau penghentian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri: pangkat atau jenis fungsi tidak berkurang</li>
+    <li>Pilihan: persamaan siklik atau deret</li>
+    <li>Contoh ∫x³ sin x dx dan ∫e^{x²} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian bentuk tidak berhenti setelah beberapa kali parsial karena jenis fungsinya tidak berubah. Pada bentuk semacam itu, penyelesaian berupa persamaan atau penghentian lebih tepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah pangkat berkurang, lalu periksa apakah bentuknya kembali ke awal, kemudian pilih penyelesaiannya, misalnya x³ sin x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x³ sin x dx berhenti setelah tiga kali parsial, sedangkan ∫e^{x²} dx tidak tertutup. Latihan: tentukan apakah ∫x² ln x dx berhenti.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyelesaian melalui deret; bentuk itu menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 batas parsial berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang parsial tanpa batas pada bentuk yang tidak tertutup, sehingga pekerjaan tidak pernah selesai.</p>
+
+  </details>
+
+</details>
