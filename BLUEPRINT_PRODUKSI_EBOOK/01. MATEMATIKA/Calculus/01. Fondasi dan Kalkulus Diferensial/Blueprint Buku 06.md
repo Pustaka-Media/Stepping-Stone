@@ -1769,3 +1769,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Perbandingan Pertumbuhan dan Dominasi di Kejauhan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan suku mana yang menentukan bentuk kurva ketika x membesar tanpa batas. Kesimpulannya menjadi dasar penentuan asimtot datar pada fungsi transenden, penggambaran kurva campuran, dan pembacaan laju pertumbuhan pada model terapan.</p>
+
+  <details>
+  <summary><h3>A. Hierarki pertumbuhan: logaritma, pangkat, dan eksponen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengurutkan laju pertumbuhan logaritma, pangkat, dan eksponen, lalu memakainya untuk menebak bentuk kurva di kejauhan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan bahwa ln x tumbuh lebih lambat daripada x^p untuk setiap p > 0</li>
+    <li>Pernyataan bahwa x^p tumbuh lebih lambat daripada e^x</li>
+    <li>Contoh kurva ln x, x, dan e^x yang digambar pada satu bidang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hierarki pertumbuhan adalah urutan laju pertumbuhan fungsi di kejauhan, yaitu logaritma paling lambat, kemudian pangkat positif, lalu eksponensial paling cepat. Urutan ini berlaku untuk semua pangkat positif berapa pun kecilnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan kedua fungsi dengan menulis nisbahnya, lalu hitung limit nisbah di tak hingga, kemudian simpulkan yang lebih cepat bila limitnya tak hingga, misalnya ln x / x menuju nol sehingga ln x tumbuh lebih lambat daripada x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = 1000, ln x ≈ 6,91, x = 1000, dan e^x melebihi 10^434, sehingga e^x jauh mendominasi. Latihan: urutkan laju pertumbuhan √x, x³, dan ln x di kejauhan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada perbandingan kualitatif; pembuktian limit nisbah secara formal memakai aturan L'Hôpital yang sudah dibahas pada Buku 03 Bab 14 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai limit di tak hingga Bab 6 dan menjadi bahan Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.4 hierarki laju pertumbuhan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan x³ tumbuh lebih cepat daripada e^{0,001x} karena pangkatnya besar, padahal eksponensial akhirnya selalu menang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menentukan suku dominan fungsi campuran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan suku dominan fungsi campuran, lalu menggambar kurvanya di kejauhan dengan hanya memakai suku itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan suku dominan pada penjumlahan fungsi berbeda keluarga</li>
+    <li>Pengaruh suku tak dominan yang hanya menggeser kurva sedikit</li>
+    <li>Contoh f(x) = x + ln x yang berbentuk hampir seperti x di kejauhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suku dominan adalah suku yang nilainya paling besar ketika x membesar, sehingga menentukan bentuk kurva di kejauhan. Suku lain hanya memberi koreksi kecil yang mengecil nisbahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama uraikan fungsi menjadi jumlah suku, lalu bandingkan laju pertumbuhannya, kemudian pilih suku tercepat sebagai penentu bentuk, misalnya f(x) = x + ln x didominasi suku x sehingga mendekati garis y = x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x + ln x berbentuk hampir seperti y = x dengan selisih ln x yang tumbuh sangat lambat, sedangkan f(x) = e^x + x² berbentuk hampir seperti e^x. Latihan: tentukan suku dominan f(x) = √x + ln x dan bentuk kurvanya di kejauhan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menyebut bentuk kualitatif; selisih terhadap garis pendekat tidak dihitung secara rinci, karena itu bagian dari pembahasan asimtot miring Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi Bab 6 tentang asimtot datar dan menambah bahan gambar Bab 14. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 suku dominan fungsi campuran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih suku dengan koefisien terbesar sebagai suku dominan, padahal yang menentukan adalah laju pertumbuhan, bukan koefisien.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Asimtot datar fungsi transenden</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan asimtot datar fungsi transenden dan fungsi campuran, termasuk yang hanya mempunyai asimtot datar di satu sisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asimtot datar e^{−x} di y = 0 hanya pada satu arah</li>
+    <li>Asimtot datar x e^{−x} di y = 0 di kedua arah</li>
+    <li>Contoh ln x / x yang menuju nol sehingga bergaris bantu y = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot datar fungsi transenden adalah garis mendatar yang didekati kurva di kejauhan. Berbeda dari fungsi rasional, asimtotnya dapat muncul hanya pada satu arah, dan penetapannya memakai hierarki pertumbuhan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan suku dominan pembilang dan penyebut, lalu bandingkan lajunya, kemudian tetapkan garis mendatarnya, misalnya e^{−x} menuju nol ketika x → ∞ tetapi tak hingga ketika x → −∞.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = e^{−x} mempunyai asimtot datar y = 0 hanya di kanan, sedangkan f(x) = x e^{−x} mempunyai asimtot datar y = 0 di kedua arah. Latihan: tentukan asimtot datar f(x) = (ln x)/x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang aturan derajat pada fungsi rasional yang sudah dibahas pada Bab 6; yang ditambahkan di sini adalah penerapannya pada fungsi transenden dan campuran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menerapkan Subbab A dan B pada penentuan asimtot datar. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 asimtot datar fungsi transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan e^{−x} menuju nol di kedua arah, sehingga bagian kiri kurvanya digambar mendatar padahal menjulang ke atas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membandingkan dua kandidat model dengan nisbah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan dua kandidat model pertumbuhan dengan menghitung nisbahnya, lalu memilih model yang lebih sesuai dengan data di kejauhan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan nisbah dua model sebagai alat pembanding</li>
+    <li>Pembacaan hasil nisbah: menuju nol, menuju tetapan, atau tak hingga</li>
+    <li>Contoh model linear dan model eksponensial pada data pertumbuhan awal yang mirip</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nisbah pembanding adalah hasil bagi dua kandidat model. Bila nisbahnya menuju nol, model penyebut tumbuh lebih cepat; bila menuju tetapan, keduanya sebanding; bila tak hingga, model pembilang yang lebih cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun nisbah kedua model, lalu hitung limitnya di tak hingga, kemudian tafsirkan hasilnya sebagai urutan laju, misalnya nisbah 1000x terhadap e^{0,1x} menuju nol sehingga model eksponensial lebih cepat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: nisbah x² terhadap e^{0,1x} menuju nol sehingga model eksponensial akhirnya menang, walaupun pada x = 100 model pangkat masih bernilai 10.000 dan eksponensial sekitar 22.000. Latihan: bandingkan model 5x dan x ln x dengan nisbahnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya pada perbandingan kualitatif; pencocokan model dengan data secara kuantitatif memakai alat hitung dan dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B untuk keperluan pemilihan model pada Bab 19. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 3 perbandingan model pertumbuhan pada data terbatas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih model hanya dari kecocokan pada data awal, padahal dua model dapat mirip di awal dan berbeda jauh di kejauhan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang tampak memiliki asimtot datar tetapi memotongnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang mendekati garis mendatar tetapi memotongnya berkali-kali, lalu menjelaskan bahwa asimtot tidak berarti kurva tidak menyentuh garis itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = 1 + (sin x)/x yang memotong y = 1 berkali-kali</li>
+    <li>Definisi asimtot yang hanya menuntut jarak menuju nol, bukan tanpa persentuhan</li>
+    <li>Perbedaan asimtot dengan garis singgung di kejauhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot datar hanya menuntut selisih nilai fungsi dan garis menuju nol, tanpa melarang persentuhan. Karena itu kurva dapat memotong garis asimtotnya berkali-kali sambil tetap mendekatinya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis selisih fungsi dan garis calon, lalu periksa apakah selisih itu menuju nol, kemudian periksa apakah selisih itu pernah nol, misalnya f(x) = 1 + (sin x)/x memotong y = 1 setiap x = kπ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1 + (sin x)/x memotong y = 1 di setiap x = π, 2π, 3π, dan seterusnya, tetapi selisihnya menuju nol sehingga y = 1 tetap asimtot datar. Latihan: periksa apakah f(x) = 2 + (cos x)/x² memotong asimtotnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada satu contoh; teori asimtot yang lebih umum tidak dibahas, dan pemakaian fungsi berosilasi pada model terapan diserahkan ke Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan mengoreksi anggapan bahwa asimtot tidak boleh dipotong, anggapan yang juga muncul pada Bab 6 Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.6 catatan kurva yang memotong asimtotnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan y = 1 bukan asimtot karena kurvanya memotong garis itu, padahal syaratnya hanya jarak yang menuju nol.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Analisis Lengkap Fungsi Rasional</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menjalankan seluruh langkah analisis kualitatif pada satu keluarga fungsi, yaitu fungsi rasional. Seluruh alat dari Bab 2 sampai Bab 13 dipakai bersama, dan hasil akhirnya satu sketsa yang setiap cirinya dapat diperiksa terhadap limit atau turunan.</p>
+
+  <details>
+  <summary><h3>A. Urutan lengkap analisis fungsi rasional</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daftar periksa baku untuk analisis lengkap fungsi rasional, lalu menjalankannya secara berurutan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Enam langkah baku: domain, pembuat nol, asimtot tegak, asimtot datar atau miring, turunan pertama, turunan kedua</li>
+    <li>Alasan urutan itu dipakai, yaitu asimtot memecah domain sebelum arah kurva ditentukan</li>
+    <li>Contoh f(x) = (x² − 1)/(x² − 4) yang dijalankan langkah demi langkah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa baku adalah urutan pemeriksaan yang tetap untuk setiap fungsi rasional. Urutannya disusun supaya penggal domain sudah tersedia sebelum arah kurva ditetapkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan domain dan titik terlarang, lalu cari pembuat nol dan asimtot, kemudian turunkan sekali dan dua kali, lalu susun tabel tanda gabungan, misalnya f(x) = (x² − 1)/(x² − 4) berdomain tanpa ±2 dengan pembuat nol di ±1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² − 1)/(x² − 4) mempunyai asimtot tegak x = ±2 dan asimtot datar y = 1, dengan pembuat nol di x = ±1. Latihan: jalankan enam langkah itu pada f(x) = x/(x² − 9).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Daftar periksa ini khusus fungsi rasional dengan pembilang dan penyebut polinomial; fungsi transenden memakai urutan yang sama dengan tambahan pemeriksaan hierarki pertumbuhan Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 2 sampai Bab 13 dalam satu urutan kerja yang dipakai sampai Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 langkah-langkah menggambar kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan fungsi sebelum memecah domain pada asimtot tegak, sehingga tanda turunan dibaca pada selang yang sebenarnya terpotong.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menyusun tabel tanda gabungan lengkap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun satu tabel tanda yang memuat tanda f, f′, dan f″, lalu membacanya sebagai bentuk kurva pada setiap selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom tabel untuk selang, tanda f, tanda f′, tanda f″, dan bentuk ruas</li>
+    <li>Pembacaan gabungan: naik-cekung ke atas, naik-cekung ke bawah, dan seterusnya</li>
+    <li>Contoh tabel untuk f(x) = (x + 1)/(x − 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel tanda gabungan adalah tabel yang menampung tanda fungsi, turunan pertama, dan turunan kedua pada setiap selang. Satu baris tabel langsung memberi bentuk ruas kurva pada selang itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun titik pemecah selang dari semua hasil sebelumnya, lalu isi tanda tiap baris pada setiap selang, kemudian terjemahkan gabungan tandanya menjadi kata, misalnya f(x) = (x + 1)/(x − 1) turun dan cekung ke bawah di seluruh penggalnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x + 1)/(x − 1) memberi f′ = −2/(x − 1)² yang selalu negatif dan f″ = 4/(x − 1)³ yang negatif untuk x < 1 dan positif untuk x > 1. Latihan: susun tabel tanda f(x) = (x² + 1)/(x − 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tabel ini hanya menampung tanda, bukan nilai; nilai di titik penanda tetap dihitung terpisah seperti pada Bab 5 Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai tabel tanda Bab 5 Subbab D dan melengkapinya dengan kolom turunan kedua. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 tabel tanda gabungan fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi tabel dengan nilai fungsi, bukan tanda, sehingga pembacaan bentuk ruas menjadi tidak mungkin.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Contoh lengkap: fungsi rasional dengan titik lubang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menganalisis fungsi rasional yang memuat faktor sekutu, lalu membedakan titik lubang dari asimtot tegak pada sketsa akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan fungsi dengan faktor sekutu sebelum analisis</li>
+    <li>Penandaan titik lubang sebagai bulatan kosong pada sketsa</li>
+    <li>Contoh f(x) = (x² − 1)/(x − 1) yang hanya titik lubang di x = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik lubang adalah titik yang hilang dari domain karena faktor sekutu, tetapi nilainya berhingga dan dapat dihitung dari bentuk sederhananya. Titik lubang digambar sebagai bulatan kosong, bukan garis asimtot.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan dan sederhanakan, lalu catat titik yang hilang dari domain, kemudian hitung nilai batas di titik itu, misalnya f(x) = (x² − 1)/(x − 1) sama dengan x + 1 kecuali di x = 1 yang bernilai batas 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² − 1)/(x − 1) berbentuk garis y = x + 1 dengan lubang di (1; 2), sedangkan f(x) = (x² − 1)/(x − 1)² mempunyai asimtot tegak di x = 1. Latihan: analisis f(x) = (x² − 4)/(x² − 4x + 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan titik lubang sudah disinggung pada Bab 8 Subbab A; di sini titik itu ditempatkan dalam analisis lengkap dan sketsa akhirnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab A dan melengkapi Subbab A serta B. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 titik lubang pada grafik fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar garis asimtot tegak pada titik lubang, sehingga sketsa memuat garis yang seharusnya tidak ada.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sketsa akhir yang dapat diperiksa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghasilkan sketsa akhir fungsi rasional beserta daftar ciri yang dapat diperiksa satu per satu terhadap hasil hitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penempatan semua garis bantu sebelum menggambar ruas</li>
+    <li>Pemeriksaan setiap ruas terhadap tabel tanda Subbab B</li>
+    <li>Contoh sketsa f(x) = (x² + 1)/(x − 1) beserta daftar cirinya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sketsa akhir yang dapat diperiksa adalah gambar yang setiap cirinya, yaitu asimtot, titik potong, arah, dan kecekungan, dapat dicocokkan kembali dengan hasil hitungan. Gambar semacam itu memuat daftar ciri di sampingnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar semua garis bantu, lalu gambar ruas sesuai tabel tanda, kemudian periksa setiap ruas terhadap tabel dan tulis daftar cirinya, misalnya f(x) = (x² + 1)/(x − 1) mempunyai asimtot miring y = x + 1 dan asimtot tegak x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 1)/(x − 1) turun pada (−1, 1) dan naik di luar selang itu dengan maksimum lokal di x = −1, serta tidak mempunyai titik belok karena f″ = 4/(x − 1)³ tidak pernah nol. Latihan: buat sketsa akhir f(x) = (x² − 4)/x beserta daftar cirinya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sketsa ini hanya menuntut ciri yang sudah dihitung, bukan ketepatan posisi setiap titik; penggambaran dengan bantuan perangkat lunak dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab A sampai D dan Bab 7 Subbab D untuk menghasilkan satu gambar yang dapat diperiksa. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 sketsa akhir beserta daftar ciri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan ciri yang tidak berasal dari hitungan, misalnya titik belok yang dikarang supaya gambar tampak lebih lengkung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi rasional berderajat tinggi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menganalisis fungsi rasional dengan pembilang dan penyebut berderajat tinggi tanpa memfaktorkan seluruhnya, dengan memanfaatkan pengaruh suku berderajat tertinggi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan asimtot dari suku berderajat tertinggi saja</li>
+    <li>Pemeriksaan tanda melalui uji titik ketika akar tidak dapat dihitung tepat</li>
+    <li>Contoh f(x) = (x³ + 1)/(x² − 1) yang mempunyai asimtot miring</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi rasional berderajat tinggi adalah fungsi dengan pembilang atau penyebut berderajat tiga atau lebih. Asimtot dan perilaku ujungnya masih dapat dibaca dari suku berderajat tertinggi, walaupun akarnya sukar dihitung tepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan derajat pembilang dan penyebut untuk menetapkan jenis asimtotnya, lalu uji beberapa titik untuk menetapkan tanda, kemudian susun tabel tanda secara perkiraan, misalnya f(x) = (x³ + 1)/(x² − 1) berasimtot miring y = x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x³ + 1)/(x² − 1) berasimtot tegak x = ±1 dan asimtot miring y = x, dengan pembuat nol di x = −1. Latihan: tentukan jenis asimtot f(x) = (x⁴ + 1)/(x³ − x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penentuan asimtot dan tanda; akar berderajat tinggi yang tidak dapat dihitung tepat hanya ditandai secara perkiraan, dan pemakaian alat hitung untuk itu dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menyiapkan Bab 15 yang membahas kurva yang tidak berbentuk y = f(x). Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 pembacaan perilaku ujung dari suku berderajat tertinggi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memfaktorkan seluruh polinomial berderajat tinggi secara paksa, sehingga waktunya habis pada hal yang tidak diperlukan untuk menetapkan asimtot.</p>
+
+  </details>
+
+</details>
