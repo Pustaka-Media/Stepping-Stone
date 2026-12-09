@@ -2357,3 +2357,150 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 17: Kesalahan Umum Penulisan Galat dan Notasi Diferensial</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghimpun kesalahan penulisan batas galat, salah tanda, dan tertukarnya diferensial dengan selisih terhingga. Kesalahan semacam ini jarang merusak gagasan, tetapi membuat hasil tidak dapat diperiksa, sehingga perbaikannya terutama menyangkut kerapian penulisan.</p>
+
+  <details>
+  <summary><h3>A. Menulis batas galat sebagai galat yang pasti terjadi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan penulisan batas galat dari penulisan galat yang terukur, lalu menyusun kalimat yang benar untuk masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kata yang tepat: “paling besar” untuk batas dan “sekitar” untuk galat terukur</li>
+    <li>Kesalahan lazim: menulis galat = batas</li>
+    <li>Contoh penulisan batas dan galat sebenarnya pada satu hampiran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penulisan batas galat menuntut kata yang menyatakan jaminan, sedangkan penulisan galat terukur menuntut kata yang menyatakan perkiraan. Mencampur keduanya membuat hasil tidak dapat dibedakan mana yang dijamin dan mana yang diukur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan apakah angka yang ditulis berasal dari batas atau dari pengukuran, lalu pilih kata yang sesuai, kemudian periksa apakah kalimatnya masih benar bila galatnya berubah, misalnya “galat paling besar 0,0012” dan “galat sekitar 0,0011”.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada hampiran √(1 + 0,1) batas galatnya 0,00125 dan galat sebenarnya 0,00119, sehingga penulisan yang tepat membedakan keduanya. Latihan: perbaiki kalimat “galatnya 0,00125” pada laporan hampiran itu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menyangkut penulisan; perhitungan batas dan galatnya sendiri sudah dibahas pada Bab 3 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi butir pertama daftar periksa Subbab E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 penulisan batas galat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan batas sebagai galat yang pasti terjadi, sehingga laporan tampak memberi jaminan yang sebenarnya tidak ada.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mencampur dx dengan Δx dan dy dengan Δy</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan penulisan dx dan Δx, lalu menjelaskan kapan masing-masing dipakai pada perhitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>dx sebagai perubahan kecil yang dipakai dalam diferensial</li>
+    <li>Δx sebagai perubahan sebenarnya yang berhingga</li>
+    <li>Contoh y = x² dengan dx = 0,02 dan Δy = 0,1204</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>dx adalah perubahan kecil yang dipakai di dalam rumus diferensial, sedangkan Δx adalah perubahan sebenarnya yang dapat berhingga. Pada perhitungan nyata keduanya sering bernilai sama, tetapi perannya berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan apakah perubahan itu dipakai sebagai masukan rumus atau sebagai selisih terukur, lalu pilih lambangnya, kemudian periksa hasilnya, misalnya dy = f′(x)dx tetapi Δy dihitung dari nilai fungsi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada y = x² dengan perubahan 0,02 diperoleh dy = 0,12 dan Δy = 0,1204, sehingga selisihnya 0,0004 adalah galat hampirannya. Latihan: hitung dy dan Δy untuk y = x³ dari 2 ke 2,01.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas dx sebagai bentuk diferensial dalam integral; pemakaian itu berada di buku lanjutan dan tidak termasuk cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab B dan menjadi butir kedua daftar periksa Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 perbedaan diferensial dan selisih terhingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan Δy sebagai dy pada hasil pengukuran, sehingga selisih hampiran dan kenyataan tidak pernah terlihat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kesalahan tanda pada galat dan pada batas galat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan tanda pada penulisan galat, lalu memperbaikinya dengan memakai nilai mutlak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat sebagai selisih bertanda dan sebagai jarak</li>
+    <li>Kewajiban nilai mutlak pada batas galat</li>
+    <li>Contoh galat −0,03 yang ditulis sebagai batas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat dapat ditulis bertanda untuk menunjukkan arah penyimpangan, tetapi batas galat selalu berupa bilangan tak negatif karena menyatakan jarak. Mencampur keduanya membuat batas dapat bernilai negatif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan apakah angka itu menyatakan arah atau jarak, lalu pakai tanda hanya untuk arah, kemudian pakai nilai mutlak untuk batas, misalnya galat −0,03 berarti hampiran terlalu kecil sebesar 0,03.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penulisan “galat ≤ −0,03” tidak bermakna sebagai batas, sedangkan “galat = −0,03 dengan besar 0,03” bermakna. Latihan: perbaiki penulisan “|galat| ≥ 0,02” pada laporan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang sifat nilai mutlak yang sudah dibahas pada Buku 01 Bab 3; yang ditekankan hanya pemakaiannya pada penulisan galat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi butir ketiga daftar periksa Subbab E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 penulisan galat bertanda dan tak bertanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan batas galat negatif, sehingga pernyataannya tidak lagi menyatakan jaminan apa pun.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menulis notasi orde galat secara berlebihan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai notasi orde galat secara tepat, lalu menghindari pemakaian yang menyiratkan ketelitian yang tidak ada.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti O(x²) yang hanya menyatakan laju, bukan besaran</li>
+    <li>Kesalahan lazim: menulis galat = O(x²) lalu memperlakukannya sebagai angka</li>
+    <li>Contoh penulisan yang tepat pada hampiran fungsi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi orde menyatakan laju penyusutan galat, bukan besar galatnya. Menuliskannya sebagai angka membuat pembaca mengira ada jaminan kuantitatif padahal tidak ada.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan apakah yang dibutuhkan besaran atau laju, lalu pakai notasi orde hanya untuk laju, kemudian pakai batas galat untuk besaran, misalnya “galat berorde x²” dan “galat paling besar 0,0012”.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penulisan “galat = O(x²) = 0,01” keliru, sedangkan “galat berorde x² dan pada x = 0,1 besarnya 0,00119” tepat. Latihan: perbaiki kalimat “galatnya O(x³), yaitu 0,002”.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menyangkut ketepatan penulisan; penurunan orde galat sudah dibahas pada Bab 4 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab D dan Bab 4 Subbab B, lalu menjadi butir keempat daftar periksa Subbab E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 pemakaian notasi orde.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai notasi orde sebagai pengganti angka, sehingga laporan tidak memuat jaminan yang dapat diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa dan latihan memperbaiki laporan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan daftar periksa lima butir pada sebuah laporan hampiran, lalu memperbaiki kesalahannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lima butir periksa: kata batas, lambang dx dan Δx, tanda, notasi orde, dan satuan</li>
+    <li>Latihan memperbaiki laporan yang sengaja dibuat salah</li>
+    <li>Pencatatan kesalahan yang paling sering muncul pada laporan sendiri</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa laporan adalah rangkaian lima pertanyaan yang dijawab sebelum laporan diserahkan. Setiap butir merujuk satu kesalahan penulisan yang sudah dibahas pada subbab sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama jawab kelima butir secara tertulis, lalu cocokkan dengan laporan, kemudian perbaiki ketidakcocokannya, misalnya butir satuan menuntut satuan cm³ pada hasil taksiran isi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan “galat ≤ 0,0012 dengan dy = 0,12” lolos daftar periksa bila kata batas dan lambang diferensialnya sudah tepat. Latihan: perbaiki laporan yang menulis “Δy = dy = 1,5” untuk perubahan isi kubus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada penulisan laporan hampiran; kesalahan hitungan itu sendiri diperiksa melalui langkah-langkah pada Bab 3 sampai Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menjadi bekal pemeriksaan Bab 18 serta Bab 19. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 pemeriksaan penulisan hasil hampiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan daftar periksa secara lisan tanpa menuliskannya, sehingga butir yang terlewat tidak pernah ketahuan.</p>
+
+  </details>
+
+</details>
